@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5RJ8BLLJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Career stats for Science Bowl Practice online players: wins, win streaks, buzzer accuracy, buzz speed, best subjects and recent matches." />
+    <link rel="canonical" href="https://sciencebowlpractice.org/Player/" />
+    <title>Player Stats — Science Bowl Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/settings.js"></script>
+    <style>
+      .page-wrap { max-width: 860px; margin: 0 auto; padding: 0 1rem 3rem; }
+      .page-header { padding: 2rem 0 1rem; text-align: center; }
+      .back-row { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1rem; }
+      .back-link { display: inline-block; font-size: 0.78rem; letter-spacing: 0.22em; color: var(--cyan); text-decoration: none; border: 1px solid color-mix(in srgb, var(--cyan) 33%, transparent); padding: 0.3rem 0.8rem; border-radius: 2px; transition: all 0.2s; }
+      .back-link:hover { text-shadow: 0 0 12px var(--cyan); border-color: var(--cyan); background: color-mix(in srgb, var(--cyan) 7%, transparent); }
+      .back-link.alt { color: var(--magenta); border-color: color-mix(in srgb, var(--magenta) 33%, transparent); }
+      .page-title { font-size: clamp(1.6rem, 5vw, 2.8rem); color: var(--cyan); margin: 0.25rem 0; word-break: break-word; }
+      .page-sub { font-size: 0.68rem; letter-spacing: 0.22em; color: var(--muted); margin-top: 0.4rem; line-height: 1.8; }
+
+      .search { display: flex; gap: 0.5rem; max-width: 420px; margin: 1.2rem auto 0; }
+      .search input { flex: 1; min-width: 0; font: inherit; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent); padding: 0.5rem 0.7rem; border-radius: 2px; }
+      .search input:focus { outline: none; border-color: var(--cyan); }
+      .search button { font: inherit; font-size: 0.72rem; letter-spacing: 0.18em; background: transparent; color: var(--cyan); border: 1px solid var(--cyan); padding: 0.5rem 0.9rem; border-radius: 2px; cursor: pointer; }
+      .search button:hover { background: color-mix(in srgb, var(--cyan) 10%, transparent); }
+
+      .msg { text-align: center; color: var(--muted); letter-spacing: 0.15em; font-size: 0.8rem; margin: 3rem 0; line-height: 1.8; }
+      .msg a { color: var(--cyan); }
+
+      .section-label { font-size: 0.62rem; letter-spacing: 0.3em; color: var(--muted); margin: 2.4rem 0 0.9rem; border-bottom: 1px solid color-mix(in srgb, var(--muted) 20%, transparent); padding-bottom: 0.4rem; }
+
+      .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.9rem; }
+      .tile { background: var(--surface); border: 1px solid color-mix(in srgb, var(--muted) 27%, transparent); border-radius: 4px; padding: 1rem 0.8rem; text-align: center; position: relative; }
+      .tile::before { content: ''; position: absolute; top: -2px; left: -2px; width: 12px; height: 12px; border-top: 2px solid var(--c, var(--cyan)); border-left: 2px solid var(--c, var(--cyan)); }
+      .tile-label { font-size: 0.56rem; letter-spacing: 0.24em; color: var(--muted); margin-bottom: 0.4rem; }
+      .tile-num { font-size: 1.7rem; color: var(--c, var(--cyan)); text-shadow: 0 0 12px var(--c, var(--cyan)); }
+      .tile-sub { font-size: 0.62rem; letter-spacing: 0.1em; color: var(--muted); margin-top: 0.3rem; }
+
+      .note { font-size: 0.64rem; color: var(--muted); letter-spacing: 0.06em; margin-top: 0.8rem; line-height: 1.6; }
+
+      .subj { display: grid; grid-template-columns: minmax(90px, 160px) 1fr auto; gap: 0.4rem 0.8rem; align-items: center; font-size: 0.78rem; }
+      .subj-name { letter-spacing: 0.08em; word-break: break-word; }
+      .bar { height: 10px; background: color-mix(in srgb, var(--muted) 18%, transparent); border-radius: 2px; overflow: hidden; }
+      .bar > span { display: block; height: 100%; background: var(--c, var(--cyan)); box-shadow: 0 0 8px var(--c, var(--cyan)); }
+      .subj-num { color: var(--muted); font-size: 0.7rem; text-align: right; white-space: nowrap; }
+      .tag { font-size: 0.56rem; letter-spacing: 0.18em; margin-left: 0.4rem; }
+      .tag.good { color: var(--green); }
+      .tag.bad { color: var(--magenta); }
+
+      .matches { width: 100%; border-collapse: collapse; font-size: 0.74rem; }
+      .matches th { font-size: 0.56rem; font-weight: normal; letter-spacing: 0.18em; color: var(--muted); text-align: right; padding: 0 0.45rem 0.6rem; border-bottom: 1px solid color-mix(in srgb, var(--muted) 20%, transparent); }
+      .matches td { padding: 0.5rem 0.45rem; text-align: right; border-bottom: 1px solid color-mix(in srgb, var(--muted) 12%, transparent); }
+      .matches th:first-child, .matches td:first-child, .matches th:nth-child(2), .matches td:nth-child(2) { text-align: left; }
+      .matches tr:last-child td { border-bottom: none; }
+      .w { color: var(--green); } .l { color: var(--magenta); }
+      .wrap { overflow-x: auto; }
+      @media (max-width: 520px) { .hide-sm { display: none; } .tile-num { font-size: 1.4rem; } }
+    </style>
+  </head>
+  <body>
+    <canvas id="starfield"></canvas>
+    <div id="scanlines"></div>
+
+    <div class="page-wrap">
+      <div class="page-header">
+        <div class="back-row">
+          <a href="/" class="back-link alt">← HOME</a>
+          <a href="/Online/" class="back-link">⚡ PLAY ONLINE</a>
+        </div>
+        <h1 class="page-title" id="title">PLAYER STATS</h1>
+        <div class="page-sub" id="subtitle">ONLINE CAREER RECORD</div>
+        <form class="search" onsubmit="lookUp(event)">
+          <input id="search-name" maxlength="16" placeholder="CALLSIGN" aria-label="Callsign to look up" autocomplete="off" />
+          <button type="submit">LOOK UP</button>
+        </form>
+      </div>
+
+      <div id="content"><div class="msg">LOADING...</div></div>
+    </div>
+
+    <script>
+      const API_HOST = location.hostname === 'localhost'
+        ? 'http://localhost:1999'
+        : 'https://science-bowl-practice.nihalrsahni.workers.dev';
+      const LB_BASE = API_HOST + '/parties/leaderboard/global';
+
+      const eid = id => document.getElementById(id);
+      const esc = s => String(s).replace(/[&<>"']/g, c =>
+        ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '—';
+      const day = ms => ms ? new Date(ms).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' }) : '—';
+      const levelName = l => l === 'MS' ? 'Middle school' : l === 'HS' ? 'High school' : 'Other';
+
+      function myIdentity() {
+        try {
+          const raw = JSON.parse(localStorage.getItem('sb_arena_id') || 'null');
+          return raw && typeof raw.name === 'string' && typeof raw.token === 'string' ? raw : null;
+        } catch (_) { return null; }
+      }
+      const myName = () => (myIdentity() || {}).name || null;
+
+      function lookUp(e) {
+        e.preventDefault();
+        const name = eid('search-name').value.trim();
+        if (!name) return;
+        history.pushState(null, '', '?name=' + encodeURIComponent(name));
+        load(name);
+      }
+      window.addEventListener('popstate', start);
+
+      function tile(label, num, sub, color) {
+        return `<div class="tile"${color ? ` style="--c:${color}"` : ''}>
+          <div class="tile-label">${label}</div>
+          <div class="tile-num">${num}</div>
+          ${sub ? `<div class="tile-sub">${sub}</div>` : ''}
+        </div>`;
+      }
+
+      async function load(name) {
+        const box = eid('content');
+        box.innerHTML = '<div class="msg">LOADING...</div>';
+        eid('search-name').value = name;
+        let data;
+        try {
+          // Send this browser's token only for its own callsign, so the owner
+          // can still see their stats when they're set to private.
+          const me = myIdentity();
+          const token = me && me.name.toLowerCase() === name.trim().toLowerCase() ? me.token : undefined;
+          const res = await fetch(`${LB_BASE}?action=profile`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name, token }),
+          });
+          data = await res.json();
+        } catch (_) {
+          box.innerHTML = '<div class="msg">COULDN\'T REACH THE SERVER. CHECK YOUR CONNECTION AND TRY AGAIN.</div>';
+          return;
+        }
+        if (!data || !data.found) {
+          eid('title').textContent = 'PLAYER STATS';
+          eid('subtitle').textContent = 'ONLINE CAREER RECORD';
+          box.innerHTML = `<div class="msg">NO PLAYER CALLED "${esc(name.toUpperCase())}".<br>CHECK THE SPELLING, OR PICK A NAME FROM THE <a href="/Online/">LEADERBOARD</a>.</div>`;
+          return;
+        }
+        render(data);
+      }
+
+      function render(p) {
+        const mine = (myName() || '').toLowerCase() === p.name.toLowerCase();
+        document.title = `${p.name} — Player Stats — Science Bowl Practice`;
+        eid('title').textContent = p.name;
+
+        if (p.private && !p.isOwner) {
+          eid('subtitle').textContent = 'ONLINE CAREER RECORD';
+          eid('content').innerHTML = '<div class="msg">🔒 THIS PLAYER KEEPS THEIR STATS PRIVATE.</div>';
+          return;
+        }
+        eid('subtitle').innerHTML = (mine ? '<span style="color:var(--green)">THAT\'S YOU · </span>' : '') +
+          `PLAYING SINCE ${esc(day(p.joined).toUpperCase())}` +
+          (p.lastGame ? ` · LAST GAME ${esc(day(p.lastGame).toUpperCase())}` : '');
+
+        if (!p.games) {
+          eid('content').innerHTML = `<div class="msg">${mine ? 'YOU HAVEN\'T' : 'THIS PLAYER HASN\'T'} FINISHED A RANKED GAME YET.<br>
+            RANKED GAMES ARE 5+ ROUNDS WITH 2 OR MORE PLAYERS.<br><a href="/Online/">PLAY ONLINE →</a></div>`;
+          return;
+        }
+
+        let html = '';
+        if (mine) {
+          html += `<div class="note" style="text-align:center">${p.private
+            ? '🔒 Your stats are <b>private</b> — only you can see this page.'
+            : '🌐 Your stats are <b>public</b> — anyone can look up your callsign.'}
+            Change it in <a href="/Settings/#online-stats" style="color:var(--cyan)">Settings</a>.</div>`;
+        }
+
+        // ── Record ──
+        html += '<div class="section-label">RECORD</div><div class="tiles">' +
+          tile('RANK', p.rank ? '#' + p.rank : '—', p.rankedPlayers ? `of ${p.rankedPlayers} players` : '') +
+          tile('WINS', p.wins, `${p.losses} loss${p.losses === 1 ? '' : 'es'}`, 'var(--green)') +
+          tile('WIN RATE', pct(p.wins, p.games), `${p.games} game${p.games === 1 ? '' : 's'}`) +
+          tile('WIN STREAK', p.currentStreak, `best ever: ${p.bestStreak}`, 'var(--orange)') +
+          tile('BEST SCORE', p.bestScore, 'team points in one game', 'var(--magenta)') +
+          tile('THIS WEEK', `${p.thisWeek.wins}–${p.thisWeek.games - p.thisWeek.wins}`, `${p.thisWeek.games} game${p.thisWeek.games === 1 ? '' : 's'}`) +
+          '</div>';
+
+        // ── Buzzing ──
+        html += '<div class="section-label">BUZZING</div>';
+        if (p.detailedGames) {
+          const perGame = (p.earlyMisses / p.detailedGames).toFixed(1);
+          html += '<div class="tiles">' +
+            tile('ACCURACY', pct(p.correct, p.buzzes), `${p.correct} of ${p.buzzes} buzzes right`, 'var(--green)') +
+            tile('AVG BUZZ', p.avgBuzzSec == null ? '—' : p.avgBuzzSec + 's', 'after the question appears', 'var(--orange)') +
+            tile('POINTS EARNED', p.points, 'from your own answers') +
+            tile('WRONG', p.wrong, `${p.timeouts} buzzed but no answer`, 'var(--magenta)') +
+            tile('EARLY MISSES', p.earlyMisses, `${perGame} per game`, 'var(--magenta)') +
+            '</div>';
+          if (p.detailedGames < p.games) {
+            html += `<div class="note">Buzzing stats cover ${p.detailedGames} of ${p.games} games. Games played before these stats were added only count toward the record above.</div>`;
+          }
+        } else {
+          html += '<div class="note">Buzzing stats start with the next ranked game. Earlier games only count toward the record above.</div>';
+        }
+
+        // ── Subjects ──
+        const subjects = Object.entries(p.subjects || {})
+          .map(([name, s]) => ({ name, right: s.right, total: s.right + s.missed }))
+          .filter(s => s.total > 0)
+          .sort((a, b) => b.right / b.total - a.right / a.total || b.total - a.total);
+        if (subjects.length) {
+          html += '<div class="section-label">SUBJECTS</div><div class="subj">' + subjects.map((s, i) => {
+            const r = s.right / s.total;
+            const color = r >= 0.7 ? 'var(--green)' : r >= 0.4 ? 'var(--orange)' : 'var(--magenta)';
+            const tag = subjects.length > 1 && i === 0 ? '<span class="tag good">STRONGEST</span>'
+                      : subjects.length > 1 && i === subjects.length - 1 ? '<span class="tag bad">NEEDS WORK</span>' : '';
+            return `<div class="subj-name">${esc(s.name)}${tag}</div>
+              <div class="bar" style="--c:${color}"><span style="width:${Math.round(r * 100)}%"></span></div>
+              <div class="subj-num">${s.right}/${s.total} · ${Math.round(r * 100)}%</div>`;
+          }).join('') + '</div>' +
+          '<div class="note">Right out of every question this player buzzed on in that subject.</div>';
+        }
+
+        // ── Levels ──
+        const levels = Object.entries(p.levels || {});
+        if (levels.length > 1) {
+          html += '<div class="section-label">BY LEVEL</div><div class="tiles">' +
+            levels.map(([l, v]) => tile(levelName(l).toUpperCase(), `${v.wins}–${v.games - v.wins}`, `${pct(v.wins, v.games)} win rate`)).join('') +
+            '</div>';
+        }
+
+        // ── Recent matches ──
+        html += `<div class="section-label">RECENT MATCHES</div><div class="wrap"><table class="matches">
+          <thead><tr><th>DATE</th><th>RESULT</th><th>SCORE</th><th class="hide-sm">LEVEL</th>
+          <th>RIGHT</th><th>WRONG</th><th class="hide-sm">AVG BUZZ</th></tr></thead><tbody>` +
+          p.recent.map(m => `<tr>
+            <td>${esc(day(m.at))}</td>
+            <td class="${m.won ? 'w' : 'l'}">${m.won ? 'WIN' : 'LOSS'}</td>
+            <td>${m.score}${m.oppScore == null ? '' : '–' + m.oppScore}</td>
+            <td class="hide-sm">${m.level ? esc(m.level) : '—'}</td>
+            <td>${m.detailed ? m.correct : '—'}</td>
+            <td>${m.detailed ? m.wrong : '—'}</td>
+            <td class="hide-sm">${m.avgBuzzSec == null ? '—' : m.avgBuzzSec + 's'}</td>
+          </tr>`).join('') +
+          '</tbody></table></div>' +
+          `<div class="note">Showing the last ${p.recent.length} of ${p.games} ranked games.</div>`;
+
+        eid('content').innerHTML = html;
+      }
+
+      function start() {
+        const fromUrl = new URLSearchParams(location.search).get('name');
+        const name = fromUrl || myName();
+        if (name) { load(name); return; }
+        eid('content').innerHTML = `<div class="msg">TYPE A CALLSIGN ABOVE TO SEE THEIR STATS.<br>
+          WANT YOUR OWN? CLAIM A CALLSIGN ON THE <a href="/Online/">PLAY ONLINE</a> PAGE.</div>`;
+      }
+      start();
+    </script>
+    <script src="/starfield.js"></script>
+  </body>
+</html>

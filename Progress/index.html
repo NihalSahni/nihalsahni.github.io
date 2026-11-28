@@ -119,6 +119,20 @@
       .rq-empty { font-size: 0.72rem; letter-spacing: 0.15em; color: var(--muted); text-align: center; padding: 1.5rem 0; }
 
       /* ── Reset button ── */
+      /* ── Performance summary ── */
+      .summary-btn { margin-top: 0.9rem; font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--green); background: color-mix(in srgb, var(--green) 8%, transparent); border: 1px solid color-mix(in srgb, var(--green) 50%, transparent); padding: 0.6rem 1.3rem; border-radius: 2px; cursor: pointer; transition: all 0.2s; }
+      .summary-btn:hover { border-color: var(--green); text-shadow: 0 0 10px var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); }
+      .summary { max-width: 640px; margin: 1.4rem auto 0; background: var(--surface); border: 1px solid color-mix(in srgb, var(--green) 33%, transparent); border-radius: 4px; padding: 1.3rem 1.5rem; position: relative; line-height: 1.65; font-size: 0.86rem; }
+      .summary::before { content: ''; position: absolute; top: -2px; left: -2px; width: 14px; height: 14px; border-top: 2px solid var(--green); border-left: 2px solid var(--green); }
+      .summary::after  { content: ''; position: absolute; bottom: -2px; right: -2px; width: 14px; height: 14px; border-bottom: 2px solid var(--green); border-right: 2px solid var(--green); }
+      .sum-h { font-size: 0.62rem; letter-spacing: 0.28em; color: var(--muted); margin: 1.1rem 0 0.35rem; }
+      .sum-h:first-child { margin-top: 0; }
+      .summary ul { margin: 0; padding-left: 1.2rem; }
+      .summary li { margin: 0.15rem 0; }
+      .summary a { color: var(--cyan); }
+      .sum-good { color: var(--green); } .sum-mid { color: var(--orange, #f5a623); } .sum-bad { color: var(--magenta); }
+      .sum-muted { color: var(--muted); font-size: 0.78rem; }
+
       .reset-row { text-align: center; margin: 1rem 0 3rem; display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
       .reset-btn { background: transparent; border: 1px solid color-mix(in srgb, var(--muted) 33%, transparent); color: var(--muted); font-family: 'Share Tech Mono', monospace; font-size: 0.65rem; letter-spacing: 0.18em; padding: 0.4rem 1.1rem; cursor: pointer; border-radius: 2px; transition: all 0.2s; }
       .reset-btn:hover { border-color: var(--red, #ff4444); color: var(--red, #ff4444); }
@@ -150,7 +164,12 @@
         <a href="/" class="back-link">← HOME</a>
         <h1 class="page-title">YOUR PROGRESS</h1>
         <p class="page-sub">FLASHCARDS, PRACTICE &amp; BUZZER STATS</p>
+        <a href="/Player/" class="back-link" style="color:var(--cyan);border-color:color-mix(in srgb, var(--cyan) 33%, transparent);margin:0.6rem 0 0">📊 ONLINE CAREER STATS →</a>
+        <a href="/Saved/" class="back-link" style="color:#f5c542;border-color:color-mix(in srgb, #f5c542 33%, transparent);margin:0.6rem 0 0">⭐ SAVED →</a>
+        <div><button id="summary-btn" class="summary-btn" onclick="toggleSummary()" aria-expanded="false" aria-controls="summary">📋 MY PERFORMANCE SUMMARY</button></div>
       </div>
+
+      <div id="summary" class="summary" style="display:none"></div>
 
       <div id="weak-spot" class="weak-spot" style="display:none"></div>
       <div id="streak-card" class="total-card" style="display:none;max-width:560px;margin:1.2rem auto 0;--c:var(--cyan)"></div>
@@ -488,6 +507,137 @@
           html += '<a href="/Practice/" class="rq-drill-btn">DRILL ALL →</a>';
         }
         el.innerHTML = html;
+      }
+
+      // ── Performance summary ─────────────────────────────────────────────────
+      // A plain-language roundup of everything this page tracks.
+      var SUM_MIN_Q = 8;   // questions needed before we call a subject strong or weak
+
+      function toggleSummary() {
+        var box = document.getElementById('summary');
+        var btn = document.getElementById('summary-btn');
+        var open = box.style.display === 'none';
+        if (open) box.innerHTML = buildSummary();
+        box.style.display = open ? 'block' : 'none';
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.textContent = open ? '✕ HIDE SUMMARY' : '📋 MY PERFORMANCE SUMMARY';
+      }
+
+      function readJSON(key, fallback) {
+        try { var v = JSON.parse(localStorage.getItem(key) || 'null'); return v == null ? fallback : v; } catch (e) { return fallback; }
+      }
+
+      function buildSummary() {
+        var html = '';
+        var tips = [];
+
+        // Practice accuracy, both levels added together per subject.
+        var subj = {}, totalC = 0, totalQ = 0, sessions = 0;
+        ['HS', 'MS'].forEach(function (lv) {
+          var d = loadPracticeStats(lv);
+          if (!d) return;
+          sessions += d._sessions || 0;
+          PRACTICE_SUBJECTS.forEach(function (s) {
+            if (!d[s] || !d[s].total) return;
+            var a = subj[s] || (subj[s] = { correct: 0, total: 0, mainLv: lv, mainN: 0 });
+            a.correct += d[s].correct; a.total += d[s].total;
+            if (d[s].total > a.mainN) { a.mainLv = lv; a.mainN = d[s].total; }
+            totalC += d[s].correct; totalQ += d[s].total;
+          });
+        });
+
+        html += '<div class="sum-h">OVERALL</div>';
+        if (!totalQ) {
+          html += '<p>You haven\'t finished a practice session yet. <a href="/Practice/">Do one</a> and this summary will fill in with your strong and weak subjects.</p>';
+        } else {
+          var op = pct(totalC, totalQ);
+          var cls = op >= 70 ? 'sum-good' : op >= 50 ? 'sum-mid' : 'sum-bad';
+          var verdict = op >= 80 ? 'That\'s excellent.' : op >= 70 ? 'That\'s solid.' : op >= 50 ? 'Decent, with room to grow.' : 'Keep practicing. It goes up fast once you start.';
+          html += '<p>You get <b class="' + cls + '">' + op + '%</b> of practice questions right (' + totalC + ' of ' + totalQ + ', over ' + sessions + ' session' + (sessions === 1 ? '' : 's') + '). ' + verdict + '</p>';
+        }
+
+        // Strong / OK / weak / not enough data.
+        if (totalQ) {
+          var strong = [], ok = [], weak = [], few = [];
+          PRACTICE_SUBJECTS.forEach(function (s) {
+            var a = subj[s];
+            var name = PRACTICE_LABELS[s].charAt(0) + PRACTICE_LABELS[s].slice(1).toLowerCase();
+            if (!a || a.total < SUM_MIN_Q) { few.push(name + (a ? ' (' + a.total + ' so far)' : '')); return; }
+            var p = pct(a.correct, a.total);
+            var item = { key: s, lv: a.mainLv, name: name, p: p, n: a.total };
+            (p >= 70 ? strong : p >= 50 ? ok : weak).push(item);
+          });
+          var byP = function (x, y) { return y.p - x.p; };
+          strong.sort(byP); ok.sort(byP); weak.sort(byP).reverse();
+          var line = function (list, c) {
+            return '<ul>' + list.map(function (i) { return '<li><span class="' + c + '">' + i.name + '</span>: ' + i.p + '% <span class="sum-muted">(' + i.n + ' questions)</span></li>'; }).join('') + '</ul>';
+          };
+          html += '<div class="sum-h">💪 STRONG SUBJECTS</div>' + (strong.length ? line(strong, 'sum-good') : '<p class="sum-muted">None yet. A subject counts as strong at 70% or higher.</p>');
+          if (ok.length) html += '<div class="sum-h">👍 GETTING THERE</div>' + line(ok, 'sum-mid');
+          html += '<div class="sum-h">🎯 NEEDS WORK</div>' + (weak.length ? line(weak, 'sum-bad') : '<p class="sum-muted">Nothing below 50%. Nice.</p>');
+          if (few.length) html += '<p class="sum-muted">Not enough questions yet to judge: ' + few.join(', ') + '. Each subject needs ' + SUM_MIN_Q + '+ questions.</p>';
+
+          var focus = weak[0] || ok[ok.length - 1];
+          if (focus) tips.push('Drill <b>' + focus.name + '</b>, your lowest subject right now. <a href="/Practice/?level=' + focus.lv + '&subject=' + focus.key + '">Start →</a>');
+          if (few.length) tips.push('Try a few questions in subjects you haven\'t done much of yet, so you know where you stand.');
+        }
+
+        // Trend from the last 10 sessions.
+        var hist = readJSON('sb_session_history', []);
+        if (hist.length >= 4) {
+          var recent = hist.slice(-10), half = Math.floor(recent.length / 2);
+          var avg = function (arr) { return Math.round(arr.reduce(function (t, s) { return t + (s.pct || 0); }, 0) / arr.length); };
+          var before = avg(recent.slice(0, half)), after = avg(recent.slice(half));
+          var diff = after - before;
+          html += '<div class="sum-h">📈 TREND</div><p>' +
+            (diff >= 5 ? '<span class="sum-good">Improving.</span> Your recent sessions average ' + after + '%, up from ' + before + '%.'
+            : diff <= -5 ? '<span class="sum-bad">Slipping a bit.</span> Your recent sessions average ' + after + '%, down from ' + before + '%. Could be harder subjects, or a sign to review.'
+            : '<span class="sum-mid">Steady.</span> Your recent sessions average about ' + after + '%.') + '</p>';
+        }
+
+        // Flashcards: whichever level they've studied more.
+        var lvPick = ['HS', 'MS'].map(function (lv) { return { lv: lv, c: countKnownAll(lv) }; })
+          .sort(function (a, b) { return b.c.known - a.c.known; })[0];
+        if (lvPick && lvPick.c.known) {
+          var best = null, least = null;
+          SUBJECTS.forEach(function (s) {
+            var c = countKnown(lvPick.lv, s);
+            if (!c.total) return;
+            var p = pct(c.known, c.total);
+            if (!best || p > best.p) best = { s: s, p: p };
+            if (!least || p < least.p) least = { s: s, p: p };
+          });
+          html += '<div class="sum-h">🃏 FLASHCARDS (' + (lvPick.lv === 'HS' ? 'HIGH' : 'MIDDLE') + ' SCHOOL)</div><p>You know <b>' + lvPick.c.known + '</b> of ' + lvPick.c.total + ' cards (' + pct(lvPick.c.known, lvPick.c.total) + '%).' +
+            (best && least && best.s !== least.s ? ' Most known: <span class="sum-good">' + best.s + '</span> (' + best.p + '%). Least known: <span class="sum-bad">' + least.s + '</span> (' + least.p + '%).' : '') + '</p>';
+          if (least && least.p < 50) tips.push('Study the <b>' + least.s + '</b> flashcards. You know ' + least.p + '% of them so far.');
+        }
+
+        // Buzzer trainer.
+        var bz = readJSON('sb_buzzer_stats', null);
+        if (bz && bz.sessions) {
+          var acc = bz.buzzed ? pct(bz.correct, bz.buzzed) : 0;
+          var decided = bz.sessions - (bz.draws || 0);
+          var wr = decided ? pct(bz.wins, decided) : 0;
+          html += '<div class="sum-h">⚡ BUZZER TRAINER</div><p>' + bz.wins + ' win' + (bz.wins === 1 ? '' : 's') + ' in ' + bz.sessions + ' match' + (bz.sessions === 1 ? '' : 'es') + ' (' + wr + '% win rate). When you buzz, you\'re right <b>' + acc + '%</b> of the time.' +
+            (bz.buzzed >= 10 && acc < 60 ? ' You might be buzzing a bit early. Waiting a moment longer could raise that.' : '') + '</p>';
+        }
+
+        // Streak and review queue.
+        var st = readJSON('sb_streak', null);
+        var rq = readJSON('sb_review_queue', []);
+        if ((st && st.count) || rq.length) {
+          html += '<div class="sum-h">🔥 HABITS</div><ul>';
+          if (st && st.count) html += '<li>Practice streak: <b>' + st.count + ' day' + (st.count === 1 ? '' : 's') + '</b>' + (st.best > st.count ? ' (best ever: ' + st.best + ')' : '') + '.</li>';
+          if (rq.length) html += '<li><b>' + rq.length + '</b> missed question' + (rq.length === 1 ? '' : 's') + ' waiting in your review queue.</li>';
+          html += '</ul>';
+          if (rq.length >= 5) tips.push('Go through your review queue (' + rq.length + ' questions). Redoing missed questions is one of the fastest ways to improve.');
+        }
+        if (!st || !st.count) tips.push('Practice a little every day to start a streak. Short and regular beats long and rare.');
+
+        if (tips.length) {
+          html += '<div class="sum-h">✅ WHAT TO DO NEXT</div><ul>' + tips.slice(0, 3).map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>';
+        }
+        return html;
       }
 
       render();

@@ -161,6 +161,23 @@
         </div>
       </div>
 
+      <!-- ONLINE STATS -->
+      <div class="settings-section" id="online-stats">
+        <div class="settings-heading">// ONLINE STATS</div>
+        <div class="setting-row">
+          <div class="setting-info">
+            <div class="setting-label">WHO CAN SEE MY STATS</div>
+            <div class="setting-desc" id="privacy-desc">Your online career stats page. Private means only you can see it. Your name still shows on the leaderboard.</div>
+          </div>
+          <div class="toggle-wrap">
+            <button id="privacy-public"  class="toggle-btn" onclick="setPrivacy(false)">PUBLIC</button>
+            <div class="toggle-sep"></div>
+            <button id="privacy-private" class="toggle-btn" onclick="setPrivacy(true)">PRIVATE</button>
+          </div>
+        </div>
+        <div class="setting-desc" id="privacy-status" style="margin-top:0.5rem"></div>
+      </div>
+
       <!-- AUDIO -->
       <div class="settings-section">
         <div class="settings-heading">// AUDIO</div>
@@ -270,6 +287,76 @@
         renderSubjectPills();
       }
 
+      // ── Online stats privacy ─────────────────────────────────────────────────
+      // Saved on the server against the callsign, so it works on every device.
+      var LB_BASE = (location.hostname === 'localhost'
+        ? 'http://localhost:1999'
+        : 'https://science-bowl-practice.nihalrsahni.workers.dev') + '/parties/leaderboard/global';
+      var privacyState = null;   // true = private, false = public, null = unknown
+
+      function arenaIdentity() {
+        try {
+          var raw = JSON.parse(localStorage.getItem('sb_arena_id') || 'null');
+          return raw && typeof raw.name === 'string' && typeof raw.token === 'string' ? raw : null;
+        } catch (e) { return null; }
+      }
+
+      function privacyStatus(html) { document.getElementById('privacy-status').innerHTML = html; }
+
+      function renderPrivacy() {
+        var pub = document.getElementById('privacy-public');
+        var priv = document.getElementById('privacy-private');
+        var id = arenaIdentity();
+        pub.disabled = priv.disabled = !id || privacyState === null;
+        pub.className  = 'toggle-btn' + (privacyState === false ? ' is-on'  : '');
+        priv.className = 'toggle-btn' + (privacyState === true  ? ' is-off' : '');
+      }
+
+      function loadPrivacy() {
+        var id = arenaIdentity();
+        if (!id) {
+          privacyStatus('You don\'t have a callsign in this browser yet. Claim one on the <a href="/Online/" style="color:var(--cyan)">Play Online</a> page first.');
+          renderPrivacy();
+          return;
+        }
+        privacyStatus('Checking ' + id.name.replace(/[<>&"']/g, '') + '…');
+        fetch(LB_BASE + '?action=profile', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: id.name, token: id.token })
+        }).then(function (r) { return r.json(); }).then(function (data) {
+          if (!data || !data.found || !data.isOwner) {
+            privacyStatus('This browser\'s callsign couldn\'t be confirmed. Open <a href="/Online/" style="color:var(--cyan)">Play Online</a> to check it.');
+            return;
+          }
+          privacyState = !!data.private;
+          privacyStatus('Callsign: <b>' + data.name.replace(/[<>&"']/g, '') + '</b> · <a href="/Player/" style="color:var(--cyan)">see your stats page</a>');
+          renderPrivacy();
+        }).catch(function () {
+          privacyStatus('Couldn\'t reach the server. Check your connection and reload.');
+        });
+      }
+
+      function setPrivacy(makePrivate) {
+        var id = arenaIdentity();
+        if (!id || privacyState === makePrivate) return;
+        privacyStatus('Saving…');
+        fetch(LB_BASE + '?action=privacy', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: id.name, token: id.token, private: makePrivate })
+        }).then(function (r) { return r.json(); }).then(function (data) {
+          if (!data || !data.ok) { privacyStatus((data && data.error) || 'Couldn\'t save. Try again.'); return; }
+          privacyState = !!data.private;
+          renderPrivacy();
+          privacyStatus(privacyState
+            ? '🔒 Saved. Your stats page is private — only you can see it.'
+            : '🌐 Saved. Your stats page is public — anyone can look up your callsign.');
+        }).catch(function () {
+          privacyStatus('Couldn\'t reach the server. Check your connection and try again.');
+        });
+      }
+
       // ── Data resets ───────────────────────────────────────────────────────────
       function confirmReset(btn, storageKey, label) {
         if (!confirm('Reset ' + label + '? This cannot be undone.')) return;
@@ -329,6 +416,7 @@
       }
 
       refreshAll();
+      loadPrivacy();
 
     </script>
     <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js',{scope:'/'});</script>

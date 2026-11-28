@@ -102,6 +102,7 @@
       .fc-progress-bar-wrap { max-width: 560px; margin: 0 auto 1.5rem; height: 3px; background: color-mix(in srgb, var(--muted) 13%, transparent); border-radius: 2px; overflow: hidden; }
       .fc-progress-bar-fill { height: 100%; background: var(--magenta); box-shadow: 0 0 6px var(--magenta); transition: width 0.3s ease, background 0.3s; }
 
+      .a-concept-save { margin-top: 0.7rem; text-align: right; }
       .fc-card-wrap { perspective: 1000px; width: 100%; max-width: 560px; height: 300px; margin: 0 auto; cursor: pointer; }
       .fc-card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.45s ease; }
       .fc-card-inner.flipped { transform: rotateY(180deg); }
@@ -266,6 +267,7 @@
         </div>
         <div class="fc-nav">
           <button onclick="prevCard()">← PREV</button>
+          <button id="fc-save-btn" class="bm-btn">☆ SAVE</button>
           <button onclick="nextCard()">NEXT →</button>
         </div>
         <p class="fc-key-hint">[ ← → ] NAVIGATE &nbsp;·&nbsp; [ SPACE ] FLIP</p>
@@ -289,6 +291,7 @@
 
       <div class="related-links-panel">
         <div class="related-links-row">
+        <a href="/Saved/" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
           <a href="/Practice/" class="related-link-pill" style="--c:var(--cyan)">🧠 PRACTICE QUIZ</a>
           <a href="/Browse/" class="related-link-pill" style="--c:#f5a623">🔍 BROWSE QUESTIONS</a>
           <a href="/FAQ/" class="related-link-pill" style="--c:#5b9cf6">❓ FAQ</a>
@@ -298,6 +301,7 @@
       <footer>Science Bowl Practice &nbsp;·&nbsp; STUDY HARD. KNOW MORE. WIN.</footer>
     </div>
 
+    <script src="/bookmarks.js"></script>
     <script src="/Learn.js"></script>
     <script src="/Flashcards.js"></script>
     <script src="/Words.js"></script>
@@ -489,6 +493,12 @@
               '<span class="a-concept-arrow">▶</span>' +
             '</div>' +
             '<div class="a-concept-def">' + concept.def + '</div>';
+          if (window.SBBookmarks) {
+            var bm = document.createElement('div');
+            bm.className = 'a-concept-save';
+            bm.appendChild(SBBookmarks.button({ type: 'topic', level: 'HS', subject: subject, front: concept.term, back: concept.def }));
+            card.querySelector('.a-concept-def').appendChild(bm);
+          }
           grid.appendChild(card);
         });
         wrap.appendChild(grid);
@@ -593,6 +603,10 @@
         bar.style.width = ((fcIndex + 1) / fcDeck.length * 100) + '%';
         bar.style.background = color; bar.style.boxShadow = '0 0 6px ' + color;
         updateKnownBtn();
+        if (window.SBBookmarks) SBBookmarks.bind(document.getElementById('fc-save-btn'), {
+          type: 'flashcard', level: 'HS', subject: card.subject,
+          front: card.concept.term, back: card.concept.def, extra: card.isWord ? card.parts : ''
+        });
       }
 
       function flipCard() {

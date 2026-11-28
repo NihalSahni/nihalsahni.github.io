@@ -6,7 +6,7 @@ export { GameRoom, LobbyRoom, Leaderboard };
 // Actions a browser is allowed to invoke on the leaderboard. "verify" and
 // "submit" are deliberately absent: only GameRoom may call those, and it does
 // so through a direct DO stub, which never passes through this router.
-const PUBLIC_LEADERBOARD_ACTIONS = new Set(['check', 'top', 'claim']);
+const PUBLIC_LEADERBOARD_ACTIONS = new Set(['check', 'top', 'claim', 'profile', 'privacy']);
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',

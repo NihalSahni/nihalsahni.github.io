@@ -1334,3 +1334,22 @@ input[type="range"]:focus-visible {
   color: var(--accent, var(--cyan));
   border-color: var(--accent, var(--cyan));
 }
+
+/* ── Bookmark (save) buttons — see bookmarks.js ── */
+.bm-btn {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  padding: 0.3rem 0.75rem;
+  background: transparent;
+  color: #f5c542;
+  border: 1px solid color-mix(in srgb, #f5c542 45%, transparent);
+  border-radius: 2px;
+  cursor: pointer;
+  box-shadow: none;
+  text-shadow: none;
+  transition: all 0.2s;
+}
+.bm-btn:hover { border-color: #f5c542; background: color-mix(in srgb, #f5c542 10%, transparent); }
+.bm-btn.saved { background: color-mix(in srgb, #f5c542 16%, transparent); border-color: #f5c542; text-shadow: 0 0 6px #f5c542; }
+.bm-btn:disabled { opacity: 0.4; cursor: default; }

@@ -470,12 +470,29 @@ export class GameRoom {
     const players = [...this.sessions.values()];
     const entries = players
       .filter(p => p.verified && p.token && p.team !== 'spec')
-      .map(p => ({
-        name:  p.name,
-        token: p.token,
-        score: this.scores[p.team] ?? 0,
-        won:   this.scores[p.team] > this.scores[p.team === 'my' ? 'en' : 'my'],
-      }));
+      .map(p => {
+        const opp = p.team === 'my' ? 'en' : 'my';
+        const s = this.stats.get(p.id);
+        return {
+          name:  p.name,
+          token: p.token,
+          score: this.scores[p.team] ?? 0,
+          oppScore: this.scores[opp] ?? 0,
+          won:   this.scores[p.team] > this.scores[opp],
+          // This player's own numbers, for their profile page.
+          detail: {
+            buzzes:   s?.buzzes ?? 0,
+            correct:  s?.correct ?? 0,
+            wrong:    s?.wrong ?? 0,
+            timeouts: s?.timeouts ?? 0,
+            early:    s?.earlyMisses ?? 0,
+            points:   s?.points ?? 0,
+            buzzMsSum: s ? Math.round(s.buzzMs.reduce((a, b) => a + b, 0)) : 0,
+            buzzN:    s ? s.buzzMs.length : 0,
+            subjects: s?.subjects ?? {},
+          },
+        };
+      });
     if (!entries.length) return;
 
     try {

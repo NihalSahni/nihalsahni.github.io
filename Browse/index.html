@@ -189,6 +189,7 @@
 
     <div class="related-links-panel" style="margin-top:0;margin-bottom:1.5rem">
       <div class="related-links-row">
+        <a href="/Saved/" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
         <a href="/Practice/" class="related-link-pill" style="--c:var(--cyan)">🧠 PRACTICE QUIZ</a>
         <a href="/LearnTopics-HS/" class="related-link-pill" style="--c:var(--green)">📡 STUDY TOPICS</a>
         <a href="/PrintableTest/" class="related-link-pill" style="--c:#a78bfa">🖨️ PRINTABLE TEST</a>
@@ -277,6 +278,7 @@
   </div>
 
   <script src="/question.js"></script>
+  <script src="/bookmarks.js"></script>
   <script>
     const banks = {
       MS: {
@@ -339,6 +341,12 @@
             <div class="q-answer">▶ ${a}</div>
             <div class="q-toggle">REVEAL</div>
           `;
+          if (window.SBBookmarks) {
+            const bm = document.createElement('div');
+            bm.style.cssText = 'margin-top:0.7rem;text-align:right';
+            bm.appendChild(SBBookmarks.button({ type: 'question', level: activeLevel, subject: subj, front: q, back: a }));
+            card.appendChild(bm);
+          }
           card.addEventListener('click', () => {
             card.classList.toggle('open');
             card.querySelector('.q-toggle').textContent = card.classList.contains('open') ? 'HIDE' : 'REVEAL';

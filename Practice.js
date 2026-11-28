@@ -348,6 +348,20 @@ function checkAndShowAnswer() {
   answerEl.innerHTML = isCorrect
     ? "Correct!" + timeTag
     : (hideAnswersMode ? "Incorrect." : `Incorrect. The correct answer was: ${correctAnswer}`) + timeTag + overrideHTML;
+  addSaveButton(record);
+}
+
+// "☆ SAVE" under the answer, so the question can be found later on /Saved/.
+function addSaveButton(record) {
+  if (!window.SBBookmarks || !record) return;
+  const wrap = document.createElement("div");
+  wrap.className = "bm-wrap";
+  wrap.style.marginTop = "0.6rem";
+  wrap.appendChild(SBBookmarks.button({
+    type: "question", level, subject: record.subjectName,
+    front: record.question, back: record.correctAnswer,
+  }));
+  document.getElementById("answer").appendChild(wrap);
 }
 
 function markPreviousCorrect() {
@@ -373,6 +387,7 @@ function markPreviousCorrect() {
   const answerEl = document.getElementById("answer");
   answerEl.className = "correct";
   answerEl.innerHTML = "Marked Correct ✓";
+  addSaveButton(record);
 }
 
 function UpdateQuestions() {
