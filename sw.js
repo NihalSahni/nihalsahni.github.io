@@ -1,4 +1,4 @@
-﻿const CACHE = 'sbcn-v18';
+﻿const CACHE = 'sbcn-v19';
 const ASSETS = [
   '/',
   '/index.html',

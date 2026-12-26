@@ -111,7 +111,21 @@
         "Tapeworms can infect the human digestive trac",
         "What is the name of the major excretory organ",
         "Which of the following organisms possesses a",
-        "Some herbivores, such as rabbits and horses,"
+        "Some herbivores, such as rabbits and horses,",
+        "Fruit flies are common in homes, restaurants,",
+        "When larvae emerge from fruit fly eggs, where",
+        "Bioluminescence is light originating in an or",
+        "Which of the following is the porcupine's pri",
+        "Chemoreceptors would likely be involved in se",
+        "What part of an egg functions to store nutrie",
+        "Which of the following organisms contains the",
+        "How many chambers does the heart of a shark h",
+        "From the OUTSIDE to the INSIDE, name the 3 em",
+        "Give the common name of a family of large Asi",
+        "If a student were to analyze the liquid in th",
+        "What is the common name of the group of marin",
+        "what mammalian order are dogs a part of?",
+        "To study fuel and water use by migrating bird"
       ],
       'biochem': [
         "Which of the following organisms cannot perfo",
@@ -122,7 +136,8 @@
         "What is the highest level of protein structur",
         "The acronym NAD stands for what phrase?",
         "What is the term for the process of securing",
-        "From what protein is gelatin, which is used a"
+        "From what protein is gelatin, which is used a",
+        "Metallothionein is a protein that has been en"
       ],
       'biochem+human': [
         "Identify all of the following three compounds"
@@ -142,7 +157,15 @@
         "Ducks have webbed feet while chickens do not.",
         "You are using a light microscope to look at c",
         "A cell's surface protein pump stops working w",
-        "Identify all of the following three statements that are true regarding lyso"
+        "Identify all of the following three statements that are true regarding lyso",
+        "If you are looking at a specimen with a compo",
+        "By name or number, which of the following inf",
+        "What is the name of the barrier that surround",
+        "By what process does a mother cell split into",
+        "What will occur to an animal cell if it is pl",
+        "What specific type of microscopy passes a bea",
+        "Cadherins are components of what type of cell",
+        "Which of the following is NOT a basis for ass"
       ],
       'cells+genetics': [
         "What is the term for the granular material in"
@@ -158,14 +181,20 @@
         "Which of the following is an example of a foo",
         "What is the term used to describe organisms t",
         "In newly-saturated soils, which of the follow",
-        "Most shelled organisms in the ocean make thei"
+        "Most shelled organisms in the ocean make thei",
+        "Which of the following is NOT a characteristi",
+        "What is the layer just below the canopy in th",
+        "Most mammals are able to eat both plants and",
+        "How might fertilizer runoff from a farm affec",
+        "Which of the following combinations of nutrie"
       ],
       'evolution': [
         "Stromatolites have been used to study the age",
         "In population genetics, what term is used to",
         "Two or more structures are said to be homolog",
         "An adaptation is any kind of modification in",
-        "Identify all of the following three structure"
+        "Identify all of the following three structure",
+        "Which of the following best describes the rea"
       ],
       'genetics': [
         "Feather color in chickens can be a codominant",
@@ -176,7 +205,12 @@
         "Which of the following is NOT a source of new",
         "In part of the Hershey-Chase experiment, phag",
         "In humans, which of the following blood types",
-        "Identify all of the following three statements that are true of q"
+        "Identify all of the following three statements that are true of q",
+        "Which of the following pairs of structures bo",
+        "In the ABO blood system, if a child has paren",
+        "Proto-oncogenes are frequently mutated in can",
+        "What is the name for the technique in which D",
+        "In prokaryotic DNA replication, what proteins"
       ],
       'human': [
         "What type of cells in mammals serves as the m",
@@ -188,7 +222,18 @@
         "Myelination of nerves is an adaptation to: W)",
         "Which of the following statements is TRUE reg",
         "What is a common name for adipose tissue?",
-        "In order for tropomyosin to be removed from t"
+        "In order for tropomyosin to be removed from t",
+        "The most common form of color blindness resul",
+        "In humans, ovulation usually occurs how many",
+        "In human nerves, the nerve impulse or message",
+        "Which of the following is the MOST common man",
+        "Which of the following statements is NOT true about emp",
+        "What drug, found in the 1960s to cause birth",
+        "In a clinical trial, a pharmacologically-inac",
+        "Your body has approximately one million B cel",
+        "Identify all of the following three cell type",
+        "Order the following four sections of the spin",
+        "Identify all of the following three structures that are lymp"
       ],
       'human+microbes': [
         "What common illness is most frequently caused"
@@ -208,7 +253,19 @@
         "Which of the following is true of virus genom",
         "A long, rope-like structure some bacteria use",
         "Which of the following best describes a lysog",
-        "To what phylum do most mushrooms belong?"
+        "To what phylum do most mushrooms belong?",
+        "By number, identify all of the following four",
+        "Pasteur advanced the understanding of disease",
+        "A scientist wants to use a figure to show the",
+        "Which of these organisms get energy directly",
+        "Mixotrophic organisms, such as dinoflagellate",
+        "What is the ancient type of Archaean metaboli",
+        "What infectious particles consist of nucleic",
+        "What kingdom primarily contains organisms tha",
+        "What is the common name of the unicellular or",
+        "The gram stain can be used to distinguish bet",
+        "What is the one type of infectious agent that",
+        "Tetanus is a disease caused by what genus of"
       ],
       'plants': [
         "What force allows the xylem to transport wate",
@@ -219,7 +276,28 @@
         "Based on the formation of a phragmoplast, whi",
         "Identify all of the following three organisms that are part",
         "Place the following four structures in order",
-        "What plant ground tissue type performs a majo"
+        "What plant ground tissue type performs a majo",
+        "Which of the following plants traps and diges",
+        "What is the scientific name for the basic cel",
+        "Epiphytes primarily obtain water and nutrient",
+        "Which of the following types of plant cell ti",
+        "What botany term is used to describe horizont",
+        "Liverworts are a part of which nonvascular pl"
+      ],
+      'animals+genetics': [
+        "Which of the following mammals has the greate"
+      ],
+      'cells+evolution': [
+        "Scientists believe that the chloroplast was o"
+      ],
+      'biochem+plants': [
+        "What polymer is the primary component of the"
+      ],
+      'genetics+microbes': [
+        "Which of the following is the term for the tr"
+      ],
+      'animals+evolution': [
+        "Moths have evolved high-frequency hearing as"
       ]
     },
     Physics: {
@@ -232,7 +310,11 @@
         "The two leaves of an electroscope repel each",
         "Billions of tiny ice crystals rub together to",
         "An electron is released in space in an electr",
-        "Rank the following three substances in order"
+        "Rank the following three substances in order",
+        "Which of the following is NOT commonly though",
+        "The difference in potential energy per unit o",
+        "Capacitance is inversely related to which of",
+        "A positive and negative charge are initially"
       ],
       'energy': [
         "As a spring is compressed, which of the follo",
@@ -250,7 +332,22 @@
         "Bill pulls a sled with 10 newtons of force us",
         "You are running on a flat road at a constant",
         "An 80 kilogram hockey player is skating towar",
-        "A 1500-kilogram car requires the engine to pr"
+        "A 1500-kilogram car requires the engine to pr",
+        "According to thermodynamics, whenever energy",
+        "An object has a mass of 3 kilograms and a for",
+        "What is the momentum, in newton seconds, of a",
+        "As the spring constant (k) of a spring increa",
+        "Using 9.8 meters per second squared for g and",
+        "Under which of the following conditions is the mom",
+        "A model truck with a mass of 1.0 kilogram is",
+        "Ryan, who weighs 150 pounds, and Kate, who we",
+        "A spring with spring constant k = 200 Newtons",
+        "A skateboarder is travelling down a quarter-c",
+        "In a several step production process, the eff",
+        "A 10,000-kilogram truck is rolling at 2 meter",
+        "How much elastic energy, in joules, is stored",
+        "What physical quantity is defined as force in",
+        "A particle undergoes a net force F of t = 3t^"
       ],
       'fluids': [
         "Which of the following is the least dense at",
@@ -262,7 +359,10 @@
         "A ballerina weighs 500 newtons and is wearing",
         "Identify all of the following three statements that are true of s",
         "A basin of water is connected to two vertical",
-        "The plunger of a water-filled hypodermic syri"
+        "The plunger of a water-filled hypodermic syri",
+        "Providing your answer to two significant figu",
+        "An aspiring science student has a quantity of",
+        "Which of the following is NOT a type of vacuu"
       ],
       'forces': [
         "What is the term for the tendency for an obje",
@@ -276,7 +376,8 @@
         "What specific law of motion most directly imp",
         "A child is holding a string with a yo-yo dang",
         "When a girl wearing roller blades throws a ba",
-        "A linear spring is hung from the ceiling. Whe"
+        "A linear spring is hung from the ceiling. Whe",
+        "The NASA \"Vomit Comet\" allows passengers to f"
       ],
       'heat': [
         "Which of the following materials is the best",
@@ -285,15 +386,28 @@
         "What is the MOST common term for the type of",
         "Which of the following thermodynamic properti",
         "Which of the following equations describes th",
-        "What is the term for the useful work that can"
+        "What is the term for the useful work that can",
+        "Rank the following three entities in order of",
+        "What is the term for the point on a pressure-"
       ],
       'light': [
         "Which of the following best explains why clou",
         "Which of the following is closest to the spee",
-        "In CFL light bulbs, what is the name for the"
+        "In CFL light bulbs, what is the name for the",
+        "Identify all of the following three quantities that are comp",
+        "In a vacuum, all photons have the same: W) Sp",
+        "What would be the effect on an x-ray passing",
+        "Which of the following does NOT represent a t",
+        "An unpolarized electromagnetic plane wave is",
+        "In 1868, observers of a solar eclipse first n",
+        "Two light waves travel the same distance of 6",
+        "What is the name given to light produced when"
       ],
       'light+waves': [
-        "Which of the following is NOT an example of a"
+        "Which of the following is NOT an example of a",
+        "If light is passed through two pin holes and",
+        "Which of the following wave types has the lon",
+        "Identify all of the following three statements that are true of l"
       ],
       'magnetism': [
         "Which of the following best describes the mag",
@@ -301,7 +415,10 @@
         "A mass spectrometry experiment is performed w",
         "What force does a charged particle moving thr",
         "Which of the following subatomic particles wi",
-        "Metal detectors function by using an alternat"
+        "Metal detectors function by using an alternat",
+        "Changing which of the following will NOT resu",
+        "A positively charged particle is traveling in",
+        "Hans Oersted demonstrated that an electric cu"
       ],
       'modern': [
         "Einstein concluded that E = mc2. Which of the",
@@ -323,12 +440,25 @@
         "What subatomic particle was discovered by J.J",
         "In the excitation of metal ions by light, lig",
         "Which of the following is TRUE of the wave mo",
-        "Observations made with LIGO mark the dawn of"
+        "Observations made with LIGO mark the dawn of",
+        "What type of radiation is associated with the",
+        "Rank the following three objects in terms of increasing de B",
+        "What is the term for the positively charged n",
+        "Radon is primarily produced naturally on Eart",
+        "What is the electric charge and mass of the c",
+        "The 2011 Nobel Prize in Physics was awarded f",
+        "If the atomic mass of carbon-12 is exactly 12",
+        "The emission of helium nuclei refers to which",
+        "The atomic matter converted into energy by th",
+        "A box of proper length l, proper width w, and",
+        "A 100 meter spaceship moves past you with spe",
+        "The uranium-238 decay series terminates at th"
       ],
       'motion': [
         "During a head-on car collision, what physical",
         "Which of the following is NOT true? W) A spri",
-        "Identify all of the following three quantities that are vect"
+        "Identify all of the following three quantities that are vect",
+        "A colleague explaining the results of an expe"
       ],
       'rotation': [
         "In newtons with one significant figure, what",
@@ -342,13 +472,29 @@
         "What is the mass, in kilograms, of a 2 kilogr",
         "What is the MOST common term for the inwardly",
         "If the Sun had the same mass but one-half its",
-        "Identify all of the following three quantities that are cons"
+        "Identify all of the following three quantities that are cons",
+        "A wheel spinning at a rate of 20 revolutions",
+        "Imagine that you tie a ball on the end of a l",
+        "Providing your answer to the nearest hundredt",
+        "A curve banked at 45° has a radius of 62.5 me",
+        "A projectile is launched tangentially to the",
+        "The orbit of Mercury has a semi major axis of",
+        "The wheels of a rollercoaster car are attache",
+        "Measured in newtons, what is the magnitude of",
+        "Which of the following uniform solids will ac",
+        "On Earth, Mera weighs 27 pounds. On a newly-d"
       ],
       'units': [
         "The length of a meter was re-defined in 1983",
         "Suppose you measured the voltage of a fully-c",
         "If you were to design an experiment to see ho",
-        "What is the SI base unit for luminous intensi"
+        "What is the SI base unit for luminous intensi",
+        "Name all of the following 4 units of the inte",
+        "Which of the following is closest to the heig",
+        "A cubic centimeter of water has a mass of alm",
+        "Arrange the following 3 choices in INCREASING",
+        "Name all of the following 4 choices that are",
+        "Convert 5 meters per second to kilometers per"
       ],
       'waves': [
         "What property of sound is most directly respo",
@@ -357,7 +503,20 @@
         "By name or number, rank the speed of sound th",
         "A weight is suspended from a string. You pull",
         "A particle that is constrained to travel in o",
-        "Consider a spring-mass system that has an ang"
+        "Consider a spring-mass system that has an ang",
+        "Which of the following musical instruments ca",
+        "A radio wave has a frequency of 100 megahertz",
+        "What principle states that if two waves overl",
+        "An ideal pendulum has a period of 1 second. I"
+      ],
+      'motion+rotation': [
+        "On a rolling bicycle wheel, which of the foll"
+      ],
+      'electricity+magnetism': [
+        "Which of the following quantities has an inve"
+      ],
+      'energy+rotation': [
+        "Gravitational potential energy is directly pr"
       ]
     },
     Chemistry: {
@@ -370,7 +529,10 @@
         "According to Arrhenius theory, a base produce",
         "In H2SO4 dilute aqueous solution, what is it",
         "A weak acid has a Ka of 1.6 times ten to the",
-        "Which of the following is closest to the pKb"
+        "Which of the following is closest to the pKb",
+        "Which of the following is the best practice t",
+        "According to the Arrhenius theory, an Arrheni",
+        "A buffered aqueous system contains 0.02 molar"
       ],
       'acids+bonding': [
         "Which of the following best describes the rol"
@@ -397,7 +559,17 @@
         "By name or number, identify all of the follow",
         "What is the hybridization of the carbon atoms",
         "Identify all of the following three compounds that cont",
-        "Which of the following compounds has the smal"
+        "Which of the following compounds has the smal",
+        "Which of the following is formed when three a",
+        "Identify all of the following three compounds that are",
+        "Which of the following is one of the factors",
+        "Which of the following is NOT one of the cent",
+        "Identify all of the following three compounds that would for",
+        "Which of the following best explains why NaCl",
+        "How many three-center two-electron bonds are",
+        "Rank the following three diatomic molecules i",
+        "In degrees, what is the bond angle between th",
+        "Identify all of the following three types of orbit"
       ],
       'electro': [
         "Scientists at Brookhaven National Lab are stu",
@@ -409,7 +581,10 @@
         "Rank the following three metals in order of i",
         "Specifying the sign, what is the oxidation st",
         "Consider the reduction of ferric oxide with s",
-        "What is the oxidation state of nitrogen in ni"
+        "What is the oxidation state of nitrogen in ni",
+        "When an aqueous solution of copper (II) bromi",
+        "What is the oxidation state of copper in Cu2O",
+        "Which of the following cells cannot be rechar"
       ],
       'electro+periodic': [
         "Which one of the following five metals would"
@@ -421,7 +596,14 @@
         "What is the term for the minimum energy requi",
         "Identify all of the following three reactions",
         "If one mole of a substance with a molar mass",
-        "What energy barrier must a chemical reaction"
+        "What energy barrier must a chemical reaction",
+        "Rank the following three substances in order",
+        "Which of the following is NOT a state functio",
+        "A straight line is produced in the graph of t",
+        "What is the name of the reaction, commonly us",
+        "Identify all of the following three statements concerning en",
+        "Identify all of the following three compounds that have a st",
+        "Which of the following statements is true regarding a g"
       ],
       'energy+gases': [
         "What type of bond is formed when the change i"
@@ -434,21 +616,38 @@
         "What gas law was used by its formulator to ap",
         "What is the scientific term for the ratio bet",
         "What is the term for the minimum pressure req",
-        "What do we call a liquid that has been heated"
+        "What do we call a liquid that has been heated",
+        "Identify all of the following three substance",
+        "Dry ice is the solid form of what compound?",
+        "List the following four components of Earth's",
+        "Which of the following do NOT have liquid cry",
+        "Place the following four substances in order",
+        "If 35 liters of neon gas at 77 degrees Celsiu"
       ],
       'lab': [
         "What is the name for a narrow, cylindrical co",
         "At standard temperature and pressure, how man",
-        "Which of the following is a standard laborato"
+        "Which of the following is a standard laborato",
+        "By name or number, identify all of the following four c",
+        "While iodine can be used to test for starch,",
+        "In a typical thin-layer chromatography experi"
       ],
       'naming': [
         "To one significant figure, what is the mass p",
         "Which of the following is characteristic of a",
         "Distillation depends mostly upon what physica",
-        "Phosphorous trioxide is misnamed. If the mola"
+        "Phosphorous trioxide is misnamed. If the mola",
+        "A large amount of an unknown substance is bro",
+        "Identify all of the following four substances",
+        "Rank the following four molecules in increasi",
+        "Pyrex glass contains many of the same compone",
+        "Which of the following BEST describes the fun",
+        "Which of the following is closest to the perc",
+        "What is the name of the ionic salt with chemi"
       ],
       'nuclear': [
-        "In lab, you have a sample of Sciencebowlium t"
+        "In lab, you have a sample of Sciencebowlium t",
+        "An isotope has a half-life of 26 years. If a"
       ],
       'organic': [
         "What is the generic name for the trade-named",
@@ -463,7 +662,20 @@
         "Name the molecule with the formula CH3COOCH2C",
         "In diagrams of reaction mechanisms, the stand",
         "What is the name of a molecule with a 5-membe",
-        "When rubber is vulcanized in order to make it"
+        "When rubber is vulcanized in order to make it",
+        "Organic chemistry is a field of chemistry pri",
+        "To a chemist, the term \"organic\" means that a",
+        "A pure enantiomeric sample that rotates plane",
+        "How many carbon and hydrogen atoms are in a c",
+        "Organic compounds that contain double bonds a",
+        "Recycling code 2 indicates which of the follo",
+        "What is the name of the bond linking each fat",
+        "What two chemists, in 2001, were awarded half",
+        "Which of the following statements is NOT true",
+        "The Monsanto process is the major industrial",
+        "What is the systematic IUPAC name for toluene",
+        "What is the IUPAC name of the product formed",
+        "Butanone can be synthesized via the reaction"
       ],
       'periodic': [
         "Researchers at Oak Ridge National Lab used ch",
@@ -479,7 +691,15 @@
         "What allotrope of sulfur contains irreducible",
         "Which of the following is the term for the minimum",
         "Rank the following three elements in increasi",
-        "What is the primary industrial ore of aluminu"
+        "What is the primary industrial ore of aluminu",
+        "Which of the following elements acts as a cat",
+        "Which of the following best explains why it i",
+        "Identify all of the following three properties tha",
+        "In which of the following sets of elements wo",
+        "Several candidates have been proposed as the",
+        "Identify all of the following three statements concerning be",
+        "The +3 oxide of what element is added to molt",
+        "Rank the following four elements in terms of"
       ],
       'reactions': [
         "Researchers at the National Energy Technology",
@@ -488,7 +708,12 @@
         "What mass of sodium hydroxide, in grams, woul",
         "Which of the following describes the phenomen",
         "Which of the following is NOT true for the re",
-        "A pure element when mixed with an ionic compo"
+        "A pure element when mixed with an ionic compo",
+        "Which of the following is the BEST example of a ch",
+        "Identify all of the following three actions t",
+        "The complete combustion of methane results in",
+        "Sodium azide and potassium nitrate react to i",
+        "When hydrochloric acid in an aqueous solution"
       ],
       'solutions': [
         "Which of the following is the MOST appropriat",
@@ -500,7 +725,21 @@
         "How many grams of sodium chloride is in 2,000",
         "What law gives the solubility of a gaseous sp",
         "To the nearest degree Celsius, what is the bo",
-        "Which of the following compounds is INSOLUBLE"
+        "Which of the following compounds is INSOLUBLE",
+        "You're doing an experiment with soda. You sta",
+        "What happens to the freezing point of water a",
+        "What is the name given to the process in whic",
+        "Which of the following is a type of colloid t",
+        "Which of the following solutions, when mixed",
+        "What is the name given to a special mixture o",
+        "Identify all of the following three sulfate s",
+        "Which of the following sulfate salts is the m"
+      ],
+      'bonding+periodic': [
+        "Which of the following most accurately descri"
+      ],
+      'reactions+solutions': [
+        "Under aqueous conditions, which of the follow"
       ]
     },
     EarthSpace: {
@@ -521,7 +760,14 @@
         "The lush forest of the Pacific northwest is c",
         "Anthropogenic means: W) Generated by humans X",
         "Which of the following best explains the dryn",
-        "What causes low-pressure weather systems, suc"
+        "What causes low-pressure weather systems, suc",
+        "Which of the following is closest to average",
+        "What is the term for one of several bright sp",
+        "If illuminated by the same light source, whic",
+        "Interactions between the magnetic field and c",
+        "What is the term for the days during which th",
+        "Winds flowing from high to low pressures on t",
+        "If the input of methane in the Martian atmosp"
       ],
       'history': [
         "When geologists are studying a geologic unit",
@@ -532,7 +778,9 @@
         "In South Africa sedimentary rocks of Archean",
         "What is the name of the geologic principle th",
         "What type of unconformity occurs when layers",
-        "What is the term for breaks in strata that re"
+        "What is the term for breaks in strata that re",
+        "Which of the following radioactive isotopes w",
+        "Radiometric dating is a method of obtaining t"
       ],
       'history+rocks': [
         "In which of the following rock types are you"
@@ -548,11 +796,19 @@
         "What is the part of a sea, lake, or river tha",
         "What is the main mechanism of marine transpor",
         "The presence of snow on sea ice has what effe",
-        "In the oceans, waves and surf currents are ge"
+        "In the oceans, waves and surf currents are ge",
+        "What most commonly happens to the speed of oc",
+        "What will be limited by the presence of a thi",
+        "Which of the following contains the largest a",
+        "Which of the following best describes where t",
+        "What two underwater events can cause tsunamis",
+        "Even if nothing was done to clean up the 2010",
+        "The prevailing wind is blowing towards the so"
       ],
       'rocks': [
         "Which of the following will NOT help crystall",
-        "Rank the following three magma types from lea"
+        "Rank the following three magma types from lea",
+        "What type of metamorphism occurs when magma i"
       ],
       'solar': [
         "Which of the following is NOT true of comets?",
@@ -562,12 +818,22 @@
         "What radiation belts surround the Earth due t",
         "Identify all of the following three statements that are true of o",
         "Identify all of the following three statements that are true of s",
-        "What gas composes the majority of Saturn's at"
+        "What gas composes the majority of Saturn's at",
+        "Which of the following scientists codified th",
+        "The term \"dirty snowball\", coined by astronom",
+        "Which of the following best explains from whe",
+        "The Moon's composition is most similar to whi",
+        "What kind of trajectory will a comet follow i"
       ],
       'stars': [
         "At about 10 PM in late summer of 2006, an obs",
         "When large-scale space has zero curvature, it",
-        "Our sun produces over 90% of its energy via w"
+        "Our sun produces over 90% of its energy via w",
+        "What astronomical measurement is analogous to",
+        "Which of the following techniques would you m",
+        "The average kinetic energy of ions in the sol",
+        "A star has five times the radius of the Sun,",
+        "Edwin Purcell won the Nobel Prize in Physics"
       ],
       'surface': [
         "Which of the following is true about the wate",
@@ -580,32 +846,73 @@
         "What type of mass wasting event is created wh",
         "What acid, formed from the reaction of carbon",
         "In which of the following climates is chemica",
-        "What is the term for the wind-driven transpor"
+        "What is the term for the wind-driven transpor",
+        "In limestone formations, the development of c",
+        "Which of the following structures weakens roc",
+        "Aquifers are areas of underground bodies of r",
+        "Swelling soils increase in volume when they a",
+        "Which 2 of the following 4 choices represent",
+        "Which of the following is NOT a major process",
+        "What is the largest size of sediment you woul",
+        "What is the geologic term for the sinking of",
+        "Given the current climatic conditions on Eart",
+        "Which of the following geologic conditions is",
+        "In a soil profile, the oxidation of primary i",
+        "Which of the following is NOT true of tropica",
+        "Which of the following materials would make t"
       ],
       'tectonics': [
         "The greatest geophysical impacts from the mov",
         "What is the name of a fracture or zone of fra",
         "What mountain chain composes the majority of",
         "The movement of lithospheric plates over the",
-        "Which of the following is LEAST accurate rega"
+        "Which of the following is LEAST accurate rega",
+        "Which of the following is the actual location",
+        "Which of the following processes help to form",
+        "What is the name for slow and gradual displac"
       ],
       'tools': [
         "NASA's QuickSCAT satellite mapped winds over",
         "What technique is employed by astronomers to",
-        "In what year did astronauts first land on the"
+        "In what year did astronauts first land on the",
+        "This powerful telescope weighs about 11 tons,",
+        "In a Newtonian telescope, how many degrees is",
+        "The image resolution of a large optical teles"
       ],
       'volcanoes': [
         "The best evidence for the model of Earth's in",
         "Which of the following is the hottest region",
         "Crater Lake is not really a crater, but a rem",
-        "What is the term, literally meaning 'burning"
+        "What is the term, literally meaning 'burning",
+        "Which of the following is a layer of the Eart",
+        "Scientists were able to determine that the ou",
+        "What is the process in Earth's mantle in whic",
+        "Identify all of the following three actions t",
+        "The inner core of the Earth is most similar i"
       ],
       'weather': [
         "What is the name for the apparent force that",
         "A location that has sea breezes during the da",
         "What is the name for the river of high altitu",
         "Which of the following is the process by whic",
-        "What is the term for the lowest temperature t"
+        "What is the term for the lowest temperature t",
+        "If air masses move toward mountains from the",
+        "When a strong convective cell forms and there",
+        "Which of the following best describes surface",
+        "Which of the following are the latitudes most",
+        "The Palmer Drought Severity Index is based on",
+        "Foehn winds, such as the Chinook in the Great",
+        "Three hundred-millibar charts are used to vis"
+      ],
+      'climate+volcanoes': [
+        "What happened in 1815 to cause that year to b"
+      ],
+      'solar+stars': [
+        "About how far away is the closest star to the"
+      ],
+      'tectonics+volcanoes': [
+        "Which of the following descriptions is most a",
+        "Which of the following is the underlying caus"
       ]
     },
     Energy: {
@@ -616,12 +923,19 @@
         "How much power in watts is consumed by a moto",
         "If a 20 watt computer monitor is left on 5,00",
         "In large coal and nuclear power plants, the p",
-        "At what point in time is a CFL's energy consu"
+        "At what point in time is a CFL's energy consu",
+        "In the U.S., the frequency of alternating cur",
+        "Lighting products often come with a rating th"
       ],
       'environment': [
         "Research at Lawrence Livermore National Labor",
         "Which of the following choices describes one",
-        "What is the term for the liquid, consisting o"
+        "What is the term for the liquid, consisting o",
+        "According to the U.S. Fish and Wildlife Servi",
+        "When a strip mine is closed, the mining compa",
+        "To the nearest ten percent, what percent of t",
+        "Which of the following materials yields the g",
+        "Natural gas systems are the greatest source o"
       ],
       'environment+solar': [
         "Which of the following is not a potential env"
@@ -631,12 +945,22 @@
       ],
       'fossil': [
         "Which of the following did NOT come from a on",
-        "Which of the following fuels is used in peake"
+        "Which of the following fuels is used in peake",
+        "Which of the following are the two primary pr",
+        "What region of the country has the greatest p",
+        "Which of the following is NOT a possible reas",
+        "Which of the following percentages is closest",
+        "The National Energy Technology Lab is leading"
       ],
       'nuclear': [
         "What two states together account for approxim",
         "Princeton Plasma Physics Lab researchers are explo",
-        "Which of the following is closest to the percent o"
+        "Which of the following is closest to the percent o",
+        "Which of the following countries generates th",
+        "Which of the following countries produces the",
+        "Which of the following particles has the leas",
+        "Which of the following countries has the highest percentage of its electricity produced by",
+        "Which U.S. government body regulates nuclear"
       ],
       'nuclear+renewable': [
         "The ultimate energy source for geothermal ene"
@@ -647,7 +971,11 @@
       'physics': [
         "SunStop is a flexible film developed at the N",
         "Food provides energy in what form? W) Chemica",
-        "Taking the speed of light to be 300,000,000 m"
+        "Taking the speed of light to be 300,000,000 m",
+        "Rank the following three materials from best",
+        "What is the term for the total energy used to",
+        "Which of the following types of energy is ass",
+        "According to the U.S. Energy Information Admi"
       ],
       'physics+renewable': [
         "What kind of potential energy is stored in th"
@@ -668,18 +996,38 @@
         "What is the primary gaseous element of wood g",
         "According to predictions by the Department of",
         "Which of the following countries has the high",
-        "What was the primary energy source for most o"
+        "What was the primary energy source for most o",
+        "Relative to conventional sources, such as liq",
+        "Which of the following would be the most appr",
+        "What are the percentages of ethanol used in t",
+        "Most gasoline in the United States is E10, me",
+        "Which of the following is NOT an advantage of",
+        "Which of the following energy generation meth",
+        "The power produced by a wind turbine depends",
+        "What percentage of the world's geothermally p",
+        "Landfill gas, a potential source of energy, i",
+        "If a power station is referred to as an under"
       ],
       'solar': [
         "Which of the following is a primary issue ass",
         "What is the Earth's most abundant energy sour",
         "Concentrated solar power stores the sun's rad",
-        "Which of the following has long been consider"
+        "Which of the following has long been consider",
+        "To absorb the most heat from the Sun, a colle",
+        "Most photosynthetically active radiation occu",
+        "In a photovoltaic cell, what is generally the"
       ],
       'storage': [
         "Which of the following devices stores electri",
         "What one-carbon alcohol can be used directly",
-        "What valuable co-product of the water-gas-shi"
+        "What valuable co-product of the water-gas-shi",
+        "Electric vehicles are propelled by electric m"
+      ],
+      'environment+renewable': [
+        "In comparison to diesel, biodiesel contains v"
+      ],
+      'research+storage': [
+        "Scientists at the National Renewable Energy Lab ar"
       ]
     },
     Math: {
@@ -723,7 +1071,27 @@
         "How many roots satisfy the equation √(6-x) =",
         "Which of the following represents a simplific",
         "A man buys candies for x cents per dozen and",
-        "What is the what if f(x) = 4x^3 - 4x^2 + 10,"
+        "What is the what if f(x) = 4x^3 - 4x^2 + 10,",
+        "If (a + b)/b = 3.5, what is a/b?",
+        "What two numbers have a sum of 36 and a produ",
+        "The equation open parenthesis x + 2 close par",
+        "If the product of two binomials is h^2 + 2h -",
+        "What is the value of x when x/3 + 5 = 18?",
+        "If f of x equals -2 times 8 to the x power, w",
+        "What is the coefficient of the ac term in the",
+        "For the function f of x = x^2 - 10, evaluate",
+        "What is the polynomial in the variable x with",
+        "Solve the following equation for x over the i",
+        "Solve the following equation for x over the r",
+        "Convert log base 4 of 53 into a base 10 expre",
+        "Express the following radical in its simplest",
+        "Solve the following inequality for x, giving",
+        "Todd the Tortoise is 268 years old, while Sam",
+        "Let g(x) = (x - 1)^2. What is the set of all",
+        "Given f(x) = √(2 - x), for what value or valu",
+        "What is the x-coordinate of the solution of t",
+        "What is the antilog base 9 of 2?",
+        "What is the remainder when 2x^4 + 3x^3 - 7x -"
       ],
       'algebra+coordinate': [
         "Given the graph of a quadratic polynomial fun",
@@ -750,7 +1118,15 @@
         "A jet travels 2500 miles in 6 hours. To the n",
         "On a 100-mile road trip, you drive the first",
         "Mary left home at 8:00 a.m. and drove until 2",
-        "If it takes you 50 minutes to walk uphill 2 m"
+        "If it takes you 50 minutes to walk uphill 2 m",
+        "Arrange the following 4 fractions from the LA",
+        "Simplify: 0.99 - 0.0099.",
+        "What is the cube root of 343?",
+        "Which of the following is the least volume? W",
+        "It takes 11,600 pecans stacked end-to-end to",
+        "You earn two extra credit points on a test th",
+        "To the nearest whole number, what is 35.26 pl",
+        "Malcolm drove his car a distance of 2 miles i"
       ],
       'calculus': [
         "A particle moves along the x-axis. Its positi",
@@ -761,15 +1137,22 @@
         "Let f(x) = x^2 + e^x and g(x) = 1/x^2. Determ",
         "Expressing your answer to the nearest hundred",
         "If f of x equals 3x^2 - x + 2, what is f prim",
-        "Providing your answer as an improper fraction"
+        "Providing your answer as an improper fraction",
+        "Providing your answer in simplest form, give",
+        "If the line tangent to the graph of the funct",
+        "Which of the following is true regarding the",
+        "If the line tangent to the graph of the diffe"
       ],
       'calculus+trig': [
         "In which of the following intervals is the gr",
         "If f of x equals the natural log of cosine x,",
-        "Evaluate the integral from 0 to π/3 of sine 3"
+        "Evaluate the integral from 0 to π/3 of sine 3",
+        "Evaluate the integral from -π/4 to π/4 of tan",
+        "What is the amplitude of the graph of y = the"
       ],
       'coordinate': [
-        "What is the standard form of the equation of"
+        "What is the standard form of the equation of",
+        "Giving your answer in standard form, what is the e"
       ],
       'coordinate+geometry': [
         "What is the radius of the circle with equatio",
@@ -782,25 +1165,38 @@
         "What is the side of a square, in centimeters",
         "Identify all of the following 4 sets of numbe",
         "Four points are all equidistant from a fifth",
-        "Using the point names A, B, C, D, E, F, G, an"
+        "Using the point names A, B, C, D, E, F, G, an",
+        "If you walk north for 3 miles along 1st stree",
+        "Which of the following best describes two ang",
+        "If 2 coplanar parallel lines are intersected",
+        "A flagpole casts a 100-foot long shadow. If a"
       ],
       'geometry+trig': [
         "A 12-foot ladder leans against a vertical wal"
       ],
       'numbers': [
         "How many zeroes are at the end of 25 factoria",
-        "Identify all of the following four operations"
+        "Identify all of the following four operations",
+        "Which of the following is a rational number?",
+        "How many positive integral factors exist for"
       ],
       'probability': [
         "Give the numerical value for the number of di",
         "A restaurant offers a combo consisting of the",
         "A bag contains 20 socks that are identical ex",
-        "A bag contains 24 socks: 6 are red, 8 are whi"
+        "A bag contains 24 socks: 6 are red, 8 are whi",
+        "What is the probability that an integer chose",
+        "In how many different orders can you play 5 s",
+        "In the mid-state football conference, each te",
+        "A basketball player makes 6 baskets during a",
+        "A set of 14 points has 3 that are collinear a",
+        "How many four-digit numbers have exactly the"
       ],
       'sequences': [
         "Identify all of the following 4 terms that ap",
         "What is the fifth number in the geometric seq",
-        "If a1 = 3 and an = 5 + 2an-1 for all integers"
+        "If a1 = 3 and an = 5 + 2an-1 for all integers",
+        "If oranges are piled in a pyramid with 1 oran"
       ],
       'statistics': [
         "The mean number of weekly work hours for 16 p",
@@ -809,10 +1205,29 @@
         "The mean of a set of 5 numbers is 6. Four of",
         "Consider a criminal trial in which the defend",
         "What is the average of the first 10 prime num",
-        "Consider two sets, A and B, that show a corre"
+        "Consider two sets, A and B, that show a corre",
+        "What is the median of the set of the first 20",
+        "On a calculus pop quiz, 15% of the students s"
       ],
       'trig': [
-        "In degrees, what is the smallest angle x > 0"
+        "In degrees, what is the smallest angle x > 0",
+        "Given the right triangle with legs of length",
+        "The terminal side of an angle in standard pos"
+      ],
+      'algebra+numbers': [
+        "What are two consecutive positive odd integer"
+      ],
+      'algebra+geometry': [
+        "Given a parallelogram WXYZ, such that angle Z"
+      ],
+      'numbers+probability': [
+        "How many positive integers less than 1,000 ca"
+      ],
+      'calculus+sequences': [
+        "Providing your answer in decimal form, what i"
+      ],
+      'advanced': [
+        "The complex number -4 lies on the boundary be"
       ]
     }
   };
@@ -944,10 +1359,14 @@
 
   function fixed(subject, q) {
     var f = FIXES[key(subject)] || {};
+    var hit = null, longest = 0;
     for (var ids in f) {
-      if (f[ids].some(function (start) { return q.indexOf(start) === 0; })) return ids.split('+');
+      f[ids].forEach(function (start) {
+        // The longest match wins, so a more exact entry beats a shorter one.
+        if (start.length > longest && q.indexOf(start) === 0) { hit = ids; longest = start.length; }
+      });
     }
-    return null;
+    return hit && hit.split('+');
   }
 
   function sorted(subject, q, a) {
