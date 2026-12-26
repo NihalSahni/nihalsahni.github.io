@@ -29,6 +29,23 @@ function readingMsFor(text, readAloud) {
 }
 const REOPEN_DELAY_MS = 2200;
 
+// Winning a toss-up earns the team a bonus: 10 points, 20 seconds once the
+// reading time is over. The grace covers slow connections.
+const BONUS_POINTS = 10;
+const BONUS_MS = 20000;
+const BONUS_GRACE_MS = 1500;
+
+// Team chat, open only during a bonus. Players are often kids and rooms can be
+// public, so no links, contact details or blocked words. Nothing is stored.
+const CHAT_MAX = 80;
+const CHAT_GAP_MS = 400;
+function chatAllowed(text) {
+  if (/https?:|www\.|\.(com|net|org|gg|io|me|tv)\b|@/i.test(text)) return false;
+  if (text.replace(/[^0-9]/g, '').length >= 10) return false; // phone numbers
+  // Plain numbers are answers; the word list would read 455 as letters.
+  return !hasBlockedWord(text.replace(/\b\d[\d.,]*\b/g, ' '));
+}
+
 // A player's token is a secret. Strip it (and the verified flag) from anything
 // that leaves the room, so it never reaches the other clients.
 // Room names show up in everyone's Open Rooms list, so keep them short and to
@@ -49,7 +66,7 @@ export class GameRoom {
     this.sessions = new Map();
     this.hostWs = null;
     this.phase = 'LOBBY';
-    this.settings = { level: 'HS', subjects: [], rounds: 20 };
+    this.settings = { level: 'HS', subjects: [], rounds: 20, bonuses: true };
     this.isPublic = false;
     this.roomName = '';
     this.round = 0;
@@ -63,6 +80,11 @@ export class GameRoom {
     this.kicked = new Set(); // names the host removed; they can't rejoin this room
     this.stats = new Map();  // player id -> how they did this match (for the host's report)
     this.questionShownAt = 0;
+    this.bonusTeam = null;   // team that has earned a bonus, until it's over
+    this.bonusPlayerId = null; // the captain answering it for them
+    this.captains = { my: null, en: null }; // player ids
+    this.bonusTimer = null;
+    this.bonusStats = { my: { right: 0, total: 0 }, en: { right: 0, total: 0 } };
     this.roomId = '';
   }
 
@@ -115,8 +137,11 @@ export class GameRoom {
       phase: this.phase,
       scores: { ...this.scores },
       round: this.round,
+      hasBonuses: true, // lets the page know this server can run bonuses
+      captains: { ...this.captains },
     });
     this.broadcast({ type: 'playerJoined', player: publicPlayer(player) }, ws);
+    this.syncCaptains();
 
     ws.addEventListener('message', e => this.handleMessage(e.data, ws));
     ws.addEventListener('close',   () => this.handleClose(ws));
@@ -177,6 +202,16 @@ export class GameRoom {
         const team = msg.team === 'spec' && target.isHost ? 'spec' : msg.team === 'en' ? 'en' : 'my';
         target.team = team;
         this.broadcast({ type: 'playerTeamChanged', playerId: target.id, team });
+        this.syncCaptains();
+        break;
+      }
+
+      case 'setCaptain': {
+        if (!player.isHost || this.phase !== 'LOBBY') return;
+        const target = this.findPlayer(msg.playerId);
+        if (!target || target.team === 'spec' || this.captains[target.team] === target.id) return;
+        this.captains[target.team] = target.id;
+        this.broadcast({ type: 'captains', captains: { ...this.captains } });
         break;
       }
 
@@ -198,6 +233,8 @@ export class GameRoom {
         this.round = 0;
         this.scores = { my: 0, en: 0 };
         this.stats = new Map();
+        this.clearBonus();
+        this.bonusStats = { my: { right: 0, total: 0 }, en: { right: 0, total: 0 } };
         this.broadcast({ type: 'gameStarted', settings: this.settings });
         break;
 
@@ -211,6 +248,7 @@ export class GameRoom {
       case 'loadQuestion': {
         if (!player.isHost) return;
         if (this.phase !== 'READING' && this.phase !== 'RESULT') return;
+        this.clearBonus();
         this.round++;
         if (this.round > this.settings.rounds) {
           this.endGame(this.round - 1);
@@ -273,7 +311,8 @@ export class GameRoom {
           s.points += 4;
           this.tallySubject(s, 'right');
           this.phase = 'RESULT';
-          this.broadcast({ type: 'answerResult', playerId: player.id, correct: true, answer: msg.answer, correctAnswer: this.currentQuestion.answer, scores: { ...this.scores } });
+          if (this.settings.bonuses !== false) this.bonusTeam = player.team;
+          this.broadcast({ type: 'answerResult', playerId: player.id, correct: true, answer: msg.answer, correctAnswer: this.currentQuestion.answer, scores: { ...this.scores }, bonusTeam: this.bonusTeam });
         } else {
           const interrupt = this.missed();
           this.recordMiss(player, 'wrong', interrupt);
@@ -288,6 +327,52 @@ export class GameRoom {
         if (this.phase !== 'PLAYER_ANSWERING') return;
         if (ws !== this.buzzedWs) return;
         this.answerTimedOut(player);
+        break;
+      }
+
+      // The host sends the bonus. It has to match the toss-up's subject.
+      case 'loadBonus': {
+        if (!player.isHost || this.phase !== 'RESULT' || !this.bonusTeam) return;
+        if (!msg.questionText || msg.subject !== this.currentQuestion?.subject) return;
+        const captain = this.findPlayer(this.captains[this.bonusTeam]);
+        if (!captain) { this.clearBonus(); this.broadcast({ type: 'bonusSkipped' }); return; }
+        this.bonusPlayerId = captain.id;
+        this.currentQuestion = { id: msg.questionId, text: msg.questionText, answer: msg.answer, type: msg.qType, subject: msg.subject };
+        this.phase = 'BONUS';
+        const readMs = readingMsFor(msg.questionText, this.settings.readAloud === true);
+        // The room keeps the clock, so a closed tab can't freeze the match.
+        this.bonusTimer = setTimeout(() => this.finishBonus(''), readMs + BONUS_MS + BONUS_GRACE_MS);
+        this.broadcast({
+          type: 'bonusLoaded',
+          team: this.bonusTeam,
+          playerId: captain.id,
+          questionId: msg.questionId,
+          questionText: msg.questionText,
+          qType: msg.qType,
+          subject: msg.subject,
+          readSec: readMs / 1000,
+          answerSec: BONUS_MS / 1000,
+        });
+        break;
+      }
+
+      case 'bonusAnswer':
+        if (this.phase !== 'BONUS' || player.id !== this.bonusPlayerId) return;
+        if (msg.questionId !== this.currentQuestion?.id) return;
+        this.finishBonus(String(msg.answer || ''));
+        break;
+
+      // Teammates talk over the bonus. Only their own team sees it.
+      case 'teamChat': {
+        if (this.phase !== 'BONUS' || player.team !== this.bonusTeam) return;
+        const text = String(msg.text || '').replace(/\s+/g, ' ').trim().slice(0, CHAT_MAX);
+        const now = Date.now();
+        if (!text || now - (player.lastChat || 0) < CHAT_GAP_MS) return;
+        player.lastChat = now;
+        if (!chatAllowed(text)) { this.send(ws, { type: 'chatRejected' }); return; }
+        for (const [mate, p] of this.sessions) {
+          if (p.team === this.bonusTeam) this.send(mate, { type: 'teamChat', playerId: player.id, name: player.name, text });
+        }
         break;
       }
 
@@ -307,6 +392,15 @@ export class GameRoom {
     if (ws === this.buzzedWs && this.phase === 'PLAYER_ANSWERING') this.answerTimedOut(player);
     this.sessions.delete(ws);
     this.broadcast({ type: 'playerLeft', playerId: player.id, playerName: player.name });
+    this.syncCaptains();
+    // The captain left mid-bonus: the new captain answers, if there is one.
+    if (this.phase === 'BONUS' && player.id === this.bonusPlayerId) {
+      const captain = this.findPlayer(this.captains[this.bonusTeam]);
+      if (captain) {
+        this.bonusPlayerId = captain.id;
+        this.broadcast({ type: 'bonusCaptain', playerId: captain.id });
+      } else this.finishBonus('');
+    }
 
     if (ws === this.hostWs && this.sessions.size > 0) {
       const [newWs, newPlayer] = this.sessions.entries().next().value;
@@ -316,6 +410,40 @@ export class GameRoom {
     }
 
     this.notifyLobby();
+  }
+
+  // ── bonuses ────────────────────────────────────────────────────────────────
+
+  // Every team with players has a captain: whoever was chosen, or the player
+  // who has been in the room longest if that captain left or changed teams.
+  syncCaptains() {
+    let changed = false;
+    for (const team of ['my', 'en']) {
+      if (this.findPlayer(this.captains[team])?.team === team) continue;
+      const next = [...this.sessions.values()].find(p => p.team === team)?.id ?? null;
+      if (next !== this.captains[team]) { this.captains[team] = next; changed = true; }
+    }
+    if (changed) this.broadcast({ type: 'captains', captains: { ...this.captains } });
+  }
+
+  // An empty answer means they ran out of time.
+  finishBonus(answer) {
+    if (this.phase !== 'BONUS') return;
+    const team = this.bonusTeam, playerId = this.bonusPlayerId;
+    const correct = answer !== '' && fuzzyMatch(answer, this.currentQuestion.answer);
+    this.bonusStats[team].total++;
+    if (correct) { this.scores[team] += BONUS_POINTS; this.bonusStats[team].right++; }
+    this.clearBonus();
+    this.phase = 'RESULT';
+    this.broadcast({ type: 'bonusResult', team, playerId, correct, timedOut: answer === '', points: BONUS_POINTS,
+                     scores: { ...this.scores }, correctAnswer: this.currentQuestion.answer });
+  }
+
+  clearBonus() {
+    clearTimeout(this.bonusTimer);
+    this.bonusTimer = null;
+    this.bonusTeam = null;
+    this.bonusPlayerId = null;
   }
 
   // ── helpers ────────────────────────────────────────────────────────────────
@@ -410,6 +538,7 @@ export class GameRoom {
   }
 
   endGame(roundsPlayed) {
+    this.clearBonus();
     this.phase = 'DONE';
     this.broadcast({ type: 'gameOver', scores: { ...this.scores }, round: roundsPlayed });
     this.sendReport(roundsPlayed);
@@ -437,7 +566,8 @@ export class GameRoom {
       avgBuzzSec: s.buzzMs.length ? Math.round(s.buzzMs.reduce((a, b) => a + b, 0) / s.buzzMs.length / 100) / 10 : null,
       subjects: s.subjects,
     }));
-    const report = { type: 'matchReport', shared, rounds: roundsPlayed, scores: { ...this.scores }, players };
+    const report = { type: 'matchReport', shared, rounds: roundsPlayed, scores: { ...this.scores }, players,
+                     bonuses: this.settings.bonuses !== false ? this.bonusStats : null };
     if (shared) this.broadcast(report); else this.send(this.hostWs, report);
   }
 

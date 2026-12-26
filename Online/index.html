@@ -331,6 +331,15 @@
     }
     #who-buzzing .wb-name { font-size:1rem;letter-spacing:0.22em; }
 
+    #team-chat { display:none;width:100%;max-width:460px;border:1px solid color-mix(in srgb, var(--muted) 35%, transparent);background:var(--surface);padding:0.8rem 1rem; }
+    .tc-title { font-size:0.62rem;letter-spacing:0.2em;color:var(--muted);margin-bottom:0.5rem; }
+    #tc-log { height:7.5rem;overflow-y:auto;font-size:0.88rem;line-height:1.6;overflow-wrap:anywhere; }
+    #tc-log b { color:var(--cyan);font-weight:normal; }
+    .tc-row { display:flex;gap:0.5rem;margin-top:0.6rem; }
+    #tc-input { flex:1;min-width:0;font-size:1rem; }
+    #tc-hint { font-size:0.7rem;color:var(--orange);min-height:1rem;margin-top:0.3rem; }
+    .captain-star { color:#f5c542;margin-left:0.35rem; }
+
     #answer-panel { display:none;flex-direction:column;align-items:center;gap:1rem;width:100%; }
     .ans-cd { font-size:2.4rem;color:var(--cyan);text-shadow:0 0 12px var(--cyan);letter-spacing:0.1em;min-width:2rem;text-align:center; }
     .ans-cd.warn   { color:var(--orange);text-shadow:0 0 12px var(--orange); }
@@ -593,7 +602,7 @@
       <button id="hm-play" class="hm-btn" onclick="setHostMode('play')">PLAY</button>
       <button id="hm-spec" class="hm-btn" onclick="setHostMode('spec')">SPECTATE</button>
     </div>
-    <div id="host-help" style="display:none">⇄ moves a player to the other team · ✕ removes them from the room</div>
+    <div id="host-help" style="display:none">⇄ moves a player to the other team · ✕ removes them from the room<span id="captain-help"> · ☆ makes them captain (★), who answers the bonuses</span></div>
 
     <!-- Host: public toggle -->
     <div id="public-toggle-row" style="display:none">
@@ -636,6 +645,12 @@
         <div class="panel-label">MATCH LENGTH</div>
         <div id="rm-round-display" class="value-readout" role="status" aria-live="polite">20 TOSS-UPS</div>
         <input type="range" min="5" max="60" value="20" id="rm-round-slider" oninput="rmUpdateRounds()" />
+      </div>
+
+      <div class="hud-panel" id="rm-bonus-panel" style="display:none">
+        <div class="panel-label">BONUS QUESTIONS</div>
+        <label><input id="rm-bonus-on"  type="radio" name="rmbonus" checked onchange="rmSetBonuses(true)"  /> ON <span class="rank-sub">[ win a toss-up, get a 10-point bonus · the captain answers ]</span></label>
+        <label><input id="rm-bonus-off" type="radio" name="rmbonus"         onchange="rmSetBonuses(false)" /> OFF <span class="rank-sub">[ toss-ups only ]</span></label>
       </div>
 
       <div class="hud-panel">
@@ -713,6 +728,17 @@
         </div>
         <button id="ConfirmBtn" onclick="olConfirm()">CONFIRM ›</button>
       </div>
+
+      <!-- Bonus only: the team talks it over -->
+      <div id="team-chat">
+        <div class="tc-title">TEAM CHAT — ONLY YOUR TEAM CAN SEE THIS</div>
+        <div id="tc-log" role="log" aria-live="polite"></div>
+        <div class="tc-row">
+          <input id="tc-input" type="text" maxlength="80" placeholder="Message your team..." aria-label="Message your team" autocomplete="off" />
+          <button onclick="sendTeamChat()">SEND</button>
+        </div>
+        <div id="tc-hint" role="status"></div>
+      </div>
     </div>
 
     <div id="round-result"></div>
@@ -768,6 +794,10 @@
   let gRound = 0, gTotalRounds = 20;
   let curQ = { id: '', text: '', type: '', subject: '' };
   let iAmBuzzer = false;
+  let serverHasBonuses = false; // an older deployed server can't run them
+  let bonusPending = null;      // team waiting for its bonus question
+  let captains = { my: null, en: null }; // player ids; they answer the bonuses
+  let bonus = null;             // { team, playerId } while a bonus is being played
   let pickedMC = '';
   let buzzTimerId = null, buzzLeft = 7;
   let readLeft = 0, readTotal = 1;
@@ -797,10 +827,12 @@
     subjects: () => settings.level ? (settings.subjects || []).filter(n => ALL_SUBS.includes(n)) : [],
     items: n => SBTopics.bankItems(n, OL_SUBJECTS()[n]),
     onChange: rmSendTopics,
-    need: () => settings.rounds || 20,
+    // Bonuses come from the same questions, so a match can need twice as many.
+    need: () => (settings.rounds || 20) * (bonusesOn() ? 2 : 1),
     short: 'Not many questions on this, so the match may end early.',
     empty: 'Pick a level and at least one subject to choose topics.',
   });
+  function bonusesOn() { return serverHasBonuses && settings.bonuses !== false; }
   function rmSendTopics() {
     settings.topics = rmTopics.get();
     wsend({ type: 'updateSettings', settings: { topics: settings.topics } });
@@ -1109,6 +1141,13 @@
       case 'answerResult':     handleAnswerResult(data); break;
       case 'answerTimeout':    handleAnswerTimeout(data); break;
       case 'questionExpired':  handleQuestionExpired(data); break;
+      case 'bonusLoaded':      handleBonusLoaded(data); break;
+      case 'bonusCaptain':     handleBonusCaptain(data); break;
+      case 'captains':         captains = data.captains; renderRoomPlayers(); if (gPhase !== 'LOBBY') renderGameRoster(); break;
+      case 'teamChat':         addTeamChat(data); break;
+      case 'chatRejected':     eid('tc-hint').textContent = "That message can't be sent. No links, contact info or bad words."; break;
+      case 'bonusResult':      handleBonusResult(data); break;
+      case 'bonusSkipped':     bonusPending = null; showNext(); break;
       case 'gameOver':         handleGameOver(data); break;
       case 'kicked':           handleKicked(); break;
       case 'matchReport':      handleMatchReport(data); break;
@@ -1122,6 +1161,9 @@
     players = new Map(data.players.map(p => [p.id, p]));
     settings = data.settings || settings;
     isPublic = data.isPublic;
+    serverHasBonuses = !!data.hasBonuses;
+    captains = data.captains || captains;
+    eid('captain-help').style.display = serverHasBonuses ? '' : 'none';
     roomName = data.roomName || '';
     gRound = data.round || 0;
     myScore = data.scores?.my || 0;
@@ -1167,6 +1209,8 @@
       showHostControls();
       syncHostSettingsUI();
       updateLaunchBtn();
+      // The old host may have left between questions; let the new one go on.
+      if (gPhase === 'RESULT') showNext();
     }
     renderRoomPlayers();
   }
@@ -1232,6 +1276,11 @@
     updateLaunchBtn();
   }
 
+  function isCaptain(id) {
+    return serverHasBonuses && !!id && (captains.my === id || captains.en === id);
+  }
+  function hostCaptain(id) { wsend({ type: 'setCaptain', playerId: id }); }
+
   // ── ROOM UI ──────────────────────────────────────────────────────────────────
   function renderRoomPlayers() {
     const aList = eid('team-a-list');
@@ -1245,12 +1294,14 @@
       const row = document.createElement('div');
       row.className = 'player-row' + (isMe ? ' is-me' : '');
       // The host can move anyone to the other team and remove anyone but themselves.
+      const cap = isCaptain(p.id);
       const hostBtns = isHostFlag
-        ? `<button class="pr-btn" title="Move to the other team" onclick="hostMove('${p.id}')">⇄</button>` +
+        ? (serverHasBonuses && !cap ? `<button class="pr-btn" title="Make captain" aria-label="Make captain" onclick="hostCaptain('${p.id}')">☆</button>` : '') +
+          `<button class="pr-btn" title="Move to the other team" onclick="hostMove('${p.id}')">⇄</button>` +
           (isMe ? '' : `<button class="pr-btn kick" title="Remove from room" onclick="hostKick('${p.id}')">✕</button>`)
         : '';
       row.innerHTML = `
-        <span class="pr-name">${p.name}${isMe ? ' (YOU)' : ''}</span>
+        <span class="pr-name">${p.name}${isMe ? ' (YOU)' : ''}${cap ? '<span class="captain-star" title="Captain">★</span>' : ''}</span>
         ${p.isHost ? '<span class="pr-host">HOST</span>' : ''}
         ${(!p.isHost && p.ready) ? '<span class="pr-ready">READY</span>' : ''}
         ${hostBtns}
@@ -1287,6 +1338,8 @@
     rmTopics.set(settings.topics);
     if (settings.rounds) eid('rm-round-slider').value = settings.rounds;
     eid(settings.readAloud ? 'rm-fmt-audio' : 'rm-fmt-text').checked = true;
+    eid('rm-bonus-panel').style.display = serverHasBonuses ? '' : 'none';
+    eid(settings.bonuses === false ? 'rm-bonus-off' : 'rm-bonus-on').checked = true;
     eid(settings.shareReport ? 'rm-rep-all' : 'rm-rep-host').checked = true;
     rmSliderTrail();
     syncGuestSettingsDisplay();
@@ -1298,9 +1351,10 @@
     const rndTxt = `ROUNDS: ${settings.rounds || 20} TOSS-UPS`;
     const topics = SBTopics.describe(settings.topics);
     const topTxt = topics ? ` · TOPICS: ${topics.toUpperCase()}` : '';
+    const bonTxt = !serverHasBonuses ? '' : bonusesOn() ? ' · BONUSES ON' : ' · NO BONUSES';
     const fmtTxt = settings.readAloud ? 'READ ALOUD' : 'TEXT';
     const repTxt = settings.shareReport ? 'REPORT: EVERYONE' : 'REPORT: HOST ONLY';
-    eid('room-status-msg').textContent = `${lvTxt} · ${subTxt}${topTxt} · ${rndTxt} · ${fmtTxt} · ${repTxt}`;
+    eid('room-status-msg').textContent = `${lvTxt} · ${subTxt}${topTxt} · ${rndTxt}${bonTxt} · ${fmtTxt} · ${repTxt}`;
   }
 
   // host settings controls
@@ -1332,6 +1386,12 @@
     eid('rm-round-display').textContent = settings.rounds + ' TOSS-UPS';
     rmSliderTrail();
     wsend({ type: 'updateSettings', settings: { rounds: settings.rounds } });
+    rmTopics.paint();
+  }
+
+  function rmSetBonuses(on) {
+    settings.bonuses = on;
+    wsend({ type: 'updateSettings', settings: { bonuses: on } });
     rmTopics.paint();
   }
 
@@ -1405,6 +1465,7 @@
     settings = data.settings || settings;
     gTotalRounds = settings.rounds || 20;
     asked.clear();
+    bonusPending = null; bonus = null;
     myScore = 0; enScore = 0;
     document.body.classList.toggle('spectating', isSpectator());
     gPhase = 'PLAYING';
@@ -1421,7 +1482,9 @@
     gRound = data.round;
     gTotalRounds = data.totalRounds || gTotalRounds;
     curQ = { id: data.questionId, text: data.questionText, type: data.qType, subject: data.subject };
+    asked.add(curQ.text); // everyone keeps track, in case they become host
     iAmBuzzer = false;
+    bonusPending = null; bonus = null;
     pickedMC = '';
     teamLock = { my: false, en: false };
     gPhase = 'BUZZ_OPEN';
@@ -1482,10 +1545,11 @@
       enScore = data.scores.en;
       updateScores();
       const msg = iAmBuzzer ? `✓ CORRECT! +4  ·  ${data.correctAnswer}` : `✓ ${data.playerName || 'PLAYER'} CORRECT  ·  ${data.correctAnswer}`;
-      olResult(msg, 'correct');
+      bonusPending = data.bonusTeam || null;
+      olResult(msg + (bonusPending ? `  ·  BONUS FOR ${teamName(bonusPending)}` : ''), 'correct');
       updateRoster('ok', data.playerId);
       gPhase = 'RESULT';
-      if (isHostFlag) eid('NextBtn').style.display = 'inline-block';
+      showNext();
       beep(880, 130);
     } else {
       myScore = data.scores.my;
@@ -1516,6 +1580,140 @@
         startBuzzTimer();
       }, 2200);
     }
+  }
+
+  // Only the host moves the match on: to the bonus if one was just won.
+  function showNext() {
+    if (!isHostFlag) return;
+    eid('NextBtn').textContent = bonusPending ? 'BONUS QUESTION ›' : 'NEXT TOSS-UP ›';
+    eid('NextBtn').style.display = 'inline-block';
+  }
+
+  // ── BONUS ───────────────────────────────────────────────────────────────────
+  // Only the team that won the toss-up plays it. They talk it over in the team
+  // chat, and their captain gives the answer.
+  function handleBonusLoaded(data) {
+    curQ = { id: data.questionId, text: data.questionText, type: data.qType, subject: data.subject };
+    asked.add(curQ.text);
+    bonusPending = null;
+    bonus = { team: data.team, playerId: data.playerId };
+    iAmBuzzer = false;
+    pickedMC = '';
+    gPhase = 'BONUS';
+    stopBuzzTimer();
+    stopAnsTimer();
+    olResult('', '');
+    hideCorrectAnswer();
+    eid('NextBtn').style.display = 'none';
+    eid('locked-banner').style.display = 'none';
+    updateRoster('idle', null);
+    displayQuestion();
+    if (settings.readAloud) startReadAloud(); else listening = false;
+    eid('round-info').textContent = `BONUS  ·  TEAM ${teamName(bonus.team)}  ·  10 POINTS`;
+    openTeamChat();
+    showBonusPlayer();
+    readTotal = readLeft = data.readSec;
+    startBonusTimer(data.answerSec);
+    beep(660, 160);
+  }
+
+  function handleBonusCaptain(data) {
+    if (!bonus) return;
+    bonus.playerId = data.playerId;
+    showBonusPlayer();
+  }
+
+  function iAnswerBonus() {
+    return gPhase === 'BONUS' && !!bonus && bonus.playerId === me?.id;
+  }
+
+  // Show who is answering, and the answer box if it's this player.
+  function showBonusPlayer() {
+    const name = players.get(bonus.playerId)?.name || 'PLAYER';
+    const mine = iAnswerBonus();
+    const myTeams = me?.team === bonus.team;
+    const col = bonus.team === 'my' ? 'var(--green)' : 'var(--magenta)';
+    const bn = eid('opp-chance-banner');
+    bn.textContent = mine ? '★ YOUR TEAM\'S BONUS — YOU\'RE THE CAPTAIN, SO YOU ANSWER'
+      : myTeams ? `★ YOUR TEAM'S BONUS — HELP YOUR CAPTAIN, ${name}`
+      : `★ BONUS FOR TEAM ${teamName(bonus.team)}`;
+    bn.style.borderColor = col; bn.style.color = col;
+    bn.style.display = 'block';
+    if (mine) {
+      eid('who-buzzing').style.display = 'none';
+      showAnswerPanel();
+    } else {
+      hideAnswer();
+      eid('who-buzzing').style.display = 'flex';
+      eid('who-buzzing').style.borderColor = col;
+      eid('who-buzzing').style.color = col;
+      eid('wb-name').textContent = name;
+    }
+    eid('BuzzBtn').style.display = 'none';
+  }
+
+  // Shown to the bonus team only, and only if there is someone to talk to.
+  function openTeamChat() {
+    const mates = [...players.values()].filter(p => p.team === bonus.team).length;
+    eid('tc-log').textContent = '';
+    eid('tc-input').value = '';
+    eid('tc-hint').textContent = '';
+    const show = me?.team === bonus.team && mates > 1;
+    eid('team-chat').style.display = show ? 'block' : 'none';
+    if (show && bonus.playerId !== me.id) setTimeout(() => eid('tc-input').focus(), 40);
+  }
+
+  function sendTeamChat() {
+    const text = eid('tc-input').value.trim();
+    if (!text) return;
+    eid('tc-hint').textContent = '';
+    wsend({ type: 'teamChat', text });
+    eid('tc-input').value = '';
+  }
+
+  function addTeamChat(data) {
+    if (gPhase !== 'BONUS') return;
+    const line = document.createElement('div');
+    const who = document.createElement('b');
+    who.textContent = (data.playerId === me?.id ? 'YOU' : data.name) + ': ';
+    line.append(who, data.text);
+    eid('tc-log').append(line);
+    eid('tc-log').scrollTop = eid('tc-log').scrollHeight;
+  }
+
+  function sendBonusAnswer(timeUp) {
+    if (!iAnswerBonus()) return;
+    const ans = curQ.type === 'MC'
+      ? (pickedMC ? olOptText(curQ.text, pickedMC) : '')
+      : eid('BuzzerOE').value.trim();
+    if (!ans && !timeUp) return; // nothing to send yet
+    hideAnswer();
+    eid('BuzzBtn').style.display = 'none';
+    wsend({ type: 'bonusAnswer', questionId: curQ.id, answer: ans });
+  }
+
+  function handleBonusResult(data) {
+    stopBuzzTimer();
+    stopReadAloud();
+    hideAnswer();
+    disableBuzzBtn();
+    eid('BuzzBtn').style.display = 'none';
+    eid('who-buzzing').style.display = 'none';
+    eid('opp-chance-banner').style.display = 'none';
+    myScore = data.scores.my;
+    enScore = data.scores.en;
+    eid('team-chat').style.display = 'none';
+    bonus = null;
+    gPhase = 'RESULT';
+    updateScores();
+    const team = teamName(data.team);
+    olResult(data.correct ? `✓ BONUS CORRECT — ${team} +${data.points}`
+      : data.timedOut ? `⊘ BONUS — ${team} RAN OUT OF TIME` : `✗ BONUS — ${team} WRONG`,
+      data.correct ? 'correct' : 'incorrect');
+    updateRoster(data.correct ? 'ok' : 'fail', data.playerId);
+    showCorrectAnswer(data.correctAnswer);
+    showNext();
+    beep(data.correct ? 880 : 220, 200);
   }
 
   // A miss while the question was still being read gives the other team 4.
@@ -1579,7 +1777,7 @@
     olResult('⊘ BOTH TEAMS INCORRECT — TOSS-UP DEAD', 'neutral');
     showCorrectAnswer(correctAnswer);
     gPhase = 'RESULT';
-    if (isHostFlag) eid('NextBtn').style.display = 'inline-block';
+    showNext();
     beep(200, 150);
   }
 
@@ -1610,7 +1808,7 @@
     disableBuzzBtn();
     eid('opp-chance-banner').style.display = 'none';
     gPhase = 'RESULT';
-    if (isHostFlag) eid('NextBtn').style.display = 'inline-block';
+    showNext();
     beep(200, 150);
   }
 
@@ -1711,7 +1909,7 @@
     }).join('');
     box.innerHTML = `
       <div class="mr-title">MATCH REPORT</div>
-      <div class="mr-sub">${who} Early misses = wrong or no answer while the question was still being read, which gave the other team 4.</div>
+      <div class="mr-sub">${who} Early misses = wrong or no answer while the question was still being read, which gave the other team 4.${matchReport.bonuses ? '<br>' + bonusLine(matchReport.bonuses) + ' Bonus points count for the team, not for one player.' : ''}</div>
       <div class="lb-wrap"><table class="lb-table">
         <thead><tr>
           <th>PLAYER</th><th>TEAM</th><th>POINTS</th><th>RIGHT</th><th>WRONG</th>
@@ -1723,11 +1921,16 @@
       <button class="mr-copy" onclick="copyMatchReport(this)">⧉ COPY REPORT</button>`;
   }
 
+  function bonusLine(b) {
+    return `Bonuses right: Alpha ${b.my.right}/${b.my.total} · Omega ${b.en.right}/${b.en.total}.`;
+  }
+
   function copyMatchReport(btn) {
     const r = matchReport;
     const lines = [
       `Science Bowl match report — ${r.rounds} toss-ups`,
       `Team Alpha ${r.scores.my} · Team Omega ${r.scores.en}`,
+      ...(r.bonuses ? [bonusLine(r.bonuses)] : []),
       '',
       ...reportRows().map(p => {
         const { good, bad } = subjectLine(p);
@@ -1753,15 +1956,17 @@
   }
 
   function olPickMC(btn, letter) {
-    if (gPhase !== 'PLAYER_ANSWERING' || !iAmBuzzer) return;
+    if (!iAnswerBonus() && (gPhase !== 'PLAYER_ANSWERING' || !iAmBuzzer)) return;
     document.querySelectorAll('.mc-buzz-btn').forEach(b => b.classList.remove('sel'));
     btn.classList.add('sel');
     pickedMC = letter;
     beep(600, 40);
-    setTimeout(olConfirm, 220);
+    // On a bonus the team may still be talking, so wait for CONFIRM.
+    if (!bonus) setTimeout(olConfirm, 220);
   }
 
   function olConfirm() {
+    if (iAnswerBonus()) { sendBonusAnswer(false); return; }
     if (gPhase !== 'PLAYER_ANSWERING' || !iAmBuzzer) return;
     stopAnsTimer();
     let ans = '';
@@ -1784,8 +1989,35 @@
   function olNext() {
     if (!isHostFlag) return;
     eid('NextBtn').style.display = 'none';
+    if (bonusPending && olSendBonus()) return;
     gPhase = 'READING';
     olPickAndSendQuestion();
+  }
+
+  // A random unused question in the toss-up's subject, from the topics the host
+  // chose. If those run out, any unused question in the subject will do.
+  // Returns false if there is nothing left to ask.
+  function olSendBonus() {
+    const subject = curQ.subject;
+    const data = OL_SUBJECTS()[subject] || {};
+    const unused = Object.keys(data).filter(k => !asked.has(k));
+    const onTopic = unused.filter(k => rmTopics.allows(subject, k, data[k]));
+    const keys = onTopic.length ? onTopic : unused;
+    if (!keys.length) return false;
+    const key = keys[Math.floor(Math.random() * keys.length)];
+    asked.add(key);
+    wsend({ type: 'loadBonus', ...questionMsg(subject, key, data[key]) });
+    return true;
+  }
+
+  function questionMsg(subject, key, answer) {
+    return {
+      questionId: Date.now().toString(36) + Math.random().toString(36).slice(2, 5),
+      questionText: key,
+      answer,
+      qType: key.includes('W) ') ? 'MC' : 'OE',
+      subject,
+    };
   }
 
   // ── HOST QUESTION SELECTION ──────────────────────────────────────────────────
@@ -1810,21 +2042,13 @@
     const key = sub.keys[Math.floor(Math.random() * sub.keys.length)];
     asked.add(key);
 
-    const questionId = Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
-    wsend({
-      type: 'loadQuestion',
-      questionId,
-      questionText: key,
-      answer: sub.data[key],
-      qType: key.includes('W) ') ? 'MC' : 'OE',
-      subject: sub.name,
-    });
+    wsend({ type: 'loadQuestion', ...questionMsg(sub.name, key, sub.data[key]) });
   }
 
   // ── GAME UI HELPERS ───────────────────────────────────────────────────────────
   function displayQuestion() {
     const el = eid('q-text');
-    eid('q-subject').textContent = `[ ${(curQ.subject || '?').toUpperCase()} · ${curQ.type === 'MC' ? 'MULTIPLE CHOICE' : 'OPEN ENDED'} ]`;
+    eid('q-subject').textContent = `[ ${bonus ? 'BONUS · ' : ''}${(curQ.subject || '?').toUpperCase()} · ${curQ.type === 'MC' ? 'MULTIPLE CHOICE' : 'OPEN ENDED'} ]`;
     if (curQ.type === 'MC') {
       const wIdx = curQ.text.indexOf('W) ');
       const stem = wIdx !== -1 ? curQ.text.slice(0, wIdx).trim() : curQ.text;
@@ -1846,7 +2070,7 @@
 
   function startReadAloud() {
     listening = true;
-    eid('q-text').innerHTML = '<span class="audio-listen">◈ &nbsp; LISTENING &nbsp; — &nbsp; BUZZ TO INTERRUPT</span>';
+    eid('q-text').innerHTML = '<span class="audio-listen">◈ &nbsp; LISTENING' + (bonus ? '' : ' &nbsp; — &nbsp; BUZZ TO INTERRUPT') + '</span>';
     if (!window.speechSynthesis) return;
     window.speechSynthesis.cancel();
     let readable = curQ.text;
@@ -1901,7 +2125,8 @@
     ansLeft = curAnsTime;
     eid('ans-countdown').textContent = curAnsTime;
     eid('ans-countdown').className = 'ans-cd';
-    eid('ConfirmBtn').style.display = curQ.type === 'OE' ? 'inline-block' : 'none';
+    eid('ans-countdown').style.display = bonus ? 'none' : ''; // the ring shows it
+    eid('ConfirmBtn').style.display = curQ.type === 'OE' || bonus ? 'inline-block' : 'none';
   }
 
   function hideAnswer() {
@@ -1962,7 +2187,7 @@
       const col = isMe ? ' id="m-' + p.id + '"' : ` id="m-${p.id}"`;
       const html = `<div class="member"${col}>
         <span class="m-icon">⚡</span>
-        <span class="m-name${isMe ? ' you-label' : ''}">${p.name}${isMe ? ' (YOU)' : ''}</span>
+        <span class="m-name${isMe ? ' you-label' : ''}">${p.name}${isMe ? ' (YOU)' : ''}${isCaptain(p.id) ? '<span class="captain-star" title="Captain">★</span>' : ''}</span>
         <span class="m-status" id="ms-${p.id}"></span>
       </div>`;
       (p.team === 'my' ? mc : ec).insertAdjacentHTML('beforeend', html);
@@ -2025,8 +2250,8 @@
       const frac = Math.max(0, buzzLeft / BUZZ_TOTAL);
       arc.style.strokeDasharray = `${frac * CIRC} ${CIRC}`;
       eid('timer-num').textContent = Math.ceil(buzzLeft);
-      if (buzzLeft <= 2)      arc.className = 'ring-arc danger';
-      else if (buzzLeft <= 4) arc.className = 'ring-arc warn';
+      if (buzzLeft <= 2)      arc.setAttribute('class', 'ring-arc danger');
+      else if (buzzLeft <= 4) arc.setAttribute('class', 'ring-arc warn');
       if (buzzLeft <= 0) {
         stopBuzzTimer();
         if (isHostFlag) wsend({ type: 'questionExpired', questionId: curQ.id });
@@ -2034,10 +2259,41 @@
     }, 100);
   }
 
+  // Reading time, then the team's time to answer. Whatever has been typed or
+  // picked is sent when it runs out; the server has its own clock as well.
+  function startBonusTimer(answerSec) {
+    let left = answerSec;
+    const arc = eid('ring-arc');
+    const ring = () => {
+      arc.style.strokeDasharray = `${Math.max(0, left / answerSec) * CIRC} ${CIRC}`;
+      eid('timer-num').textContent = Math.ceil(Math.max(0, left));
+      eid('timer-label').textContent = 'BONUS';
+      arc.setAttribute('class', 'ring-arc' + (left <= 3 ? ' danger' : left <= 8 ? ' warn' : ''));
+    };
+    eid('timer-wrap').style.display = 'block';
+    showReadRing();
+    let last = Date.now();
+    buzzTimerId = setInterval(() => {
+      const now = Date.now(), dt = (now - last) / 1000;
+      last = now;
+      if (readLeft > 0) {
+        readLeft -= dt;
+        if (readLeft > 0) {
+          arc.style.strokeDasharray = `${(readLeft / readTotal) * CIRC} ${CIRC}`;
+          eid('timer-num').textContent = Math.ceil(readLeft);
+        } else { endListening(); ring(); }
+        return;
+      }
+      left -= dt;
+      ring();
+      if (left <= 0) { stopBuzzTimer(); sendBonusAnswer(true); }
+    }, 100);
+  }
+
   function showReadRing() {
     const arc = eid('ring-arc');
     arc.style.strokeDasharray = `${(readLeft / readTotal) * CIRC} ${CIRC}`;
-    arc.className = 'ring-arc reading';
+    arc.setAttribute('class', 'ring-arc reading');
     eid('timer-num').textContent = Math.ceil(readLeft);
     eid('timer-label').textContent = 'READING';
   }
@@ -2045,7 +2301,7 @@
   function showBuzzRing() {
     const arc = eid('ring-arc');
     arc.style.strokeDasharray = `${CIRC} ${CIRC}`;
-    arc.className = 'ring-arc';
+    arc.setAttribute('class', 'ring-arc');
     eid('timer-num').textContent = BUZZ_TOTAL;
     eid('timer-label').textContent = 'BUZZ';
   }
@@ -2093,8 +2349,21 @@
 
   // ── KEYBOARD ─────────────────────────────────────────────────────────────────
   document.addEventListener('keydown', e => {
+    // Typing in the team chat must not pick or send an answer.
+    if (document.activeElement === eid('tc-input')) {
+      if (e.key === 'Enter') { e.preventDefault(); sendTeamChat(); }
+      return;
+    }
     if (gPhase === 'BUZZ_OPEN' && e.code === 'Space') {
       e.preventDefault(); olBuzz(); return;
+    }
+    if (iAnswerBonus()) {
+      if (e.key === 'Enter') { e.preventDefault(); olConfirm(); return; }
+      if (curQ.type === 'MC' && 'wxyz'.includes(e.key.toLowerCase())) {
+        const btn = document.querySelector(`.mc-buzz-btn[data-l="${e.key.toUpperCase()}"]`);
+        if (btn) { e.preventDefault(); olPickMC(btn, btn.dataset.l); }
+      }
+      return;
     }
     if (gPhase === 'PLAYER_ANSWERING' && iAmBuzzer) {
       if (curQ.type === 'MC') {
@@ -2110,7 +2379,7 @@
       }
       if (curQ.type === 'OE' && e.key === 'Enter') { e.preventDefault(); olConfirm(); }
     }
-    if (gPhase === 'RESULT' && isHostFlag && e.key === 'Enter') {
+    if (gPhase === 'RESULT' && isHostFlag && e.key === 'Enter' && !e.repeat) {
       e.preventDefault(); olNext();
     }
   });
