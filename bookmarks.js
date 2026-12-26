@@ -3,7 +3,7 @@
 // Each bookmark: { id, type, level, subject, front, back, extra, savedAt }
 //   type:  'question' | 'flashcard' | 'topic'
 //   front: the question / term,  back: the answer / definition
-// The Saved page (/Saved/) lists them.
+// The SAVED section of the Progress page lists them.
 (function () {
   var KEY = 'sb_bookmarks';
 
@@ -51,6 +51,31 @@
     save(load().filter(function (b) { return b.id !== id; }));
   }
 
+  // The very first time someone saves something, tell them where it went.
+  var TIP_KEY = 'sb_bm_tip_shown';
+  function firstSaveTip() {
+    try {
+      if (localStorage.getItem(TIP_KEY)) return;
+      localStorage.setItem(TIP_KEY, '1');
+    } catch (e) { return; }
+    var tip = document.createElement('div');
+    tip.className = 'bm-toast';
+    tip.setAttribute('role', 'status');
+    tip.innerHTML = '<span>★ Saved! Find everything you save in ' +
+      '<a href="/Progress/#saved">Progress → Saved</a>.</span>' +
+      '<button type="button" class="bm-toast-x" aria-label="Close">✕</button>';
+    tip.querySelector('.bm-toast-x').addEventListener('click', function () { tip.remove(); });
+    document.body.appendChild(tip);
+    setTimeout(function () { tip.classList.add('bm-toast-out'); }, 6000);
+    setTimeout(function () { tip.remove(); }, 6500);
+  }
+
+  function clicked(btn, item) {
+    var saved = toggle(item);
+    paint(btn, saved);
+    if (saved) firstSaveTip();
+  }
+
   function paint(btn, saved) {
     btn.textContent = saved ? '★ SAVED' : '☆ SAVE';
     btn.classList.toggle('saved', saved);
@@ -67,7 +92,7 @@
     paint(btn, has(item));
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
-      paint(btn, toggle(item));
+      clicked(btn, item);
     });
     return btn;
   }
@@ -81,7 +106,7 @@
       btn._bmBound = true;
       btn.addEventListener('click', function (e) {
         e.stopPropagation();
-        if (btn._bmItem) paint(btn, toggle(btn._bmItem));
+        if (btn._bmItem) clicked(btn, btn._bmItem);
       });
     }
   }

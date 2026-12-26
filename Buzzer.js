@@ -133,6 +133,7 @@ function bzUpdateRounds() {
   bzTotalRounds = Number($('RoundSlider').value);
   $('RoundDisplay').textContent = bzTotalRounds + ' TOSS-UPS';
   bzSliderTrail();
+  bzTopics?.paint();
 }
 function bzSetMode(val) {
   bzAudioMode = (val === 'audio');
@@ -144,9 +145,25 @@ function bzSliderTrail() {
   const pct = (s.value - s.min) / (s.max - s.min) * 100;
   s.style.background = `linear-gradient(to right, var(--cyan) ${pct}%, var(--surface) ${pct}%)`;
 }
+// ── STUDY TOPICS ──
+let bzTopics = null;
+function bzInitTopics() {
+  if (!$('topic-picker') || !window.SBTopics) return;
+  bzTopics = SBTopics.picker({
+    mount: $('topic-picker'),
+    subjects: () => bzLevel ? bzSubjects.map(s => s.name) : [],
+    items: n => SBTopics.bankItems(n, BZ_SUBJECTS[bzLevel][n]),
+    need: () => bzTotalRounds,
+    empty: 'Pick your level and at least one subject to choose topics.',
+  });
+}
+function bzKeys(s) {
+  return Object.keys(s.data).filter(k => !bzAsked.has(k) && (!bzTopics || bzTopics.allows(s.name, k, s.data[k])));
+}
 function bzStatus() {
   const el = $('bz-status');
   if (!el) return;
+  bzTopics?.refresh();
   const ready = bzLevel && bzSubjectNames.size > 0;
   const lvText = bzLevel === 'MS' ? 'MIDDLE SCHOOL' : bzLevel === 'HS' ? 'HIGH SCHOOL' : null;
   const lvRow = lvText
@@ -165,7 +182,9 @@ function bzStatus() {
 
 function bzStart() {
   if (!bzLevel || bzSubjectNames.size === 0) { beep(200, 200); return; }
-  ['ranks','SubjectContainer','RoundCount','ModePanel','MatchTypePanel','DifficultyPanel','bz-status','BzLaunch']
+  // A narrow topic can hold fewer questions than the match length.
+  bzTotalRounds = Math.min(bzTotalRounds, bzSubjects.reduce((n, s) => n + bzKeys(s).length, 0));
+  ['ranks','SubjectContainer','TopicPanel','RoundCount','ModePanel','MatchTypePanel','DifficultyPanel','bz-status','BzLaunch']
     .forEach(id => $(id)?.remove());
   $('game-area').style.display = 'block';
   bzBuildTeams();
@@ -255,7 +274,7 @@ function bzLoad() {
   $('round-info').textContent = `TOSS-UP ${bzRound} / ${bzTotalRounds}`;
 
   const avail = bzSubjects
-    .map(s => ({ ...s, keys: Object.keys(s.data).filter(k => !bzAsked.has(k)) }))
+    .map(s => ({ ...s, keys: bzKeys(s) }))
     .filter(s => s.keys.length > 0);
   if (!avail.length) { bzGameOver(); return; }
 
@@ -948,6 +967,7 @@ function typeText(el, text, speed=50) {
 window.addEventListener('DOMContentLoaded', () => {
   typeText($('Title'), 'BUZZER TRAINER');
   bzSliderTrail();
+  bzInitTopics();
   bzStatus();
 
   // Apply practice defaults from Settings (level + subjects)

@@ -564,6 +564,11 @@
     <label><input id="Math"       type="checkbox" onclick="bzSubject('Math',this)"       /> MATHEMATICS</label>
   </div>
 
+  <div id="TopicPanel" class="hud-panel">
+    <div class="panel-label">STUDY TOPICS</div>
+    <div id="topic-picker"></div>
+  </div>
+
   <div id="RoundCount" class="hud-panel">
     <div class="panel-label">MATCH LENGTH</div>
     <div id="RoundDisplay" class="value-readout" role="status" aria-live="polite">20 TOSS-UPS</div>
@@ -697,6 +702,7 @@
   </div><!-- /game-area -->
 
   <script src="/question.js"></script>
+  <script src="/topics.js"></script>
   <script src="/Buzzer.js"></script>
   <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js',{scope:'/'});</script>
   <script src="/level.js"></script>

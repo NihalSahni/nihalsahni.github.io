@@ -200,6 +200,11 @@
         </div>
 
         <div>
+          <div class="config-row-label" style="margin-bottom:0.5rem">STUDY TOPICS</div>
+          <div id="topic-picker"></div>
+        </div>
+
+        <div>
           <div class="config-row-label" style="margin-bottom:0.5rem">QUESTIONS</div>
           <div class="count-row">
             <input type="range" id="q-count-slider" min="5" max="60" value="20" />
@@ -234,6 +239,7 @@
   </div>
 
   <script src="/question.js"></script>
+  <script src="/topics.js"></script>
   <script>
     const banks = {
       MS: {
@@ -260,12 +266,21 @@
     let activeSubjects = new Set(['Biology','Physics','Chemistry','EarthSpace','Energy','Math']);
     let questionCount = 20;
 
+    const topics = SBTopics.picker({
+      mount: document.getElementById('topic-picker'),
+      subjects: () => Object.keys(subjLabels).filter(s => activeSubjects.has(s)),
+      items: s => SBTopics.bankItems(s, banks[activeLevel][s]),
+      need: () => questionCount,
+      short: 'Not enough questions on this. Pick more topics or lower the number of questions.',
+    });
+
     const slider = document.getElementById('q-count-slider');
     const countDisplay = document.getElementById('q-count-display');
 
     slider.addEventListener('input', () => {
       questionCount = +slider.value;
       countDisplay.textContent = questionCount;
+      topics.paint();
     });
 
     document.querySelectorAll('.level-btn').forEach(btn => {
@@ -273,6 +288,7 @@
         document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         activeLevel = btn.dataset.level;
+        topics.refresh();
       });
     });
 
@@ -281,6 +297,7 @@
         btn.classList.toggle('active');
         if (btn.classList.contains('active')) activeSubjects.add(btn.dataset.subj);
         else activeSubjects.delete(btn.dataset.subj);
+        topics.refresh();
       });
     });
 
@@ -310,11 +327,11 @@
       let pool = [];
       activeSubjects.forEach(subj => {
         const bank = banks[activeLevel][subj];
-        Object.entries(bank).forEach(([q, a]) => pool.push({ q, a, subj }));
+        Object.entries(bank).filter(([q, a]) => topics.allows(subj, q, a)).forEach(([q, a]) => pool.push({ q, a, subj }));
       });
 
       if (pool.length < questionCount) {
-        errEl.textContent = `Only ${pool.length} questions available for the selected subjects. Reduce the count or add more subjects.`;
+        errEl.textContent = `Only ${pool.length} questions available for the selected subjects and topics. Reduce the count or add more.`;
         errEl.style.display = 'block';
         return;
       }
@@ -341,8 +358,10 @@
       });
 
       const subjList = [...activeSubjects].map(s => subjLabels[s]).join(', ');
+      const topicList = SBTopics.describe(topics.get());
       document.getElementById('test-meta').textContent =
-        `${activeLevel === 'MS' ? 'MIDDLE SCHOOL' : 'HIGH SCHOOL'} · ${questionCount} QUESTIONS · ${subjList.toUpperCase()}`;
+        `${activeLevel === 'MS' ? 'MIDDLE SCHOOL' : 'HIGH SCHOOL'} · ${questionCount} QUESTIONS · ${subjList.toUpperCase()}` +
+        (topicList ? ` · TOPICS: ${topicList.toUpperCase()}` : '');
 
       document.getElementById('config-panel').style.display = 'none';
       document.getElementById('test-output').style.display = 'block';

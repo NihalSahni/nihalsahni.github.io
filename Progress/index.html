@@ -119,6 +119,37 @@
       .rq-empty { font-size: 0.72rem; letter-spacing: 0.15em; color: var(--muted); text-align: center; padding: 1.5rem 0; }
 
       /* ── Reset button ── */
+      /* ── Saved (bookmarks) ── */
+      .sv-section { margin: 2.5rem 0 1rem; --gold: #f5c542; scroll-margin-top: 1rem; }
+      .sv-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; border-bottom: 1px solid color-mix(in srgb, var(--gold) 30%, transparent); padding-bottom: 0.5rem; margin-bottom: 1rem; }
+      .sv-title { color: var(--gold); text-shadow: 0 0 10px color-mix(in srgb, var(--gold) 50%, transparent); font-size: 1.2rem; letter-spacing: 0.15em; margin: 0; }
+      .sv-count { font-size: 0.68rem; letter-spacing: 0.18em; color: var(--muted); }
+      .sv-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.6rem; }
+      .sv-f { font-size: 0.64rem; letter-spacing: 0.16em; padding: 0.4rem 0.85rem; border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent); color: var(--muted); border-radius: 2px; box-shadow: none; }
+      .sv-f:hover { box-shadow: none; }
+      .sv-f.active { border-color: var(--gold); color: var(--gold); text-shadow: 0 0 6px var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent); }
+      .sv-f .n { opacity: 0.7; margin-left: 0.3rem; }
+      .sv-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1rem; }
+      .sv-tools select, .sv-tools input { font: inherit; font-size: 0.72rem; background: var(--surface); color: var(--text); border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent); padding: 0.4rem 0.6rem; border-radius: 2px; }
+      .sv-tools input { width: 180px; max-width: 100%; min-width: 0; }
+      .sv-tbtn { font-size: 0.64rem; letter-spacing: 0.16em; padding: 0.4rem 0.85rem; border-width: 1px; box-shadow: none; }
+      .sv-item { background: var(--surface); border: 1px solid color-mix(in srgb, var(--muted) 25%, transparent); border-radius: 4px; padding: 0.9rem 1rem; margin-bottom: 0.7rem; cursor: pointer; transition: border-color 0.2s; }
+      .sv-item:hover { border-color: color-mix(in srgb, var(--gold) 45%, transparent); }
+      .sv-top { display: flex; justify-content: space-between; gap: 0.6rem; align-items: flex-start; }
+      .sv-tag { font-size: 0.58rem; letter-spacing: 0.2em; color: var(--muted); margin-bottom: 0.4rem; }
+      .sv-tag .ty { color: var(--gold); }
+      .sv-front { font-size: 0.86rem; line-height: 1.6; white-space: pre-wrap; word-break: break-word; }
+      .sv-back { display: none; margin-top: 0.7rem; padding-top: 0.7rem; border-top: 1px solid color-mix(in srgb, var(--muted) 15%, transparent); font-size: 0.82rem; line-height: 1.6; color: var(--green); }
+      .sv-extra { color: var(--muted); font-size: 0.74rem; margin-top: 0.3rem; }
+      .sv-item.open .sv-back, .sv-all .sv-back { display: block; }
+      .sv-hint { font-size: 0.58rem; letter-spacing: 0.18em; color: var(--muted); margin-top: 0.45rem; }
+      .sv-item.open .sv-hint, .sv-all .sv-hint { display: none; }
+      .sv-rm { flex-shrink: 0; }
+      .sv-empty { text-align: center; color: var(--muted); font-size: 0.78rem; letter-spacing: 0.06em; line-height: 1.9; padding: 1.2rem 0; }
+      .sv-empty a { color: var(--gold); }
+      .sv-clear { display: block; margin: 1rem auto 0; font-size: 0.6rem; letter-spacing: 0.18em; padding: 0.35rem 0.9rem; border: 1px solid color-mix(in srgb, var(--muted) 33%, transparent); color: var(--muted); box-shadow: none; }
+      .sv-clear:hover { border-color: var(--magenta); color: var(--magenta); background: transparent; box-shadow: none; }
+
       /* ── Performance summary ── */
       .summary-btn { margin-top: 0.9rem; font-family: 'Share Tech Mono', monospace; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--green); background: color-mix(in srgb, var(--green) 8%, transparent); border: 1px solid color-mix(in srgb, var(--green) 50%, transparent); padding: 0.6rem 1.3rem; border-radius: 2px; cursor: pointer; transition: all 0.2s; }
       .summary-btn:hover { border-color: var(--green); text-shadow: 0 0 10px var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); }
@@ -165,7 +196,7 @@
         <h1 class="page-title">YOUR PROGRESS</h1>
         <p class="page-sub">FLASHCARDS, PRACTICE &amp; BUZZER STATS</p>
         <a href="/Player/" class="back-link" style="color:var(--cyan);border-color:color-mix(in srgb, var(--cyan) 33%, transparent);margin:0.6rem 0 0">📊 ONLINE CAREER STATS →</a>
-        <a href="/Saved/" class="back-link" style="color:#f5c542;border-color:color-mix(in srgb, #f5c542 33%, transparent);margin:0.6rem 0 0">⭐ SAVED →</a>
+        <a href="#saved" class="back-link" style="color:#f5c542;border-color:color-mix(in srgb, #f5c542 33%, transparent);margin:0.6rem 0 0">⭐ SAVED →</a>
         <div><button id="summary-btn" class="summary-btn" onclick="toggleSummary()" aria-expanded="false" aria-controls="summary">📋 MY PERFORMANCE SUMMARY</button></div>
       </div>
 
@@ -183,6 +214,21 @@
       <div id="buzzer-section" class="buzzer-section" style="display:none"></div>
       <div id="review-queue-section" class="rq-section"></div>
 
+      <div id="saved" class="sv-section">
+        <div class="sv-header"><h2 class="sv-title">⭐ SAVED</h2><span class="sv-count" id="sv-count"></span></div>
+        <div class="sv-filters" id="sv-filters"></div>
+        <div class="sv-tools" id="sv-tools">
+          <select id="sv-subject" aria-label="Filter saved by subject" onchange="svRender()"></select>
+          <select id="sv-level" aria-label="Filter saved by level" onchange="svRender()">
+            <option value="">BOTH LEVELS</option><option value="HS">HIGH SCHOOL</option><option value="MS">MIDDLE SCHOOL</option>
+          </select>
+          <input id="sv-search" type="search" placeholder="Search saved…" aria-label="Search saved items" oninput="svRender()" />
+          <button class="sv-tbtn" id="sv-all-btn" onclick="svToggleAll()">SHOW ALL ANSWERS</button>
+        </div>
+        <div id="sv-list"></div>
+        <button class="sv-clear" id="sv-clear" onclick="svClearAll()" style="display:none">REMOVE EVERYTHING SAVED</button>
+      </div>
+
       <div class="reset-row">
         <button class="reset-btn" onclick="confirmReset()">RESET FLASHCARD PROGRESS</button>
         <button class="reset-btn" onclick="confirmResetPractice()">RESET PRACTICE STATS</button>
@@ -199,6 +245,7 @@
       <footer>Science Bowl Practice &nbsp;·&nbsp; STUDY HARD. KNOW MORE. WIN.</footer>
     </div>
 
+    <script src="/bookmarks.js"></script>
     <script src="/Flashcards.js"></script>
     <script>
       var SUBJECTS = ['Biology', 'Chemistry', 'Physics', 'Earth Science', 'Energy', 'Math'];
@@ -509,6 +556,91 @@
         el.innerHTML = html;
       }
 
+      // ── Saved (bookmarks) ───────────────────────────────────────────────────
+      // Items saved with the ☆ SAVE button (see /bookmarks.js).
+      var SV_TYPES = [['', 'ALL'], ['question', 'QUESTIONS'], ['flashcard', 'FLASHCARDS'], ['topic', 'TOPICS']];
+      var SV_TYPE_NAME = { question: 'QUESTION', flashcard: 'FLASHCARD', topic: 'TOPIC' };
+      var svType = '', svShowAll = false;
+
+      function svEsc(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+      function svSubj(s) { return s === 'EarthSpace' || s === 'Earth Science' ? 'Earth & Space' : (s || 'Other'); }
+      function svFront(b) { return b.type === 'question' ? b.front.replace(/ ([WXYZ]\))/g, '\n$1') : b.front; }
+      function svSetType(t) { svType = t; svRender(); }
+      function svToggleAll() {
+        svShowAll = !svShowAll;
+        document.getElementById('sv-list').classList.toggle('sv-all', svShowAll);
+        document.getElementById('sv-all-btn').textContent = svShowAll ? 'HIDE ANSWERS' : 'SHOW ALL ANSWERS';
+      }
+      function svClearAll() {
+        if (!confirm('Remove everything you\'ve saved? This can\'t be undone.')) return;
+        SBBookmarks.all().forEach(function (b) { SBBookmarks.remove(b.id); });
+        svRender();
+      }
+
+      function svRender() {
+        if (!window.SBBookmarks) return;
+        var all = SBBookmarks.all().slice().sort(function (a, b) { return (b.savedAt || 0) - (a.savedAt || 0); });
+        document.getElementById('sv-count').textContent = all.length + ' ITEM' + (all.length === 1 ? '' : 'S');
+        document.getElementById('sv-clear').style.display = all.length ? 'block' : 'none';
+        document.getElementById('sv-filters').style.display = all.length ? '' : 'none';
+        document.getElementById('sv-tools').style.display = all.length ? '' : 'none';
+        var box = document.getElementById('sv-list');
+        if (!all.length) {
+          box.innerHTML = '<div class="sv-empty">Nothing saved yet. Tap <b style="color:var(--gold)">☆ SAVE</b> on a question in ' +
+            '<a href="/Practice/">Practice</a> or <a href="/Browse/">Browse</a>, or on a flashcard or topic in ' +
+            '<a href="/LearnTopics/">Study Topics</a>, and it\'ll show up here.</div>';
+          return;
+        }
+
+        document.getElementById('sv-filters').innerHTML = SV_TYPES.map(function (t) {
+          var n = t[0] ? all.filter(function (b) { return b.type === t[0]; }).length : all.length;
+          return '<button class="sv-f' + (svType === t[0] ? ' active' : '') + '" onclick="svSetType(\'' + t[0] + '\')">' + t[1] + '<span class="n">' + n + '</span></button>';
+        }).join('');
+
+        var sel = document.getElementById('sv-subject'), cur = sel.value, subs = [];
+        all.forEach(function (b) { var n = svSubj(b.subject); if (subs.indexOf(n) < 0) subs.push(n); });
+        subs.sort();
+        sel.innerHTML = '<option value="">ALL SUBJECTS</option>' + subs.map(function (s) {
+          return '<option value="' + svEsc(s) + '"' + (s === cur ? ' selected' : '') + '>' + svEsc(s.toUpperCase()) + '</option>';
+        }).join('');
+
+        var lvl = document.getElementById('sv-level').value;
+        var q = document.getElementById('sv-search').value.trim().toLowerCase();
+        var list = all.filter(function (b) {
+          if (svType && b.type !== svType) return false;
+          if (sel.value && svSubj(b.subject) !== sel.value) return false;
+          if (lvl && b.level !== lvl) return false;
+          if (q && (b.front + ' ' + b.back).toLowerCase().indexOf(q) < 0) return false;
+          return true;
+        });
+        if (!list.length) { box.innerHTML = '<div class="sv-empty">Nothing saved matches these filters.</div>'; return; }
+
+        box.innerHTML = list.map(function (b) {
+          var isQ = b.type === 'question';
+          return '<div class="sv-item">' +
+            '<div class="sv-top"><div>' +
+              '<div class="sv-tag"><span class="ty">' + (SV_TYPE_NAME[b.type] || 'SAVED') + '</span>' +
+                (b.level ? ' · ' + svEsc(b.level) : '') + ' · ' + svEsc(svSubj(b.subject).toUpperCase()) + '</div>' +
+              '<div class="sv-front">' + svEsc(svFront(b)) + '</div>' +
+            '</div><button class="bm-btn saved sv-rm" data-remove="' + svEsc(b.id) + '" title="Remove from saved">★ REMOVE</button></div>' +
+            '<div class="sv-back">' + (isQ ? 'Answer: ' : '') + svEsc(b.back || '—') +
+              (b.extra ? '<div class="sv-extra">' + svEsc(b.extra) + '</div>' : '') + '</div>' +
+            '<div class="sv-hint">TAP TO ' + (isQ ? 'SHOW ANSWER' : 'SHOW DEFINITION') + '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      document.getElementById('sv-list').addEventListener('click', function (e) {
+        var rm = e.target.closest('[data-remove]');
+        if (rm) { SBBookmarks.remove(rm.getAttribute('data-remove')); svRender(); return; }
+        var item = e.target.closest('.sv-item');
+        if (item) item.classList.toggle('open');
+      });
+
       // ── Performance summary ─────────────────────────────────────────────────
       // A plain-language roundup of everything this page tracks.
       var SUM_MIN_Q = 8;   // questions needed before we call a subject strong or weak
@@ -647,6 +779,8 @@
       renderBuzzerStats();
       renderStreak();
       renderRQ();
+      svRender();
+      if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
 
     </script>
     <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js',{scope:'/'});</script>

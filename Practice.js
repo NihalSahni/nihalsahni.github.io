@@ -85,6 +85,7 @@ function rebuildSelectedSubjects() {
 
 function setSurvivalMode(on) {
   survivalMode = on;
+  topicPicker?.paint();
   document.getElementById("survival-btn").classList.toggle("selected", on);
   document.getElementById("standard-btn").classList.toggle("selected", !on);
   document.getElementById("QuestionSlider").style.display = on ? "none" : "";
@@ -161,6 +162,11 @@ function AddMCQuestion() {
   }
 
   if (!sessionStarted) {
+    // A narrow topic can hold fewer questions than the session length.
+    const poolSize = selectedSubjects.reduce((n, s) =>
+      n + Object.keys(s.data).filter(k => matchesFilter(k) && matchesTopic(s, k)).length, 0);
+    if (poolSize === 0) { beep(200, 200); return; }
+    maxQuestions = Math.min(maxQuestions, poolSize);
     sessionStarted = true;
     if (survivalMode) { lives = MAX_LIVES; maxQuestions = 9999; }
     totalQuestions = survivalMode ? 0 : maxQuestions;
@@ -168,6 +174,7 @@ function AddMCQuestion() {
     submitBtn.style.display = "none";
     document.getElementById("ranks")?.remove();
     document.getElementById("SubjectContainer")?.remove();
+    document.getElementById("TopicPanel")?.remove();
     document.getElementById("CampaignLength")?.remove();
     document.getElementById("OptionsPanel")?.remove();
     document.getElementById("status-indicator")?.remove();
@@ -219,7 +226,7 @@ function loadQuestion() {
     currentQuestion = item.question;
   } else {
     const available = selectedSubjects
-      .map(s => ({ ...s, keys: Object.keys(s.data).filter(k => !askedQuestions.has(k) && matchesFilter(k)) }))
+      .map(s => ({ ...s, keys: Object.keys(s.data).filter(k => !askedQuestions.has(k) && matchesFilter(k) && matchesTopic(s, k)) }))
       .filter(s => s.keys.length > 0);
     if (available.length === 0) { showResults(); return; }
     const pick = available[Math.floor(Math.random() * available.length)];
@@ -351,7 +358,7 @@ function checkAndShowAnswer() {
   addSaveButton(record);
 }
 
-// "☆ SAVE" under the answer, so the question can be found later on /Saved/.
+// "☆ SAVE" under the answer, so the question can be found later in Progress → Saved.
 function addSaveButton(record) {
   if (!window.SBBookmarks || !record) return;
   const wrap = document.createElement("div");
@@ -395,6 +402,7 @@ function UpdateQuestions() {
   document.getElementById("AmountQuestions").innerHTML = slider.value + " QUESTIONS";
   maxQuestions = Number(slider.value);
   updateSliderTrail();
+  topicPicker?.paint();
 }
 
 function addSubject(subjectName, checkbox) {
@@ -473,6 +481,7 @@ function startReviewMode() {
   submitBtn.style.display = "none";
   document.getElementById("ranks")?.remove();
   document.getElementById("SubjectContainer")?.remove();
+  document.getElementById("TopicPanel")?.remove();
   document.getElementById("CampaignLength")?.remove();
   document.getElementById("OptionsPanel")?.remove();
   document.getElementById("status-indicator")?.remove();
@@ -669,8 +678,26 @@ function typeText(el, text, speed = 50) {
   }, speed);
 }
 
+// ── STUDY TOPICS ──────────────────────────────────────────────────────────────
+let topicPicker = null;
+function initTopics() {
+  const mount = document.getElementById("topic-picker");
+  if (!mount || !window.SBTopics) return;
+  topicPicker = SBTopics.picker({
+    mount,
+    subjects: () => level === "" ? [] : selectedSubjects.map(s => s.name),
+    items: n => SBTopics.bankItems(n, subjectMap[level][n], matchesFilter),
+    need: () => survivalMode ? 0 : maxQuestions,
+    empty: "Pick your level and at least one subject to choose topics.",
+  });
+}
+function matchesTopic(subject, key) {
+  return !topicPicker || topicPicker.allows(subject.name, key, subject.data[key]);
+}
+
 // ── STATUS INDICATOR ──────────────────────────────────────────────────────────
 function updateStatus() {
+  topicPicker?.refresh();
   const indicator = document.getElementById("status-indicator");
   if (!indicator) return;
 
@@ -753,6 +780,7 @@ function matchesFilter(key) {
 window.addEventListener("DOMContentLoaded", () => {
   typeText(document.getElementById("Title"), "PRACTICE QUIZ");
   updateSliderTrail();
+  initTopics();
 
   // Review queue UI
   const rq = loadReviewQueue();
@@ -769,11 +797,14 @@ window.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(location.search);
   const pLevel = params.get('level');
   const pSubject = params.get('subject');
+  let pTopics = [];
   if (pLevel === 'MS') MSSelect();
   else if (pLevel === 'HS') HSSelect();
   if (pSubject) {
     const cb = document.getElementById(pSubject);
     if (cb) { cb.checked = true; addSubject(pSubject, cb); }
+    // ?topic=genetics,cells, from the study pages. Applied once the level is set.
+    pTopics = (params.get('topic') || '').split(',').filter(Boolean);
   }
 
   // Apply practice defaults from Settings (URL params take priority)
@@ -794,6 +825,7 @@ window.addEventListener("DOMContentLoaded", () => {
       });
     }
   }
+  if (pTopics.length) topicPicker?.set({ [pSubject]: pTopics });
   document.getElementById("QuestionSlider").addEventListener("input", updateSliderTrail);
   updateStatus();
   document.getElementById("TimedMode").addEventListener("change", e => { timedMode = e.target.checked; });
@@ -801,7 +833,7 @@ window.addEventListener("DOMContentLoaded", () => {
   document.getElementById("HideAnswers").addEventListener("change", e => { hideAnswersMode = e.target.checked; });
   document.getElementById("standard-btn").classList.add("selected");
   document.querySelectorAll('input[name="qtype"]').forEach(r =>
-    r.addEventListener("change", e => { questionFilter = e.target.value; })
+    r.addEventListener("change", e => { questionFilter = e.target.value; topicPicker?.refresh(); })
   );
 
   document.addEventListener("keydown", e => {

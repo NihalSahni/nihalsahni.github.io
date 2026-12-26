@@ -1,4 +1,4 @@
-﻿const CACHE = 'sbcn-v17';
+﻿const CACHE = 'sbcn-v18';
 const ASSETS = [
   '/',
   '/index.html',
@@ -18,6 +18,7 @@ const ASSETS = [
   '/level.js',
   '/style.css',
   '/question.js',
+  '/topics.js',
   '/Practice.js',
   '/Flashcards.js',
   '/Words.js',

@@ -189,7 +189,7 @@
 
     <div class="related-links-panel" style="margin-top:0;margin-bottom:1.5rem">
       <div class="related-links-row">
-        <a href="/Saved/" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
+        <a href="/Progress/#saved" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
         <a href="/Practice/" class="related-link-pill" style="--c:var(--cyan)">🧠 PRACTICE QUIZ</a>
         <a href="/LearnTopics-HS/" class="related-link-pill" style="--c:var(--green)">📡 STUDY TOPICS</a>
         <a href="/PrintableTest/" class="related-link-pill" style="--c:#a78bfa">🖨️ PRINTABLE TEST</a>
@@ -220,6 +220,11 @@
             <button class="subj-btn" data-subj="Energy">ENERGY</button>
             <button class="subj-btn" data-subj="Math">MATH</button>
           </div>
+        </div>
+
+        <div class="filter-group" style="flex-basis:100%">
+          <div class="filter-label">STUDY TOPIC</div>
+          <div id="topic-picker"></div>
         </div>
 
         <div class="filter-group search-wrap">
@@ -253,14 +258,14 @@
         <table class="bank-table">
           <thead><tr><th scope="col">Subject</th><th scope="col">Middle school</th><th scope="col">High school</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Biology</th><td>226</td><td>260</td></tr>
-            <tr><th scope="row">Chemistry</th><td>84</td><td>220</td></tr>
-            <tr><th scope="row">Physics</th><td>162</td><td>218</td></tr>
-            <tr><th scope="row">Earth &amp; Space</th><td>284</td><td>194</td></tr>
-            <tr><th scope="row">Energy</th><td>90</td><td>154</td></tr>
-            <tr><th scope="row">Math</th><td>311</td><td>240</td></tr>
+            <tr><th scope="row">Biology</th><td>238</td><td>260</td></tr>
+            <tr><th scope="row">Chemistry</th><td>134</td><td>219</td></tr>
+            <tr><th scope="row">Physics</th><td>119</td><td>221</td></tr>
+            <tr><th scope="row">Earth &amp; Space</th><td>266</td><td>202</td></tr>
+            <tr><th scope="row">Energy</th><td>93</td><td>144</td></tr>
+            <tr><th scope="row">Math</th><td>292</td><td>234</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row">Total</th><td>1,157</td><td>1,286</td></tr></tfoot>
+          <tfoot><tr><th scope="row">Total</th><td>1,142</td><td>1,280</td></tr></tfoot>
         </table>
       </div>
       <h2>How to use it</h2>
@@ -278,6 +283,7 @@
   </div>
 
   <script src="/question.js"></script>
+  <script src="/topics.js"></script>
   <script src="/bookmarks.js"></script>
   <script>
     const banks = {
@@ -317,6 +323,14 @@
       return q.replace(/ ([WXYZ]\))/g, '\n$1');
     }
 
+    const topics = SBTopics.picker({
+      mount: document.getElementById('topic-picker'),
+      subjects: () => activeSubj === 'All' ? [] : [activeSubj],
+      items: s => SBTopics.bankItems(s, banks[activeLevel][s]),
+      onChange: () => render(),
+      empty: 'Pick a subject to filter by topic.',
+    });
+
     function render() {
       const list = document.getElementById('q-list');
       list.innerHTML = '';
@@ -326,7 +340,7 @@
       let allEntries = [];
       subjects.forEach(subj => {
         const bank = banks[activeLevel][subj];
-        Object.entries(bank).forEach(([q, a]) => allEntries.push({ q, a, subj }));
+        Object.entries(bank).filter(([q, a]) => topics.allows(subj, q, a)).forEach(([q, a]) => allEntries.push({ q, a, subj }));
       });
       shuffle(allEntries);
 
@@ -365,6 +379,7 @@
         document.querySelectorAll('.level-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         activeLevel = btn.dataset.level;
+        topics.refresh();
         render();
       });
     });
@@ -374,6 +389,7 @@
         document.querySelectorAll('.subj-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         activeSubj = btn.dataset.subj;
+        topics.refresh();
         render();
       });
     });

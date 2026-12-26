@@ -628,6 +628,11 @@
       </div>
 
       <div class="hud-panel">
+        <div class="panel-label">STUDY TOPICS</div>
+        <div id="rm-topics"></div>
+      </div>
+
+      <div class="hud-panel">
         <div class="panel-label">MATCH LENGTH</div>
         <div id="rm-round-display" class="value-readout" role="status" aria-live="polite">20 TOSS-UPS</div>
         <input type="range" min="5" max="60" value="20" id="rm-round-slider" oninput="rmUpdateRounds()" />
@@ -733,6 +738,7 @@
 
   <script src="/settings.js"></script>
   <script src="/question.js"></script>
+  <script src="/topics.js"></script>
   <script>
   // ── CONFIG ──────────────────────────────────────────────────────────────────
   // After running "npx partykit deploy", update this to your deployed host:
@@ -783,6 +789,21 @@
             EarthSpace: typeof HSEarthSpace!=='undefined'?HSEarthSpace:{}, Energy: typeof HSEnergy!=='undefined'?HSEnergy:{} },
     };
     return map[levKey] || map.HS;
+  }
+
+  // ── STUDY TOPICS (host picks; the server passes them on with the settings) ──
+  const rmTopics = SBTopics.picker({
+    mount: document.getElementById('rm-topics'),
+    subjects: () => settings.level ? (settings.subjects || []).filter(n => ALL_SUBS.includes(n)) : [],
+    items: n => SBTopics.bankItems(n, OL_SUBJECTS()[n]),
+    onChange: rmSendTopics,
+    need: () => settings.rounds || 20,
+    short: 'Not many questions on this, so the match may end early.',
+    empty: 'Pick a level and at least one subject to choose topics.',
+  });
+  function rmSendTopics() {
+    settings.topics = rmTopics.get();
+    wsend({ type: 'updateSettings', settings: { topics: settings.topics } });
   }
 
   // ── UTILITIES ────────────────────────────────────────────────────────────────
@@ -1144,6 +1165,7 @@
       eid('ready-btn').style.display = 'none';
       eid('launch-btn').style.display = 'block';
       showHostControls();
+      syncHostSettingsUI();
       updateLaunchBtn();
     }
     renderRoomPlayers();
@@ -1261,6 +1283,8 @@
     if (settings.level === 'MS') { eid('rm-ms').classList.add('selected'); eid('rm-hs').classList.remove('selected'); }
     if (settings.level === 'HS') { eid('rm-hs').classList.add('selected'); eid('rm-ms').classList.remove('selected'); }
     ALL_SUBS.forEach(n => { const el = eid('rm-' + n); if (el) el.checked = settings.subjects?.includes(n) || false; });
+    subjectNames = new Set(settings.subjects || []);
+    rmTopics.set(settings.topics);
     if (settings.rounds) eid('rm-round-slider').value = settings.rounds;
     eid(settings.readAloud ? 'rm-fmt-audio' : 'rm-fmt-text').checked = true;
     eid(settings.shareReport ? 'rm-rep-all' : 'rm-rep-host').checked = true;
@@ -1272,9 +1296,11 @@
     const lvTxt = settings.level === 'MS' ? 'CLASS: AGENT [MS]' : settings.level === 'HS' ? 'CLASS: COMMANDER [HS]' : 'CLASS: —';
     const subTxt = settings.subjects?.length ? settings.subjects.join(' · ') : 'MODULES: —';
     const rndTxt = `ROUNDS: ${settings.rounds || 20} TOSS-UPS`;
+    const topics = SBTopics.describe(settings.topics);
+    const topTxt = topics ? ` · TOPICS: ${topics.toUpperCase()}` : '';
     const fmtTxt = settings.readAloud ? 'READ ALOUD' : 'TEXT';
     const repTxt = settings.shareReport ? 'REPORT: EVERYONE' : 'REPORT: HOST ONLY';
-    eid('room-status-msg').textContent = `${lvTxt} · ${subTxt} · ${rndTxt} · ${fmtTxt} · ${repTxt}`;
+    eid('room-status-msg').textContent = `${lvTxt} · ${subTxt}${topTxt} · ${rndTxt} · ${fmtTxt} · ${repTxt}`;
   }
 
   // host settings controls
@@ -1282,6 +1308,8 @@
     settings.level = lev;
     ['MS','HS'].forEach(l => eid('rm-' + l.toLowerCase())?.classList.toggle('selected', l === lev));
     wsend({ type: 'updateSettings', settings: { level: lev } });
+    rmTopics.refresh();
+    rmSendTopics();
     updateLaunchBtn();
   }
 
@@ -1294,6 +1322,8 @@
     }
     settings.subjects = [...subjectNames];
     wsend({ type: 'updateSettings', settings: { subjects: settings.subjects } });
+    rmTopics.refresh();
+    rmSendTopics();
     updateLaunchBtn();
   }
 
@@ -1302,6 +1332,7 @@
     eid('rm-round-display').textContent = settings.rounds + ' TOSS-UPS';
     rmSliderTrail();
     wsend({ type: 'updateSettings', settings: { rounds: settings.rounds } });
+    rmTopics.paint();
   }
 
   function rmSetReadAloud(on) {
@@ -1767,7 +1798,7 @@
     const pool = (settings.subjects || [])
       .map(n => ({ name: n, data: subjectMap[n] }))
       .filter(s => s.data && Object.keys(s.data).length > 0)
-      .map(s => ({ ...s, keys: Object.keys(s.data).filter(k => !asked.has(k)) }))
+      .map(s => ({ ...s, keys: Object.keys(s.data).filter(k => !asked.has(k) && rmTopics.allows(s.name, k, s.data[k])) }))
       .filter(s => s.keys.length > 0);
 
     if (!pool.length) {

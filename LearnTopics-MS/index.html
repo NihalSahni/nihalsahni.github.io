@@ -220,6 +220,12 @@
         <button class="filter-pill"         data-subj="Math"           onclick="setSubject('Math')">MATH</button>
       </div>
 
+      <!-- Study topic filter, shown once a subject is picked -->
+      <div id="topic-wrap" style="display:none;margin-bottom:1.5rem">
+        <div id="topic-picker"></div>
+        <a class="tp-link" id="topic-practice" href="/Practice/">PRACTICE QUESTIONS ON THIS →</a>
+      </div>
+
       <!-- MODE A -->
       <div id="panel-A" class="mode-panel active">
         <div id="search-results" style="display:none"></div>
@@ -227,7 +233,7 @@
           <div class="subject-grid" id="mode-a-grid"></div>
         </div>
         <div id="a-detail">
-          <button class="a-back-btn" onclick="closeSubject()">← ALL SUBJECTS</button>
+          <button class="a-back-btn" onclick="setSubject('ALL')">← ALL SUBJECTS</button>
           <div class="a-subject-header" id="a-subject-header"></div>
           <div id="a-concepts-grid"></div>
         </div>
@@ -292,7 +298,7 @@
 
       <div class="related-links-panel">
         <div class="related-links-row">
-        <a href="/Saved/" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
+        <a href="/Progress/#saved" class="related-link-pill" style="--c:#f5c542">⭐ SAVED</a>
           <a href="/Practice/" class="related-link-pill" style="--c:var(--cyan)">🧠 PRACTICE QUIZ</a>
           <a href="/Browse/" class="related-link-pill" style="--c:#f5a623">🔍 BROWSE QUESTIONS</a>
           <a href="/FAQ/" class="related-link-pill" style="--c:#5b9cf6">❓ FAQ</a>
@@ -306,6 +312,7 @@
     <script src="/Learn.js"></script>
     <script src="/Flashcards.js"></script>
     <script src="/Words.js"></script>
+    <script src="/topics.js"></script>
     <script>
       var currentMode    = 'A';
       var currentSubject = 'ALL';
@@ -343,6 +350,7 @@
 
       function toggleWords() {
         includeWords = !includeWords;
+        refreshTopics();
         try { if (window.SBSettings) SBSettings.set('fcWords', includeWords); } catch(e) {}
         updateWordsBtn();
         buildFCDeck();
@@ -370,6 +378,45 @@
         return CONCEPTS[subject].items.filter(function(c) { return c.level === 'MS'; });
       }
 
+      // ── Study topics ───────────────────────────────
+      // Everything the current tab shows for a subject, before topic filtering.
+      function tabCards(subject) {
+        if (currentMode === 'A') return getItems(subject);
+        var words = WORDS['MS'].filter(function(w) { return w.subject === subject; });
+        if (currentMode === 'W') return words;
+        return FLASHCARDS['MS'].filter(function(c) { return c.subject === subject; }).concat(includeWords ? words : []);
+      }
+      var topicPicker = SBTopics.picker({
+        mount: document.getElementById('topic-picker'),
+        subjects: function() { return currentSubject === 'ALL' ? [] : [currentSubject]; },
+        items: function(s) { return tabCards(s).map(function(c) { return SBTopics.ofCard(s, c.term, c.def); }); },
+        onChange: function() {
+          updateTopicLink();
+          if (currentMode === 'A') {
+            // Picking a topic replaces any search on screen.
+            document.getElementById('search-input').value = '';
+            searchQuery = '';
+            document.getElementById('search-results').style.display = 'none';
+            openSubject(currentSubject, true);
+          }
+          if (currentMode === 'W') renderWords();
+          if (currentMode === 'C') buildFCDeck();
+        }
+      });
+      function inTopic(subject, card) {
+        return currentSubject === 'ALL' || topicPicker.has(subject, SBTopics.ofCard(subject, card.term, card.def));
+      }
+      function refreshTopics() {
+        document.getElementById('topic-wrap').style.display = currentSubject === 'ALL' ? 'none' : '';
+        topicPicker.refresh();
+        updateTopicLink();
+      }
+      function updateTopicLink() {
+        var ids = topicPicker.get()[currentSubject] || [];
+        document.getElementById('topic-practice').href = '/Practice/?level=MS&subject=' + SBTopics.key(currentSubject) +
+          (ids.length ? '&topic=' + ids.join(',') : '');
+      }
+
       // ── Mode switching ─────────────────────────────
       function switchMode(mode) {
         currentMode = mode;
@@ -386,6 +433,8 @@
         searchQuery = '';
         document.getElementById('search-results').style.display = 'none';
         document.getElementById('a-overview').style.display = '';
+        refreshTopics();
+        if (mode === 'A') { if (currentSubject === 'ALL') closeSubject(); else openSubject(currentSubject, true); }
         if (mode === 'W') renderWords();
         if (mode === 'C') buildFCDeck();
       }
@@ -396,11 +445,13 @@
         document.querySelectorAll('.filter-pill').forEach(function(p) {
           p.classList.toggle('active', p.dataset.subj === subj);
         });
+        refreshTopics();
         if (currentMode === 'A') {
           document.getElementById('search-input').value = '';
           searchQuery = '';
           document.getElementById('search-results').style.display = 'none';
-          closeSubject(); renderModeAOverview();
+          renderModeAOverview();
+          if (subj === 'ALL') closeSubject(); else openSubject(subj, true);
         }
         if (currentMode === 'W') renderWords();
         if (currentMode === 'C') buildFCDeck();
@@ -462,7 +513,7 @@
           var tile  = document.createElement('div');
           tile.className = 'subject-tile';
           tile.style.setProperty('--c', data.color);
-          tile.setAttribute('onclick', 'openSubject("' + subject.replace(/"/g, '\\"') + '")');
+          tile.setAttribute('onclick', 'setSubject("' + subject.replace(/"/g, '\\"') + '")');
           tile.innerHTML =
             '<span class="tile-icon">' + data.icon + '</span>' +
             '<span class="tile-label" style="color:' + data.color + ';text-shadow:0 0 6px ' + data.color + '">— SUBJECT —</span>' +
@@ -472,7 +523,7 @@
         });
       }
 
-      function openSubject(subject) {
+      function openSubject(subject, stay) {
         var data = CONCEPTS[subject];
         if (!data) return;
         document.getElementById('a-subject-header').innerHTML =
@@ -483,7 +534,7 @@
         wrap.innerHTML = '';
         var grid = document.createElement('div');
         grid.className = 'a-concepts-grid';
-        getItems(subject).forEach(function(concept, i) {
+        getItems(subject).filter(function(c) { return inTopic(subject, c); }).forEach(function(concept, i) {
           var uid  = 'ms' + i;
           var card = document.createElement('div');
           card.className = 'a-concept-card';
@@ -506,7 +557,7 @@
 
         document.getElementById('a-overview').style.display = 'none';
         document.getElementById('a-detail').style.display   = 'block';
-        document.getElementById('panel-A').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (!stay) document.getElementById('panel-A').scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
 
       function closeSubject() {
@@ -524,6 +575,7 @@
       function renderWords() {
         var list = WORDS['MS'].filter(function(w) {
           if (currentSubject !== 'ALL' && w.subject !== currentSubject) return false;
+          if (!inTopic(w.subject, w)) return false;
           if (!searchQuery) return true;
           return (w.term + ' ' + w.parts + ' ' + w.def).toLowerCase().indexOf(searchQuery) !== -1;
         });
@@ -558,7 +610,7 @@
         fcDeck = []; fcIndex = 0;
         var source = FLASHCARDS['MS'];
         if (currentSubject !== 'ALL') {
-          source = source.filter(function(c) { return c.subject === currentSubject; });
+          source = source.filter(function(c) { return c.subject === currentSubject && inTopic(c.subject, c); });
         }
         source.forEach(function(card) {
           fcDeck.push({ subject: card.subject, concept: { term: card.term, def: card.def }, color: CONCEPTS[card.subject] ? CONCEPTS[card.subject].color : 'var(--magenta)' });
@@ -566,6 +618,7 @@
         if (includeWords) {
           WORDS['MS'].forEach(function(w) {
             if (currentSubject !== 'ALL' && w.subject !== currentSubject) return;
+            if (!inTopic(w.subject, w)) return;
             fcDeck.push({ subject: w.subject, isWord: true, parts: w.parts, concept: { term: w.term, def: w.def }, color: CONCEPTS[w.subject] ? CONCEPTS[w.subject].color : 'var(--magenta)' });
           });
         }
