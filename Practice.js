@@ -337,7 +337,7 @@ function checkAndShowAnswer() {
   answerEl.innerHTML = isCorrect
     ? "Correct!" + timeTag
     : (hideAnswersMode ? "Incorrect." : `Incorrect. The correct answer was: ${correctAnswer}`) + timeTag + overrideHTML;
-  addWhyBox(answerEl, record, !isCorrect);
+  addWhyBox(answerEl, record, false);
   addSaveButton(record);
 }
 
@@ -396,7 +396,7 @@ function markPreviousCorrect() {
   const answerEl = document.getElementById("answer");
   answerEl.className = "correct";
   answerEl.innerHTML = "Marked Correct ✓";
-  addWhyBox(answerEl, record, true);
+  addWhyBox(answerEl, record, false);
   addSaveButton(record);
 }
 
