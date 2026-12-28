@@ -16,7 +16,7 @@
 15|Diffraction is waves bending around edges and through openings. Sound does this a lot because its wavelengths are large.|Wave Properties (Detail); Diffraction & Interference
 16|The joule is the SI unit of energy. Volts measure voltage, pascals measure pressure and degrees measure temperature.|Work & Energy (Basic)
 17|The law of reflection says the angle of reflection equals the angle of incidence, so it's also 27°.|Mirrors & Lenses (Basic)
-18|Gas particles are far apart, so they can be squeezed together. Gases do flow like fluids too, but "highly compressible" is the property that sets them apart.|Pressure & Fluids (Basic)|!Choice Y ("They behave like a fluid") is also true, since gases are fluids.
+18|Gas particles are far apart, so they can be squeezed together. A gas spreads out to fill its container, so it has no fixed shape or volume.|Pressure & Fluids (Basic)
 19|Both floors are the same temperature, but concrete pulls heat out of your foot faster. Your skin feels that heat loss as cold.|Transfer of Thermal Energy
 20|Viscosity is a fluid's resistance to flowing. Molasses has a high viscosity, so it pours slowly.|Fluid Mechanics
 21|Light changes speed and bends when it goes between water, glass and air. This bending is refraction.|Light (Basic)
@@ -50,7 +50,7 @@
 49|Water's density is about 1 g/cm³, so one cubic centimeter has a mass of 1 gram.|Density & Floating/Sinking
 50|The results match each other, so they're precise. But they're far from the true 12 volts, so they aren't accurate.|Dimensional Analysis
 51|Light in a glass fiber hits the edge at a shallow angle and keeps bouncing back inside. That carries signals a long way.|Optics
-52|In a double-blind study, neither the subjects nor the investigators running it know who got which treatment. Of these choices, the statisticians are the ones who need the group information.|Sampling & Statistics|!Debatable: planners often hold the key, and statisticians are sometimes blinded too.
+52|"Double blind" means both the subjects and the researchers working with them don't know. That keeps their hopes from changing the results.|Sampling & Statistics
 53|A swim bladder changes how much gas a fish holds. That changes its overall density so it can float at any depth.|Fish & Amphibians; Density & Floating/Sinking
 54|The independent variable is the one you choose to change. You pick the drop height, then measure the bounce.|Data & Graphs
 55|Specific heat is the heat needed to warm 1 gram by 1 degree. The smallest number, 10, needs the least.|Specific Heat & Calorimetry (Basic)
@@ -126,7 +126,7 @@
 125|Amplitude is the height from the middle to a crest, which is half the crest-to-trough distance.|Waves (Basic)
 126|Mechanical advantage = output ÷ input = 120 ÷ 24 = 5.|Machines & Mechanical Advantage
 127|Where the waves add you see bright spots, and where they cancel you see dark ones. This is an interference pattern.|Diffraction & Interference
-128|Input devices send information into a computer. A printer only puts information out. A speaker does too, so this question has two good answers.|Data & Graphs|!Two correct choices: a speaker is also an output device, not an input device.
+128|Input devices send information into a computer. A printer only puts information out.|Data & Graphs
 129|Red, green and blue are the primary colors of light. Equal amounts of all three make white.|Color & Electromagnetic Waves
 130|"Centrifugal" means "center-fleeing." It isn't a real force; her body is just trying to keep moving in a straight line.|Circular Motion (Basic)
 131|A pure tone has only one frequency. Real instruments always add overtones, but a synthesizer can make a single sine wave.|Sound (Basic)
@@ -207,9 +207,9 @@
 206|A capacitor stores energy by holding opposite charges on two plates.|Capacitors
 207|A transistor can make a signal stronger or switch it on and off. Computer chips hold billions of them.|Circuits (Detail)
 208|A mile is 1,760 yards, so 1,600 yards is shorter. A mile is also about 1.6 km, so 2 km is longest.|Scale Drawings & Measurement
-209|High conductivity goes with low resistance. (Strictly, the exact inverse of resistance is called conductance.)|Electricity (Basic)|!Strictly, the inverse of resistance is conductance; conductivity is the inverse of resistivity.
+209|Conductance = 1 ÷ resistance. Its unit is the siemens. Conductivity is similar, but it describes a material, not one object.|Electricity (Basic)
 210|In a metal, loosely held electrons move and carry the current. The positive nuclei stay in place.|Electricity (Basic)
-211|The SI base unit of temperature is the kelvin. The meter, kilogram and mole are all SI base units.|Dimensional Analysis|!Degree Celsius is officially an SI derived unit, just not a base unit.
+211|The SI base unit of temperature is the kelvin. The meter, kilogram and mole are all SI base units.|Dimensional Analysis
 212|Multiply m/s by 3.6: 5 × 3.6 = 18 km/h.|Dimensional Analysis
 213|A floating object's density divided by water's density equals the fraction underwater. 45% of 1 g/cm³ is 0.45 g/cm³.|Density & Floating/Sinking
 214|a = F ÷ m = 1,000 ÷ 200 = 5 m/s².|Newton's Laws (Basic)

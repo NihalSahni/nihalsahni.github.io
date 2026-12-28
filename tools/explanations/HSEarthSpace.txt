@@ -121,7 +121,7 @@
 120|Andromeda is about 2.5 million light years away.|Galaxies & Cosmology
 121|There are 88 official constellations that cover the whole sky, like states on a map.|
 122|A tropical year is about 365.24 days. It's what the calendar follows, so the seasons stay in place.|Milankovitch Cycles
-123|Life began over 3.5 billion years ago, in the Precambrian. (Strictly, the Precambrian is a group of eons, and the eon would be the Archean.)|Geologic Time Scale|!Terminology: Precambrian isn't an eon. The Archean Eon is when the first life appeared.
+123|The oldest widely accepted signs of life are about 3.5 billion years old, in the Archean. The Hadean came before it.|Geologic Time Scale
 124|The Cenozoic began 66 million years ago. Our species is only about 300,000 years old.|Geologic Time Scale
 125|"Anthropo-" means human and "-genic" means made by.|Climate Change Evidence
 126|Hoyle didn't believe the theory, and he used the name on a radio show in 1949.|Galaxies & Cosmology
@@ -239,7 +239,7 @@
 238|Even the brightest quasar is about magnitude 13, far too dim for your eyes, because they're so distant.|Galaxies & Cosmology
 239|Venus's thick CO₂ air traps heat, so it's about 465°C, hotter than Mercury.|Solar System; Greenhouse Effect
 240|Residence time = amount ÷ rate = 6 × 10⁸ ÷ 2 × 10⁶ = 300.|
-241|The usual scientific answer is the mantle, because the Moon formed mostly from mantle rock blasted out by a giant impact, and it has little iron. So the listed answer, crust, looks wrong.|Earth's Interior; Solar System|!LIKELY WRONG: the Moon's overall composition is most like Earth's mantle, not its crust.
+241|The Moon probably formed mostly from rock blasted out by a giant impact with the young Earth. Like the mantle, it's rocky and has little iron.|Earth's Interior; Solar System
 242|It takes about 27 days, the same as one trip around Earth.|Moon Phases
 243|The ocean takes in about 90% of the extra heat, because water can hold so much.|Climate Change Evidence; Ocean Circulation
 244|Near the start, streams are steep and rocks haven't been worn down yet.|River Systems & Hydrology
@@ -259,7 +259,7 @@
 258|Pumping out groundwater lets soil pack down. Parts of California have sunk many meters.|Groundwater
 259|Air gets colder with height. Even at the equator, it's below freezing at 6,000 m, as on Chimborazo in Ecuador.|Glaciers & Ice Ages
 260|A coprolite is fossil poop, so it shows what the animal ate.|Fossils & Paleontology
-261|Sunlight crosses more air at sunset, so the blue is scattered away. Air molecules do most of it, and dust makes the colors stronger.|Atmosphere Layers; Optics|!Oversimplified: air molecules (Rayleigh scattering) cause most of the reddening. Dust only adds to it.
+261|At sunset, light crosses much more air, so most of the blue is scattered away and red and orange are left. This is Rayleigh scattering.|Atmosphere Layers; Optics
 262|Uranus takes 84 years to orbit. It finished its second trip in 1949, and the third ends around 2033.|Solar System
 263|This is where cold polar air meets warm, moist air, as in Tornado Alley.|Weather Systems
 264|Ocean temperature varies much more than salinity does, so it usually has the bigger effect.|Ocean Circulation

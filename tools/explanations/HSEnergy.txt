@@ -23,11 +23,11 @@
 22|Filling an SUV with about 25 gallons of ethanol takes hundreds of pounds of corn. That's roughly enough calories to feed one person for a year.|Biomass & Biofuels
 23|Lignite, or brown coal, is the youngest coal. It has the least carbon and lots of moisture, so it gives the least heat.|Fossil Fuels
 24|Incandescent bulbs waste about 90% of their energy as heat. Neon and CFLs do better, and LEDs give the most light per watt.|Energy Efficiency
-25|France's La Rance plant (240 MW, opened in 1966) was the largest for decades. South Korea's Sihwa Lake plant (254 MW) passed it in 2011.|Tidal Energy; Wave Energy & Tidal Power|!Outdated: South Korea's Sihwa Lake plant has been the largest since 2011.
+25|South Korea's Sihwa Lake plant (254 MW) opened in 2011. It passed France's La Rance plant (240 MW), which had been the largest since 1966.|Tidal Energy; Wave Energy & Tidal Power
 26|Doping adds a few atoms of another element. Phosphorus gives extra electrons (n-type), and boron makes holes (p-type).|Photovoltaic Effect
 27|Iron is scarce in some oceans. Adding it makes phytoplankton bloom, and they take in CO₂ and may carry it down when they die.|Carbon Capture & Sequestration; Carbon Cycle
 28|Smart meters send information both ways between the customer and the utility. One-way metering is the old system.|Smart Grid & Demand Response
-29|E = mc² with 1 nanogram (10⁻¹² kg) gives 10⁻¹² × 9 × 10¹⁶ = 90,000 J, which is only 0.025 kWh. The listed answer, 25, would be right for 1 microgram.|Special Relativity; Energy Units & Conversions|!WRONG ANSWER: 1 nanogram gives 0.025 kWh. 25 kWh is for 1 microgram.
+29|E = mc²: 10⁻¹² kg × (3 × 10⁸)² = 90,000 J. One kilowatt hour is 3,600,000 J, so that's 0.025 kWh.|Special Relativity; Energy Units & Conversions
 30|The windiest areas, such as the Great Plains, are far from big cities. New long-distance lines are needed to carry the power.|Wind Energy; Power Transmission & Grid
 31|=MSEnergy:18|Wind Energy
 32|=MSEnergy:17|Biomass & Biofuels
@@ -54,7 +54,7 @@
 53|Fate mapping traces what each embryo cell eventually becomes in the adult.|Stem Cells
 54|Soybeans are about 20% oil, and the U.S. grows a lot of them. Biodiesel needs oil, while bioethanol needs starch or sugar.|Biomass & Biofuels
 55|A CFL needs a burst of energy to get going, and it's dim until its gas warms up. So its light per watt is worst at the start.|Energy Efficiency
-56|E15 is 15% ethanol. The EPA actually approved it for cars from model year 2001 and newer, so the date in this question isn't quite right.|Biomass & Biofuels|!Questionable: EPA approves E15 for model year 2001+, and there was no 2007 rule requiring it.
+56|E15 is up to 15% ethanol mixed with gasoline. Most gas sold in the U.S. is E10.|Biomass & Biofuels
 57|A moderator, such as water or graphite, slows neutrons through collisions. Slow neutrons split U-235 much more easily.|Nuclear Reactor Design
 58|Transesterification breaks each fat molecule into three esters and one glycerin. That's about 10 pounds of glycerin for every 100 of biodiesel.|Biomass & Biofuels
 59|The Great Plains and Midwest, including Iowa, have strong, steady winds and lots of open land.|Wind Energy
@@ -78,7 +78,7 @@
 77|Near-infrared lies just past red light, which ends at about 0.7 micrometers. One micrometer falls in that range.|Electromagnetic Spectrum
 78|The question calls it a protein-labeling technology. ReACT attaches chemical tags to proteins, at the amino acid methionine.|Protein Structure
 79|The oxygen-evolving reaction splits water: 2H₂O → O₂ + 4H⁺ + 4e⁻. The hydrogen can then become fuel.|Hydrogen Fuel Cells; Electrochemistry
-80|The listed answer includes only waves tied to weather and tides, since tsunamis come from earthquakes. But an atmosphere model isn't really designed to predict tidal bores, so be careful with this one.|Ocean Waves & Tsunamis|!Doubtful: an atmosphere model doesn't obviously predict tidal bores. Could not confirm.
+80|Most tsunamis start with an undersea earthquake. A tidal bore is a rising tide rushing up a river, and wind makes wind waves.|Ocean Waves & Tsunamis
 81|A strong laser pulls electrons back and forth. As they speed up and slow down, they give off light at multiples of the laser's frequency.|Light & Photons
 82|Cysteine has a reactive −SH group, so it's easy to label. But it often forms disulfide bonds or sits in active sites, so tagging it can break the protein.|Protein Structure
 83|Methylation adds a −CH₃ group to DNA bases. In bacteria it marks their own DNA, and in mammals it helps silence genes.|Gene Regulation
@@ -102,7 +102,7 @@
 101|=MSEnergy:46|Plant Structure & Reproduction
 102|=MSEnergy:28|Photosynthesis
 103|A proton is a hydrogen ion, H⁺. The membrane lets it through but makes electrons go around the circuit.|Fuel Cell Types; Hydrogen Fuel Cells
-104|The listed answer says absorption goes up as the leaf matures, then falls as it ages and breaks down in autumn.|Plant Structure & Reproduction|!Could not confirm this result independently; please check the source.
+104|Chlorophyll is what absorbs most of the red light in a leaf. With less chlorophyll, more red light is reflected.|Photosynthesis; Electromagnetic Spectrum
 105|Graphite's carbon layers have gaps that hold lithium ions while the battery is charged.|Energy Storage & Batteries
 106|A sigma orbital looks the same when you rotate it around the line between the two nuclei. A pi orbital doesn't.|Hybridization
 107|Statement 3 is false because lithium ions, not oxygen, move between the electrodes.|Energy Storage & Batteries
@@ -125,7 +125,7 @@
 124|Iceland gets most of its energy from geothermal, and Kenya gets a lot from the Rift Valley. The U.S. makes the most in total, but it's a tiny share of its energy.|Geothermal Energy
 125|Fusion needs plasma hotter than 100 million °C. Strong magnets hold it away from the walls.|Nuclear Fusion
 126|Iceland sits on the Mid-Atlantic Ridge and gets about a quarter to a third of its electricity from geothermal.|Geothermal Energy
-127|This was right when coal was the top source. Coal has since dropped below nuclear, and natural gas is now first.|Power Transmission & Grid; Fossil Fuels|!Outdated: coal now makes less US electricity than nuclear, so the order would be 3, 4, 1, 2.
+127|In 2025, petroleum made under 1% of U.S. electricity, hydropower about 6%, nuclear about 18% and natural gas about 41%.|Power Transmission & Grid; Fossil Fuels
 128|Gibbs free energy is the most non-expansion work a system can do at constant temperature and pressure. Helmholtz is for constant volume.|Thermodynamic Spontaneity
 129|The first law says ΔU = Q + W, where W is work done on the system. U is the internal energy.|First Law of Thermodynamics
 130|Vegetable oil is thick, so it doesn't spray well and leaves deposits. Turning it into biodiesel makes it thinner.|Biomass & Biofuels
@@ -152,16 +152,16 @@
 151|In big nuclei, the protons' repulsion starts to win against the strong force. Giving off an alpha particle (2 protons and 2 neutrons) helps, lowering mass by 4 and atomic number by 2.|Radioactive Decay
 152|The Northeast has cold winters and many older homes without natural gas lines.|Fossil Fuels
 153|Oil prices follow crude cost, cold weather and supply. People burning wood uses too little to matter.|Fossil Fuels
-154|This is about right if you count only conventional oil. If Canada's oil sands are included, North America has closer to 13 to 15% of the world's reserves.|Fossil Fuels|!Depends on the source: with Canadian oil sands, North America has about 13-15%, which matches choice Y.
+154|It's about 13 to 14%, so 15 is the closest. Canada alone has about 10% of the world's reserves, mostly in oil sands.|Fossil Fuels
 155|Baseload power must run all day and night. Water behind a dam is always ready, but wind, sun and tides come and go.|Hydropower; Power Transmission & Grid
 156|q = mcΔT = 50.0 × 4.184 × 9.05 ≈ 1,893 J, which rounds to 1,900.|Heat & Specific Heat Capacity
-157|China mines and processes most of the world's rare earths. When this was written it supplied nearly all U.S. imports, but the share has since dropped.|Minerals|!Outdated: China's share of US rare earth imports is now about 70-80%, not 95%.
+157|China mines and processes most of the world's rare earths, so most U.S. imports come from there.|Minerals
 158|Efficiency = useful ÷ total = 5 ÷ (5 + 20) = 0.20, or 20%.|Thermodynamic Efficiency
 159|Alpha particles are heavy and have a +2 charge, so they lose energy fast. A sheet of paper stops them.|Radioactive Decay
 160|Power = ½ρAv³ × efficiency. The swept area is πr², so doubling the blade radius gives 4 times the power.|Wind Energy
 161|Wall outlets give alternating current, but electronics need direct current. A rectifier uses diodes to change it.|Electric Circuits
 162|An inductor stores energy in its magnetic field, then returns it each cycle. That back-and-forth power is called reactive.|RC & LR Circuits
-163|The U.S. makes more geothermal electricity than any other country. Its share was near 30% around 2010 but is lower now because other countries have grown.|Geothermal Energy|!Outdated: the US share is now closer to 17-20%.
+163|The U.S. makes about 16 to 17 of the world's 90 to 99 terawatt-hours a year. Its share was near 30% around 2010, before other countries grew.|Geothermal Energy
 164|H₂ → 2H⁺ + 2e⁻. Each of the two hydrogen atoms gives up one electron.|Hydrogen Fuel Cells; Redox Balancing
 165|2.5 kW × 2 h = 5 kWh. Each kWh is 3.6 MJ, so 5 × 3.6 = 18 MJ.|Energy Units & Conversions
 166|Color temperature is given in kelvins. Lower values (2,700 K) look warm and yellow, and higher ones (6,500 K) look bluish.|Light & Photons
@@ -170,7 +170,7 @@
 169|The Nuclear Regulatory Commission (NRC) licenses and inspects U.S. reactors. The Department of Energy does research instead.|Nuclear Reactor Design
 170|The amendments limited sulfur dioxide from power plants, which forms sulfate. Levels dropped by about half in most regions.|Acid Rain & Air Pollution
 171|At constant pressure, W = PΔV = nRΔT = 1.0 × 8.314 × 100 = 831.4 J.|First Law of Thermodynamics; Gas Laws
-172|Photosynthetically active radiation is normally defined as 400 to 700 nanometers, which is all visible light. Plants reflect most infrared, so the listed answer doesn't match that definition.|Photosynthesis; Electromagnetic Spectrum|!WRONG ANSWER: photosynthetically active radiation is 400-700 nm, which is only visible light.
+172|Photosynthetically active radiation is 400 to 700 nanometers, which is visible light. Plants reflect most infrared.|Photosynthesis; Electromagnetic Spectrum
 173|Lead-acid batteries are cheap but heavy. Lithium-ion ones hold several times more energy per kilogram.|Energy Storage & Batteries
 174|Hydroelectric plants make more electricity than any other renewable source in the world.|Hydropower
 175|Absolute entropy is zero or more, and breaking a bond always takes energy. A change in entropy can be negative, such as when water freezes.|Entropy; Thermodynamic Spontaneity
@@ -178,7 +178,7 @@
 177|Distillation heats crude oil, and each part condenses at a different height in a tower based on its boiling point.|Fossil Fuels
 178|Bacteria break down trash without oxygen. The gas is about half methane, with most of the rest CO₂.|Biomass & Biofuels
 179|In 2014, coal made about 39% and natural gas about 27%, for a total near 67%.|Fossil Fuels
-180|Sodium-cooled reactors use liquid sodium, since solid sodium couldn't flow and carry heat.|Nuclear Reactor Design|!Liquid metal breeders aren't currently operating in the US either, so two choices could fit.
+180|About two-thirds of U.S. reactors are pressurized water reactors, and the rest are boiling water reactors.|Nuclear Reactor Design
 181|The idea is to change demand, not supply. When prices go up at busy times, customers use less or wait.|Smart Grid & Demand Response
 182|Here, the turbines are placed in caves dug near a reservoir, so water can fall through tunnels in the rock.|Hydropower
 183|A wind turbine only turns motion into electricity. Engines, rockets and batteries all run on chemical reactions.|Wind Energy

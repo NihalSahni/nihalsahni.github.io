@@ -218,7 +218,7 @@
 217|X-rays have the highest frequency here, and photon energy is hf.|Electromagnetic Spectrum
 218|Each alpha takes away 4, and beta decay doesn't change the mass number. 238 − 16 = 222.|Radioactive Decay
 219|The speed stays the same, so the kinetic energy and turning rate do too. The velocity's direction does change.|Circular Motion & Gravitation
-220|Dispersion splits the colors, and light reflects off the back inside of each drop. That reflection is internal, but strictly it isn't total, since some light gets out.|Optics|!Common mix-up: the reflection inside a raindrop is internal but not total. The listed answer calls it total.
+220|Dispersion splits the colors, and light reflects off the back inside of each drop.|Optics
 221|A diode lets current go one way and blocks it the other way.|Electric Circuits
 222|a = F/m = 500 ÷ 10 = 50.|Newton's Laws
 223|Water freezes and boils 100°C apart, or 180°F apart. 180 ÷ 100 = 1.8.|Zeroth Law & Temperature Scales

@@ -1,6 +1,6 @@
 0|Making heat takes a lot of power. A hair dryer uses about 1,200 to 1,800 watts, more than a typical vacuum, a desktop computer or a 60-watt bulb.|Energy Conservation at Home; Energy Units & Measurement (Basic)
-1|Methane is actually a stronger greenhouse gas than carbon dioxide: over 100 years, a ton of it traps roughly 25 to 30 times as much heat as a ton of CO₂. The listed answer doesn't match that, so treat this question with care.|Greenhouse Effect & Climate|!Methane's 100-year warming potential is about 25-30 times CO2, not one-fourth. The question or its choices look garbled.
-2|When this question was written, solar was still a tiny source compared with hydroelectric, biomass and wind. Solar has grown very quickly since then, so this is no longer true.|Renewable vs Non-Renewable (Basic); Solar & Wind Energy (Basic)|!Outdated: solar is no longer the smallest of these four in the US.
+1|Over 100 years, a ton of methane traps roughly 28 times as much heat as a ton of CO₂. Methane breaks down in about 12 years, but it's very strong while it lasts.|Greenhouse Effect & Climate
+2|Geothermal plants need hot rock close to the surface, so in the U.S. they're mostly in a few western states such as California and Nevada.|Renewable vs Non-Renewable (Basic); Geothermal Energy (Basic)
 3|Turbine blades that birds can hit belong to wind farms. Concentrating solar plants use mirrors, and their real concerns are heat, land use and cooling water.|Solar Energy (Detailed Basic); Energy & the Environment
 4|Infrared light from the Sun carries heat. Blocking it at the window keeps a building cooler, so less air conditioning is needed.|Heating & Cooling Systems; Heat Transfer (Basic)
 5|In the Sun's core, hydrogen nuclei join to make helium. This is fusion, and it releases huge amounts of energy.|Nuclear Fusion
@@ -77,7 +77,7 @@
 76|Lithium-ion batteries are light and hold a lot of energy for their weight, so they suit plug-in vehicles.|Batteries (Basic); Energy & Transportation
 77|100 watts is 0.1 kilowatt. Energy = power × time = 0.1 kW × 1 h = 0.1 kWh.|Energy Units & Measurement (Basic)
 78|When a uranium nucleus absorbs a neutron, it splits into smaller nuclei and releases energy. That's fission.|Nuclear Power (Basic)
-79|This was true around 2013, when wind made about 4% of U.S. electricity. It has since grown to about 10%.|Wind Energy (Basic); Electricity Generation Mix|!Outdated: wind is now about 10% of US electricity, which is also one of the choices.
+79|Wind made about 11% of U.S. electricity in 2025, so 10 is the closest choice. In 2013 it was only about 4%.|Wind Energy (Basic); Electricity Generation Mix
 80|OPEC is a group of oil-producing countries, such as Saudi Arabia and Iraq, that work together on oil production.|Oil & Natural Gas (Basic)
 81|Rainwater trickling through trash picks up chemicals and becomes leachate. Landfills have liners to keep it out of groundwater.|Environmental Pollution; Groundwater
 82|A flywheel is a heavy spinning wheel. Speeding it up stores kinetic energy, and slowing it down gives the energy back.|Energy Storage: Pumped Hydro & Flywheels
@@ -102,7 +102,7 @@
 101|A turbine spins the generator (mechanical energy), and moving magnets and coils turn that motion into electricity.|Electric Motors & Generators
 102|Plants take in CO₂ as they grow, so burning them returns about the same amount. That's why biomass is counted as adding no extra greenhouse gases overall.|Biomass Energy (Basic); Carbon Cycle & Energy
 103|Conduction moves heat by touch, convection by moving fluids, and radiation by electromagnetic waves.|Heat Transfer (Basic)
-104|Wind power grew very quickly from a small start in 1990. By some measures solar panels grew even faster, so newer sources may give a different answer.|Wind Energy (Basic)|!Outdated or disputed: solar PV has had the faster growth rate since 1990 in IEA figures.
+104|Solar panels grew about 36% a year from 1990 to 2019, and wind grew about 23% a year. Both started from almost nothing.|Solar & Wind Energy (Basic); Wind Energy (Basic)
 105|Pumping water, often on a remote farm, doesn't need steady power or a grid connection. One stand-alone turbine is simple and enough.|Wind Energy (Basic)
 106|Birds are drawn to lights and hit tall towers. An unlighted, shorter tower is safest.|Energy & the Environment
 107|Black surfaces absorb almost all light that hits them. Light colors reflect more of it.|Solar Energy (Detailed Basic); Heat Transfer (Basic)
@@ -134,7 +134,7 @@
 133|Hydroelectric makes the most of these renewable sources worldwide. Natural gas isn't renewable.|Hydroelectric Power (Basic)
 134|Coal formed from swamp plants buried long ago. Oil and gas came mostly from tiny ocean organisms.|Coal Formation & Uses
 135|Kilowatt-hours, Btu and joules all measure energy. Horsepower measures power, or how fast energy is used.|Energy Units & Measurement (Basic)
-136|Hydroelectric dams were the largest source for many decades. Wind passed them in the U.S. in 2019, so this answer is now out of date.|Hydroelectric Power (Basic); Electricity Generation Mix|!Outdated: wind passed hydroelectric in the US in 2019.
+136|Wind passed hydroelectric dams in 2019. In 2025, wind made about 11% of U.S. electricity and dams about 6%.|Wind Energy (Basic); Electricity Generation Mix
 137|One therm is 100,000 Btu. Natural gas bills often use therms.|Energy Units & Conversions
 138|Fossil fuels and nuclear power, which aren't renewable, supply about 90% of the energy used in the U.S.|Renewable vs Non-Renewable (Basic)
 139|Water held high behind a dam has gravitational potential energy. It becomes kinetic energy when it falls.|Hydroelectric Power (Basic)

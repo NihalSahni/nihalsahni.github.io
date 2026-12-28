@@ -60,7 +60,7 @@
 59|Layers of thick lava and ash build tall, steep cones. Shield volcanoes are wide and gentle.|Volcanoes (Basic); Volcanoes
 60|Talc is so soft that you can scratch it with a fingernail. It's used in powder.|Minerals
 61|Wegener proposed it in 1912, using matching coastlines, rocks and fossils.|Continental Drift
-62|Dinosaurs were common in the Jurassic, but the Cretaceous had lots too, and they first appeared in the Triassic.|Geologic Time (Basic); Fossils (Basic)|!Ambiguous: dinosaurs were also widespread in the Cretaceous and lived in the Triassic.
+62|Dinosaurs lived in the Triassic, Jurassic and Cretaceous. The Devonian and Permian came before them, and the Tertiary came after most had died out.|Geologic Time (Basic); Fossils (Basic)
 63|Earth passes through dust left by a comet, and the bits burn up in our air.|Solar System Objects
 64|Earth turns under moving air, so its path seems to curve right in the north and left in the south.|Coriolis Effect
 65|When a river reaches still water, it slows and drops its sediment.|River Systems & Hydrology; Geologic Features
@@ -136,7 +136,7 @@
 135|In a first quarter moon, the Sun and Moon pull at right angles, which makes neap tides.|Tides; Moon Phases
 136|The corona is faint, so the bright surface normally hides it.|Moon & Eclipses; Stars & the Sun (Basic)
 137|Differentiated means it has layers: core, mantle and crust. Earth is rocky, and its orbit is nearly a circle.|Earth's Interior; Solar System
-138|It's in the Everglades. It's the largest in the Western Hemisphere, but the Sundarbans in India and Bangladesh is the largest in the world.|Rivers, Lakes & Wetlands|!Question wording: Florida's mangroves are the largest in the Western Hemisphere, not the world. Florida is still the right state.
+138|It's in the Everglades. Mangroves are trees that can grow in salty water along warm coasts.|Rivers, Lakes & Wetlands
 139|Its contour lines show how high and steep the land is.|Maps & Earth Science Tools
 140|The nadir is the opposite point, straight below you.|Stars & the Sun (Basic)
 141|A light year is about 9.5 trillion km. The nearest star after the Sun is about 4 light years away.|Stars & the Sun (Basic)
@@ -148,7 +148,7 @@
 147|It's Spanish for "the boy," meaning the Christ child, because it comes near Christmas.|El Niño & La Niña
 148|Venus is covered in thick acid clouds and is the hottest planet.|Solar System Objects
 149|India is on its own plate. It's pushing into the Eurasian Plate and lifting the Himalayas.|Plate Tectonics; Mountain Formation
-150|Moving plates are explained by plate tectonics. Continental drift was the older idea that continents move, and it didn't include plates. So the listed answer looks wrong.|Plate Tectonics; Continental Drift|!LIKELY WRONG: this describes plate tectonics, not continental drift. (Question 265 has the opposite mix-up.)
+150|The lithosphere is broken into plates that slide on the soft asthenosphere. Continental drift was an older idea that continents move, before plates were known.|Plate Tectonics; Continental Drift
 151|"Lith-" means stone. Sediment gets pressed and then glued by minerals.|Rock Cycle
 152|These go from the equator to the poles: hot, mild and cold.|Biomes & Climate Zones; Latitude, Climate & Biomes
 153|Divergent means moving apart, and that opens a rift.|Plate Tectonics (Basic); Seafloor Spreading
@@ -191,7 +191,7 @@
 190|Condensation turns gas into liquid. Evaporation is the reverse.|Water Cycle; Humidity & Clouds
 191|Labradorite is a feldspar, which is a silicate. The others contain carbonate (CO₃).|Minerals
 192|Enceladus is covered in fresh, clean ice and reflects almost all the light that hits it.|Solar System Objects
-193|Peridotite cools slowly deep down, so its crystals are big. The others are lavas.|Rock Cycle|!Typo: "Komatite" should be "Komatiite".
+193|Peridotite cools slowly deep down, so its crystals are big. The others are lavas.|Rock Cycle
 194|Water moves fastest on the outside of a bend, so it cuts into the bank.|River Systems & Hydrology
 195|Fresh basalt is almost black, so it reflects very little. Ice reflects the most.|Climate Change Evidence; Volcanoes
 196|The magnetic field steers particles from the Sun toward the poles, where they make the air glow.|Earth's Magnetic Field
@@ -200,8 +200,8 @@
 199|When a river reaches still water, it slows and drops its sediment.|River Systems & Hydrology; Geologic Features
 200|Hurricanes get their energy from warm ocean water.|Severe Weather; Plate Tectonics (Basic)
 201|Cells use oxygen to break down sugar, and they release CO₂.|Cellular Respiration; Carbon Cycle
-202|It's about 0.04% of the air. This number was right around 2005, and it's now above 420.|Atmosphere Composition & Air Pressure; Climate Change Evidence|!Outdated: CO₂ is now over 420 ppm. 380 is still the closest choice.
-203|Mars is small, so its gravity is weak, and its inside cooled, so it lost its magnetic field. Being farther from the Sun doesn't strip air away.|Solar System Objects; Atmosphere Composition & Air Pressure|!Doubtful: being cooler also doesn't clearly explain a thin atmosphere, because cold gas is easier to hold.
+202|That's only about 0.04% of the air. It was about 280 before people began burning lots of coal, oil and gas.|Atmosphere Composition & Air Pressure; Climate Change Evidence
+203|Mars is small, so its gravity is weak, and its inside cooled, so it lost its magnetic field and most of its volcanoes. Being farther from the Sun doesn't strip air away.|Solar System Objects; Atmosphere Composition & Air Pressure
 204|The small tick marks point downhill, into the hole.|Maps & Earth Science Tools
 205|Mars's radius is about 3,390 km, and Earth's is 6,371 km.|Solar System Objects
 206|They're named for Fear and Terror, the sons of the Greek god of war.|Solar System Objects
@@ -249,7 +249,7 @@
 248|"Carboniferous" means coal-bearing. Swamp forests covered much of the land.|Coal Formation & Uses; Geologic Time Scale
 249|Air moves from high pressure to low pressure, and that's wind.|Wind & Pressure Systems
 250|"Oro-" is from the Greek word for mountain.|Mountain Formation
-251|The plate moves over a hot spot, and new volcanoes form one after another. (The real islands get older to the east.)|Volcanoes; Plate Tectonics|!Question fact looks wrong: the Galápagos Islands get older toward the EAST, and they have several active volcanoes. The answer is still right.
+251|The plate moves east over a hot spot that stays in place, so older islands are carried away and new ones form in the west.|Volcanoes; Plate Tectonics
 252|"Therm" means heat. Isobars show equal pressure.|Maps & Earth Science Tools; Weather Systems
 253|The farther a rock tumbles down a river, the more its corners get knocked off.|Weathering & Erosion (Basic); River Systems & Hydrology
 254|Quartz's bonds are equally strong all around, so it breaks in curves, not flat planes.|Minerals
@@ -261,9 +261,9 @@
 260|Its density is 1.4 times water's, its light changes a little over 11 years, and it spins about once a month.|Stars & the Sun (Basic)
 261|Rivers carry sediment dissolved, floating in the water (suspended) or rolling along the bottom (bed).|River Systems & Hydrology
 262|Warm air can hold more vapor than cold air can.|Humidity & Clouds
-263|The snow's weight pushes the ice lower in the water, so less of the ice itself sticks out.|Density & Floating/Sinking; Glaciers & Ice Ages|!Question wording: snow lowers the ICE that sticks out, but if you count snow and ice together, as the question says, the total goes up.
+263|The snow's weight pushes the ice lower in the water, so less of the ice sticks out.|Density & Floating/Sinking; Glaciers & Ice Ages
 264|Abrasion is grinding, like sandpaper. The third choice is frost wedging, and the others are chemical.|Weathering & Erosion (Basic); Weathering & Erosion
-265|Wegener's idea was called continental drift. Plate tectonics came about 50 years later and explained how it works. So the listed answer looks wrong.|Continental Drift; Plate Tectonics|!LIKELY WRONG: Wegener proposed continental drift, not plate tectonics. (Question 150 has the opposite mix-up.)
+265|Wegener proposed it in 1912. Plate tectonics came about 50 years later and explained how the continents move.|Continental Drift; Plate Tectonics
 266|A new Moon is in the same direction as the Sun, so they rise together.|Moon Phases
 267|Methane absorbs red light, so mostly blue and green bounce back.|Solar System Objects
 268|Garnet is about 7 on the Mohs scale. The others are 3.5 or less.|Minerals; Natural Resources
@@ -280,7 +280,7 @@
 279|Venus is close to us, and its thick clouds reflect most sunlight.|Solar System Objects
 280|The rest is about 21% oxygen and 1% argon.|Atmosphere Composition & Air Pressure
 281|Hubble was launched in 1990. Above the air, its pictures aren't blurred.|Space Exploration
-282|Mount Tambora in Indonesia put ash and sulfur high in the air, which blocked sunlight. The cold summer was actually in 1816.|Volcanoes; Volcanoes (Basic)|!Question wording: the eruption was in 1815, but the "year without a summer" was 1816.
+282|Mount Tambora in Indonesia put ash and sulfur high in the air, which blocked sunlight and cooled the next summer.|Volcanoes; Volcanoes (Basic)
 283|An asteroid hit about 66 million years ago. The Permian-Triassic extinction came before the dinosaurs.|Geologic Time Scale; Fossils (Basic)
 284|A little chromium or vanadium makes beryl green. Blue beryl is aquamarine.|Minerals
 285|The Sun and Moon line up and pull together. The name has nothing to do with the season.|Tides
@@ -290,7 +290,7 @@
 289|"Cumulo-" means heaped and "nimbus" means rain.|Severe Weather; Humidity & Clouds
 290|The closest star is the Sun! The next one is over 4 light years away.|Stars & the Sun (Basic)
 291|The eyewall surrounds the calm eye and has the strongest winds.|Severe Weather
-292|A hurricane heading north is usually strongest on its east side, where the spin and the forward motion add up. So the listed answer, north, looks doubtful.|Severe Weather; Coriolis Effect|!LIKELY WRONG: Katrina's strongest winds were east of the eye, the right side of its path.
+292|Katrina was moving north. On the east side, its counterclockwise winds blew the same way it was moving, so the two speeds added up.|Severe Weather; Coriolis Effect
 293|That's the same as 1 atmosphere, or 760 mm of mercury.|Atmosphere Composition & Air Pressure
 294|The focus is underground. The spot above it is the epicenter.|Earthquakes (Basic); Earthquakes & Seismic Waves
 295|"Epi-" means above.|Earthquakes (Basic)
@@ -326,7 +326,7 @@
 325|The numbers get higher toward the middle, so the land goes up.|Maps & Earth Science Tools
 326|Tension pulls apart. Compression squeezes, and shear slides sideways.|Plate Tectonics
 327|Longitude lines are farthest apart at the equator and meet at the poles.|Maps & Earth Science Tools
-328|They're also called sundogs. Ice crystals bend (refract) the sunlight like tiny prisms.|Optics; Cloud Formation & Precipitation|!Question wording: sundogs come from refraction, not diffraction. The answer is still right.
+328|They're also called sundogs. Ice crystals bend the sunlight like tiny prisms.|Optics; Cloud Formation & Precipitation
 329|Black asphalt absorbs the most light, so it gets the hottest and gives off the most heat.|Heat Transfer; Electromagnetic Spectrum
 330|Their pulls add up, so high tides are higher and low tides are lower.|Tides
 331|Ptolemy put Earth in the center and used circles on circles to explain how the planets seemed to move.|Solar System
@@ -359,9 +359,9 @@
 358|They're carried in groundwater and glue the grains together. Iron oxide makes red rock.|Rock Cycle
 359|These elements break down at a known rate, so you can count back to when the rock formed.|Radioactive Decay; Geologic Time (Basic)
 360|A supercell is a huge thunderstorm with a spinning updraft, and thunderstorms are cumulonimbus.|Severe Weather; Humidity & Clouds
-361|Changing ocean currents and other effects raise the sea faster there. Sinking land on parts of the East Coast adds to the problem.|Climate Change Evidence; Tsunamis & Coastal Hazards|!Ambiguous: much of the East Coast really is sinking too, so choice Z is also a fair reason.
+361|Changing ocean currents and other effects raise the sea faster there. Sinking land on parts of the East Coast adds to the rise.|Climate Change Evidence; Tsunamis & Coastal Hazards
 362|"Bathy-" means deep. It's mapping the depth of the seafloor.|Ocean Layers & Zones; Maps & Earth Science Tools
-363|It measures the energy released. The others are for hurricanes and tornadoes. (Strictly, "intensity" is the Mercalli scale.)|Earthquakes (Basic); Earthquakes & Seismic Waves|!Terminology: moment magnitude measures magnitude, not intensity. It's still the only earthquake choice.
+363|It measures the energy an earthquake releases. The others are for hurricanes and tornadoes.|Earthquakes (Basic); Earthquakes & Seismic Waves
 364|It's common in the Arctic tundra.|Biomes & Climate Zones; Latitude, Climate & Biomes
 365|"Cirro-" means high. "Alto-" means middle.|Humidity & Clouds
 366|S-waves shake sideways, and liquids can't spring back from that.|Earthquakes & Seismic Waves; Earth's Interior
@@ -398,7 +398,7 @@
 397|Stratus clouds are low, alto- clouds are in the middle and cirrus clouds are high.|Humidity & Clouds
 398|It's named after Hades because Earth was so hot. The first two choices are eras.|Geologic Time Scale; Geologic Time (Basic)
 399|Both are dark lava plains. Olympus Mons is a volcano on Mars.|Moon & Eclipses; Solar System Objects
-400|Radio waves pass through clouds, so the dish could be outdoors. (It collapsed in 2020.)|Electromagnetic Spectrum; Space Exploration|!Outdated: the Arecibo telescope collapsed in December 2020, so "is observed" should be "was observed".
+400|Radio waves are long, so the dish didn't need to be perfectly smooth, and they pass through clouds, so it could be outdoors.|Electromagnetic Spectrum; Space Exploration
 401|Energy travels as light in the inner part and by rising hot gas in the outer part.|Heat Transfer; Stars & the Sun (Basic)
 402|The two sides slide past each other sideways.|Earthquakes (Basic); Plate Tectonics
 403|It goes from EF0 to EF5. An EF5 has winds over 200 mph.|Severe Weather

@@ -213,8 +213,8 @@
 212|4 ÷ 2/3 = 6 groups. 6 groups × 6 people = 36.|Proportional Relationships & Unit Rate
 213|The multiplicative inverse flips the fraction: −5/3. The additive inverse changes the sign: 3/5.|Fractions, Decimals & Percents
 214|Each gallon costs $3, and a gallon has 4 quarts. $3 ÷ 4 = 75 cents.|Proportional Relationships & Unit Rate
-215|Multiply first: 0.4 × 2 = 0.8, and 0.3 + 0.8 = 1.1, not 1.4. (Choice W is also false as printed. It was probably meant to say 23 − 3 × 2 = 17.)|Order of Operations|!Typo: choice W says 2^3 − 3 × 2 = 17, which is also false. It should probably say 23 − 3 × 2.
-216|A proper fraction has a top smaller than its bottom, so 4/6 really is one, just not in lowest terms. All four statements are true, so this question has a mistake.|Fractions, Decimals & Percents|!WRONG ANSWER: 4/6 is a proper fraction, so none of the statements is false.
+215|Multiply first: 0.4 × 2 = 0.8, and 0.3 + 0.8 = 1.1, not 1.4.|Order of Operations
+216|A proper fraction has a top smaller than its bottom. 6/4 is bigger than 1, so it's an improper fraction.|Fractions, Decimals & Percents
 217|Supplementary angles add to 180°. 180 − 45 = 135.|Angle Relationships
 218|10⁻⁴ = 0.0001, which has 3 zeros after the decimal point and before the 1.|Exponents & Scientific Notation
 219|14 of the 56 gumballs are red: 14/56 = 1/4.|Probability (Basic)

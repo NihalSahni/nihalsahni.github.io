@@ -43,7 +43,7 @@
 42|Most carbonates don't dissolve in water, but acid turns carbonate into CO₂ and water, so it dissolves.|Solubility Product (Ksp)
 43|More particles means a lower freezing point. K₃PO₄ makes 4 ions, and the others make 1, 2 and 3.|Colligative Properties
 44|q = mcΔT = 45.0 × 0.230 × 10.0 ≈ 104 J.|Heat & Specific Heat Capacity; Thermochemistry
-45|Divide by 101.3 kPa, 760 torr, 1.013 bar and 760 mm Hg: you get 2.0, 3.5, 2.2 and 4.9. (2,660 torr is exactly 3.5, which usually rounds to 4, not 3.)|Gas Laws; Pressure|!Rounding: 2660/760 = 3.5 exactly, which normally rounds to 4, not 3.
+45|Divide by 101.3 kPa, 760 torr, 1.013 bar and 760 mm Hg: you get 2.0, 3.0, 2.2 and 4.9.|Gas Laws; Pressure
 46|A subshell has 2l + 1 orbitals: 2(5) + 1 = 11.|Quantum Numbers
 47|Stronger attractions mean a higher boiling point. Helium's are weakest, CO is barely polar, and NH₃ and water hydrogen bond, water the most.|Intermolecular Forces
 48|The mass number falls by 4 and the atomic number by 2 (92 to 90). That's an alpha particle leaving.|Radioactive Decay; Nuclear Chemistry
@@ -53,11 +53,11 @@
 52|Methanol is poisonous, so it's added to stop people from drinking the ethanol.|Organic Chemistry
 53|SiO₂ is acidic, so a strong base like NaOH slowly eats it away.|Acids & Bases
 54|At the triple point (0.01°C and 0.006 atm for water), ice, water and steam exist together.|Phase Diagrams
-55|Across the lanthanides, the 4f subshell is being filled. (Ytterbium and lutetium have it full, so "all" is a bit too strong.)|Electron Configuration|!Slightly wrong: Yb and Lu have a completely filled 4f subshell.
+55|The lanthanides are in the f-block, and electrons go into 4f. It holds 14 electrons and is full by the end of the series.|Electron Configuration
 56|Potassium gives a violet (lilac) flame. Sodium's is yellow and copper's is green.|Bohr Model & Atomic Spectra; Spectroscopy
 57|AlCl₃ is mostly covalent and forms small Al₂Cl₆ molecules, so it turns to gas near 180°C. The others are more ionic.|Chemical Bonding
 58|Sulfuric acid pulls water out of ethanol: C₂H₅OH → C₂H₄ + H₂O. The product is ethylene.|Organic Chemistry
-59|Oxygen has 4 p electrons. By Hund's rule, they fill three orbitals as one pair and two singles. (Oxygen's are really in 2p; the "3p" is a typo.)|Electron Configuration|!Typo: oxygen's outer p electrons are in 2p, not 3p.
+59|Oxygen is 1s² 2s² 2p⁴. By Hund's rule, the 4 p electrons fill three orbitals as one pair and two singles.|Electron Configuration
 60|A peptide bond is −CO−NH−, with nitrogen next to a carbonyl. That's an amide, not an amine.|Amino Acids & Proteins (Biochem)
 61|Your body breaks purines (A and G) down to uric acid. Too much of it causes gout.|Excretory System
 62|Sublimation is going straight from solid to gas, skipping the liquid.|Phase Diagrams
@@ -83,7 +83,7 @@
 82|Thomson bent cathode rays with fields in 1897. Millikan later measured the electron's charge.|Atomic Structure
 83|Volume goes in a straight line with temperature. Extending the line to zero volume gives about −273°C.|Gas Laws
 84|Making CO and NaBr from their elements gives off heat. NO takes in heat, because N₂'s triple bond is so hard to break.|Thermochemistry
-85|The listed answer says soot isn't the usual coloring. Be careful with this one, because nickel isn't the basis of lipstick dyes either.|Colloidal Systems|!Doubtful: nickel(II) isn't a basis for lipstick dyes, so choice Y also looks false.
+85|Lipstick colors are mostly organic dyes and iron oxides. Nickel often causes skin allergies, so it isn't used as a dye. Titanium dioxide is a white pigment.|Colloidal Systems
 86|Al³⁺ and S²⁻ balance when there are 2 Al (+6) and 3 S (−6).|Naming Inorganic Compounds; Chemical Bonding
 87|Period 5 has 18 elements. Only rubidium and strontium have no 4d electrons, so it's 16/18 = 8/9.|Electron Configuration
 88|0.1 M ÷ 100 = 0.001 M. −log(0.001) = 3.|Acids & Bases
@@ -110,7 +110,7 @@
 109|Radial nodes = n − l − 1 = 5 − 1 − 1 = 3.|Quantum Numbers
 110|"Electrophile" means electron lover. A nucleophile gives it electrons.|Organic Chemistry; Reaction Mechanisms
 111|Neutrons = 57 − atomic number: cobalt 30, iron 31, manganese 32.|Atomic Structure
-112|Negative deviation means the two liquids attract each other more than they attract themselves. Many textbooks use acetone and water as the example, though real measurements show positive deviation.|Solutions & Concentration; Colligative Properties|!Debatable: some textbooks list acetone-water as negative, but measured data show a positive deviation. Chloroform-acetone is a better example.
+112|Negative deviation means the two liquids attract each other more than they attract themselves. Chloroform's hydrogen forms a hydrogen bond with acetone's oxygen.|Solutions & Concentration; Colligative Properties
 113|Longer chains have more surface touching, so their dispersion forces are stronger. Ethane has 2 carbons, pentane 5 and nonane 9.|Intermolecular Forces; Organic Chemistry
 114|"Homo-" means same. Salt water is the same all the way through.|Solutions & Concentration
 115|Chlorine goes from +3 to −1, taking 4 electrons. Each I₂ made gives 2, so you need 2 I₂.|Redox Balancing; Oxidation States
@@ -154,7 +154,7 @@
 153|Each nitrate is NO₃⁻. The oxygens are 3 × −2 = −6, so nitrogen is +5.|Oxidation States
 154|CaCl₂ splits into 3 ions: one Ca²⁺ and two Cl⁻.|Colligative Properties
 155|ΔG = ΔH − TΔS. A negative minus a positive is always negative.|Thermodynamic Spontaneity
-156|Losing a bonding electron weakens a bond, which is the case for H₂ and B₂. ClBr's and OF's top electrons are antibonding, so removing one should make the bond stronger. The listed answer includes ClBr, which looks like a mistake.|Chemical Bonding|!WRONG ANSWER: ClBr loses an antibonding electron, so its bond gets stronger. It should be only H2 and B2.
+156|Losing a bonding electron weakens a bond, which is the case for H₂ and B₂. The top electrons of ClBr and OF are antibonding, so removing one makes the bond stronger.|Chemical Bonding
 157|With no place for bubbles to start, a very still, clean liquid can go past its boiling point. It may then boil over suddenly.|Phase Diagrams
 158|Atoms in period 3 or below can hold more than 8 electrons, as in PCl₅ and XeF₄.|Lewis Structures
 159|ln P = −ΔH/(RT) + C. It lets you find a vapor pressure at a new temperature.|Phase Diagrams
@@ -208,7 +208,7 @@
 207|The nucleophile attacks from the back, flipping the molecule, and crowded tertiary carbons block it. Iodide leaves faster than fluoride, so 3 is false.|Reaction Mechanisms
 208|H₃AsO₄ has 3 acidic hydrogens, just like phosphoric acid.|Acids & Bases
 209|A carbonyl is C=O. Aldehydes have it at the end of a chain, and ketones in the middle.|Organic Chemistry
-210|In an electrolytic cell, the cathode is negative. In a battery (galvanic cell), it's the anode that's negative, so the question should say which kind it means.|Electrochemistry|!Unclear: in a galvanic cell the negative electrode is the anode. The cathode is negative only in an electrolytic cell.
+210|In an electrolytic cell, the power supply makes the cathode negative, and reduction happens there. In a battery that's supplying power, the anode is the negative one.|Electrochemistry
 211|Lead(II) has lost 2 electrons: 82 − 2 = 80.|Atomic Structure
 212|Hydrogen peroxide is H₂O₂. Divide by 2 to get the simplest ratio, HO.|Stoichiometry
 213|Sulfur makes bridges between the rubber's long chains, so it springs back.|Polymer Chemistry

@@ -48,7 +48,7 @@
 47|Water leaves through tiny pores called stomata, and that pulls more water up from the roots.|Transpiration & Plant Transport
 48|Mushrooms are fungi, with no chlorophyll. They feed on dead things.|Fungi (Basic); Photosynthesis (Basic)
 49|Xylem carries water up from the roots. Phloem carries sugar.|Transpiration & Plant Transport
-50|Water climbs narrow tubes because it sticks to the walls and to itself. In tall plants, though, the main force is the pull from water evaporating at the leaves.|Transpiration & Plant Transport|!Oversimplified: the main force is the transpiration pull (cohesion-tension), not capillary action.
+50|As water leaves the leaves, it tugs on the water behind it. Water molecules stick together, so the whole column moves up.|Transpiration & Plant Transport
 51|Race is a social grouping, and no gene defines it. People everywhere share about 99.9% of their DNA.|DNA & Heredity
 52|With codominance, both colors show fully at the same time, instead of blending to gray.|Genetics Basics
 53|Hair and milk are the two main signs of a mammal.|Mammals
@@ -131,7 +131,7 @@
 130|Fish use air bladders to float. Tadpoles use gills, and adult amphibians use lungs and skin.|Fish & Amphibians
 131|Insects show this best. Spiders have only two parts, because their head and thorax are joined.|Arthropods
 132|"Chondro-" means cartilage and "ichthyes" means fish.|Fish & Amphibians
-133|The malaria parasite lives inside red blood cells and liver cells. (Shigella is a bacterium that also gets into cells, so this question isn't perfect.)|Protists (Basic)|!Debatable: Shigella also lives inside cells, and malaria is the disease, not the organism.
+133|The malaria parasite lives inside red blood cells and liver cells. Sleeping sickness parasites swim in the blood, tapeworms live in the gut and ringworm is a skin fungus.|Protists (Basic)
 134|Canines are the pointed teeth. Incisors cut, and molars grind.|Mammals; Human Digestive System
 135|A centipede is an arthropod with legs. Planarians and flukes are flatworms, and leeches are segmented worms.|Arthropods; Animal Kingdom
 136|A peptide bond joins amino acids, which is why a chain of them is a polypeptide.|Protein Structure
@@ -191,7 +191,7 @@
 190|Carbon dioxide + water + light → sugar + oxygen.|Photosynthesis (Basic)
 191|A substrate is what an enzyme works on, and a reactant is what goes into a reaction. Hydrogen peroxide is both.|Enzymes (Basic)
 192|A microbiome is all the microbes living in one place. The ones in your gut help you digest food.|Bacteria; Human Digestive System
-193|The Eustachian tube opens when you swallow or yawn, which makes your ears pop. It really connects to the middle ear, not the inner ear.|Sensory Systems|!Mistake in the question: the Eustachian tube connects the MIDDLE ear, not the inner ear.
+193|The Eustachian tube connects the middle ear to the throat. It opens when you swallow or yawn, which makes your ears pop.|Sensory Systems
 194|Each cnidocyte shoots a tiny stinger when it's touched.|Animal Kingdom
 195|Mitosis makes two matching nuclei, and then the cell splits.|Mitosis (Basic)
 196|A vaccine trains your immune system before the real germ shows up.|Human Immune System (Basic)
@@ -261,7 +261,7 @@
 260|An earthworm's rings are its segments. Roundworms and hookworms (both nematodes) are smooth.|Animal Kingdom
 261|They have 4 pairs of legs, 1 pair of pedipalps and 1 pair of chelicerae.|Arthropods
 262|Chelicerae are at the front by the mouth and are used for biting or grabbing.|Arthropods
-263|Mitosis itself takes only about 1 to 2 hours. It's the whole cell cycle that takes about a day, so the listed answer looks wrong.|Mitosis (Basic)|!WRONG ANSWER: mitosis takes about 1 hour. The full cell cycle takes about 1 day.
+263|Mitosis takes about 1 to 2 hours. It's the whole cell cycle that takes about a day.|Mitosis (Basic)
 264|Remember PMAT.|Mitosis (Basic)
 265|Conjunctivitis is pink eye. The conjunctiva is the clear layer over the white of the eye.|Human Body Systems
 266|Nicotine goes right through the lining of the mouth, so chewing tobacco is addictive and can cause cancer.|Human Body Systems
@@ -298,7 +298,7 @@
 297|The brain and spinal cord are made of neurons. Nerves are bundles outside them.|Human Nervous System
 298|Needles have a small surface and thick wax, so they lose little water when the ground is frozen.|Adaptations; Transpiration & Plant Transport
 299|All protists have a nucleus, but they feed in many ways, and only some have chlorophyll.|Protists (Basic)
-300|Growth hormone and thyroid hormone, for example, control how you grow. (Hormones also affect digestion, temperature and reproduction, so the other choices aren't really wrong.)|Endocrine System|!Ambiguous: hormones regulate everything listed in all four choices.
+300|Growth hormone controls growth, gastrin helps digestion, and estrogen and testosterone control reproduction.|Endocrine System
 301|In a lichen, algae make food and the fungus gives shelter and water.|Symbiosis; Fungi (Basic)
 302|Flamingos and horses can lock their legs so they don't fall over.|Adaptations
 303|Plants store the Sun's energy in the chemical bonds of sugar.|Photosynthesis (Basic); Energy Transformations
@@ -342,7 +342,7 @@
 341|Australia split off long ago, so its marsupials evolved separately into many new forms.|Evolution & Natural Selection; Continental Drift
 342|Lysosomes digest food and worn-out parts.|Cell Structure
 343|Keratin also makes hooves, horns, claws and feathers.|Protein Structure
-344|Pollen lets sperm travel by air instead of swimming, which suits life on land. (Mosses are land plants without pollen, though, so this question is shaky.)|Plant Kingdom|!Doubtful: mosses and ferns are land plants with no pollen, and all four choices are found only in some land plants.
+344|Ferns have vascular tissue, leaves and roots, but they reproduce with spores and swimming sperm. Pollen carries sperm without needing water.|Plant Kingdom
 345|Plasmodium is a protist carried by Anopheles mosquitoes.|Protists (Basic)
 346|A Satterlee saw has teeth and a handle for cutting through bone. Scalpels are for soft tissue.|
 347|"Poly-" means many. Strawberries can have eight sets.|Genetics Basics
@@ -396,7 +396,7 @@
 395|Oils are lipids. The others are proteins.|Lipids
 396|An ant's whole outer shell is made with chitin. Squid have only a little, and mammals have none.|Arthropods
 397|All the petals together make the corolla. All the sepals make the calyx.|Plant Reproduction
-398|All four can have both sexes on one plant. But only the pumpkin has clearly separate male and female flowers; apple and tomato flowers have both parts in one flower.|Plant Reproduction|!Doubtful: apple and tomato have perfect flowers (both sexes in each flower), so they don't have separate male and female flowers.
+398|Corn has male tassels and female ears, and pumpkins have separate male and female blossoms. Apple and tomato flowers have both parts in one flower.|Plant Reproduction
 399|Coal formed from ancient swamp plants, cotton is a plant fiber, and lard is pig fat.|Coal Formation & Uses
 400|Fish hearts have one atrium and one ventricle.|Fish & Amphibians
 401|Mitosis needs a nucleus. Bacteria have none, so they use binary fission.|Mitosis (Basic); Bacteria
@@ -404,5 +404,5 @@
 403|An incubator keeps the dishes warm so the bacteria grow. An autoclave kills them.|Bacteria
 404|Lactose is made of glucose and galactose.|Carbohydrates
 405|Sucrose is table sugar.|Carbohydrates
-406|"Omni-" means all, so omnivores eat both. (In fact, more kinds of mammals eat mainly plants, so the question's first sentence is doubtful.)|Mammals; Ecosystems & Food Webs|!Doubtful premise: most mammal species are herbivores, not omnivores.
+406|"Omni-" means all, so omnivores eat both plants and animals.|Mammals; Ecosystems & Food Webs
 407|"Hetero-" means other. Heterotrophs eat others, and autotrophs feed themselves.|Ecosystems & Food Webs

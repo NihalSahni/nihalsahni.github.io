@@ -55,12 +55,12 @@
 54|For each trait, Aa × Aa gives 1/2 Aa. 1/2 × 1/2 × 1/2 = 1/8.|Mendelian Genetics
 55|The amino acid attaches to the 3′ end of tRNA, not the 5′ end.|Central Dogma
 56|The central carbon holds an amine, a carboxyl, a hydrogen and a side chain. In alanine, that side chain is methyl. None has a nitrile.|Protein Structure
-57|Calcium lets myosin grab actin so muscles contract. (Calcium also plays smaller parts in digestion and sweating, so this question is a bit too strict.)|Muscle Tissue|!Too strict: calcium signaling is also involved in sweat secretion and digestive enzyme release.
+57|When calcium binds troponin, tropomyosin moves out of the way, so myosin can grab actin and the muscle contracts.|Muscle Tissue
 58|"Apical" means at the tip. The apical meristem at the end of a shoot makes it longer.|Plant Structure & Reproduction
 59|St. John's wort is a flowering plant. The other three have no tubes for moving water, so they stay small.|Domains & Classification
 60|Larvae can't travel far, so it helps to hatch right next to food.|Reproductive Strategies
 61|Phospholipids make up membranes, which divide mitochondria and chloroplasts into compartments. That lets them store a proton gradient.|Cell Membrane
-62|The listed answer says spike mosses lack a well-developed vascular system. But spike mosses (Selaginella) are lycophytes, which do have vascular tissue and true roots, so choice W looks like the false one.|Domains & Classification|!LIKELY WRONG: spike mosses are vascular plants with true roots, so choice W (no true roots) is the false statement.
+62|Spike mosses (Selaginella) aren't really mosses. They're lycophytes, which have vascular tissue, true roots and spore-bearing leaves.|Domains & Classification
 63|Lignin makes cell walls stiff, which lets trees grow tall.|Plant Structure & Reproduction
 64|Blood is cells spread out in a liquid (plasma). Cells scattered in a matrix make it connective tissue.|Circulatory System
 65|HDAC stands for histone deacetylase. It takes acetyl groups off histones, which packs DNA tightly and turns genes down.|Gene Regulation
@@ -122,7 +122,7 @@
 121|Simpler organisms with small genomes tend to have short introns, and yeast has few of them.|Central Dogma
 122|The start codon AUG codes for methionine.|Central Dogma
 123|G1 comes just before S phase, when DNA is copied, so the cell makes the enzymes it needs then.|Mitosis; Cell Cycle & Cancer
-124|In salty water, brine shrimp keep their blood less salty than the water, which is hypo-osmoregulation. (They aren't osmoconformers either, so choice W could also count.)|Osmoregulation|!Two answers: osmoconformation is also not true of brine shrimp in saline.
+124|"Hypo-" means below: the body fluids stay less salty than the water. Osmoconformers let theirs match the water.|Osmoregulation
 125|With only two alleles, their frequencies add to 1. 1 − 0.4 = 0.6.|Hardy-Weinberg Principle
 126|There are roughly 35,000 fishes, 11,000 birds, 8,000 amphibians and 6,500 mammals.|Domains & Classification
 127|Myoglobin stores oxygen in muscle. Weddell seals need a lot because they can dive for over an hour.|Muscle Tissue; Respiratory System

@@ -73,7 +73,7 @@
 72|Thorium, uranium and plutonium are in the actinide row, elements 89 to 103, in period 7.|Periodic Table
 73|Opposite charges attract. A positive and a negative ion held together that way form an ionic bond.|Chemical Bonding (Basic)
 74|Metals react by losing electrons. The more easily a metal loses them, the more active it is.|Properties of Metals & Nonmetals
-75|The question is worded oddly, but the energy that turns ice into water at 0 °C is the heat of fusion. It loosens the attractions between molecules.|States of Matter; Phase Diagrams|!The wording is garbled: heat of fusion is an energy, not a type of bond.
+75|Fusion here means melting. The energy loosens the attractions between molecules, so the temperature stays at 0 °C until the ice is gone.|States of Matter; Phase Diagrams
 76|The Sun is about 74% hydrogen and 24% helium by mass. Fusion turns hydrogen into helium.|Atoms & Elements
 77|A milligram is a thousandth of a gram and a microgram is a millionth, so 1 mg = 1,000 μg.|Conservation of Mass & Moles (Basic)
 78|Metals have electrons that move freely. That makes them shiny and good at carrying electricity and heat.|Properties of Metals & Nonmetals
