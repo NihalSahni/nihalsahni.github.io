@@ -1,4 +1,4 @@
-﻿const CACHE = 'sbcn-v21';
+﻿const CACHE = 'sbcn-v22';
 const ASSETS = [
   '/',
   '/index.html',
@@ -23,6 +23,7 @@ const ASSETS = [
   '/Practice.js',
   '/Flashcards.js',
   '/Words.js',
+  '/WordParts.js',
   '/Learn.js',
   '/Buzzer.js',
   'https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap'

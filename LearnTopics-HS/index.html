@@ -132,6 +132,20 @@
       .w-term-wrap { flex: 1; min-width: 0; }
       .fc-parts { font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; margin: 0.9rem 0 0; }
       .fc-parts:empty { display: none; }
+      /* ── WORD PARTS ─────────────────────────────── */
+      .wp-tools { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; margin-bottom: 1rem; }
+      .wp-study { text-align: center; margin-bottom: 1.5rem; }
+      .wp-study button { padding: 0.55rem 1.3rem; font-size: 0.72rem; letter-spacing: 0.12em; }
+      .wp-none { text-align: center; color: var(--muted); font-size: 0.78rem; letter-spacing: 0.15em; padding: 2rem 0; }
+      .wp-card { background: var(--surface); border: 1px solid color-mix(in srgb, var(--muted) 20%, transparent); border-left: 3px solid var(--wp); border-radius: 4px; padding: 0.8rem 1rem; }
+      .wp-prefix { --wp: var(--cyan); }
+      .wp-root   { --wp: var(--green); }
+      .wp-suffix { --wp: var(--orange); }
+      .wp-top { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+      .wp-part { font-size: 1.05rem; letter-spacing: 0.06em; color: var(--wp); }
+      .wp-type { font-size: 0.55rem; letter-spacing: 0.16em; color: var(--muted); flex-shrink: 0; }
+      .wp-meaning { font-size: 0.85rem; color: var(--text); margin-top: 0.3rem; line-height: 1.5; }
+      .wp-ex { font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem; line-height: 1.6; }
       .fc-shuffle-btn.on { color: var(--green); border-color: var(--green); }
       .fc-btn-row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 
@@ -193,13 +207,14 @@
         <a href="/LearnTopics/" class="back-link">← CHANGE LEVEL</a>
         <a href="/Progress/" class="back-link" style="margin-left:1.5rem">VIEW PROGRESS →</a>
         <h1 class="page-title">HIGH SCHOOL STUDY TOPICS</h1>
-        <p class="page-sub">CONCEPT GUIDES, SCIENCE WORDS &amp; FLASHCARDS</p>
+        <p class="page-sub">CONCEPT GUIDES, SCIENCE WORDS, WORD PARTS &amp; FLASHCARDS</p>
       </div>
 
       <!-- Mode tabs -->
       <div class="mode-tabs">
         <button class="mode-tab active" data-mode="A" onclick="switchMode('A')">TOPIC CARDS</button>
         <button class="mode-tab" data-mode="W" onclick="switchMode('W')">WORDS</button>
+        <button class="mode-tab" data-mode="P" onclick="switchMode('P')">WORD PARTS</button>
         <button class="mode-tab" data-mode="C" onclick="switchMode('C')">FLASHCARDS</button>
       </div>
 
@@ -244,11 +259,25 @@
         <div id="w-list"></div>
       </div>
 
+      <!-- MODE P: prefixes, roots and endings -->
+      <div id="panel-P" class="mode-panel">
+        <p class="w-intro">Science words are built from a small set of parts. Learn these and you can work out new words: <em>thermo</em> (heat) + <em>-meter</em> (measuring tool) = a tool that measures heat.</p>
+        <div class="wp-tools">
+          <button class="filter-pill wp-pill active" data-type="all"    onclick="setPartType('all')">ALL PARTS</button>
+          <button class="filter-pill wp-pill"        data-type="prefix" onclick="setPartType('prefix')">PREFIXES (START)</button>
+          <button class="filter-pill wp-pill"        data-type="root"   onclick="setPartType('root')">ROOTS</button>
+          <button class="filter-pill wp-pill"        data-type="suffix" onclick="setPartType('suffix')">ENDINGS</button>
+        </div>
+        <div class="wp-study"><button onclick="studyParts()">STUDY THESE AS FLASHCARDS →</button></div>
+        <div id="wp-list"></div>
+      </div>
+
       <!-- MODE C -->
       <div id="panel-C" class="mode-panel">
         <div class="fc-top-row">
           <span class="fc-progress-text" id="fc-progress">Card 1 of —</span>
           <div class="fc-btn-row">
+            <button class="fc-shuffle-btn" id="fc-parts-btn" onclick="togglePartsDeck()" aria-pressed="false">WORD PARTS ONLY: OFF</button>
             <button class="fc-shuffle-btn" id="fc-words-btn" onclick="toggleWords()" aria-pressed="true">+ WORDS: ON</button>
             <button class="fc-shuffle-btn" id="fc-mode-btn" onclick="toggleDefFirst()">SHOW DEFINITION FIRST</button>
             <button class="fc-shuffle-btn" onclick="shuffleDeck()">⟳ SHUFFLE</button>
@@ -311,6 +340,7 @@
     <script src="/Learn.js"></script>
     <script src="/Flashcards.js"></script>
     <script src="/Words.js"></script>
+    <script src="/WordParts.js"></script>
     <script src="/topics.js"></script>
     <script>
       var currentMode    = 'A';
@@ -323,6 +353,11 @@
       var includeWords   = true;
       try { includeWords = window.SBSettings ? SBSettings.get('fcWords') !== false : true; } catch(e) {}
 
+      // Word parts: which kind is showing, and whether the flashcards are
+      // word parts instead of the normal cards.
+      var partType  = 'all';
+      var partsDeck = false;
+
       function loadKnown() {
         try { knownCards = JSON.parse(localStorage.getItem('sb_known_HS') || '{}'); } catch(e) { knownCards = {}; }
       }
@@ -331,11 +366,14 @@
       }
       function toggleKnown(e) {
         e.stopPropagation();
-        var key = fcDeck[fcIndex].concept.term;
+        if (!fcDeck.length) return;
+        var key = cardKey(fcDeck[fcIndex]);
         if (knownCards[key]) { delete knownCards[key]; } else { knownCards[key] = true; }
         saveKnown();
         updateKnownBtn();
       }
+      // Word parts get their own keys, so they can't clash with a card's term.
+      function cardKey(card) { return card.isPart ? 'part:' + card.concept.term : card.concept.term; }
       function toggleDefFirst() {
         defFirst = !defFirst;
         var btn = document.getElementById('fc-mode-btn');
@@ -362,7 +400,7 @@
       }
 
       function updateKnownBtn() {
-        var key = fcDeck[fcIndex] ? fcDeck[fcIndex].concept.term : '';
+        var key = fcDeck[fcIndex] ? cardKey(fcDeck[fcIndex]) : '';
         var btn = document.getElementById('fc-known-btn');
         var isKnown = !!knownCards[key];
         btn.textContent = isKnown ? '✓ KNOWN' : 'MARK AS KNOWN';
@@ -406,6 +444,11 @@
         return currentSubject === 'ALL' || topicPicker.has(subject, SBTopics.ofCard(subject, card.term, card.def));
       }
       function refreshTopics() {
+        // Study topics don't apply to word parts, so hide the filter there.
+        if (currentMode === 'P' || (currentMode === 'C' && partsDeck)) {
+          document.getElementById('topic-wrap').style.display = 'none';
+          return;
+        }
         document.getElementById('topic-wrap').style.display = currentSubject === 'ALL' ? 'none' : '';
         topicPicker.refresh();
         updateTopicLink();
@@ -426,8 +469,8 @@
         document.getElementById('panel-' + mode).classList.add('active');
         var sw = document.getElementById('search-wrap');
         var si = document.getElementById('search-input');
-        sw.style.display = (mode === 'A' || mode === 'W') ? '' : 'none';
-        si.placeholder = mode === 'W' ? 'SEARCH WORDS...' : 'SEARCH TOPICS...';
+        sw.style.display = mode === 'C' ? 'none' : '';
+        si.placeholder = mode === 'W' ? 'SEARCH WORDS...' : mode === 'P' ? 'SEARCH WORD PARTS OR MEANINGS...' : 'SEARCH TOPICS...';
         si.value = '';
         searchQuery = '';
         document.getElementById('search-results').style.display = 'none';
@@ -435,6 +478,7 @@
         refreshTopics();
         if (mode === 'A') { if (currentSubject === 'ALL') closeSubject(); else openSubject(currentSubject, true); }
         if (mode === 'W') renderWords();
+        if (mode === 'P') renderParts();
         if (mode === 'C') buildFCDeck();
       }
 
@@ -453,6 +497,7 @@
           if (subj === 'ALL') closeSubject(); else openSubject(subj, true);
         }
         if (currentMode === 'W') renderWords();
+        if (currentMode === 'P') renderParts();
         if (currentMode === 'C') buildFCDeck();
       }
 
@@ -460,6 +505,7 @@
       function doSearch(q) {
         searchQuery = q.trim().toLowerCase();
         if (currentMode === 'W') { renderWords(); return; }
+        if (currentMode === 'P') { renderParts(); return; }
         if (!searchQuery) {
           document.getElementById('search-results').style.display = 'none';
           document.getElementById('a-overview').style.display = '';
@@ -601,25 +647,71 @@
       }
 
       // ══════════════════════════════════════════════
+      //  MODE P — word parts
+      // ══════════════════════════════════════════════
+      function currentParts(query) {
+        return SBWordParts.list({ level: 'HS', subject: currentSubject, type: partType, query: query });
+      }
+      function renderParts() {
+        document.getElementById('wp-list').innerHTML = SBWordParts.html(currentParts(searchQuery));
+      }
+      function setPartType(type) {
+        partType = type;
+        document.querySelectorAll('.wp-pill').forEach(function(p) {
+          p.classList.toggle('active', p.dataset.type === type);
+        });
+        renderParts();
+      }
+      function studyParts() {
+        partsDeck = true;
+        updatePartsBtn();
+        switchMode('C');
+      }
+      function togglePartsDeck() {
+        partsDeck = !partsDeck;
+        // Turned on from here, study every kind.
+        if (partsDeck) setPartType('all');
+        updatePartsBtn();
+        refreshTopics();
+        buildFCDeck();
+      }
+      function updatePartsBtn() {
+        var btn = document.getElementById('fc-parts-btn');
+        btn.textContent = 'WORD PARTS ONLY: ' + (partsDeck ? 'ON' : 'OFF');
+        btn.classList.toggle('on', partsDeck);
+        btn.setAttribute('aria-pressed', partsDeck ? 'true' : 'false');
+        document.getElementById('fc-words-btn').style.display = partsDeck ? 'none' : '';
+      }
+
+      // ══════════════════════════════════════════════
       //  MODE C
       // ══════════════════════════════════════════════
       function buildFCDeck() {
         fcFlipped = false;
         document.getElementById('fc-inner').classList.remove('flipped');
         fcDeck = []; fcIndex = 0;
-        var source = FLASHCARDS['HS'];
-        if (currentSubject !== 'ALL') {
-          source = source.filter(function(c) { return c.subject === currentSubject && inTopic(c.subject, c); });
-        }
-        source.forEach(function(card) {
-          fcDeck.push({ subject: card.subject, concept: { term: card.term, def: card.def }, color: CONCEPTS[card.subject] ? CONCEPTS[card.subject].color : 'var(--magenta)' });
-        });
-        if (includeWords) {
-          WORDS['HS'].forEach(function(w) {
-            if (currentSubject !== 'ALL' && w.subject !== currentSubject) return;
-            if (!inTopic(w.subject, w)) return;
-            fcDeck.push({ subject: w.subject, isWord: true, parts: w.parts, concept: { term: w.term, def: w.def }, color: CONCEPTS[w.subject] ? CONCEPTS[w.subject].color : 'var(--magenta)' });
+        if (partsDeck) {
+          currentParts('').forEach(function(p) {
+            fcDeck.push({
+              subject: SBWordParts.typeName(p.type), isPart: true, parts: 'Examples: ' + p.examples,
+              concept: { term: p.part, def: p.meaning }, color: 'var(--magenta)'
+            });
           });
+        } else {
+          var source = FLASHCARDS['HS'];
+          if (currentSubject !== 'ALL') {
+            source = source.filter(function(c) { return c.subject === currentSubject && inTopic(c.subject, c); });
+          }
+          source.forEach(function(card) {
+            fcDeck.push({ subject: card.subject, concept: { term: card.term, def: card.def }, color: CONCEPTS[card.subject] ? CONCEPTS[card.subject].color : 'var(--magenta)' });
+          });
+          if (includeWords) {
+            WORDS['HS'].forEach(function(w) {
+              if (currentSubject !== 'ALL' && w.subject !== currentSubject) return;
+              if (!inTopic(w.subject, w)) return;
+              fcDeck.push({ subject: w.subject, isWord: true, parts: w.parts, concept: { term: w.term, def: w.def }, color: CONCEPTS[w.subject] ? CONCEPTS[w.subject].color : 'var(--magenta)' });
+            });
+          }
         }
         for (var i = fcDeck.length - 1; i > 0; i--) {
           var j = Math.floor(Math.random() * (i + 1)), tmp = fcDeck[i]; fcDeck[i] = fcDeck[j]; fcDeck[j] = tmp;
@@ -632,8 +724,8 @@
         var card = fcDeck[fcIndex], color = card.color;
 
         var badge = document.getElementById('fc-badge');
-        badge.textContent = card.subject.toUpperCase() + (card.isWord ? ' · WORD' : '');
-        document.getElementById('fc-parts').textContent = card.isWord ? card.parts : '';
+        badge.textContent = card.isPart ? 'WORD PART · ' + card.subject : card.subject.toUpperCase() + (card.isWord ? ' · WORD' : '');
+        document.getElementById('fc-parts').textContent = card.parts || '';
         badge.style.color = color; badge.style.borderColor = color; badge.style.textShadow = '0 0 8px ' + color;
 
         var termEl = document.getElementById('fc-term');
@@ -657,8 +749,8 @@
         bar.style.background = color; bar.style.boxShadow = '0 0 6px ' + color;
         updateKnownBtn();
         if (window.SBBookmarks) SBBookmarks.bind(document.getElementById('fc-save-btn'), {
-          type: 'flashcard', level: 'HS', subject: card.subject,
-          front: card.concept.term, back: card.concept.def, extra: card.isWord ? card.parts : ''
+          type: 'flashcard', level: 'HS', subject: card.isPart ? 'Word Parts' : card.subject,
+          front: card.concept.term, back: card.concept.def, extra: card.parts || ''
         });
       }
 
