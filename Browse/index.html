@@ -178,7 +178,7 @@
     <div class="page-header">
       <a href="/" class="back-link">← HOME</a>
       <h1 class="page-title">BROWSE QUESTIONS</h1>
-      <p class="page-sub">// TAP A QUESTION TO REVEAL THE ANSWER //</p>
+      <p class="page-sub">// TAP A QUESTION TO SEE THE ANSWER AND WHY //</p>
     </div>
     <p class="browse-intro">
       Read through more than 3,800 real Science Bowl questions from official
@@ -285,6 +285,7 @@
   <script src="/question.js"></script>
   <script src="/topics.js"></script>
   <script src="/bookmarks.js"></script>
+  <script src="/explain.js"></script>
   <script>
     const banks = {
       MS: {
@@ -333,6 +334,7 @@
 
     function render() {
       const list = document.getElementById('q-list');
+      const lv = activeLevel;
       list.innerHTML = '';
       let count = 0;
       const subjects = activeSubj === 'All' ? Object.keys(banks[activeLevel]) : [activeSubj];
@@ -361,8 +363,12 @@
             bm.appendChild(SBBookmarks.button({ type: 'question', level: activeLevel, subject: subj, front: q, back: a }));
             card.appendChild(bm);
           }
-          card.addEventListener('click', () => {
+          card.addEventListener('click', e => {
+            if (e.target.closest('.why')) return;   // using the WHY? box, not closing the card
             card.classList.toggle('open');
+            if (window.SBExplain && card.classList.contains('open') && !card.querySelector('.why')) {
+              card.querySelector('.q-answer').after(SBExplain.box({ level: lv, subject: subj, question: q, answer: a, open: true }));
+            }
             card.querySelector('.q-toggle').textContent = card.classList.contains('open') ? 'HIDE' : 'REVEAL';
           });
           list.appendChild(card);

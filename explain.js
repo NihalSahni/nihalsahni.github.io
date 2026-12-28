@@ -18,8 +18,25 @@
     return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
   }
 
+  // Pages that load question.js can look a question up in the bank. Saved copies
+  // (review queue, saved list) may be missing their level or hold an answer
+  // that has been corrected since.
+  function bankAnswer(level, subject, question) {
+    const bank = root[level + subject];
+    return bank && Object.prototype.hasOwnProperty.call(bank, question) ? bank[question] : undefined;
+  }
+  function levelOf(level, subject, question) {
+    const hit = [level, 'MS', 'HS'].find(l => l && bankAnswer(l, subject, question) !== undefined);
+    return hit || level || 'HS';
+  }
+  function answerOf(level, subject, question, saved) {
+    const now = bankAnswer(levelOf(level, subject, question), subject, question);
+    return now !== undefined ? now : saved;
+  }
+
   const files = {};
   function load(level, subject) {
+    if (!/^(MS|HS)$/.test(level) || !/^[A-Za-z]+$/.test(subject)) return Promise.resolve(null);
     const name = level + '-' + subject;
     if (!files[name]) {
       files[name] = fetch('/explanations/' + name + '.json')
@@ -99,7 +116,42 @@
     return wrap;
   }
 
-  const api = { hash, load, find, box, topicUrl, searchUrl, reportUrl };
+  // One question that opens on a click to show the full text, the answer and
+  // the WHY? box. tag is a short note such as "YOU MISSED IT".
+  function card({ level, subject, question, answer, tag, tone }) {
+    level = levelOf(level, subject, question);
+    answer = answerOf(level, subject, question, answer);
+    const cut = question.indexOf('W) ');
+    const stem = cut > 0 ? question.slice(0, cut).trim() : question;
+    const d = el('details', 'qr');
+    const s = el('summary', 'qr-head');
+    if (tag) s.appendChild(el('span', 'qr-tag' + (tone ? ' qr-' + tone : ''), tag));
+    s.appendChild(el('span', 'qr-short', stem));
+    d.appendChild(s);
+    d.addEventListener('toggle', () => {
+      if (!d.open || d.querySelector('.qr-body')) return;
+      const body = el('div', 'qr-body');
+      if (cut > 0) body.appendChild(el('div', 'qr-choices', question.slice(cut).replace(/ ([XYZ]\) )/g, '\n$1')));
+      const p = el('p', 'qr-answer', 'Correct answer: ');
+      p.appendChild(el('b', '', answer || 'not available'));
+      body.appendChild(p);
+      body.appendChild(box({ level, subject, question, answer, open: true }));
+      d.appendChild(body);
+    });
+    return d;
+  }
+
+  // "QUESTIONS FROM THIS MATCH", shown when a buzzer match ends.
+  function recap(items) {
+    const wrap = el('section', 'recap');
+    if (!items.length) return wrap;
+    wrap.appendChild(el('h3', 'recap-title', 'QUESTIONS FROM THIS MATCH'));
+    wrap.appendChild(el('p', 'recap-note', 'Click a question to see the answer and why.'));
+    items.forEach(i => wrap.appendChild(card(i)));
+    return wrap;
+  }
+
+  const api = { levelOf, answerOf, card, recap, hash, load, find, box, topicUrl, searchUrl, reportUrl };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SBExplain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

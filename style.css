@@ -1447,3 +1447,37 @@ input[type="range"]:focus-visible {
 .why-foot { display: flex; gap: 1rem; margin-top: 0.4rem; }
 .why-link { font-size: 0.68rem; letter-spacing: 0.1em; color: var(--muted); }
 .why-link:hover { color: var(--text); }
+.q-card .why, .sv-item .why { display: none; margin: 0.7rem 0 0; cursor: auto; }
+.q-card.open .why, .sv-item.open .why { display: block; }
+
+/* A question that opens to show its answer (explain.js: card and recap) */
+.recap { max-width: 760px; margin: 2rem auto 0; text-align: left; }
+.recap:empty { display: none; }
+.recap-title { font-size: 0.85rem; letter-spacing: 0.2em; color: var(--cyan); margin: 0 0 0.2rem; }
+.recap-note { font-size: 0.75rem; color: var(--muted); margin: 0 0 0.8rem; }
+.qr {
+  border: 1px solid color-mix(in srgb, var(--muted) 25%, transparent);
+  border-radius: 4px;
+  background: var(--surface);
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+.qr-head { cursor: pointer; padding: 0.65rem 0.9rem; font-size: 0.82rem; line-height: 1.5; color: var(--text); }
+.qr-head:hover .qr-short { color: var(--cyan); }
+.qr-tag {
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  padding: 0.1rem 0.4rem;
+  margin-right: 0.6rem;
+  white-space: nowrap;
+}
+.qr-tag.qr-good { color: var(--green); }
+.qr-tag.qr-bad { color: var(--orange); }
+.qr-body { padding: 0 0.9rem 0.8rem; font-size: 0.85rem; color: var(--text); }
+.qr-choices { white-space: pre-line; line-height: 1.7; margin-top: 0.5rem; }
+.qr-answer { margin: 0.6rem 0 0; }
+.qr-answer b { color: var(--green); }
+.qr-body .why { margin: 0.6rem 0 0; }

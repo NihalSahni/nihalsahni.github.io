@@ -222,7 +222,8 @@ function loadQuestion() {
     const idx = Math.floor(Math.random() * sessionReviewQueue.length);
     const item = sessionReviewQueue.splice(idx, 1)[0];
     currentSubjectName = item.subjectName;
-    currentSubject = { [item.question]: item.correctAnswer };
+    // The answer may have been corrected since this question was saved.
+    currentSubject = { [item.question]: window.SBExplain?.answerOf(item.level, item.subjectName, item.question, item.correctAnswer) ?? item.correctAnswer };
     currentQuestion = item.question;
   } else {
     const available = selectedSubjects
@@ -476,6 +477,7 @@ function startReviewMode() {
   reviewQueue = loadReviewQueue();
   if (reviewQueue.length === 0) { beep(200, 200); return; }
   reviewMode = true;
+  hideAnswersMode = false;   // reviewing is for learning the answers
   sessionReviewQueue = [...reviewQueue];
   maxQuestions = sessionReviewQueue.length;
   totalQuestions = maxQuestions;
@@ -569,7 +571,7 @@ function showResults() {
         <p class="missed-q">${q.question}</p>
         <p class="missed-yours">Your answer: <span>${q.userAnswer || "(no answer)"}</span></p>
         ${hideAnswersMode
-          ? `<p class="missed-queued">⚑ Added to Review Queue — answer shown when you practice it</p>`
+          ? `<p class="missed-queued">⚑ Added to your <a href="/Progress/#review">Review Queue</a> — open it there to see the answer and why</p>`
           : `<p class="missed-correct">Correct answer: <span>${q.correctAnswer}</span></p>`}
         <p class="missed-subject">Subject: ${q.subjectName}${q.timeTaken !== null ? ` · ${q.timeTaken.toFixed(1)}s` : ""}</p>
       </div>`).join("");
@@ -791,7 +793,8 @@ window.addEventListener("DOMContentLoaded", () => {
   const rlEl = document.getElementById("review-launch");
   if (rlEl) {
     if (rq.length > 0) {
-      rlEl.innerHTML = `<button class="review-queue-btn" onclick="startReviewMode()">⚑ PRACTICE MISSED QUESTIONS <span class="review-queue-count">${rq.length}</span></button>`;
+      rlEl.innerHTML = `<button class="review-queue-btn" onclick="startReviewMode()">⚑ PRACTICE MISSED QUESTIONS <span class="review-queue-count">${rq.length}</span></button>
+        <p class="review-queue-empty"><a href="/Progress/#review">SEE THEM WITH ANSWERS →</a></p>`;
     } else {
       rlEl.innerHTML = `<p class="review-queue-empty">Review queue is empty — missed questions appear here after practice.</p>`;
     }

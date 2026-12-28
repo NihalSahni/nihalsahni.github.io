@@ -111,7 +111,10 @@
       .rq-list { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.2rem; }
       .rq-item { display: flex; align-items: center; gap: 0.75rem; background: var(--surface); border: 1px solid color-mix(in srgb, var(--muted) 20%, transparent); border-radius: 4px; padding: 0.75rem 1rem; }
       .rq-subject { font-size: 0.6rem; letter-spacing: 0.22em; padding: 0.2rem 0.5rem; border-radius: 2px; white-space: nowrap; }
-      .rq-question { flex: 1; font-size: 0.72rem; letter-spacing: 0.06em; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .rq-question { flex: 1; min-width: 0; }
+      .rq-question .qr { border: 0; margin: 0; background: transparent; }
+      .rq-question .qr-head { padding: 0; }
+      .rq-question .qr-body { padding: 0; }
       .rq-remove { background: transparent; border: 1px solid color-mix(in srgb, var(--muted) 27%, transparent); color: var(--muted); font-size: 0.6rem; padding: 0.15rem 0.45rem; border-radius: 2px; cursor: pointer; font-family: 'Share Tech Mono', monospace; transition: all 0.2s; }
       .rq-remove:hover { border-color: var(--red, #ff4444); color: var(--red, #ff4444); background: transparent; box-shadow: none; }
       .rq-drill-btn { display: inline-block; font-size: 0.72rem; letter-spacing: 0.2em; color: var(--cyan); border: 1px solid color-mix(in srgb, var(--cyan) 47%, transparent); padding: 0.35rem 0.9rem; border-radius: 2px; text-decoration: none; transition: all 0.2s; }
@@ -176,7 +179,6 @@
         .reset-row { flex-direction: column; align-items: center; }
         .reset-btn { width: 100%; max-width: 320px; text-align: center; }
         .buzzer-grid { grid-template-columns: repeat(3, 1fr); }
-        .rq-question { white-space: normal; }
         .rq-item { flex-wrap: wrap; }
         .history-bars { gap: 0.3rem; overflow-x: auto; padding-bottom: 0.5rem; }
         .h-bar-date { font-size: 0.5rem; }
@@ -212,6 +214,7 @@
 
       <div id="history-section" class="history-section" style="display:none"></div>
       <div id="buzzer-section" class="buzzer-section" style="display:none"></div>
+      <div id="review"></div>
       <div id="review-queue-section" class="rq-section"></div>
 
       <div id="saved" class="sv-section">
@@ -245,7 +248,9 @@
       <footer>Science Bowl Practice &nbsp;·&nbsp; STUDY HARD. KNOW MORE. WIN.</footer>
     </div>
 
+    <script src="/question.js"></script>
     <script src="/bookmarks.js"></script>
+    <script src="/explain.js"></script>
     <script src="/Flashcards.js"></script>
     <script>
       var SUBJECTS = ['Biology', 'Chemistry', 'Physics', 'Earth Science', 'Energy', 'Math'];
@@ -535,25 +540,26 @@
         if (q.length === 0) {
           html += '<p class="rq-empty">Review queue is empty — missed questions are added here after practice.</p>';
         } else {
-          html += '<div class="rq-list">';
+          html += '<p class="recap-note">Click a question to see the right answer and why.</p><div class="rq-list">';
           q.forEach(function(item, i) {
             var color = RQ_SUBJECT_COLORS[item.subjectName] || 'var(--muted)';
             var label = RQ_SUBJECT_LABELS[item.subjectName] || item.subjectName;
-            var raw = item.question || '';
-            var wIdx = raw.indexOf('W) ');
-            var display = (wIdx > 0 ? raw.slice(0, wIdx).trim() : raw);
-            if (display.length > 90) display = display.slice(0, 90) + '…';
             html +=
               '<div class="rq-item">' +
                 '<span class="rq-subject" style="color:' + color + ';border:1px solid ' + color + '55;text-shadow:0 0 6px ' + color + '">' + label + '</span>' +
-                '<span class="rq-question">' + display + '</span>' +
-                '<button class="rq-remove" onclick="removeRQItem(' + i + ')">✕</button>' +
+                '<div class="rq-question"></div>' +
+                '<button class="rq-remove" aria-label="Remove from review queue" onclick="removeRQItem(' + i + ')">✕</button>' +
               '</div>';
           });
           html += '</div>';
           html += '<a href="/Practice/" class="rq-drill-btn">DRILL ALL →</a>';
         }
         el.innerHTML = html;
+        el.querySelectorAll('.rq-question').forEach(function(slot, i) {
+          slot.appendChild(SBExplain.card({
+            level: q[i].level, subject: q[i].subjectName, question: q[i].question || '', answer: q[i].correctAnswer
+          }));
+        });
       }
 
       // ── Saved (bookmarks) ───────────────────────────────────────────────────
@@ -627,7 +633,7 @@
                 (b.level ? ' · ' + svEsc(b.level) : '') + ' · ' + svEsc(svSubj(b.subject).toUpperCase()) + '</div>' +
               '<div class="sv-front">' + svEsc(svFront(b)) + '</div>' +
             '</div><button class="bm-btn saved sv-rm" data-remove="' + svEsc(b.id) + '" title="Remove from saved">★ REMOVE</button></div>' +
-            '<div class="sv-back">' + (isQ ? 'Answer: ' : '') + svEsc(b.back || '—') +
+            '<div class="sv-back">' + (isQ ? 'Answer: ' : '') + svEsc((isQ ? SBExplain.answerOf(b.level, b.subject, b.front, b.back) : b.back) || '—') +
               (b.extra ? '<div class="sv-extra">' + svEsc(b.extra) + '</div>' : '') + '</div>' +
             '<div class="sv-hint">TAP TO ' + (isQ ? 'SHOW ANSWER' : 'SHOW DEFINITION') + '</div>' +
           '</div>';
@@ -638,7 +644,17 @@
         var rm = e.target.closest('[data-remove]');
         if (rm) { SBBookmarks.remove(rm.getAttribute('data-remove')); svRender(); return; }
         var item = e.target.closest('.sv-item');
-        if (item) item.classList.toggle('open');
+        if (!item || e.target.closest('.why')) return;
+        item.classList.toggle('open');
+        // Saved questions get the WHY? box too.
+        var id = item.querySelector('[data-remove]').getAttribute('data-remove');
+        var b = SBBookmarks.all().filter(function (x) { return x.id === id; })[0];
+        if (b && b.type === 'question' && item.classList.contains('open') && !item.querySelector('.why')) {
+          item.appendChild(SBExplain.box({
+            level: SBExplain.levelOf(b.level, b.subject, b.front), subject: b.subject, question: b.front,
+            answer: SBExplain.answerOf(b.level, b.subject, b.front, b.back), open: true
+          }));
+        }
       });
 
       // ── Performance summary ─────────────────────────────────────────────────
@@ -781,6 +797,7 @@
       renderRQ();
       svRender();
       if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
+      if (location.hash === '#review') document.getElementById('review').scrollIntoView();
 
     </script>
     <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js',{scope:'/'});</script>

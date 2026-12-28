@@ -765,6 +765,7 @@
   <script src="/settings.js"></script>
   <script src="/question.js"></script>
   <script src="/topics.js"></script>
+  <script src="/explain.js"></script>
   <script>
   // ── CONFIG ──────────────────────────────────────────────────────────────────
   // After running "npx partykit deploy", update this to your deployed host:
@@ -804,6 +805,7 @@
   let ansTimerId = null, ansLeft = 5, curAnsTime = 5;
   let teamLock = { my: false, en: false };
   let asked = new Set();
+  let matchLog = [];            // questions seen this match, for the list at the end
   let subjectNames = new Set();
 
   const ALL_SUBS = ['Math','Physics','Chemistry','Biology','EarthSpace','Energy'];
@@ -1461,7 +1463,25 @@
   }
 
   // ── GAME HANDLERS ────────────────────────────────────────────────────────────
+  function logQuestion(isBonus) {
+    matchLog.push({ level: settings.level || 'HS', subject: curQ.subject, question: curQ.text, bonus: isBonus,
+      tag: (isBonus ? 'BONUS · ' : '') + 'NOBODY GOT IT', tone: 'none' });
+  }
+  // Note who got it. Your own miss stays even if someone else gets it after you.
+  function logResult(data, correct) {
+    const q = matchLog[matchLog.length - 1];
+    if (!q) return;
+    if (data.correctAnswer) q.answer = data.correctAnswer;
+    const mine = !!data.playerId && data.playerId === me?.id;
+    if ((q.mine && !mine) || (!correct && !mine)) return;
+    const who = mine ? 'YOU' : (players.get(data.playerId)?.name || data.playerName || 'PLAYER');
+    q.tag = (q.bonus ? 'BONUS · ' : '') + who + (correct ? ' GOT IT' : ' MISSED IT');
+    q.tone = mine ? (correct ? 'good' : 'bad') : 'none';
+    q.mine = mine;
+  }
+
   function handleGameStarted(data) {
+    matchLog = [];
     settings = data.settings || settings;
     gTotalRounds = settings.rounds || 20;
     asked.clear();
@@ -1483,6 +1503,7 @@
     gTotalRounds = data.totalRounds || gTotalRounds;
     curQ = { id: data.questionId, text: data.questionText, type: data.qType, subject: data.subject };
     asked.add(curQ.text); // everyone keeps track, in case they become host
+    logQuestion(false);
     iAmBuzzer = false;
     bonusPending = null; bonus = null;
     pickedMC = '';
@@ -1536,6 +1557,7 @@
   }
 
   function handleAnswerResult(data) {
+    logResult(data, !!data.correct);
     stopAnsTimer();
     hideAnswer();
     eid('who-buzzing').style.display = 'none';
@@ -1595,6 +1617,7 @@
   function handleBonusLoaded(data) {
     curQ = { id: data.questionId, text: data.questionText, type: data.qType, subject: data.subject };
     asked.add(curQ.text);
+    logQuestion(true);
     bonusPending = null;
     bonus = { team: data.team, playerId: data.playerId };
     iAmBuzzer = false;
@@ -1693,6 +1716,7 @@
   }
 
   function handleBonusResult(data) {
+    logResult(data, !!data.correct);
     stopBuzzTimer();
     stopReadAloud();
     hideAnswer();
@@ -1738,6 +1762,7 @@
   }
 
   function handleAnswerTimeout(data) {
+    logResult(data, false);
     stopAnsTimer();
     hideAnswer();
     eid('who-buzzing').style.display = 'none';
@@ -1798,6 +1823,7 @@
     // We may have already ended this toss-up ourselves because both teams
     // missed it. Don't overwrite that result with "nobody buzzed".
     if (gPhase === 'RESULT') return;
+    logResult({ correctAnswer: data.correctAnswer }, false);
     stopBuzzTimer();
     stopReadAloud();
     myScore = data.scores.my;
@@ -1849,9 +1875,11 @@
       <div class="go-stats">Rounds played: ${data.round || gRound}</div>
       ${identity && !isSpectator() ? `<div style="margin-top:1rem"><a href="/Player/" class="stats-link">📊 SEE YOUR CAREER STATS</a></div>` : ''}
       <div id="match-report"></div>
+      <div id="match-recap"></div>
       <button onclick="location.href='/Online/'" style="margin-top:2rem;font-size:1rem;padding:0.7rem 2.5rem;border-color:var(--cyan);color:var(--cyan);">
         ↺ PLAY AGAIN
       </button>`;
+    if (window.SBExplain) eid('match-recap').appendChild(SBExplain.recap(matchLog));
     eid('game-over').style.display = 'block';
     renderMatchReport();
     beep(teamWon || tied ? 880 : 220, 450);

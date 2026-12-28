@@ -72,6 +72,15 @@ let bzRound = 0;
 let bzMyScore = 0;
 let bzEnScore = 0;
 const bzAsked = new Set();
+// Every question asked this match, for the list at the end.
+const bzLog = [];
+// Your own result always wins: a teammate or opponent getting it afterwards
+// doesn't hide the fact that you missed it.
+function bzNote(tag, tone, mine) {
+  const q = bzLog[bzLog.length - 1];
+  if (!q || (q.mine && !mine)) return;
+  Object.assign(q, { tag, tone, mine });
+}
 const bzStats = { buzzed: 0, correct: 0, wrong: 0, noAnswer: 0 };
 
 let bzCurQ = '';
@@ -286,6 +295,7 @@ function bzLoad() {
   bzCurQ      = key;
   bzCurAnswer = pick.data[key];
   bzCurType   = key.includes('W)') ? 'MC' : 'OE';
+  bzLog.push({ level: bzLevel, subject: bzCurSubjName, question: key, answer: bzCurAnswer, tag: 'NOBODY GOT IT', tone: 'none' });
 
   $('q-subject').textContent = `[ ${bzCurSubjName.toUpperCase()} · ${bzCurType === 'MC' ? 'MULTIPLE CHOICE' : 'OPEN ENDED'} ]`;
 
@@ -488,6 +498,7 @@ function bzBotAnswer(bot, correct) {
   if (correct) {
     if (bot.team === 'my') bzMyScore += 4;
     else                   bzEnScore += 4;
+    bzNote(`${bot.name} GOT IT`, 'none');
     $('bot-msg').textContent = '✓ CORRECT  +4';
     $('bot-overlay').style.borderColor = 'var(--green)';
     $('bot-overlay').style.boxShadow   = '';
@@ -684,6 +695,7 @@ function bzTimeout() {
   if (!bzAudioMode) $('q-text').style.visibility = '';
   const memberId = bzMatchType === 'h2h' ? (bzActivePlayer === 1 ? 'p1' : 'p2') : 'you';
   bzMember(memberId, 'idle');
+  bzNote(bzMatchType === 'h2h' ? `P${bzActivePlayer} MISSED IT` : 'YOU MISSED IT', 'bad', true);
 
   if (bzMatchType === 'h2h') {
     // In H2H, timing out = wrong answer: opponent gets a chance
@@ -732,6 +744,7 @@ function bzConfirm() {
   bzMember(memberId, ok ? 'ok' : 'fail');
 
   const isP2 = bzMatchType === 'h2h' && bzActivePlayer === 2;
+  bzNote((bzMatchType === 'h2h' ? `P${bzActivePlayer}` : 'YOU') + (ok ? ' GOT IT' : ' MISSED IT'), ok ? 'good' : 'bad', true);
 
   if (ok) {
     if (isP2) bzEnScore += 4; else bzMyScore += 4;
@@ -902,6 +915,7 @@ function bzGameOver() {
     <button onclick="location.reload()" style="margin-top:2rem;font-size:1rem;padding:0.7rem 2.5rem;border-color:var(--cyan);color:var(--cyan);">
       ↺ PLAY AGAIN
     </button>`;
+  if (window.SBExplain) $('game-over').appendChild(SBExplain.recap(bzLog));
   $('game-over').style.display = 'block';
   beep(bzMyScore >= bzEnScore ? 880 : 220, 450);
 }
