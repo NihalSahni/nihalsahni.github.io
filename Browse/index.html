@@ -11,20 +11,20 @@
   <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Browse the full bank of real questions from official National Science Bowl sets. Filter by level and subject, then tap any question to reveal the answer." />
-  <meta name="keywords" content="science bowl questions list, browse science bowl questions, science bowl question bank, science bowl answer key" />
+  <meta name="description" content="Browse nearly 4,000 Science Bowl questions from official NSB sets. Filter by level, subject and study topic, or search, then tap one for the answer and why." />
+  <meta name="keywords" content="science bowl questions list, browse science bowl questions, science bowl question bank, science bowl answer key, science bowl questions and answers, science bowl questions with explanations, science bowl questions by topic" />
   <link rel="canonical" href="https://sciencebowlpractice.org/Browse/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sciencebowlpractice.org/Browse/" />
   <meta property="og:site_name" content="Science Bowl Practice" />
-  <meta property="og:title" content="Browse Questions — Science Bowl Practice" />
-  <meta property="og:description" content="Browse the full bank of real questions from official National Science Bowl sets, filtered by level and subject." />
+  <meta property="og:title" content="Science Bowl Questions With Answers Explained" />
+  <meta property="og:description" content="Search the full bank of nearly 4,000 questions from official National Science Bowl sets. Tap any question to see the answer, a short explanation and links to study topics." />
   <meta property="og:image" content="https://sciencebowlpractice.org/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://sciencebowlpractice.org/og-image.jpg" />
-  <meta name="twitter:title" content="Browse Questions — Science Bowl Practice" />
-  <meta name="twitter:description" content="Browse the full bank of real questions from official National Science Bowl sets, filtered by level and subject." />
-  <title>Browse Questions — Science Bowl Practice</title>
+  <meta name="twitter:title" content="Science Bowl Questions With Answers Explained" />
+  <meta name="twitter:description" content="Search the full bank of nearly 4,000 questions from official National Science Bowl sets. Tap any question to see the answer, a short explanation and links to study topics." />
+  <title>Science Bowl Questions With Answers Explained</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
   <link rel="manifest" href="/manifest.json" />
@@ -150,7 +150,7 @@
     "url": "https://sciencebowlpractice.org/Browse/",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web Browser",
-    "description": "Browse the full bank of real questions from official National Science Bowl sets, filtered by level and subject. Tap any question to reveal the answer.",
+    "description": "Browse the full bank of nearly 4,000 questions from official National Science Bowl sets, filtered by level, subject and study topic. Tap any question to see the answer and an explanation.",
     "learningResourceType": "Practice Problem",
     "educationalLevel": ["Middle School", "High School"],
     "teaches": ["Biology", "Chemistry", "Physics", "Earth and Space Science", "Energy", "Math"],
@@ -184,7 +184,7 @@
       Read through more than 3,800 real Science Bowl questions from official
       National Science Bowl sets, for both middle school and high school.
       Pick a level and subject, search for a keyword, and tap any question to
-      check your answer. It's the fastest way to see what each subject really asks.
+      see the answer and a short explanation of why it's right. It's the fastest way to see what each subject really asks.
     </p>
 
     <div class="related-links-panel" style="margin-top:0;margin-bottom:1.5rem">
@@ -248,8 +248,10 @@
       <div class="panel-label" id="about-bank">ABOUT THIS QUESTION BANK</div>
       <p>
         Every question here comes from official National Science Bowl question
-        sets released by the U.S. Department of Energy, so the wording and
-        difficulty match what you'll hear at a real regional competition.
+        sets released by the U.S. Department of Energy, so the style and
+        difficulty match what you'll hear at a real regional competition. A few
+        dozen have been corrected or updated where the original was wrong,
+        unclear or out of date.
         Multiple-choice questions use the official W, X, Y, Z answer letters,
         and the rest are short answer, just like toss-ups and bonuses in a match.
       </p>
@@ -405,6 +407,12 @@
       render();
     });
 
+    // /Browse/?q=mitosis opens with that search already typed in.
+    const startQuery = new URLSearchParams(location.search).get('q');
+    if (startQuery) {
+      document.getElementById('search-input').value = startQuery;
+      searchTerm = startQuery.toLowerCase().trim();
+    }
     render();
   </script>
   <script src="/level.js"></script>
