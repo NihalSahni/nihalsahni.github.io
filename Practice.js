@@ -289,31 +289,9 @@ function checkAndShowAnswer() {
 
   const correctAnswer = currentSubject[currentQuestion];
 
-  function normalize(s) {
-    return s.toLowerCase().replace(/\s*(,|and)\s*/g, ",").replace(/[^a-z0-9,]/g, " ").replace(/\s+/g, " ").trim();
-  }
-
-  function levenshtein(a, b) {
-    const dp = Array.from({ length: a.length + 1 }, (_, i) =>
-      Array.from({ length: b.length + 1 }, (_, j) => i || j)
-    );
-    for (let i = 1; i <= a.length; i++)
-      for (let j = 1; j <= b.length; j++)
-        dp[i][j] = a[i-1] === b[j-1] ? dp[i-1][j-1] : 1 + Math.min(dp[i-1][j], dp[i][j-1], dp[i-1][j-1]);
-    return dp[a.length][b.length];
-  }
-
-  function fuzzyMatch(a, b) {
-    const na = normalize(a), nb = normalize(b);
-    if (na === nb) return true;
-    if (nb.length <= 4) return false;
-    const threshold = Math.max(2, Math.floor(Math.max(na.length, nb.length) * 0.2));
-    return levenshtein(na, nb) <= threshold;
-  }
-
-  const isCorrect =
-    fuzzyMatch(currentAnswer, correctAnswer) ||
-    (questionType === "OE" && normalize(currentAnswer) === normalize(correctAnswer));
+  const isCorrect = SBGrade.check({
+    type: questionType, given: currentAnswer, answer: correctAnswer, question: currentQuestion,
+  });
 
   if (isCorrect) { currentStreak++; bestStreak = Math.max(bestStreak, currentStreak); }
   else { currentStreak = 0; }

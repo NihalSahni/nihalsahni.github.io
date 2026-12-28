@@ -1,23 +1,11 @@
 // ── Science Bowl Online Arena — Game Room (Cloudflare Durable Object) ─────────
 
 import { hasBlockedWord } from './blocklist.js';
+import '../grade.js'; // sets globalThis.SBGrade
 
-function fuzzyMatch(a, b) {
-  const norm = s => s.toLowerCase().replace(/[^a-z0-9]/g, ' ').replace(/\s+/g, ' ').trim();
-  const na = norm(a), nb = norm(b);
-  if (na === nb) return true;
-  if (nb.length <= 3) return false;
-  const thr = Math.max(2, Math.floor(Math.max(na.length, nb.length) * 0.25));
-  return lev(na, nb) <= thr;
-}
-
-function lev(a, b) {
-  const dp = Array.from({ length: a.length + 1 }, (_, i) =>
-    Array.from({ length: b.length + 1 }, (_, j) => i || j));
-  for (let i = 1; i <= a.length; i++)
-    for (let j = 1; j <= b.length; j++)
-      dp[i][j] = a[i-1] === b[j-1] ? dp[i-1][j-1] : 1 + Math.min(dp[i-1][j], dp[i][j-1], dp[i-1][j-1]);
-  return dp[a.length][b.length];
+// Same checker the Practice and Buzzer pages use, so every mode scores alike.
+function isRight(given, q) {
+  return globalThis.SBGrade.check({ type: q.type, given: String(given || ''), answer: q.answer, question: q.text });
 }
 
 // Must match readingTimeFor() and the 2.2s result pause in Online/index.html,
@@ -303,7 +291,7 @@ export class GameRoom {
         if (this.phase !== 'PLAYER_ANSWERING') return;
         if (ws !== this.buzzedWs) return;
         if (msg.questionId !== this.currentQuestion?.id) return;
-        const correct = fuzzyMatch(String(msg.answer || ''), this.currentQuestion.answer);
+        const correct = isRight(msg.answer, this.currentQuestion);
         if (correct) {
           if (this.buzzedTeam === 'my') this.scores.my += 4; else this.scores.en += 4;
           const s = this.statFor(player);
@@ -430,7 +418,7 @@ export class GameRoom {
   finishBonus(answer) {
     if (this.phase !== 'BONUS') return;
     const team = this.bonusTeam, playerId = this.bonusPlayerId;
-    const correct = answer !== '' && fuzzyMatch(answer, this.currentQuestion.answer);
+    const correct = answer !== '' && isRight(answer, this.currentQuestion);
     this.bonusStats[team].total++;
     if (correct) { this.scores[team] += BONUS_POINTS; this.bonusStats[team].right++; }
     this.clearBonus();
