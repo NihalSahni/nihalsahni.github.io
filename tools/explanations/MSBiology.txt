@@ -1,0 +1,408 @@
+0|"Chemo-" means chemical. Chemotrophs get energy from chemicals like sulfur instead of from sunlight.|Bacteria
+1|Mitochondria use oxygen to make energy. Without them, a cell has to make energy without oxygen, which leaves lactic acid.|Mitochondria; Cellular Respiration (Basic)
+2|"Epi-" means upon. It's the sunlit top 200 meters of the open ocean.|Ocean Layers & Zones
+3|Enzymes speed up reactions in living things without being used up. Most are proteins.|Enzymes (Basic)
+4|Blood picks up oxygen in the lungs and comes back to the left atrium first.|Human Circulatory System
+5|Bryophytes, such as mosses, have no tubes for moving water, so they stay small.|Plant Kingdom
+6|Archaea and bacteria are both prokaryotes, so neither one has a nucleus.|Classification of Organisms; Bacteria
+7|Cardiac means heart. This muscle beats without you thinking about it.|Human Circulatory System; Muscle Tissue
+8|"Hydro-" means water. Hydrolases use a water molecule to split things apart.|Enzymes (Basic)
+9|In liver cells, the smooth endoplasmic reticulum breaks down toxins and drugs.|Cell Structure
+10|A community is all the different living things in one place. A population is only one species.|Ecosystems & Food Webs
+11|When there's enough product, it shuts off its own production, like a thermostat turning off the heat.|Homeostasis; Enzymes (Basic)
+12|In the knuckle, an oval end fits into a matching hollow. The finger can bend and also move side to side.|Human Skeletal System
+13|Ribosomes read mRNA and link amino acids together into proteins.|Cell Structure
+14|Haploid cells, such as eggs and sperm, have one set of chromosomes. Diploid cells have two.|Meiosis; Genetics Basics
+15|Neurotransmitters, such as dopamine, cross the tiny gap between neurons.|Human Nervous System
+16|Leaves and buds grow from nodes. The stem between two nodes is called an internode.|Plant Kingdom
+17|A reflex happens before you can think, which protects you from harm.|Human Nervous System
+18|The nucleolus is a dark spot in the nucleus where ribosome parts are made.|Cell Structure
+19|The platypus and the echidna are the only mammals that lay eggs.|Mammals
+20|Remember "M for middle." Metaphase is when they line up.|Mitosis (Basic)
+21|Hirudinea are leeches, which are segmented worms related to earthworms.|Animal Kingdom
+22|The retina at the back of the eye has rods and cones that turn light into nerve signals.|Human Nervous System; Sensory Systems
+23|The Gram stain is used on true bacteria, which are the domain Bacteria (also called Eubacteria).|Bacteria; Classification of Organisms
+24|Fungi can't make their own food. They release enzymes and soak up what gets digested.|Fungi (Basic)
+25|The peripheral nervous system is all the nerves outside the brain and spinal cord.|Human Nervous System
+26|DNA is a long molecule whose order of bases spells out instructions.|DNA & Heredity
+27|Chromosomes stay in the nucleus, so that's where they're copied.|Mitosis (Basic); Cell Structure
+28|Flagella are whip-like tails that spin to push a bacterium along.|Bacteria
+29|Gametes have half the usual number: 42 ÷ 2 = 21. That's called haploid.|Meiosis; Genetics Basics
+30|A tick on a dog is an example. The tick gets food, and the dog is harmed.|Symbiosis
+31|Barnacles riding on a whale are an example. They get a ride, and the whale doesn't care.|Symbiosis
+32|The glomerulus is a ball of tiny blood vessels where filtering starts.|Excretory System
+33|Your left and right sides are close to mirror images.|Animal Kingdom
+34|Vestigial parts are leftovers from ancestors, such as a whale's tiny hip bones.|Natural Selection; Evolution & Natural Selection
+35|The stamen is the male part, and its tip (the anther) makes pollen.|Plant Kingdom; Plant Reproduction
+36|The cell wall is a stiff layer outside the membrane. Animal cells have only the membrane.|Cell Structure
+37|The patella protects the front of the knee.|Human Skeletal System
+38|Enamel is the hard outside, dentin is under it, and pulp in the center has the nerves.|Human Digestive System
+39|The femur is the longest and strongest bone in the body.|Human Skeletal System
+40|Chemicals called neurotransmitters carry the message across the synapse.|Human Nervous System
+41|Ribosomes are the protein factories. Some float free and some sit on the rough ER.|Cell Structure
+42|The placenta passes food and oxygen to the baby through the umbilical cord.|Mammals
+43|The patella is the kneecap.|Human Skeletal System
+44|The pulmonary vein brings oxygen-rich blood back to the heart, which pumps it to the body.|Human Circulatory System
+45|Roots take in water, stems hold the plant up, and leaves make food.|Plant Kingdom
+46|Root hairs are tiny threads that give the root much more surface for soaking up water.|Transpiration & Plant Transport
+47|Water leaves through tiny pores called stomata, and that pulls more water up from the roots.|Transpiration & Plant Transport
+48|Mushrooms are fungi, with no chlorophyll. They feed on dead things.|Fungi (Basic); Photosynthesis (Basic)
+49|Xylem carries water up from the roots. Phloem carries sugar.|Transpiration & Plant Transport
+50|Water climbs narrow tubes because it sticks to the walls and to itself. In tall plants, though, the main force is the pull from water evaporating at the leaves.|Transpiration & Plant Transport|!Oversimplified: the main force is the transpiration pull (cohesion-tension), not capillary action.
+51|Race is a social grouping, and no gene defines it. People everywhere share about 99.9% of their DNA.|DNA & Heredity
+52|With codominance, both colors show fully at the same time, instead of blending to gray.|Genetics Basics
+53|Hair and milk are the two main signs of a mammal.|Mammals
+54|In metaphase, the chromosomes line up in the middle, ready to be pulled apart.|Mitosis (Basic)
+55|A climax community is the stable last stage of succession, reached after a very long time.|Ecological Succession
+56|The order is kingdom, phylum, class, order, family, genus, species. Sharing a level means sharing everything above it.|Classification of Organisms
+57|Rainforests are warm and wet all year. They have over half of all species on land.|Biomes; Biodiversity & Extinction
+58|A lamprey has a round, sucking mouth with no jaw. Hagfish are jawless too.|Fish & Amphibians
+59|Polar bears live in the Arctic, and emperor penguins live in Antarctica, so they never meet.|Ecosystems & Food Webs; Biomes
+60|The crop is a pouch in the throat that lets birds eat fast and digest later.|Reptiles & Birds
+61|RNA uses uracil (U) where DNA uses thymine (T).|DNA & Heredity
+62|Chitin is a tough material made of linked sugars. Insects, crabs and fungi use it.|Arthropods; Fungi (Basic)
+63|The varicella zoster virus hides in nerve cells after chickenpox and can wake up years later.|Viruses (Basic)
+64|Cilia are short hairs that beat, and pseudopodia are "false feet" that stretch out.|Protists (Basic)
+65|The bird gets a meal and the mammal gets its pests removed, so both benefit.|Symbiosis
+66|Chemosynthesis makes food using energy from chemicals, not light.|Bacteria
+67|Influenza, or flu, is a virus. The other three come from bacteria.|Viruses (Basic); Bacteria
+68|The pelagic zone is open water. Sea stars crawl on the bottom.|Ocean Layers & Zones
+69|Epithelial tissue covers and lines surfaces, such as skin.|Human Body Systems
+70|Sharks have pores called ampullae of Lorenzini that sense the tiny electric fields of hidden fish.|Fish & Amphibians; Sensory Systems
+71|Maltose is two glucose units joined, so it's a disaccharide. The others are single building blocks.|Carbohydrates
+72|Stomata are the leaf's pores. Oxygen from photosynthesis and water vapor go out through them.|Transpiration & Plant Transport; Photosynthesis (Basic)
+73|Fermentation is how yeast gets energy when there's no oxygen. It makes alcohol and CO₂.|Cellular Respiration (Basic); Fungi (Basic)
+74|Eyelashes catch dust and make you blink when something touches them.|Human Body Systems
+75|The small intestine has millions of tiny bumps called villi that soak up nutrients.|Human Digestive System
+76|The taiga, or boreal forest, circles the north across Canada and Russia.|Biomes
+77|"Optic" means about sight. The optic nerve runs from the back of the eye to the brain.|Human Nervous System
+78|"Ascending" means going up: from the urethra to the bladder to the kidneys.|Excretory System
+79|In an allergy, the immune system attacks something harmless, like pollen.|Human Immune System (Basic)
+80|Mosses have no tubes for carrying water. Ferns, oaks and conifers do.|Plant Kingdom
+81|A karyotype shows all the chromosomes in pairs, so extra or missing ones are easy to spot.|Genetics Basics
+82|Insects have a head, a thorax and an abdomen. Legs and wings attach to the thorax.|Arthropods
+83|There have been five big ones. The one 66 million years ago killed most dinosaurs.|Biodiversity & Extinction
+84|With no nucleus, a bacterium can start making protein while the RNA is still being copied.|Bacteria; Classification of Organisms
+85|Chloroplasts are green because of chlorophyll, which catches light.|Photosynthesis (Basic); Cell Structure
+86|These "heart strings" keep the valves from flipping backward when the heart squeezes.|Human Circulatory System
+87|A cell is about 70% water.|Cell Structure
+88|Fungi have walls of chitin, and plants have walls of cellulose.|Fungi (Basic)
+89|A mushroom is the part of a fungus that makes spores.|Fungi (Basic)
+90|Pheromones are scents that send messages, such as an ant trail to food.|Arthropods; Animal Behavior
+91|Iron in hemoglobin holds the oxygen. With too little iron, you feel tired.|Blood & Circulatory Fluids
+92|"Erythro-" means red and "-cyte" means cell. They're red blood cells.|Blood & Circulatory Fluids
+93|These three tiny bones (hammer, anvil and stirrup) pass sound from the eardrum to the inner ear.|Sensory Systems
+94|"Pro-" means before and "karyo-" means nucleus.|Bacteria; Cell Structure
+95|Chlorophyll absorbs red and blue light and reflects green.|Photosynthesis (Basic)
+96|Phloem moves sugar from the leaves to the rest of the plant. Think "phloem flows with food."|Transpiration & Plant Transport
+97|Red blood cells are packed with hemoglobin, which holds oxygen.|Blood & Circulatory Fluids
+98|The aorta carries blood straight out of the left ventricle. It's about an inch wide.|Human Circulatory System
+99|Cowpox is a mild cousin of smallpox, so it taught the body to fight both.|Human Immune System (Basic); Viruses (Basic)
+100|Endocrine glands release hormones into the blood.|Human Body Systems; Endocrine System
+101|"Bi-" means two and "nom-" means name. An example is Homo sapiens.|Classification of Organisms
+102|Chordates have a notochord at some stage. In vertebrates, a backbone replaces it.|Animal Kingdom; Classification of Organisms
+103|Capillaries are only one cell thick, so gases can pass through their walls.|Human Circulatory System
+104|Chimps usually have one baby at a time and care for it for years. The others make hundreds or more.|Reproductive Strategies; Mammals
+105|Primary structure is just the order of amino acids, so swapping one changes it.|Protein Structure
+106|Cotyledons are seed leaves that store food. (In corn, most of the food is in the endosperm.)|Plant Kingdom; Plant Reproduction
+107|Every green plant has lots of Rubisco, the enzyme that grabs CO₂ for photosynthesis.|Photosynthesis (Basic)
+108|Serum is plasma after a clot forms. Fibrinogen gets used up making the clot.|Blood & Circulatory Fluids
+109|A jump in LH makes the ovary release an egg.|Endocrine System
+110|Without vitamin C, you can't make strong collagen, so gums bleed. Sailors ate citrus to prevent it.|Human Body Systems
+111|Polar bears live only in the Arctic, at the other end of the Earth.|Biomes
+112|Every chordate has a notochord, a flexible rod down its back, at some point in life.|Animal Kingdom
+113|Cartilage is the bendy stuff in your nose and ears. Both fish have gills, and only bony fish have gill covers (opercula).|Fish & Amphibians
+114|Bacteria in soil and roots turn nitrogen gas into ammonia, which plants can use.|Carbon & Nitrogen Cycles
+115|An exoskeleton is waterproof, so it lowers the risk of drying out. That's an advantage.|Arthropods
+116|Viruses do have genes and do evolve. But they can't reproduce without a host cell, and they don't use energy on their own.|Viruses (Basic)
+117|Aa × Aa gives 25% AA, 50% Aa and 25% aa. AA and aa are homozygous, for 50%.|Genetics Basics
+118|"Binary" means two. The cell copies its DNA and splits in half.|Bacteria
+119|The iris is the colored ring that opens and closes the pupil.|Sensory Systems
+120|"Tetra-" means four and "-pod" means foot.|Animal Kingdom
+121|The brain runs mostly on glucose, a simple sugar.|Human Nervous System
+122|The trachea carries air from your throat to your lungs.|Human Respiratory System
+123|The organ of Corti in the inner ear has hair cells that turn sound into nerve signals.|Sensory Systems
+124|"Motile" comes from the Latin word for move.|Bacteria
+125|Bacillus means rod-shaped, coccus means round, and spirillum means spiral.|Bacteria
+126|"Aves" is Latin for birds. "Aviation" comes from the same root.|Reptiles & Birds
+127|Gastropods are snails and slugs, which have no backbone.|Animal Kingdom
+128|Plants catch sunlight, and nearly everything else eats plants or something that ate them.|Ecosystems & Food Webs; Energy in Living Systems
+129|"Photo-" means light. The plant bends toward it.|Phototropism & Plant Responses
+130|Fish use air bladders to float. Tadpoles use gills, and adult amphibians use lungs and skin.|Fish & Amphibians
+131|Insects show this best. Spiders have only two parts, because their head and thorax are joined.|Arthropods
+132|"Chondro-" means cartilage and "ichthyes" means fish.|Fish & Amphibians
+133|The malaria parasite lives inside red blood cells and liver cells. (Shigella is a bacterium that also gets into cells, so this question isn't perfect.)|Protists (Basic)|!Debatable: Shigella also lives inside cells, and malaria is the disease, not the organism.
+134|Canines are the pointed teeth. Incisors cut, and molars grind.|Mammals; Human Digestive System
+135|A centipede is an arthropod with legs. Planarians and flukes are flatworms, and leeches are segmented worms.|Arthropods; Animal Kingdom
+136|A peptide bond joins amino acids, which is why a chain of them is a polypeptide.|Protein Structure
+137|"Canine" also means dog. These teeth are long in meat eaters.|Mammals
+138|There are two on top and two on the bottom.|Human Digestive System
+139|"Geo-" means Earth. Roots grow down and stems grow up.|Phototropism & Plant Responses
+140|"Mono-" means one and "di-" means two. A cotyledon is a seed leaf.|Plant Kingdom
+141|Lipids are fats and oils, and butter is mostly fat.|Lipids
+142|Veins carry blood to the heart, and arteries carry it away.|Human Circulatory System
+143|DNA wraps around proteins called histones to fit in the nucleus.|DNA & Heredity
+144|Bacteria are prokaryotes. Their DNA floats in the cell.|Bacteria
+145|Homo sapiens is Latin for "wise human."|Classification of Organisms
+146|"Amphi-" means both and "bios" means life: they live both ways.|Fish & Amphibians
+147|Fish came first, then insects, reptiles, and mammals about 225 million years ago.|Evolution & Natural Selection; Geologic Time (Basic)
+148|Endotherms are warm-blooded. They make their own heat, so their temperature stays steady.|Thermoregulation; Mammals
+149|Kidneys, bladder and skin help the body get rid of waste.|Excretory System
+150|Blood carries food and oxygen to cells that are too far from the outside.|Human Circulatory System
+151|Extremophiles love extreme places, like water near 100°C or hotter.|Bacteria; Adaptations
+152|Many archaea live in hot springs, very salty lakes and deep vents.|Classification of Organisms
+153|The egg and the sperm each bring half of the chromosomes.|Genetics Basics
+154|In 1665, Hooke looked at cork and named the tiny boxes "cells." Leeuwenhoek later saw living ones.|Cell Theory
+155|The cell wall is stiff and made of cellulose.|Cell Structure
+156|A barnacle glues its head to a rock and waves its feathery legs to catch food.|Arthropods
+157|Phytoplankton are tiny floating organisms that photosynthesize. They make about half of the world's oxygen.|Ecosystems & Food Webs
+158|Invertebrates have no backbone. Bats, fish, eels, seahorses and farm animals all have one.|Animal Kingdom
+159|When dinoflagellates multiply quickly, they can color the water and release poison.|Protists (Basic)
+160|Jellyfish, corals and anemones sting animals and eat them.|Animal Kingdom
+161|The name rhinovirus comes from "rhino-," meaning nose.|Viruses (Basic)
+162|The hypothalamus controls temperature, hunger and thirst, and tells the pituitary gland what to do.|Human Nervous System; Homeostasis
+163|Animals with helpful traits survive and have more young, so those traits spread.|Natural Selection
+164|Three rounds make 2 × 2 × 2 = 8 molecules. The two original strands end up in 2 of them: 2/8 = 25%.|DNA & Heredity; DNA Structure
+165|Kangaroos, koalas and opossums are marsupials.|Mammals
+166|A sink uses or stores sugar. In summer, leaves make sugar, so they're a source.|Transpiration & Plant Transport
+167|Ostriches are birds, which have a backbone, so they're chordates.|Classification of Organisms; Reptiles & Birds
+168|Food goes down the esophagus to the stomach, then the small intestine (duodenum), then the colon.|Human Digestive System
+169|Mammary glands make milk to feed babies.|Mammals
+170|Sequoias make cones, not flowers.|Plant Kingdom
+171|The cerebrum handles thinking, senses and movements you choose to make.|Human Nervous System
+172|Chromatin is loose DNA and protein. It packs into chromosomes before the cell divides.|DNA & Heredity
+173|Humans have a backbone, so we're chordates, and mammals within that.|Classification of Organisms
+174|The Krebs cycle finishes breaking down what's left of glucose, and the CO₂ is what you breathe out.|Cellular Respiration (Basic)
+175|A line down a dragonfly's middle gives matching left and right halves.|Arthropods
+176|The placenta feeds the growing baby and takes away waste.|Mammals
+177|Diatoms are single-celled algae with glass-like shells. They have a nucleus.|Protists (Basic)
+178|The signal crosses the gap as a chemical.|Human Nervous System
+179|"Chloro-" means green. Chloroplasts turn light, water and CO₂ into sugar.|Photosynthesis (Basic)
+180|He used a simple microscope with one tiny lens and light. Electron microscopes came in the 1930s.|Cell Theory
+181|Alveoli are tiny air sacs wrapped in capillaries. You have hundreds of millions.|Human Respiratory System
+182|Keratin makes hair and nails, and hemoglobin carries oxygen. Both are chains of amino acids.|Protein Structure
+183|Lysosomes are the cell's recycling center.|Cell Structure
+184|Mendel saw that pea color didn't affect pea shape. (This works for genes that aren't close together on a chromosome.)|Genetics Basics
+185|"A" for artery, "A" for away.|Human Circulatory System
+186|Chloroplasts catch light and store its energy in sugar.|Photosynthesis (Basic)
+187|Cilia beat like oars, and flagella whip like tails. Mitochondria only make energy.|Cell Structure
+188|The central vacuole is a big water bag. When it's full, the plant stands up firmly.|Cell Structure
+189|The liver stores sugar as glycogen and lets it out when your blood sugar falls.|Human Digestive System; Homeostasis
+190|Carbon dioxide + water + light → sugar + oxygen.|Photosynthesis (Basic)
+191|A substrate is what an enzyme works on, and a reactant is what goes into a reaction. Hydrogen peroxide is both.|Enzymes (Basic)
+192|A microbiome is all the microbes living in one place. The ones in your gut help you digest food.|Bacteria; Human Digestive System
+193|The Eustachian tube opens when you swallow or yawn, which makes your ears pop. It really connects to the middle ear, not the inner ear.|Sensory Systems|!Mistake in the question: the Eustachian tube connects the MIDDLE ear, not the inner ear.
+194|Each cnidocyte shoots a tiny stinger when it's touched.|Animal Kingdom
+195|Mitosis makes two matching nuclei, and then the cell splits.|Mitosis (Basic)
+196|A vaccine trains your immune system before the real germ shows up.|Human Immune System (Basic)
+197|Reginald Punnett invented the square. It shows every way the parents' genes can combine.|Genetics Basics
+198|"Tetra-" means four. It's two chromosomes with two chromatids each.|Meiosis
+199|Endosperm is stored food, mostly starch. White flour is ground wheat endosperm.|Plant Kingdom; Plant Reproduction
+200|Most reptiles have two atria and one ventricle. Crocodiles have four chambers.|Reptiles & Birds
+201|Names ending in "-ose" are usually sugars, and sugars are carbohydrates.|Carbohydrates
+202|A food chain starts with a producer (phytoplankton) and moves up to bigger eaters.|Ecosystems & Food Webs
+203|Giraffes born with longer necks do better and pass that on. Stretching your neck doesn't change your genes.|Natural Selection
+204|A gene is like one recipe in the cookbook of DNA.|DNA & Heredity
+205|Bats and dolphins find food this way, even in the dark.|Adaptations; Animal Behavior
+206|Aa × Aa gives aa one time out of four.|Genetics Basics
+207|Stromatolites are layered rocks built by microbes. Some are about 3.5 billion years old.|Fossils (Basic)
+208|"Hyper-" means more. There's more salt outside, so water leaves the cell.|Osmosis & Diffusion (Basic)
+209|Water flows in and pushes on the cell wall. That firm state is called turgor.|Osmosis & Diffusion (Basic)
+210|They stick extra carbon groups onto DNA, so cells can't copy it properly. Some are used to treat cancer.|DNA & Heredity
+211|Lecithin has a water-loving head and oily tails. That's why egg yolk can mix oil and water in mayonnaise.|Lipids
+212|Each codon is three letters, such as AUG.|DNA & Heredity
+213|A biome is a large region with similar climate, plants and animals, such as a desert.|Biomes
+214|Two atria on top receive blood, and two ventricles on the bottom pump it out.|Human Circulatory System
+215|Bacteria turn purple or pink depending on how thick their walls are.|Bacteria
+216|Spiders, scorpions and ticks all have 8 legs. Insects have 6.|Arthropods
+217|The ratio is 3 dominant to 1 recessive. 2,001 × 3 = 6,003.|Genetics Basics
+218|"Poly-" means many and "saccharide" means sugar.|Carbohydrates
+219|The carboxyl group is −COOH, which is the "acid" in amino acid.|Protein Structure
+220|An ambidextrous person can use both hands equally well.|
+221|Starch is a long chain of glucose. Plants use it to store energy.|Carbohydrates
+222|Glucose loses electrons (oxidized), and oxygen gains them to become water (reduced).|Cellular Respiration (Basic)
+223|You need vitamin D to take in calcium. Without it, children's bones are soft and bend.|Human Skeletal System
+224|Fungi and bacteria break down dead things and return nutrients to the soil.|Decomposition & Nutrient Cycling
+225|Anthophyta are the flowering plants, with about 300,000 species.|Plant Kingdom
+226|Microtubules are about 25 nanometers wide, intermediate filaments 10 and microfilaments 7.|Cell Structure
+227|The first word is always the genus. Lupus is the species, and familiaris is the subspecies.|Classification of Organisms
+228|Ducks spread oil from a gland near the tail over their feathers, so water rolls off.|Adaptations; Reptiles & Birds
+229|Firs have needles and cones. The others drop broad leaves in fall.|Plant Kingdom
+230|Lungs remove CO₂, skin removes some salt and water as sweat, and kidneys make urine.|Excretory System; Human Body Systems
+231|"An-" means without and "oura" means tail: adult frogs have no tail.|Fish & Amphibians
+232|Fat has 9 calories per gram. Alcohol has 7, and protein and carbs have 4.|Lipids
+233|ATP is like a rechargeable battery for the cell.|ATP & Energy Currency
+234|"Entomo-" means insect. Don't mix it up with etymology, the study of words.|Arthropods
+235|A pairs with T, and C pairs with G, like rungs on a ladder.|DNA & Heredity
+236|"A" for apart: in anaphase they're pulled to opposite sides.|Mitosis (Basic)
+237|32 counts all four wisdom teeth. Many people have those removed.|Human Digestive System
+238|The esophagus is right by the heart, so it feels like your chest is burning.|Human Digestive System
+239|Cells use oxygen to release energy, so measuring oxygen shows how fast energy is used.|Cellular Respiration (Basic)
+240|The clumps of protein harm nerve cells, so memory fades.|Human Nervous System
+241|An onion bulb is a short stem wrapped in thick, food-storing leaves.|Plant Kingdom
+242|You need healthy people to compare with, or you can't tell whether the exposure mattered.|
+243|One loop goes to the lungs for oxygen, and the other goes to the body.|Human Circulatory System
+244|The immune system sees the new organ as a stranger. Patients take medicine to calm it.|Human Immune System (Basic)
+245|The red-sensing or green-sensing cones don't work normally, so the two colors look alike.|Sensory Systems; Color & Electromagnetic Waves
+246|Prokaryotic cells are simple and small. Bacteria and archaea are the two kinds.|Bacteria; Cell Structure
+247|Tonsils and the spleen are full of germ-fighting cells. The bladder holds urine.|Human Immune System (Basic)
+248|Smoking became common in the 1900s, and lung cancer deaths rose with it.|Cell Cycle & Cancer
+249|Franklin's X-ray picture, Photo 51, showed that DNA is a helix.|DNA & Heredity
+250|Monera held all the bacteria. It has since been split into Bacteria and Archaea.|Classification of Organisms
+251|The atria are the top chambers and the ventricles are the bottom ones.|Human Circulatory System
+252|Chelicerae are the mouthparts. In spiders, they end in fangs.|Arthropods
+253|An egg is released about two weeks before the next period starts.|Endocrine System
+254|Sundew leaves have sticky drops that look like dew. Insects get stuck and are digested.|Adaptations; Plant Kingdom
+255|Sodium rushes in, and then potassium flows out. That wave moves down the nerve.|Human Nervous System
+256|An autoclave uses hot steam under pressure to kill all microbes on tools.|Bacteria
+257|The pancreas does two jobs: digestive juice for the intestine and insulin for the blood.|Human Digestive System
+258|Birds are the only animals alive today with feathers.|Reptiles & Birds
+259|The worm's young live in cow muscle. Cooking the meat well kills them.|Symbiosis
+260|An earthworm's rings are its segments. Roundworms and hookworms (both nematodes) are smooth.|Animal Kingdom
+261|They have 4 pairs of legs, 1 pair of pedipalps and 1 pair of chelicerae.|Arthropods
+262|Chelicerae are at the front by the mouth and are used for biting or grabbing.|Arthropods
+263|Mitosis itself takes only about 1 to 2 hours. It's the whole cell cycle that takes about a day, so the listed answer looks wrong.|Mitosis (Basic)|!WRONG ANSWER: mitosis takes about 1 hour. The full cell cycle takes about 1 day.
+264|Remember PMAT.|Mitosis (Basic)
+265|Conjunctivitis is pink eye. The conjunctiva is the clear layer over the white of the eye.|Human Body Systems
+266|Nicotine goes right through the lining of the mouth, so chewing tobacco is addictive and can cause cancer.|Human Body Systems
+267|Xylem moves water up, and phloem moves sugar around.|Transpiration & Plant Transport
+268|Parenchyma cells are the plant's everyday cells for making and storing food.|Plant Kingdom
+269|The diaphragm pulls down and makes room, so air rushes into your lungs.|Human Respiratory System
+270|A vector carries a disease from one host to another. Mosquitoes do it when they bite.|Symbiosis; Viruses (Basic)
+271|Savannas are grasslands with a few trees and a long dry season when fires are common.|Biomes
+272|Multiply them: 40 × 10 = 400.|
+273|Electron microscopes can show the surface, shape, elements and crystal pattern, depending on which signals are measured.|
+274|If you bite it and get sick, it's poisonous. If it bites you and you get sick, it's venomous.|Adaptations; Arthropods
+275|Spinnerets squeeze out liquid silk that hardens into thread.|Arthropods
+276|A female fruit fly can lay about 500 eggs, and they hatch in about a day.|Arthropods; Reproductive Strategies
+277|The larvae need air and eat the yeast growing near the surface.|Arthropods
+278|DNA is wound around proteins called histones, like thread on spools.|DNA & Heredity
+279|One kind of aquatic rat has 92. Dogs have 78, elephants 56 and cats 38.|Genetics Basics
+280|Small changes give the virus a new look, so your old antibodies don't fit well.|Viruses (Basic); Human Immune System (Basic)
+281|A live vaccine uses a weakened germ. The other kind uses a killed germ or just a piece of one.|Human Immune System (Basic)
+282|Some kinds of fireflies are active in the daytime and don't light up as adults.|Arthropods
+283|Mushrooms are fungi, and fungi also use chitin. Some glow green at night.|Fungi (Basic)
+284|A monotreme is a mammal that lays eggs. The echidna is the other kind.|Mammals
+285|The gallbladder stores bile, and the urinary bladder stores urine.|Human Body Systems
+286|Exocytosis sends material out, and endocytosis brings it in. With only "out" working, the cell loses contents.|Cell Structure; Cell Membrane
+287|In late prophase, the spindle fibers grab the chromosomes at their kinetochores.|Mitosis (Basic)
+288|"Glyco-" means sugar and "-lysis" means splitting. Glucose is split into two pyruvates.|Cellular Respiration (Basic)
+289|Enzyme names often end in "-ase." Lactase breaks down lactose.|Enzymes (Basic)
+290|The plant gets nitrogen and the bacteria get sugar, so both win.|Symbiosis; Carbon & Nitrogen Cycles
+291|"Homeo-" means same. Sweating when you're hot is an example.|Homeostasis
+292|Plants use the nitrogen first, so they'd be the first to suffer. Then the animals that eat them would.|Carbon & Nitrogen Cycles; Ecosystems & Food Webs
+293|An adult sea star has five arms around a center, which is radial symmetry.|Animal Kingdom
+294|All five came from other places and spread quickly, crowding out native plants.|Biodiversity & Extinction
+295|Frogs have three: two atria and one ventricle.|Fish & Amphibians
+296|Both have segments and bristles (setae). Only arthropods have jointed legs and a hard outer shell.|Arthropods; Animal Kingdom
+297|The brain and spinal cord are made of neurons. Nerves are bundles outside them.|Human Nervous System
+298|Needles have a small surface and thick wax, so they lose little water when the ground is frozen.|Adaptations; Transpiration & Plant Transport
+299|All protists have a nucleus, but they feed in many ways, and only some have chlorophyll.|Protists (Basic)
+300|Growth hormone and thyroid hormone, for example, control how you grow. (Hormones also affect digestion, temperature and reproduction, so the other choices aren't really wrong.)|Endocrine System|!Ambiguous: hormones regulate everything listed in all four choices.
+301|In a lichen, algae make food and the fungus gives shelter and water.|Symbiosis; Fungi (Basic)
+302|Flamingos and horses can lock their legs so they don't fall over.|Adaptations
+303|Plants store the Sun's energy in the chemical bonds of sugar.|Photosynthesis (Basic); Energy Transformations
+304|Pasteur showed that germs cause disease and don't appear from nowhere.|Bacteria
+305|Linked genes are close together on a chromosome, so they usually get passed on together.|Genetics Basics
+306|Emphysema destroys air sacs for good. Rehab can help people breathe better, but it can't fix them.|Human Respiratory System
+307|The lateral line runs down a fish's side and feels movement in the water.|Fish & Amphibians
+308|Each animal eats many of the one below it, so the toxin builds up toward the top.|Ecosystems & Food Webs; Environmental Pollution
+309|Cyanobacteria were the first to photosynthesize using water, which gives off oxygen.|Bacteria; Photosynthesis (Basic)
+310|Agar is a jelly from red seaweed. It's used in lab dishes and desserts.|Protists (Basic)
+311|Line graphs are best for showing how something changes over time.|Data & Graphs
+312|Epiphytes grow on other plants without stealing from them. Many, such as air plants, soak up rain through their leaves.|Plant Kingdom; Adaptations
+313|From 40° to 10° is three drops of 10°. 10 → 5 → 2.5 → 1.25.|Exponents & Scientific Notation
+314|Many animals, such as caribou and geese, migrate to the tundra each summer.|Biomes
+315|Baobab flowers open at night, when bats are out.|Plant Reproduction; Adaptations
+316|Ribosomes are only about 0.02 microns wide, ten times too small.|Cell Structure
+317|Mitochondria and chloroplasts have their own DNA because they were once free-living bacteria.|DNA & Heredity; Cell Structure
+318|Mitosis makes 2 matching cells. Meiosis makes 4 different ones.|Mitosis (Basic); Meiosis
+319|Cyanobacteria photosynthesize. The others get energy from chemicals or just like heat.|Bacteria; Photosynthesis (Basic)
+320|Nerves outside the brain and spinal cord make up the peripheral nervous system.|Human Nervous System
+321|The understory has young trees and shrubs that live in the shade.|Biomes
+322|The plasma membrane is a double layer of fats and proteins that works like a gatekeeper.|Cell Membrane; Cell Structure
+323|The better competitor excludes the other from that place.|Ecosystems & Food Webs; Population Dynamics
+324|In RNA, A pairs with U instead of T.|DNA & Heredity
+325|These are the stomach's parts, from the top near the esophagus to the exit at the pylorus.|Human Digestive System
+326|A reflex often goes through the spinal cord, without waiting for the brain.|Human Nervous System
+327|"Ornitho-" means bird and "-pod" means foot.|Fossils (Basic)
+328|The Virginia opossum carries its babies in a pouch.|Mammals
+329|"Mixo-" means mixed. They can use light and also eat other organisms.|Protists (Basic)
+330|"Methano-" means methane and "-genesis" means making.|Classification of Organisms
+331|Arachnids are spiders and their relatives.|Arthropods
+332|A virus is just genes in a protein coat. It needs a cell to copy itself.|Viruses (Basic)
+333|All cells have a membrane to keep the inside in.|Cell Structure; Cell Theory
+334|Mitosis gives each new cell a full, matching set of chromosomes.|Mitosis (Basic)
+335|Sclerenchyma cells have very thick, woody walls. The grit in pears is made of them.|Plant Kingdom
+336|DNA in a nucleus is in straight pieces. Bacteria, mitochondria and chloroplasts have circles.|DNA & Heredity
+337|Chlorophyll reflects green light, so that's what we see.|Photosynthesis (Basic)
+338|"Echino-" means spiny and "derm" means skin.|Animal Kingdom
+339|When Rubisco grabs O₂ instead of CO₂, the plant wastes energy.|Photosynthesis
+340|The barbs hook into skin and are hard to pull out. Porcupines can't actually throw their quills.|Adaptations
+341|Australia split off long ago, so its marsupials evolved separately into many new forms.|Evolution & Natural Selection; Continental Drift
+342|Lysosomes digest food and worn-out parts.|Cell Structure
+343|Keratin also makes hooves, horns, claws and feathers.|Protein Structure
+344|Pollen lets sperm travel by air instead of swimming, which suits life on land. (Mosses are land plants without pollen, though, so this question is shaky.)|Plant Kingdom|!Doubtful: mosses and ferns are land plants with no pollen, and all four choices are found only in some land plants.
+345|Plasmodium is a protist carried by Anopheles mosquitoes.|Protists (Basic)
+346|A Satterlee saw has teeth and a handle for cutting through bone. Scalpels are for soft tissue.|
+347|"Poly-" means many. Strawberries can have eight sets.|Genetics Basics
+348|In polygyny, one male mates with many females, so males compete with big antlers.|Animal Behavior
+349|Blood in veins is at low pressure, so valves keep it from flowing backward.|Human Circulatory System
+350|Both have the same bones from a shared ancestor. Butterfly and bat wings do the same job but aren't related.|Evolution & Natural Selection
+351|All cells need proteins, so all have ribosomes. The others are found only in eukaryotes.|Cell Structure
+352|Insulin is like a key that lets sugar into cells.|Endocrine System; Homeostasis
+353|Cartilage is smooth and cushions the joint. Tendons join muscle to bone, and ligaments join bone to bone.|Human Skeletal System
+354|Fungi have walls made of chitin, but they can't photosynthesize.|Fungi (Basic); Classification of Organisms
+355|The virus's DNA hides in the bacterium's DNA and gets copied along with it.|Viruses (Basic)
+356|"Chemo-" means chemical, and pheromones are chemical signals. Smell and taste work this way.|Sensory Systems
+357|It has primary, secondary and tertiary structure. The fourth level needs two or more chains.|Protein Structure
+358|Mitochondria also have two membranes and their own DNA, just like chloroplasts.|Cell Structure; Mitochondria
+359|Maize is corn, a plant, and plant walls are mostly cellulose.|Carbohydrates; Cell Structure
+360|Both A and B show up fully in the blood, and neither hides the other.|Genetics Basics
+361|Sharp teeth slice meat. Plant eaters have flat teeth for grinding.|Adaptations; Mammals
+362|A flagellum spins like a boat propeller.|Bacteria
+363|When muscles work too hard to get enough oxygen, they switch to making lactic acid.|Cellular Respiration (Basic)
+364|One mirror-image form of thalidomide harms unborn babies. It led to stricter drug testing.|Isomers
+365|The rough ER looks bumpy because of its ribosomes. The smooth ER has none.|Cell Structure
+366|Animals can't photosynthesize, so they have no chloroplasts.|Cell Structure
+367|"Endo-" means inside. They release hormones into the blood, not through a tube.|Endocrine System
+368|"Cyto-" means cell. The cytoskeleton works like the cell's bones and muscles.|Cell Structure
+369|"Arthro-" means joint and "-pod" means foot. Over 80% of known animals are in this group.|Arthropods
+370|Yeast makes ethanol, and your muscles make lactic acid.|Cellular Respiration (Basic)
+371|The yolk is rich in fat and protein.|Reptiles & Birds
+372|The first division separates chromosome pairs, and crossing over happens before that. The second makes four haploid cells.|Meiosis
+373|The fungus gives shelter, and the cyanobacteria or algae make food.|Symbiosis; Fungi (Basic)
+374|One extreme does best, so the whole group shifts in that direction.|Natural Selection
+375|Water rushes in, and with no cell wall to push back, the cell can burst.|Osmosis & Diffusion (Basic)
+376|"Pseudo-" means false and "-pod" means foot. They also help it surround food.|Protists (Basic)
+377|Ribosomes aren't wrapped in a membrane, and every living cell has them.|Cell Structure
+378|Mollusks have soft bodies. Jellyfish are cnidarians.|Animal Kingdom
+379|Legumes grow seeds in pods, like beans and peas.|Plant Kingdom; Carbon & Nitrogen Cycles
+380|Missense changes one amino acid. Nonsense makes a stop, and silent changes nothing.|DNA & Heredity
+381|Ganglia are clusters of nerve cell bodies outside the brain and spinal cord.|Human Nervous System
+382|"Myco-" means fungus and "rhiza" means root. The fungus brings water and the plant gives sugar.|Symbiosis; Fungi (Basic)
+383|Histamine causes the runny nose and itching of allergies, so people take antihistamines.|Human Immune System (Basic)
+384|All living things need to make RNA, so this enzyme has changed very little.|Protein Structure
+385|A placebo looks like the medicine but does nothing, so you can tell what the real one does.|
+386|Fat has 9 calories per gram, and carbs and proteins have 4.|Lipids
+387|Chitin is a tough chain of sugar units. Insects use it too.|Fungi (Basic)
+388|It happens in the cytoplasm and doesn't need oxygen.|Cellular Respiration (Basic)
+389|Peristalsis squeezes food along like toothpaste, so you can swallow even upside down.|Human Digestive System
+390|Hagfish are jawless fish. They scrape food with tooth-like plates.|Fish & Amphibians
+391|A squid and a snail are mollusks, and a lobster is an arthropod.|Animal Kingdom
+392|Lactose is milk sugar. Some people stop making enough of the enzyme lactase.|Enzymes (Basic)
+393|"Fixing" nitrogen means locking the gas into a usable compound such as ammonia.|Carbon & Nitrogen Cycles
+394|Only certain bacteria (and archaea) have the enzyme that breaks nitrogen gas apart.|Carbon & Nitrogen Cycles; Bacteria
+395|Oils are lipids. The others are proteins.|Lipids
+396|An ant's whole outer shell is made with chitin. Squid have only a little, and mammals have none.|Arthropods
+397|All the petals together make the corolla. All the sepals make the calyx.|Plant Reproduction
+398|All four can have both sexes on one plant. But only the pumpkin has clearly separate male and female flowers; apple and tomato flowers have both parts in one flower.|Plant Reproduction|!Doubtful: apple and tomato have perfect flowers (both sexes in each flower), so they don't have separate male and female flowers.
+399|Coal formed from ancient swamp plants, cotton is a plant fiber, and lard is pig fat.|Coal Formation & Uses
+400|Fish hearts have one atrium and one ventricle.|Fish & Amphibians
+401|Mitosis needs a nucleus. Bacteria have none, so they use binary fission.|Mitosis (Basic); Bacteria
+402|It's named after Julius Petri, who worked with Robert Koch.|Bacteria
+403|An incubator keeps the dishes warm so the bacteria grow. An autoclave kills them.|Bacteria
+404|Lactose is made of glucose and galactose.|Carbohydrates
+405|Sucrose is table sugar.|Carbohydrates
+406|"Omni-" means all, so omnivores eat both. (In fact, more kinds of mammals eat mainly plants, so the question's first sentence is doubtful.)|Mammals; Ecosystems & Food Webs|!Doubtful premise: most mammal species are herbivores, not omnivores.
+407|"Hetero-" means other. Heterotrophs eat others, and autotrophs feed themselves.|Ecosystems & Food Webs

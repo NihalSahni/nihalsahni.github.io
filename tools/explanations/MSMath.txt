@@ -1,0 +1,435 @@
+0|A right triangle has one 90° angle, so the other two share the remaining 90°. Both must be acute, so it can never have an obtuse angle.|Triangles
+1|One of two consecutive integers is even and the other is odd. So p + q is odd, pq is even, pq + 1 is odd, and an odd number squared is odd.|Integers & Number Properties
+2|300 + 200 = 500, and 500 − 333 = 167.|Order of Operations
+3|Add 4 to both sides to complete the square: (x + 2)² + y² = 16. The radius is √16 = 4.|Geometry: Circles; Conic Sections
+4|The quadratic formula takes the square root of the discriminant. The square root of −9 isn't real, so the roots are complex.|Quadratic Equations; Complex Numbers
+5|Angle ABY = 90° + 60° = 150°. AB and BY are equal, so the other two angles are equal: (180 − 150) ÷ 2 = 15°.|Triangles; Angle Relationships
+6|Both have decimals that go on forever without repeating, so they're irrational. All irrational numbers are also real.|Rational & Irrational Numbers
+7|Tripling 3 cm gives 9 cm edges. 9³ = 729.|Geometry: Volume & Surface Area
+8|(20 + 10 + 30 + 40) ÷ 4 = 100 ÷ 4 = 25.|Measures of Center & Spread
+9|3√8 = 6√2, √50 = 5√2 and √32 = 4√2. Then 6 − 5 + 4 = 5, so it's 5√2.|Square Roots & Cube Roots
+10|Every equilateral triangle has three 60° angles. It can't also have an obtuse angle.|Triangles
+11|The first 10 terms make 5 pairs that each add to 2 (like −7 + 9), for 10. The 11th term is −27, so the sum is −17.|Number Patterns & Sequences; Negative Numbers & Absolute Value
+12|6 = 2 × 3. 20 already has the 2, so m must supply the 3. 20 × 3 = 60, and 60 ÷ 6 = 10.|Factors, Multiples & Divisibility
+13|The space diagonal is √(5² + 6² + 7²) = √110.|Pythagorean Theorem
+14|(3x − 5)(2x − 7) = 6x² − 21x − 10x + 35 = 6x² − 31x + 35.|Quadratic Equations
+15|The legs are 10 − 4 = 6 and 8 − 4 = 4. √(36 + 16) = √52 = 2√13.|Pythagorean Theorem; Coordinate Plane
+16|b² − 4ac = 49 − 4(2)(3) = 25.|Quadratic Equations
+17|There are two of each face: 2(4×6 + 4×7 + 6×7) = 2(94) = 188.|Geometry: Volume & Surface Area
+18|The intersection is what both sets have: 1 and 3.|Set Theory
+19|Slope = (8 + 2) ÷ (−8 + 12) = 10/4 = 5/2. Then 8 = (5/2)(−8) + b, so b = 28.|Linear Equations & Graphing
+20|Circumference = 2πr = 2 × π × 7 = 14π.|Geometry: Circles
+21|The terms are 1, 4, 7, 10…. Each is 3 more than the last, so it's arithmetic and increasing.|Number Patterns & Sequences
+22|4.5 = 9/2. Flip it to get 2/9.|Fractions, Decimals & Percents
+23|A full circle is 360°, so half of one is 180°.|Geometry: Circles
+24|A quadrilateral's angles add to 360°. 360 − 85 − 95 − 100 = 80.|Angle Relationships
+25|30 is the smallest number that 3, 6 and 5 all go into.|Factors, Multiples & Divisibility
+26|The associative property says you can change how the numbers are grouped when you add. The order stayed the same; only the parentheses moved.|Algebra Basics
+27|0.88 = 88/100. Divide both by 4 to get 22/25.|Fractions, Decimals & Percents
+28|A million has 6 zeros, a billion 9, a trillion 12, a quadrillion 15 and a quintillion 18.|Place Value & Number Systems
+29|50 × 2 mm = 100 mm, which is 10 cm.|Scale Drawings & Measurement
+30|The multiplicative inverse is the reciprocal. For example, 5 × 1/5 = 1.|Integers & Number Properties
+31|From 12:15 AM to 4:15 PM is 16 hours. Then 50 more minutes gets you to 5:05 PM.|
+32|Parallel lines are in the same plane and stay the same distance apart, so they never meet.|Angle Relationships
+33|10 and 1/5 = 51/5. Flip it to get 5/51.|Fractions, Decimals & Percents
+34|5 ÷ 3 = 1.6667. Multiply by 100 to get 166.7%.|Fractions, Decimals & Percents
+35|If the top is bigger than the bottom, such as 7/4, the fraction is more than 1 and is called improper.|Fractions, Decimals & Percents
+36|A number is divisible by 3 if its digits add to a multiple of 3. 5 + 1 + 6 + 3 = 15.|Factors, Multiples & Divisibility
+37|A set with nothing in it is the empty set, or null set. Its symbol is ∅.|Set Theory
+38|2 × 5 = 10, and 25 ÷ 5 = 5. Then 10 + 5 = 15.|Order of Operations
+39|Adding 0 doesn't change a number, so 0 is the additive identity.|Integers & Number Properties
+40|(20 × 80 + 10 × 90) ÷ 30 = 2,500 ÷ 30 ≈ 83.|Measures of Center & Spread
+41|Multiply both sides by 4/3: x = −12 × 4/3 = −16.|Algebra Basics
+42|0.8333… = 0.5 + 0.3333… = 1/2 + 1/3 = 5/6.|Fractions, Decimals & Percents
+43|Line up the decimal points: 0.500 + 0.050 + 0.005 = 0.555.|Place Value & Number Systems
+44|Multiply both terms by −3x: −6x, then −3x × −5z = +15xz.|Algebra Basics
+45|MM is 2,000, and VI is 6.|Place Value & Number Systems
+46|If 10% is 240, the number is 2,400. 25% of that is 600.|Percent Applications
+47|14/12 = 7/6 and 4/8 = 3/6. 7/6 − 3/6 = 4/6 = 2/3.|Fractions, Decimals & Percents
+48|14 = 2 × 7 and 49 = 7 × 7, so the largest factor they share is 7.|Factors, Multiples & Divisibility
+49|7 × 443 = 3,101. Its digits add to 5, so 3 and 9 don't work.|Factors, Multiples & Divisibility
+50|9³ = 729, and 729 × 3.14 = 2,289.06. You can estimate: 700 × 3 is about 2,100.|Exponents & Scientific Notation
+51|25% of $15 is $3.75. $15.00 + $3.75 = $18.75.|Percent Applications
+52|5² = 25 and 6² = 36, so 27 isn't a perfect square. It's a perfect cube, 3³.|Square Roots & Cube Roots
+53|Odds of 4 to 3 mean 4 ways to win and 3 to lose, out of 7 in total.|Probability (Basic)
+54|3⁸ = 6,561 is too small, and 3⁹ = 19,683 is over 10,000.|Exponents & Scientific Notation
+55|Complementary angles add to 90°. 90 − 13 = 77.|Angle Relationships
+56|Slope = (−2 + 23) ÷ (5 + 2) = 21/7 = 3. Then −2 = 3(5) + b, so b = −17.|Linear Equations & Graphing
+57|When x and y are both negative, the point is left and down. That's the third quadrant.|Coordinate Plane
+58|The difference is 2π × (35 − 10) × 6.5 ≈ 1,021 feet, which rounds to 1,000.|Geometry: Circles
+59|51.27 + 83.65 = 134.92, which rounds to 135.|Place Value & Number Systems
+60|Let u = x²: u² − 4u − 21 = (u − 7)(u + 3). x² can't be −3, so x² = 7, and the negative answer is −√7.|Quadratic Equations
+61|One of two integers in a row is always even, and even times anything is even.|Integers & Number Properties
+62|2πr = 6π, so r = 3. Area = π × 3² = 9π.|Geometry: Circles
+63|8 = 2 × 4 isn't prime. 7 is.|Factors, Multiples & Divisibility
+64|The third side must be more than 12 − 3 = 9 and less than 12 + 3 = 15. Only 12 fits.|Triangles
+65|50 ÷ 14 = 3 with 8 left over. 8/14 = 4/7.|Fractions, Decimals & Percents
+66|−5,000 − 3,000 + 6,500 = −1,500, so it's 1,500 feet below sea level.|Negative Numbers & Absolute Value
+67|c is the longest side, so c² is bigger than a² and b². But squaring a number between 0 and 1 makes it smaller, so c beats c².|Pythagorean Theorem
+68|√(7² + 24²) = √(49 + 576) = √625 = 25.|Pythagorean Theorem
+69|25,000 m is 25 km in half an hour, so it's 50 km in an hour.|Proportional Relationships & Unit Rate
+70|(−2)(−4) = 8, and 8 × (−6) = −48. Three negatives make a negative.|Negative Numbers & Absolute Value
+71|Multiply the choices: 3 × 2 × 2 = 12.|Probability: Compound Events
+72|There are 7 choices for first, then 6, and so on: 7! = 5,040.|Probability & Combinations
+73|Each number is the one before divided by 3. 1 ÷ 3 = 1/3.|Number Patterns & Sequences
+74|In triangle CEF, angle C is 180 − 18 − 125 = 37°. Angles AEC and ECD are alternate interior angles, so AEC is also 37°.|Angle Relationships
+75|In two years, Charlene is twice Bethany's age and 7 years older, so Bethany will be 7. She's 5 now.|Algebra Basics
+76|5(4) + 4(−8) + 12 = 20 − 32 + 12 = 0.|Order of Operations
+77|The radius is √25 = 5, so the circumference is 2π × 5 = 10π.|Geometry: Circles
+78|The $450 is fixed, and each mile adds $0.25. That gives 0.25m + 450.|Linear Equations & Graphing
+79|Length + width is 80 ÷ 2 = 40, and their product is 300. That's 30 and 10.|Geometry (Area & Perimeter)
+80|x is 10 away from 200, so it's 190 or 210.|Negative Numbers & Absolute Value
+81|The absolute value of p + 2 must be at least 5. So p + 2 is 5 or more, or −5 or less, which gives p ≥ 3 or p ≤ −7.|Inequalities; Absolute Value & Inequalities
+82|62 − 18 = 44 is left for two equal legs: 44 ÷ 2 = 22.|Triangles
+83|Parallel lines have the same slope: y − 4 = −3/2(x + 2). Multiply by 2 and move terms: 3x + 2y = 2.|Linear Equations & Graphing
+84|The bottom is 5 × 0 = 0, and you can't divide by 0.|Rational & Irrational Numbers
+85|8³ = 512 and 9³ = 729. 515 is between them.|Square Roots & Cube Roots
+86|The legs are the base and height: ½ × 13 × 14 = 91.|Geometry (Area & Perimeter)
+87|400 more texts cost $32 more, so each is $0.08. 300 texts cost $24, and $58 − $24 = $34.|Linear Equations & Graphing
+88|1/8 = 3/24 and 1/12 = 2/24. Their average is 5/24 ÷ 2 = 5/48.|Fractions, Decimals & Percents
+89|The interior angles there are 180 − 156 = 24° and 180 − 129 = 51°. The third is 180 − 24 − 51 = 105°.|Angle Relationships; Triangles
+90|One face is (3/4)² = 9/16. Six faces: 54/16 = 27/8.|Geometry: Volume & Surface Area
+91|All 16 worked 16 × 17 = 272 hours, and the 9 worked 126. The other 7 share 146: 146 ÷ 7 ≈ 21.|Measures of Center & Spread
+92|x = −3x + 12, so 4x = 12 and x = 3.|Algebra: Solving Multi-Step Equations
+93|3x − 7 is 8 or −8. That gives x = 5 or x = −1/3.|Quadratic Equations
+94|Combine like terms: 2a + 3a = 5a and 9b − 8b = b.|Algebra Basics
+95|9,525% = 95.25, and 95.25 × 24 = 2,286.|Percent Applications
+96|(2xy²)² = 4x²y⁴. Times x is 4x³y⁴.|Exponents & Scientific Notation
+97|Height = 20 × tan 60° = 20 × 1.732 ≈ 35 feet.|Trigonometry
+98|It must be even and end in 3 or 8, so it ends in 8. 8 and 18 leave remainders 2 and 0 when divided by 3, but 28 leaves 1.|Factors, Multiples & Divisibility
+99|When you multiply powers of the same base, add the exponents: 8 + 3 = 11.|Exponents & Scientific Notation
+100|The other leg is √(81 − 16) = √65. Area = ½ × 4 × √65 = 2√65.|Pythagorean Theorem
+101|$20 × 0.9 × 0.9 × 0.5 = $8.10.|Percent Applications
+102|0.55 = 55/100 = 11/20. For a percent, move the decimal two places: 2055%.|Fractions, Decimals & Percents
+103|Divide each term by x²: x⁴ − x. The highest power is 4, so it's quartic.|Exponents & Scientific Notation
+104|The circle's diameter is 14, so its radius is 7 and its area is 49π.|Geometry: Circles
+105|Flip and multiply: 3/7 × 21/8 = 9/8, then 9/8 × 4/15 = 3/10.|Fractions, Decimals & Percents
+106|50 × 50 = 2,500, and 2,500 × 50 = 125,000.|Exponents & Scientific Notation
+107|A line can cross a circle at most twice. A rectangle has 4 sides, so 4 × 2 = 8.|Geometry: Circles
+108|2³ = 8 beats 2² = 4. For fractions below 1, cubing makes them smaller than squaring, and negative cubes are negative.|Exponents & Scientific Notation
+109|4.5 ÷ 3.5 ≈ 1.3, and 10⁵ ÷ 10⁻² = 10⁷.|Scientific Notation (Detail)
+110|Increasing by 200% keeps the original 100% and adds 200%. That's 300%, or 3 times.|Percent Applications
+111|You need numbers that multiply to −120 and add to −7: (x − 15)(x + 8) = 0.|Quadratic Equations
+112|Subtract the small circle from the big one: 121π − 25π = 96π.|Geometry: Circles
+113|The leading coefficient goes with the highest power. x⁵ is the same as 1x⁵.|Algebra Basics
+114|It's 15 m north and 7 m west in total. √(225 + 49) = √274 ≈ 17.|Pythagorean Theorem
+115|3.14 × 3.14 ≈ 9.87, which rounds to 10.|Rational & Irrational Numbers
+116|The interior angles there are 45° and 60°. The third is 180 − 45 − 60 = 75°.|Angle Relationships; Triangles
+117|(x − 8)² = x² − 2(8)x + 64 = x² − 16x + 64.|Algebra Basics
+118|One tank is 540π ÷ 3 = 180π. πr² × 5 = 180π, so r² = 36 and r = 6.|Geometry: Volume & Surface Area
+119|Positive x is right and negative y is down. That's the fourth quadrant.|Coordinate Plane
+120|15° is 1/24 of a circle, so the whole area is 480π. r = √480 ≈ 22.|Geometry: Circles
+121|The leading coefficient goes with the highest power. x⁴ is the same as 1x⁴.|Algebra Basics
+122|There are 99 multiples of 3 below 300, and 14 of them are multiples of 21. 99 − 14 = 85.|Factors, Multiples & Divisibility
+123|Flip the fraction and keep the sign: −5. Check: −1/5 × −5 = 1.|Fractions, Decimals & Percents
+124|You take 4 ÷ 10 hour = 24 minutes. Your friend takes 1.5 ÷ 3 hour = 30 minutes, which is 6 more.|Proportional Relationships & Unit Rate
+125|Circumference = 2π × 20 = 40π. Divided by 5, that's 8π.|Geometry: Circles
+126|Each die has a 2/6 = 1/3 chance of a 5 or 6. 1/3 × 1/3 = 1/9.|Probability: Compound Events
+127|Multiply the choices: 6 × 4 × 7 × 3 = 504.|Probability: Compound Events
+128|Every point on a horizontal line has the same y-value, which here is 6.|Linear Equations & Graphing
+129|Multiply first: 6 × 3 = 18. Then 12 + 18 − 7 = 23.|Order of Operations
+130|The interior angle next to it is 10°. The other acute angle is 90 − 10 = 80°.|Angle Relationships; Triangles
+131|(−2)³ − 3(−2)² − 7(−2) + 4 = −8 − 12 + 14 + 4 = −2.|Functions (Basic)
+132|A polygon has n(n − 3)/2 diagonals. 5 × 2 ÷ 2 = 5.|Geometry (Area & Perimeter)
+133|Take out x, then divide by (x − 2) to get x² + 7x + 12, which is (x + 3)(x + 4).|Polynomial Division
+134|A volume of 8 means edges of 2. Six faces of 4 make 24.|Geometry: Volume & Surface Area
+135|(x + 4)(x + 1) = x² + 5x + 4. Times (x + 6) is x³ + 11x² + 34x + 24.|Geometry: Volume & Surface Area
+136|Each face is 3 × 3 = 9, and 6 × 9 = 54.|Geometry: Volume & Surface Area
+137|The bottom is (x − 2)², which is 0 when x = 2. You can't divide by 0.|Rational Functions
+138|An absolute value is never negative, so it can't be less than −2.|Inequalities; Absolute Value & Inequalities
+139|ln(x³) = 3 ln x = 6, so ln x = 2. Then ln(x²) = 2 × 2 = 4.|Logarithms
+140|4(−8) − 4(4) + 10 = −32 − 16 + 10 = −38.|Functions (Basic)
+141|Multiply first: 6 × 5 = 30. Then 14 − 30 = −16.|Order of Operations
+142|The small hypotenuse is 5 (a 3-4-5 triangle). The scale is 12 ÷ 3 = 4, so 5 × 4 = 20.|Proportions & Similar Figures; Pythagorean Theorem
+143|The variable is in the exponent, so it multiplies by 7 each step. That's exponential growth.|Functions (Basic)
+144|For a given perimeter, a square has the most area. 200 ÷ 4 = 50.|Geometry (Area & Perimeter)
+145|A positive discriminant means two different real solutions, and each is a place where the graph crosses the x-axis.|Quadratic Equations
+146|h² + 3h + 2 = (h + 2)(h + 1) = 0, so h = −2 or −1.|Quadratic Equations
+147|The sum is 36, and 36 ÷ 6 = 6. In order they're 2, 4, 5, 8, 8, 9, and halfway between 5 and 8 is 6.5.|Measures of Center & Spread
+148|Multiply first: 3 × 4 = 12. Then 8 + 12 = 20.|Order of Operations
+149|y = 7 is a flat line 7 units above the x-axis, so it never touches it.|Linear Equations & Graphing
+150|y = 4x + b, and the point gives 6 = 4 + b, so b = 2.|Linear Equations & Graphing
+151|1 and 6/8 + 2 and 7/8 = 3 and 13/8, which is 4 and 5/8.|Fractions, Decimals & Percents
+152|Solve for y: the slope is −k/7. −k/7 = 3 means k = −21.|Linear Equations & Graphing
+153|You pay $4 once and $2 for each ride: y = 4 + 2x.|Linear Equations & Graphing
+154|r = 10 ÷ 2π ≈ 1.59. Area = π × 1.59² ≈ 8.|Geometry: Circles
+155|Seven can be rolled 6 ways (1+6, 2+5, 3+4 and their reverses), more than any other sum.|Probability: Compound Events
+156|In order, the middle (5th) number is 80. 80 is also the one that repeats, so the difference is 0.|Measures of Center & Spread
+157|It has a pentagon at each end: 5 + 5 = 10.|Geometry: Volume & Surface Area
+158|3/4 of 20 is 15 gallons. 375 ÷ 15 = 25.|Proportional Relationships & Unit Rate
+159|B and R are opposite corners. In an isosceles trapezoid, opposite angles add to 180°: 180 − 40 = 140.|Angle Relationships
+160|As decimals they're 0.42, 0.402 and 0.400.|Fractions, Decimals & Percents
+161|For radius r, the outer square has area (2r)² = 4r². The inner one has diagonal 2r and area 2r². The ratio is 2 to 1.|Geometry: Circles
+162|Complete the squares: (x − 4)² + (y + 3)² = 11 + 16 + 9 = 36. The center is (4, −3), and the radius is 6.|Geometry: Circles; Conic Sections
+163|Cross-multiply: (x − 1)(x + 1) = 48, so x² − 1 = 48 and x² = 49.|Ratios & Proportions
+164|n/2 = 3n − 15. Double both sides: n = 6n − 30, so n = 6.|Algebra: Solving Multi-Step Equations
+165|The sum is −16, and −16 ÷ 4 = −4.|Measures of Center & Spread
+166|There are 10 parts in 180°, so each is 18°. 5 × 18 = 90°.|Triangles; Ratios & Proportions
+167|After you pick one side, 4 of the 5 left touch it. Only the opposite side doesn't.|Probability (Basic)
+168|Law of cosines: 4² + 5² − 2(4)(5)(1/2) = 16 + 25 − 20 = 21. The side is √21.|Trigonometry
+169|Side = diagonal ÷ √2 = 16 ÷ 1.414 ≈ 11.|Pythagorean Theorem
+170|Divide by −10: the absolute value of x + 2 is 5. So x + 2 is 5 or −5, giving 3 or −7.|Negative Numbers & Absolute Value
+171|Rewrite it so x(x − 3) is negative. That happens only when x is between 0 and 3.|Inequalities
+172|12 = 2²·3, 15 = 3·5, 16 = 2⁴ and 20 = 2²·5. Use the biggest powers: 16 × 3 × 5 = 240.|Factors, Multiples & Divisibility
+173|The rectangle holds everything being discussed, so it's the universal set.|Set Theory
+174|All 6 letters are different, so there are 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720.|Probability & Combinations
+175|The leading coefficient is the number in front of the highest power, 6x³.|Algebra Basics
+176|Micro- is a millionth, centi- a hundredth, deci- a tenth and hecto- one hundred.|Scale Drawings & Measurement
+177|An inch is 2.54 cm, so 2 inches is 5.08 cm.|Scale Drawings & Measurement
+178|A square foot is 12 × 12 = 144 square inches. 10 × 144 = 1,440.|Geometry (Area & Perimeter)
+179|5 feet 10 inches is 70 inches. 70 × 0.0254 = 1.78 meters.|Scale Drawings & Measurement
+180|C = 2πr, so C/r = 2π ≈ 6.28.|Geometry: Circles
+181|Zeros in front don't count, but zeros at the end after a decimal do. So 0.0300 has 3, 0 and 0.|Scientific Notation (Detail)
+182|100 mm = 0.1 m = 0.0001 km = 1 × 10⁻⁴.|Scientific Notation (Detail)
+183|A gallon is about 3.8 liters, and a liter of water weighs 1 kilogram.|Scale Drawings & Measurement
+184|The sum is 3.055. When adding, round to the least exact place, which is tenths (from 2.5): 3.1.|Scientific Notation (Detail)
+185|C = (F − 32) × 5/9 = 18 × 5/9 = 10.|Algebra Basics
+186|A triangle's angles add to 180°, and here all three are equal: 180 ÷ 3 = 60.|Triangles
+187|125 goes into 1,000 exactly 8 times.|Fractions, Decimals & Percents
+188|BC years count down as time passes: 580 − 63 = 517.|Negative Numbers & Absolute Value
+189|3 × 5 × 8 = 120.|Geometry: Volume & Surface Area
+190|150% = 150/100 = 1.5 = 1 and 1/2.|Fractions, Decimals & Percents
+191|Adding 0 leaves any number unchanged.|Integers & Number Properties
+192|55 = 11 × 5, and 11 + 5 = 16.|Factors, Multiples & Divisibility
+193|In 9 − 4 = 5, 9 is the minuend and 4 is the subtrahend.|Integers & Number Properties
+194|A square's side is the square root of its area: √1,600 = 40.|Square Roots & Cube Roots
+195|The angles of any flat triangle always add to 180°.|Triangles
+196|Going all the way around a sphere once, such as around the equator, is a full circle, or 360°.|Geometry: Circles
+197|The bar covers the digits that repeat, so it's 0.131313….|Fractions, Decimals & Percents
+198|C = 100, L = 50, XXXX = 40 and IX = 9. They add to 199. (The usual way to write it is CXCIX.)|Place Value & Number Systems
+199|A rhomboid is a parallelogram whose neighboring sides are different lengths. A rhombus has all sides equal.|Geometry (Area & Perimeter)
+200|Add 13 to get 9x = 27, so x = 3.|Algebra Basics
+201|2 × 2 × 2 = 8.|Square Roots & Cube Roots
+202|Subtract 15 to get 3x = −27, so x = −9.|Algebra Basics
+203|13 × 13 = 169.|Square Roots & Cube Roots
+204|No number times 0 gives 4, so dividing by zero has no answer.|Integers & Number Properties
+205|(−5)² − (−2)² = 25 − 4 = 21.|Order of Operations
+206|a × 1/a = 1. It needs a to be nonzero, because you can't divide by 0.|Integers & Number Properties
+207|A quarter is worth 5 nickels. 750 ÷ 5 = 150.|Proportional Relationships & Unit Rate
+208|33 = 3 × 11 and 63 = 7 × 9. The others are prime.|Factors, Multiples & Divisibility
+209|3 × 18 + 5 = 59, so it's 59/18.|Fractions, Decimals & Percents
+210|Do −6 × 3 = −18 and −16 ÷ 4 = −4 first. Then −18 + −4 = −22.|Order of Operations
+211|The one-digit primes are 2, 3, 5 and 7. The odd ones add to 3 + 5 + 7 = 15.|Factors, Multiples & Divisibility
+212|4 ÷ 2/3 = 6 groups. 6 groups × 6 people = 36.|Proportional Relationships & Unit Rate
+213|The multiplicative inverse flips the fraction: −5/3. The additive inverse changes the sign: 3/5.|Fractions, Decimals & Percents
+214|Each gallon costs $3, and a gallon has 4 quarts. $3 ÷ 4 = 75 cents.|Proportional Relationships & Unit Rate
+215|Multiply first: 0.4 × 2 = 0.8, and 0.3 + 0.8 = 1.1, not 1.4. (Choice W is also false as printed. It was probably meant to say 23 − 3 × 2 = 17.)|Order of Operations|!Typo: choice W says 2^3 − 3 × 2 = 17, which is also false. It should probably say 23 − 3 × 2.
+216|A proper fraction has a top smaller than its bottom, so 4/6 really is one, just not in lowest terms. All four statements are true, so this question has a mistake.|Fractions, Decimals & Percents|!WRONG ANSWER: 4/6 is a proper fraction, so none of the statements is false.
+217|Supplementary angles add to 180°. 180 − 45 = 135.|Angle Relationships
+218|10⁻⁴ = 0.0001, which has 3 zeros after the decimal point and before the 1.|Exponents & Scientific Notation
+219|14 of the 56 gumballs are red: 14/56 = 1/4.|Probability (Basic)
+220|Slope = rise ÷ run = 8 ÷ 4 = 2.|Linear Equations & Graphing
+221|From A to M is 1 right and 2 up. Go the same again from M: (6, 6).|Coordinate Plane
+222|One of the six equally likely sides is a two.|Probability (Basic)
+223|Take away the extra 15: 99 − 15 = 84, and half is 42 for Stephanie. Chris is 42 + 15 = 57.|Algebra Basics
+224|The two acute angles add to 90°. 9 parts make 90°, so each is 10°: 20 and 70.|Triangles; Ratios & Proportions
+225|FOIL: 6x² + 3x + 8x + 4 = 6x² + 11x + 4.|Algebra Basics
+226|Divide the top and bottom by 2: (a + b + c)/2.|Algebra Basics
+227|Pull out the 8: 8 × (23 + 7 + 5) = 8 × 35 = 280.|Order of Operations
+228|43 × 25 = 1,075. Its multiplicative inverse is 1/1075.|Fractions, Decimals & Percents
+229|April has 30 days, and 30% of 30 is 9.|Percent Applications
+230|The middle one is 21 ÷ 3 = 7. 6 × 7 × 8 = 336.|Integers & Number Properties
+231|Marco is 6 + 4 = 10, Fred is 20 and Larz is 22.|Algebra Basics
+232|y = ax² + bx + c has three unknowns, so you need three points.|Quadratic Equations; Systems of Equations
+233|39 is 3 times 13, so x is 3 times 7 = 21.|Proportional Relationships & Unit Rate
+234|Commutative means you can switch the order and get the same answer.|Integers & Number Properties
+235|The sides are w and 3w, so 8w = 48 and w = 6. Area = 6 × 18 = 108.|Geometry (Area & Perimeter)
+236|Each small square is 2 by 2, with area 4. Half of one is 2.|Geometry (Area & Perimeter)
+237|0.24 km = 240 m, and 240 ÷ 60 seconds = 4.|Proportional Relationships & Unit Rate
+238|100 − 75 − 15 = 10%, and 10% of 200 is 20.|Percent Applications
+239|2,500 ÷ 6 ≈ 416.7, which rounds to 417.|Proportional Relationships & Unit Rate
+240|25 + 144 = 169 and 81 + 1,600 = 1,681 = 41². The others don't work, such as 36 + 81 = 117, not 144.|Pythagorean Theorem
+241|6 feet is 72 inches. 72 ÷ 3/4 = 96.|Proportional Relationships & Unit Rate
+242|S, O and X look the same when you turn them halfway around. M and T would be upside down.|Transformations
+243|In y = mx + b, the number multiplying x is the slope. So p is bigger than q.|Linear Equations & Graphing
+244|A repeating pair of digits goes over 99: 75/99 = 25/33.|Fractions, Decimals & Percents
+245|Lines with the same slope that touch must be the same line, so every point on it is a solution.|Systems of Equations
+246|x² − 25 = −16, so x² = 9 and x is 3 or −3.|Quadratic Equations
+247|4 + 12 = 16, and 2 × 4 = 8, which is 4 less than 12.|Systems of Equations
+248|72, 74, 76, 78 and 80 are even. 75 is divisible by 5, 77 by 7, and 81 by 3.|Factors, Multiples & Divisibility
+249|3/4 = 9/12. 9/12 + 1/12 = 10/12 = 5/6.|Fractions, Decimals & Percents
+250|1 ÷ 0.15 = 6.67 hours. Times 60, that's 400 minutes.|Proportional Relationships & Unit Rate
+251|Half of π × 6² = half of 36π = 18π.|Geometry: Circles
+252|When the top and bottom have the same highest power, divide their leading coefficients: 6/3 = 2.|Rational Functions
+253|Average the y-values: (3 + 5) ÷ 2 = 4.|Coordinate Plane
+254|The times are 2/3, 4/3 and 1/2 hour, for 2.5 hours. 100 ÷ 2.5 = 40.|Proportional Relationships & Unit Rate
+255|Rachel is 5 × 12 + 3 = 63 inches. 70 − 63 = 7.|Scale Drawings & Measurement
+256|In a geometric sequence, you multiply by the same number each time. Powers of −3 and powers of 2 do that.|Number Patterns & Sequences
+257|10/3 × 3/2 = 30/6 = 5.|Fractions, Decimals & Percents
+258|From the second fact, a banana is 170 − 4a. Then 3a + 340 − 8a = 190, so a = 30 and b = 50. 2(30) + 3(50) = 210.|Systems of Equations
+259|There are 60 ÷ 5 = 12 pieces. The last cut makes two pieces, so you need only 11.|Factors, Multiples & Divisibility
+260|(2x/3)² = 4x²/9, so the coefficient is 4/9.|Exponents & Scientific Notation
+261|2¹³ = 8,192 is too small, and 2¹⁴ = 16,384 is over 10,000.|Exponents & Scientific Notation
+262|6 × 7 = 42, and √2 × √2 = 2. 42 × 2 = 84.|Square Roots & Cube Roots
+263|Height = 40 × tan 60° = 40 × 1.732 ≈ 69 feet.|Trigonometry
+264|The radius is 8, so the area is 64π.|Geometry: Circles
+265|Numbers that leave 3 when divided by 7 are 3, 10, 17, 24, 31…. 31 is the first that leaves 1 when divided by 5.|Factors, Multiples & Divisibility
+266|8/12 + 9/12 = 17/12.|Fractions, Decimals & Percents
+267|The radius is 6. (4/3)π × 216 = 288π.|Geometry: Volume & Surface Area
+268|The trip took 6.75 hours. 351 ÷ 6.75 = 52.|Proportional Relationships & Unit Rate
+269|1.88 − 0.23 = 1.65.|Place Value & Number Systems
+270|Once around is 2π × 8 = 16π. Three times is 48π.|Geometry: Circles
+271|1/2 × 1/2 × 1/2 = 1/8.|Probability: Compound Events
+272|It must be more than 16 and less than 42. From 17 to 41 is 25 numbers.|Triangles
+273|The line y = −2x + 8 crosses the x-axis at 4. Area = ½ × 4 × 8 = 16.|Coordinate Plane; Linear Equations & Graphing
+274|It equals (x − 11)², which is smallest (0) when x = 11.|Quadratic Equations
+275|226 ÷ 5.8 ≈ 39. Check: 226 ÷ 39 = 5.79, which rounds to 5.8.|Measures of Center & Spread
+276|13 × 6 = 78, and 88 − 78 = 10.|Factors, Multiples & Divisibility
+277|There are 55 possible pairs. Same color: 3 blue + 3 green + 10 red = 16.|Probability: Compound Events
+278|(5x)² = 25x², so the coefficient is 25.|Algebra Basics
+279|3 × 9 × 19 = 27 × 19 = 513.|Geometry: Volume & Surface Area
+280|Flip −6/1 to get −1/6. The sign stays the same.|Fractions, Decimals & Percents
+281|51/8 ÷ 17/6 = 51/8 × 6/17 = 18/8 = 2 and 1/4.|Fractions, Decimals & Percents
+282|31 − 12 − 13 = 6.|Geometry (Area & Perimeter)
+283|You need numbers that multiply to −80 and add to 11: 16 and −5.|Quadratic Equations
+284|The first derivative is 10x + 7, and the second is 10. It's the same for every x.|Derivatives
+285|3(m − 2)² − 12(m − 2) − 7 = 3m² − 12m + 12 − 12m + 24 − 7 = 3m² − 24m + 29.|Functions (Basic)
+286|Slope = (4 − 3) ÷ (8 − 11) = −1/3.|Linear Equations & Graphing
+287|Each base angle is 180 − 133 = 47°. The vertex is 180 − 94 = 86°.|Triangles; Angle Relationships
+288|In the worst case you pull all 8 red socks first. Then you need 2 white ones: 10.|Probability (Basic)
+289|5 = 7(2) + b, so b = −9.|Linear Equations & Graphing
+290|Supplementary angles add to 180°. 180 − 43 = 137.|Angle Relationships
+291|A sphere is all the points in space at the same distance from its center. The four points might not lie flat, so a circle isn't guaranteed.|Geometry: Volume & Surface Area
+292|100 − 55 − 25 = 20%, and 20% of 60 is 12.|Percent Applications
+293|The interior angles there are 47° and 62°. The third is 180 − 109 = 71°.|Angle Relationships; Triangles
+294|8 × 4 = 32, and √3 × √3 = 3. 32 × 3 = 96.|Square Roots & Cube Roots
+295|17/3 ÷ 7 = 17/21 ≈ 0.81.|Fractions, Decimals & Percents
+296|32 − 48 = −16, and −16 ÷ 4 = −4.|Order of Operations
+297|Lateral area is 2πrh. That's 80π for the first and 84π for the second.|Geometry: Volume & Surface Area
+298|Every point on a horizontal line has the same y-value, 5.|Linear Equations & Graphing
+299|Area = (√3/4) × side² = (√3/4) × 676 = 169√3.|Triangles
+300|51 − 17 − 19 = 15.|Geometry (Area & Perimeter)
+301|tan A = 5/6 and cot A = 6/5. 25/30 + 36/30 = 61/30.|Trigonometry
+302|(n − 2) × 180 = 3 × 180 = 540.|Angle Relationships
+303|If one dog year is like 7 human years, then one dog hour is like 7 human hours.|Proportional Relationships & Unit Rate
+304|The diameter goes through the center from edge to edge, so it's the longest line that fits.|Geometry: Circles
+305|It's a right triangle with legs 3 and 4: √(9 + 16) = 5.|Pythagorean Theorem
+306|3/20 = 15/100 = 15%.|Fractions, Decimals & Percents
+307|Add 10x and 8: 16x = 16, so x = 1.|Algebra: Solving Multi-Step Equations
+308|0.055 is 55 thousandths, or 55/1000. In lowest terms that's 11/200.|Fractions, Decimals & Percents
+309|Add 2 to both sides: x = 7.|Algebra Basics
+310|A sphere's volume is four-thirds times pi times the radius cubed.|Geometry: Volume & Surface Area
+311|Rational numbers can be written as a fraction of integers. √3 and π can't.|Rational & Irrational Numbers
+312|400 × 400 = 160,000, and the minus sign is outside the root.|Square Roots & Cube Roots
+313|As decimals they're 6, about 1.71, about 1.38 and 0.4.|Fractions, Decimals & Percents
+314|It dropped $11. 11 ÷ 55 = 0.20, or 20%.|Percent Applications
+315|The first 10 minutes cost $2.50. The other 80 cost $8.00.|Percent Applications
+316|180 − 48 − 48 = 84.|Triangles
+317|Each face is 25 square feet, and 6 × 25 = 150.|Geometry: Volume & Surface Area
+318|Opposite sides are equal: 2(8 + 9) = 34.|Geometry (Area & Perimeter)
+319|√(36 + 81) = √117 ≈ 10.8, which rounds to 11.|Pythagorean Theorem
+320|In the usual definition here, a trapezoid has exactly one pair of parallel sides. Rhombuses and rectangles have two.|Geometry (Area & Perimeter)
+321|In order: 10, 25, 25, 35, 45. The middle is 25, the sum 140 ÷ 5 = 28, and 25 repeats.|Measures of Center & Spread
+322|3/4 = 0.75, and 0.99 − 0.75 = 0.24.|Fractions, Decimals & Percents
+323|Line up the decimals: 0.9900 − 0.0099 = 0.9801.|Place Value & Number Systems
+324|3 of the 5 students are girls.|Probability (Basic)
+325|There are 9 coins, and 1 penny + 4 dimes = 5 of them count.|Probability (Basic)
+326|7 × 7 × 7 = 343.|Square Roots & Cube Roots
+327|27 × 1/4 = 6 and 3/4 inches of growth. Add the starting 4: 10 and 3/4.|Linear Equations & Graphing
+328|It must grow 48 − 4 = 44 inches. 44 ÷ 1/4 = 176 days.|Linear Equations & Graphing
+329|$12 ÷ 15 = $0.80.|Proportional Relationships & Unit Rate
+330|They made $20 + $36 + $25 + $65 = $146 on 12 shirts. 146 ÷ 12 ≈ $12.17.|Measures of Center & Spread
+331|In cups they're 3.8, 3.5, 4 and about 5.3. So 3.5 cups is least.|Scale Drawings & Measurement
+332|√783 ≈ 28, so try 27 × 29 = 783.|Factors, Multiples & Divisibility
+333|Area = base × height, so base = 78 ÷ 7.5 = 10.4, or about 10.|Geometry (Area & Perimeter)
+334|6 gallons is 1,386 cubic inches. The base is 35, and 1,386 ÷ 35 ≈ 40.|Geometry: Volume & Surface Area
+335|Slope = (6 − 3) ÷ (−2 − 2) = −3/4.|Linear Equations & Graphing
+336|11,600 ÷ 1,250 = 9.28 pecans per foot. 9.28 × 150 = 1,392.|Proportional Relationships & Unit Rate
+337|(3i)² = 9 × i² = 9 × −1 = −9.|Complex Numbers
+338|Move terms: −2 must be less than 4x, so x is greater than −1/2.|Inequalities
+339|Each number is the sum of the two before it: 8 + 13 = 21.|Number Patterns & Sequences
+340|x^(3/2) = 27. The cube root of 27 is 3, and 3² = 9.|Exponents & Scientific Notation
+341|The paper is 120 square inches and the photo is 80. 120 − 80 = 40.|Geometry (Area & Perimeter)
+342|The 15-gallon mix has 1.65 gallons of juice, and B gives 0.30. A gives 1.35 out of 9, which is 15%.|Percent Applications
+343|At x = −2, y = −8 + 2 = −6, not 4.|Linear Equations & Graphing
+344|√(256 − 64) = √192 = 8√3.|Pythagorean Theorem
+345|x = 5 is a vertical line 5 units to the right, so it misses (0, 0).|Linear Equations & Graphing
+346|Neighboring angles in a parallelogram add to 180°. 11x − 10 = 100, so x = 10.|Angle Relationships
+347|Volume = (4/3)πr³, and 1³ = 1.|Geometry: Volume & Surface Area
+348|The scale is 18/12 = 1.5, and perimeters scale the same way: 100 × 1.5 = 150.|Proportions & Similar Figures
+349|Two of the seven days are weekend days.|Probability (Basic)
+350|(a + b)/b = a/b + 1, so a/b = 3.5 − 1 = 2.5.|Ratios & Proportions
+351|A square is smallest at 0, and x + 2 = 0 when x = −2.|Quadratic Equations
+352|A vertex can't make a diagonal with itself or its two neighbors, so subtract 3.|Geometry (Area & Perimeter)
+353|−45 is less than −44.5, so the first integer in the range is −44.|Negative Numbers & Absolute Value
+354|x = −b/(2a) = −6/2 = −3.|Quadratic Equations
+355|Slope = (7 + 5) ÷ (2 − 6) = −3. Then 7 = −6 + b, so b = 13.|Linear Equations & Graphing
+356|x(x + 3) = 4 gives (x + 4)(x − 1) = 0. In the first quadrant, x = 1 and y = 4.|Systems of Equations
+357|An isosceles trapezoid has one pair of parallel sides, and its other two sides and its diagonals match.|Geometry (Area & Perimeter)
+358|From 1 to 99 there are 19 multiples of 5 (5 up to 95).|Probability (Basic)
+359|A linear equation has no variables multiplied together, squared or on the bottom of a fraction.|Linear Equations & Graphing
+360|88% of 25 is 22. 22 + 2 = 24, and 24/25 = 96%.|Percent Applications
+361|2πr = 2π means r = 1, which is rational. The others are irrational.|Rational & Irrational Numbers
+362|Slope = (b + b) ÷ (a − c) = 1/2, so a − c = 4b.|Linear Equations & Graphing
+363|The small gear is 24 ÷ 3 = 8 inches across. C = πd = 8π.|Geometry: Circles
+364|0.3 × 6 = 1.8, and 1.8 + 4.2 = 6.|Algebra Basics
+365|√(2² + 3²) = √13.|Pythagorean Theorem; Coordinate Plane
+366|−3 + b = 7, so b = 10. f(5) = 15 + 10 = 25.|Functions (Basic)
+367|If the son is n, the father is 2n. n/2n = 1/2.|Ratios & Proportions
+368|Subtract exponents: x is 5 − (−4) = 9, and y is −1 − 2 = −3.|Exponents & Scientific Notation
+369|Set y = 0: 5x = 15, so x = 3.|Linear Equations & Graphing
+370|Both must be near 18. 17 × 19 = 323.|Factors, Multiples & Divisibility
+371|5! = 5 × 4 × 3 × 2 × 1 = 120.|Probability & Combinations
+372|Solve for y: 5y = 7x − 14, so the slope is 7/5.|Linear Equations & Graphing
+373|(5√5)² = 125. 125 − 25 = 100, and √100 = 10.|Pythagorean Theorem
+374|The sum is 140, and 140 ÷ 5 = 28.|Measures of Center & Spread
+375|4 × $35 = $140. Ten percent off is $126.|Percent Applications
+376|k = x × ∛y = 3 × ∛27 = 3 × 3 = 9.|Proportional Relationships & Unit Rate
+377|Only the grouping changes: (x + 2) + 8 = x + (2 + 8).|Integers & Number Properties
+378|Multiply first: 3 × 4 = 12. 27 + 12 − 4 = 35.|Order of Operations
+379|−10 × 12 = −120, and −10 + 12 = 2.|Quadratic Equations
+380|πr² = 9, so r = 3/√π. C = 2π × 3/√π = 6√π.|Geometry: Circles
+381|5 × 7 = 35, and √2 × √2 = 2. 35 × 2 = 70.|Square Roots & Cube Roots
+382|The other leg is √(49 − 36) = √13. Area = ½ × 6 × √13 = 3√13.|Pythagorean Theorem
+383|180 − 90 − 52 = 38.|Triangles
+384|4 × 36 + 4 × 6 + 3 = 144 + 24 + 3 = 171.|Place Value & Number Systems; Number Bases & Modular Arithmetic
+385|x/3 = 13, so x = 39.|Algebra Basics
+386|Compare x² + y²: 185, 185, 181 and 193. The smallest is (10, −9).|Coordinate Plane; Pythagorean Theorem
+387|415 × 7 = 2,905, which rounds to 2,900.|Place Value & Number Systems
+388|Volume = ⅓ × base area × height = ⅓ × 180 × 13 = 780.|Geometry: Volume & Surface Area
+389|The reflection flips the sign of x: (4, −8). That's in quadrant 4.|Transformations; Coordinate Plane
+390|8^(2/3) means the cube root of 8, squared: 2² = 4. −2 × 4 = −8.|Exponents & Scientific Notation
+391|Move the decimal 4 places left to get a number between 1 and 10.|Scientific Notation (Detail)
+392|The arc across from the angle is 2 × 35 = 70°. Arc ABC is the rest of the circle: 360 − 70 = 290°.|Geometry: Circles
+393|When you square it, 3a and −5c get multiplied twice: 2 × 3 × −5 = −30.|Algebra Basics
+394|The sum is 33, and 33 ÷ 6 = 5.5. In order they're 1, 4, 5, 7, 7, 9, and halfway between 5 and 7 is 6.|Measures of Center & Spread
+395|Every point on a horizontal line has the same y-value, 4.|Linear Equations & Graphing
+396|Area scales by the square of the scale factor: 96 × 9/16 = 54.|Proportions & Similar Figures
+397|Each square is 100, so its sides are 10. The rectangle is 10 by 20, with perimeter 60.|Geometry (Area & Perimeter)
+398|60% are female and 70% are right-handed. At most all 60% are both: 30 campers.|Percent Applications
+399|36 − 54 = −18, and −18 ÷ 3 = −6.|Order of Operations
+400|f(12) = 144 − 10 = 134, and f(6) = 26. 134 − 52 = 82.|Functions (Basic)
+401|6/7 × 100 ≈ 85.7, which is closest to 85.|Proportional Relationships & Unit Rate
+402|40% are red. 20% × 40% = 8%.|Probability: Compound Events
+403|11 − 16 = −5, and its absolute value is 5. 8 − 5 = 3.|Negative Numbers & Absolute Value
+404|The interior angles there are 44° and 63°. The third is 180 − 107 = 73°.|Angle Relationships; Triangles
+405|½ × 6 × 13 = 39.|Geometry (Area & Perimeter)
+406|253 ÷ 6.7 ≈ 38. Check: 253 ÷ 38 = 6.66, which rounds to 6.7.|Measures of Center & Spread
+407|35.26 + 97.843 = 133.103, which rounds to 133.|Place Value & Number Systems
+408|Sums of 2, 3, 5, 7 and 11 can happen in 1 + 2 + 4 + 6 + 2 = 15 ways. 15/36 = 5/12.|Probability: Compound Events
+409|The additive inverse changes the sign, so the two add to 0.|Negative Numbers & Absolute Value
+410|5 × 36 + 4 × 6 + 3 = 180 + 24 + 3 = 207.|Place Value & Number Systems; Number Bases & Modular Arithmetic
+411|Positive x is right and negative y is down. That's the fourth quadrant.|Coordinate Plane
+412|Square both sides: 3x − 8 = x² − 12x + 36, so x is 4 or 11. But 4 gives 2 = −2, so only 11 works.|Quadratic Equations; Square Roots & Cube Roots
+413|13 × 8 = 104 is the first, and 13 × 9 = 117 is the second.|Factors, Multiples & Divisibility
+414|x² − 4x − 12 = 0 gives x = 6 or −2. Then y = 2x − 3 is 9 or −7.|Systems of Equations; Quadratic Equations
+415|Solve −6x + 5 = −43: −6x = −48, so x = 8.|Functions (Basic)
+416|One digit: 5. Two: 5 × 4 = 20. Three: 5 × 4 × 3 = 60. They add to 85.|Probability & Combinations
+417|The large perimeter is 36. The scale is 5/9, so 36 × 5/9 = 20.|Proportions & Similar Figures
+418|x + 3 = √7, so (x + 3)² = 7. That's x² + 6x + 9 − 7 = x² + 6x + 2.|Quadratic Equations
+419|12 × −8 = −96 and 12 − 8 = 4, so it's (x + 12)(x − 8).|Quadratic Equations
+420|x = −18/2 = −9. y = 81 − 162 + 31 = −50.|Quadratic Equations
+421|The sides are now 30% as long, so the area is 0.3² = 9% as big. That's a 91% decrease.|Proportions & Similar Figures; Percent Applications
+422|The two points are 10 apart. If that's a side, the area is 100. If it's a diagonal, the area is 10²/2 = 50.|Pythagorean Theorem
+423|Solve 3x + 1 = −11: 3x = −12, so x = −4.|Functions (Basic)
+424|Each step adds (25 − 7) ÷ 3 = 6. From the 3rd to the 25th is 22 steps: 7 + 132 = 139.|Number Patterns & Sequences
+425|Multiplying undoes dividing: 12 ÷ 3 = 4, and 4 × 3 = 12. The first choice fails for 0.|Integers & Number Properties
+426|3/16 + 10/16 − 4/16 = 9/16.|Fractions, Decimals & Percents
+427|Divide both sides by pt.|Simple & Compound Interest
+428|Multiply the tops and bottoms: 15/140 = 3/28.|Fractions, Decimals & Percents
+429|"Adjacent" means next to. The two angles sit side by side.|Angle Relationships
+430|Flip the signs of the second one: 6x² + x² − 7x − 4x + 13 + 3 = 7x² − 11x + 16.|Algebra Basics
+431|If x is 0, the point isn't left or right of center, so it's on the y-axis.|Coordinate Plane
+432|16/24 divided by 8 is 2/3, and 36/54 divided by 18 is 2/3. −4/6 is negative.|Fractions, Decimals & Percents
+433|The line makes 4 angles at each crossing, and they add to 360°. Two crossings make 720°.|Angle Relationships
+434|2.5 minutes is 1/24 of an hour. 2 × 24 = 48.|Proportional Relationships & Unit Rate

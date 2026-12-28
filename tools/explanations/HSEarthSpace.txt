@@ -1,0 +1,337 @@
+0|Where the crust is pulled apart, normal faults let some blocks drop (grabens) while others stay high (horsts).|Plate Tectonics
+1|A passive margin is in the middle of a plate, not at its edge. Both sides of the Atlantic are passive, and the U.S. West Coast is a plate boundary.|Plate Tectonics
+2|Variable stars get brighter and dimmer in a regular rhythm. Astronomers use these two types to measure distance.|Stellar Evolution; Galaxies & Cosmology
+3|Albedo is how much light is reflected. Venus's thick clouds bounce back about 75%.|Solar System
+4|The mantle is about 84% of Earth's volume.|Earth's Interior
+5|Groundwater flows slowly downhill and can come out anywhere the water table meets the surface.|Groundwater
+6|A thunderstorm cloud rises until it hits the tropopause, then spreads out flat like an anvil.|Cloud Formation & Precipitation; Atmosphere Layers
+7|Westerlies blow from west to east between about 30° and 60°, so they push storms to the northeast.|Hadley Cells & Atmospheric Circulation; Weather Systems
+8|Oxygen is made when stars fuse helium. It's about 1% of the Sun, more than carbon.|Stellar Evolution; Solar System
+9|Copernicus put the Sun in the center but still used circles. Kepler found the ellipses later.|Solar System
+10|The Moon is over a quarter of Earth's width. Ganymede is bigger, but it's tiny next to Jupiter.|Solar System
+11|Their densities are about 0.7, 1.3 and 1.6 g/cm³. Saturn would float in water.|Solar System
+12|Giovanni Cassini found the gap in 1675. It's about 4,800 km wide.|Solar System
+13|Without the greenhouse effect, Earth would be about 255 K (−18°C). It's really about 288 K.|Greenhouse Effect
+14|When many fans at the foot of a mountain grow together, they make one long slope, a bajada.|River Systems & Hydrology
+15|The air holds about 900 billion tons of carbon, land plants and soils about 2,500 billion, and rocks far more than both.|Carbon Cycle
+16|A first quarter Moon is 90° behind the Sun, so it rises about 6 hours after sunrise, at noon.|Moon Phases
+17|M stars are the coolest, so molecules such as titanium oxide can survive in their outer layers.|Star Life Cycles; Stellar Evolution
+18|Ceres holds about a third of the belt's mass. It's round and counts as a dwarf planet.|Solar System
+19|Jet streams blow near the top of the troposphere, about 10 km up, where temperature differences are sharp.|Atmosphere Layers; Hadley Cells & Atmospheric Circulation
+20|Stalactites and stalagmites form when dripping water leaves calcium carbonate behind.|Groundwater
+21|Both are small and dim. White dwarfs are hot but only about as big as Earth.|Star Life Cycles
+22|Wind drags on the water and builds waves, which then drive currents along the shore.|Ocean Waves & Tsunamis
+23|Swells are smooth waves that have traveled far from the storm that made them.|Ocean Waves & Tsunamis
+24|Nimbostratus is a low, gray rain layer. "Alto-" means middle, "cirro-" means high, and cumulonimbus reaches through all levels.|Cloud Formation & Precipitation
+25|Rivers drop heavy gold in sand and gravel. Those are placer deposits. Lode deposits are still in solid rock.|Minerals
+26|"Vitreous" means glassy.|Minerals
+27|No fault is thought to be long enough for a magnitude 10. The largest on record is 9.5, in Chile in 1960.|Earthquakes & Seismic Waves
+28|Relative humidity is the vapor there ÷ the most the air can hold. One-half is 50%.|Weather Systems
+29|The tilt changes how directly sunlight hits each place, and that makes the seasons.|Milankovitch Cycles
+30|These three make the Summer Triangle, which is high overhead on late summer evenings.|
+31|Blue stars are the hottest and red ones the coolest, like metal in a fire.|Star Life Cycles
+32|The Local Group has more than 50 galaxies, including the Milky Way and Andromeda.|Galaxies & Cosmology
+33|A line through these two "pointer stars" leads right to the North Star.|
+34|The belt lies about 2 to 3.5 AU from the Sun. Jupiter's gravity kept it from forming a planet.|Solar System
+35|A star's color comes from its surface temperature. Blue is hotter than red.|Star Life Cycles
+36|Sirius is about −1.46. Lower numbers mean brighter.|Star Life Cycles
+37|The pointers lead to Polaris one way and to Leo the lion the other way.|
+38|Earth's phase seen from the Moon is always the opposite of the Moon's phase seen from Earth.|Moon Phases
+39|Nevada is the classic example. The crust stretched, so blocks dropped and made valleys.|Plate Tectonics
+40|"Dendro-" means tree. Each ring is one year of growth.|Climate Change Evidence
+41|An esker is a long, winding ridge of sand and gravel from a stream that ran in a tunnel under the ice.|Glaciers & Ice Ages
+42|Calcium-rich plagioclase forms first. Orthoclase, a potassium feldspar, forms late, just before quartz.|Rock Cycle; Minerals
+43|Reef sand is white bits of coral and shell. Black sand comes from basalt.|Weathering & Erosion
+44|Hornblende splits along two planes at about 56° and 124°. Calcite has three, and quartz and olivine have none.|Minerals
+45|Yellowstone's hot spot melts silica-rich continental crust, which makes rhyolite.|Volcanoes; Rock Cycle
+46|Heating melts rock. Crystals form when it cools, is squeezed or loses water.|Rock Cycle
+47|New crust forms at the ridges and then moves away, so it's youngest right there.|Seafloor Spreading
+48|Oceans cover about 71% of Earth.|Water Cycle
+49|Big stars last millions of years, and small ones last billions or more. A light year is a distance.|Stellar Evolution
+50|Bigger stars burn their fuel much faster. Supergiants last millions of years, and red dwarfs can last trillions.|Star Life Cycles; Stellar Evolution
+51|Intrusive rock cools slowly underground, so big crystals have time to grow and lock together.|Rock Cycle
+52|When mountains form, rock gets squeezed and heated, which changes it without melting it.|Rock Cycle
+53|Both are fusion. The CNO cycle turns hydrogen into helium, and triple alpha turns helium into carbon.|Stellar Evolution; Nuclear Fusion
+54|Kepler's third law: P² = a³. 4³ = 64, and √64 = 8.|Circular Motion & Gravitation
+55|S-waves can't go through liquid, and the outer core is liquid iron and nickel.|Earthquakes & Seismic Waves; Earth's Interior
+56|Water warms and cools slowly, so it keeps temperatures steadier.|Biomes & Climate Zones; Ocean Circulation
+57|From longest to shortest: eon, era, period, epoch, age.|Geologic Time Scale
+58|A pluton hardens underground. Granite and gabbro do that, but andesite comes from lava.|Rock Cycle
+59|Olympus Mons on Mars is about 22 km high, more than twice as tall as Everest.|Volcanoes; Solar System
+60|Rayleigh waves roll along the surface and are the slowest. P-waves are the fastest.|Earthquakes & Seismic Waves
+61|Olivine is a green mineral found in basalt. It's heavy, so it stays behind when waves wash lighter grains away.|Minerals
+62|Distance = 1/0.4 = 2.5 parsecs. 2.5 × 3.26 ≈ 8 light years.|Stellar Evolution
+63|Electron pressure holds up a white dwarf no matter how cool it gets, so its size stays about the same.|Star Life Cycles
+64|Dust hides distant stars about equally in every direction, so it looked like we were in the center.|Galaxies & Cosmology
+65|It's French for "glowing cloud." One from Mount Pelée destroyed the city of St. Pierre in 1902.|Volcanoes
+66|A debris flow moves like wet concrete, mixing mud, rocks and boulders in a channel.|Mass Wasting
+67|Cold fronts are steep and fast. Warm fronts have a gentler slope, about 1:200, and move slower.|Weather Systems
+68|Lake Tanganyika is about 1,470 m deep, second only to Lake Baikal, which is also in a rift.|Plate Tectonics
+69|About 30% is reflected and 20% is absorbed by the air and clouds, which leaves about half.|Greenhouse Effect
+70|"Neso-" means island. Each silica tetrahedron in olivine stands alone, not linked to others.|Minerals
+71|Visible light runs from violet at 0.4 to red at 0.7 micrometers.|Electromagnetic Spectrum
+72|The pebbles lean on each other like fallen dominoes. Geologists use this to tell which way old rivers flowed.|River Systems & Hydrology
+73|It's one of the most successful treaties ever, and the ozone layer is slowly healing.|Ozone Layer
+74|Foraminifera build shells of calcium carbonate, which contains carbon. Radiolarians use silica.|Fossils & Paleontology; Climate Change Evidence
+75|"Thermo-" is temperature and "haline" is salt. Cold, salty water sinks and drives this slow loop around the world.|Ocean Circulation
+76|It glows from its own hot gas. It's only about 70 light years across, and it's about 7,000 light years away.|Galaxies & Cosmology
+77|About 7,700 years ago Mount Mazama erupted and fell in on itself, and the hole filled with water.|Volcanoes
+78|It circled over the poles so it could see the whole Earth. A geosynchronous satellite stays over one region.|Remote Sensing & GPS
+79|The trade winds meet there and the warm air rises, so there's rain but not much wind.|Hadley Cells & Atmospheric Circulation
+80|At opposition, Jupiter is on the opposite side of us from the Sun, so it's closest and fully lit.|Solar System
+81|Shale is hardened mud. The other three are igneous.|Rock Cycle
+82|Fixation turns N₂ into ammonia. Denitrification puts N₂ back, and fires release nitrogen gases.|Nitrogen Cycle
+83|Lower means brighter, and the Sun is −26.7.|Star Life Cycles
+84|A white dwarf pulls gas from a partner star until it gets too heavy and explodes.|Star Life Cycles; Stellar Evolution
+85|Wizard Island is a cone of loose cinders that built up inside the caldera after the collapse.|Volcanoes
+86|Rock shrinks as it cools, and that cracks it.|Rock Cycle; Volcanoes
+87|"Biogenic" means made by life. Much limestone is piled-up shells and coral.|Rock Cycle
+88|When the sea moves inland, deeper-water sediments end up on top of beach sand. The opposite is a regression.|Geologic Time Scale; Fossils & Paleontology
+89|Sedimentary rock usually needs water or wind, and the Moon has neither. Its rocks are igneous or broken by impacts.|Moon Phases; Rock Cycle
+90|Albedo is how much light is reflected. Dark ocean reflects only about 6%.|Climate Change Evidence
+91|At a transform boundary, plates slide past each other, as the Pacific and North American plates do in California.|Plate Tectonics
+92|A wet cloth on a thermometer cools it by evaporation. The drier the air, the more it cools.|Weather Systems
+93|Pyrite rusts quickly in air with oxygen. For the pebbles to survive a river, there must have been almost no oxygen.|Geologic Time Scale
+94|Animals that feel small early shaking (P-waves) could react before the stronger waves arrive.|Earthquakes & Seismic Waves
+95|Over the past 20 million years or so, it has flipped every 200,000 to 300,000 years on average. The last flip was 780,000 years ago.|Earth's Magnetic Field
+96|CO₂ + H₂O → H₂CO₃. This weak acid slowly dissolves limestone and makes caves.|Weathering & Erosion
+97|Gabbro cools underground. Basalt and rhyolite cool from lava on the surface.|Rock Cycle
+98|Where one plate dives under another, a huge area can lock and then slip all at once.|Earthquakes & Seismic Waves; Plate Tectonics
+99|Olivine has the highest melting point in Bowen's series, so it's the first to turn solid.|Rock Cycle; Minerals
+100|Jupiter and the other moons stretch and squeeze Io, which heats it inside. Titan orbits Saturn.|Solar System; Tides
+101|Light-gathering depends on area, which goes as the diameter squared: 5² = 25.|Optics
+102|A wider opening spreads light less by diffraction, so it can show finer detail.|Optics; Diffraction & Interference
+103|The Opportunity rover found these "blueberries." Hematite often forms in water.|Solar System; Minerals
+104|Uranus's moons are named for characters from Shakespeare and Alexander Pope.|Solar System
+105|Sunlight has all colors and isn't polarized. Its peak is near 500 nm, which is blue-green.|Electromagnetic Spectrum
+106|Sungrazers are comets that pass very close to the Sun. Many break up or evaporate.|Solar System
+107|It passes through the 12 zodiac constellations plus Ophiuchus.|
+108|The Cenozoic is an era, which is made up of periods.|Geologic Time Scale
+109|Water carries clay down from A and E and leaves it in B.|Soil Formation & Types
+110|Ishtar Terra is a highland the size of Australia, named for the Babylonian goddess of love.|Solar System
+111|A declination near +90° is almost right above the North Pole, so it's the North Star.|
+112|C stands for carbon, N for nitrogen and O for oxygen. The carbon is given back at the end.|Stellar Evolution; Nuclear Fusion
+113|Mercury and Venus are closer to the Sun than we are, so we can see them from every angle.|Solar System; Moon Phases
+114|"Annular" means ring-shaped. A bright ring of Sun shows around the Moon when it's farther away.|Moon Phases
+115|Only Jupiter and Saturn have enough pressure. Uranus and Neptune have icy mantles instead.|Solar System
+116|Six-sided shapes relieve the stress evenly and fit together with no gaps, as at Devils Tower.|Volcanoes; Rock Cycle
+117|An end moraine piles up across the front of the glacier. Lateral and medial ones run along its length.|Glaciers & Ice Ages
+118|It gets lots of rain from the ocean, but it's cool and not tropical.|Biomes & Climate Zones
+119|It's the same as Earth's tilt, 23.4°.|Milankovitch Cycles
+120|Andromeda is about 2.5 million light years away.|Galaxies & Cosmology
+121|There are 88 official constellations that cover the whole sky, like states on a map.|
+122|A tropical year is about 365.24 days. It's what the calendar follows, so the seasons stay in place.|Milankovitch Cycles
+123|Life began over 3.5 billion years ago, in the Precambrian. (Strictly, the Precambrian is a group of eons, and the eon would be the Archean.)|Geologic Time Scale|!Terminology: Precambrian isn't an eon. The Archean Eon is when the first life appeared.
+124|The Cenozoic began 66 million years ago. Our species is only about 300,000 years old.|Geologic Time Scale
+125|"Anthropo-" means human and "-genic" means made by.|Climate Change Evidence
+126|Hoyle didn't believe the theory, and he used the name on a radio show in 1949.|Galaxies & Cosmology
+127|Polaris is at the end of the Little Dipper's handle.|
+128|Four hydrogen nuclei become one helium nucleus, and the lost mass becomes energy.|Stellar Evolution; Nuclear Fusion
+129|Right ascension is measured in hours around the sky, and declination in degrees north or south.|
+130|Ridge lava is runny basalt, which spreads out into wide, gentle shield volcanoes, as in Iceland.|Volcanoes; Seafloor Spreading
+131|Composite volcanoes are steep, with layers of lava and ash. Vesuvius buried Pompeii in the year 79.|Volcanoes
+132|Karst forms where slightly acidic water dissolves limestone underground.|Groundwater
+133|COROT watched for stars that dimmed a little when a planet passed in front.|Solar System
+134|Air is 78% nitrogen, 21% oxygen and about 1% argon.|Atmosphere Layers
+135|In a normal fault, the hanging wall drops, so the footwall goes up next to it. Reverse and thrust faults are the opposite.|Plate Tectonics
+136|Calcite is soft (3) and splits light into two images. Quartz is hard (7). Both can be clear or many colors.|Minerals
+137|"Perma-" is for permanent. It stays frozen for two years or more.|Biomes & Climate Zones
+138|The galaxies are moving toward each other, so light is squeezed to shorter wavelengths (blueshift).|Doppler Effect; Galaxies & Cosmology
+139|A landslide leaves jumbled ground, so streams wander with no order.|River Systems & Hydrology; Mass Wasting
+140|In flat space, parallel lines never meet and a triangle's angles add to 180°.|Galaxies & Cosmology
+141|"Cataclastic" comes from the Greek for breaking down. The rock gets crushed along the fault.|Rock Cycle
+142|The Sun's core isn't hot enough for much of the CNO cycle, so it mostly fuses protons directly.|Nuclear Fusion; Stellar Evolution
+143|Basalt has about 50% silica, andesite 60% and rhyolite 70%.|Volcanoes; Rock Cycle
+144|The Andes block moist air from the east. A cold current offshore and sinking air help keep it dry too.|Biomes & Climate Zones; Weather Systems
+145|Foliated rocks have layers. Marble and quartzite are made of one mineral, so they show none.|Rock Cycle
+146|Hydrogenous means formed straight from seawater. Siliceous ooze is made of tiny shells, so it's biogenous.|Rock Cycle
+147|Mercalli uses damage and what people felt. Magnitude scales measure the energy instead.|Earthquakes & Seismic Waves
+148|Mafic rocks have less silica and potassium, more iron and magnesium, and need more heat to melt.|Rock Cycle
+149|"Phanerozoic" means visible life. It began when animals with shells became common.|Geologic Time Scale
+150|White snow reflects sunlight, and dark ground absorbs it. So warming melts snow, which causes more warming.|Climate Change Evidence; Greenhouse Effect
+151|Rounded pebbles make conglomerate, and sharp ones make breccia.|Rock Cycle
+152|A good index fossil lived for only a short time, so it should have evolved and died out quickly.|Fossils & Paleontology
+153|How a mineral breaks depends on its atoms, so it's always the same. Color can change with tiny impurities.|Minerals
+154|Feldspar makes up about half of the crust, and quartz is next in the continents.|Minerals
+155|Feldspar makes up about half of the crust, and quartz is next in the continents.|Minerals
+156|Primary particles, such as dust, go straight into the air. Secondary ones form there from gases such as SO₂.|Acid Rain & Air Pollution
+157|Each element leaves its own pattern of lines, so light tells us what stars are made of.|Spectroscopy; Bohr Model & Atomic Spectra
+158|The meteors seem to come from Perseus. They peak around August 12.|Solar System
+159|The focus is underground where the rock breaks. The epicenter is on the surface right above it.|Earthquakes & Seismic Waves
+160|It's short for Mohorovičić, who found it in 1909. Waves speed up in the denser mantle.|Earth's Interior; Earthquakes & Seismic Waves
+161|Rigel is a blue supergiant in Orion's foot. Betelgeuse, at the shoulder, is red.|Star Life Cycles
+162|They're named after the half-human, half-horse creatures because they act like both asteroids and comets.|Solar System
+163|Every 18 years and 11 days, the three line up almost the same way, so eclipses repeat.|Moon Phases
+164|Four protons end up as one helium-4 nucleus: 2 protons and 2 neutrons.|Nuclear Fusion
+165|Saturn is about 96% hydrogen, with most of the rest helium.|Solar System
+166|Comets lose material each time they pass the Sun, so new ones must keep coming from the Oort cloud and Kuiper belt.|Solar System
+167|Mars's air is about 95% CO₂, but it's very thin.|Solar System
+168|In a type II supernova, a massive star's core collapses until protons and electrons are squeezed into neutrons.|Star Life Cycles; Stellar Evolution
+169|Each index mineral, such as garnet, forms only at certain temperatures and pressures.|Rock Cycle; Minerals
+170|Obsidian and pumice cool too fast for crystals to form. Coal is made from plants.|Rock Cycle; Volcanoes
+171|The Sun and the Moon pull in different directions, so they partly cancel, and the tides are weaker.|Tides
+172|Air flows toward the equator and bends to the right, so the wind comes from the northeast.|Hadley Cells & Atmospheric Circulation; Coriolis Effect
+173|As the star wobbles toward and away from us, its light shifts a little to blue and to red.|Doppler Effect
+174|In the first few minutes, about a quarter of normal matter became helium. Stars have added only a little.|Galaxies & Cosmology
+175|Layers pile up over time, so the bottom one was there first.|Geologic Time Scale
+176|Wind pushes the top layer, Coriolis turns it, and each layer below turns a bit more.|Coriolis Effect; Ocean Circulation
+177|It works only for stars that are fusing hydrogen in their cores. Twice the mass is about 11 times as bright.|Star Life Cycles
+178|Nutation is a small nodding on top of the slow wobble. Earth's comes mostly from the Moon.|Milankovitch Cycles
+179|Olivine crystallizes at the highest temperature, so it comes out first.|Rock Cycle; Minerals
+180|The Gulf Stream is on its west side and the Canary Current is on its east.|Ocean Circulation
+181|Heat and water both speed up chemical reactions, and the tropics have plenty of both.|Weathering & Erosion
+182|The core is far too hot for iron to be magnetic like a bar magnet. Earth's field comes from moving liquid iron instead.|Earth's Interior; Earth's Magnetic Field
+183|"Saltation" comes from the Latin word for leaping.|Weathering & Erosion
+184|From hottest to coolest: O, B, A, F, G, K, M.|Star Life Cycles
+185|The water is trapped under pressure, so it flows up without a pump.|Groundwater
+186|The layers above and below are parallel, with a gap in time between them. If the lower ones were tilted, it'd be an angular unconformity.|Geologic Time Scale
+187|It's like missing pages in Earth's history book.|Geologic Time Scale
+188|Water vapor causes about half of the greenhouse effect. CO₂ matters because we're adding to it.|Greenhouse Effect
+189|Apollo 11 landed on July 20, 1969.|Solar System
+190|Slow changes in Earth's orbit and tilt change how much summer sun the north gets.|Milankovitch Cycles; Glaciers & Ice Ages
+191|A galaxy in between bends the quasar's light around it, so we see it more than once.|Galaxies & Cosmology
+192|It turns once on its axis in the same 27.3 days that it goes around us.|Moon Phases
+193|Earth gives off heat as infrared, which CO₂ and water vapor absorb and send back.|Greenhouse Effect
+194|Feldspar makes up about half of the crust, and quartz is next in the continents.|Minerals
+195|Secondary particles form in the air from gases. Primary ones, such as dust, are released directly.|Acid Rain & Air Pollution
+196|Air rushing in toward the low gets bent to the right in the north, which makes it spin counterclockwise.|Coriolis Effect; Weather Systems
+197|Dark energy is about 68% of the universe, and nobody knows what it is.|Galaxies & Cosmology
+198|Omega = 1 means just enough matter to slow the expansion toward zero but never reverse it. (This leaves out dark energy.)|Galaxies & Cosmology
+199|The Coriolis effect is zero at the equator and grows with latitude.|Coriolis Effect
+200|"Peri-" means near and "helios" means Sun. Earth is there in early January.|Solar System
+201|In 1977, a star blinked on and off before and after Uranus passed, because its rings blocked the light.|Solar System
+202|Earth turns under the moving air, so the wind's path seems to curve.|Coriolis Effect
+203|Shells are calcium carbonate, which acid dissolves.|Carbon Cycle
+204|After the plates spread apart, the edges of the continents end up far from the boundary, with few earthquakes.|Plate Tectonics
+205|Billions of years of impacts ground the surface into powder, called regolith.|Moon Phases; Solar System
+206|More mass means a hotter core that burns fuel much faster, so the star dies younger.|Stellar Evolution
+207|U-238's half-life is about 4.5 billion years, close to Earth's age. Carbon-14 works only to about 50,000 years.|Radioactive Decay; Geologic Time Scale
+208|Zircon locks in uranium when it forms and is very tough. One from Australia is 4.4 billion years old.|Minerals; Geologic Time Scale
+209|Earth turns, so the sky moves from east to west. In about 12 hours, the star crosses the whole sky.|
+210|Methane absorbs red light, which makes Uranus look blue-green.|Solar System
+211|"Batho-" means deep. Batholiths are huge, like the Sierra Nevada. Laccoliths and sills have floors.|Rock Cycle; Volcanoes
+212|Muscovite is a mica that shows up only in small amounts in some granites.|Minerals; Rock Cycle
+213|One AU is defined by the average distance from Earth to the Sun, about 150 million km.|Solar System
+214|It's straight above Earth's North Pole, just as the pole is 90° from the equator.|
+215|Oxygen is about 46%, silicon 28% and aluminum 8% by mass.|Minerals; Earth's Interior
+216|P² = a³, so P = 64^1.5 = 8³ = 512 years.|Circular Motion & Gravitation
+217|A tsunami is so long that even the deep ocean counts as shallow to it. Tides have periods of about 12 hours.|Ocean Waves & Tsunamis
+218|Strong updrafts keep tossing ice up through supercooled water, and it adds layers until it falls.|Cloud Formation & Precipitation
+219|Two Hadley cells, one from each side, meet near the equator, where warm, wet air rises.|Hadley Cells & Atmospheric Circulation
+220|It was one of the strongest earthquakes ever recorded, and it caused a Pacific-wide tsunami.|Earthquakes & Seismic Waves
+221|Above about 1.3 times the Sun's mass, the core is hot enough for the CNO cycle to take over.|Stellar Evolution; Nuclear Fusion
+222|After a red giant's helium lights up, it settles onto the horizontal branch and burns helium in its core.|Star Life Cycles; Stellar Evolution
+223|A jetty sticks out into the water and traps sand on one side, so the beach on the other side wears away.|Weathering & Erosion
+224|Discharge = width × depth × speed, often in cubic meters per second.|River Systems & Hydrology
+225|When Venus is full, it's on the far side of the Sun, so it looks smallest. It's largest as a crescent.|Solar System; Moon Phases
+226|These are sets of lines in hydrogen's light. Reading lines is spectroscopy.|Spectroscopy; Bohr Model & Atomic Spectra
+227|The Pleistocene ended about 11,700 years ago. We're in the Holocene.|Geologic Time Scale
+228|Most of the U.S. lies between 30° and 60° N, where winds blow from the west. That's why weather moves east.|Hadley Cells & Atmospheric Circulation
+229|A full Moon is opposite the Sun, so one sets as the other rises.|Moon Phases
+230|At 45°, the small flat mirror turns the light 90° out the side of the tube to the eyepiece.|Optics
+231|P-waves are faster, so the gap grows with distance. Three stations can then pinpoint the spot.|Earthquakes & Seismic Waves
+232|Ice ages are linked to Milankovitch cycles. Uniformitarianism is the idea that today's processes also worked in the past.|Milankovitch Cycles; Glaciers & Ice Ages
+233|Mercury is the closest to the Sun, so it never strays far from it in our sky.|Solar System
+234|A full Moon sets near sunrise. A few days later it sets later in the morning, so it's still up at 8.|Moon Phases
+235|Oxidation is rusting, which changes the minerals. That's chemical weathering.|Weathering & Erosion
+236|Limestone is calcium carbonate, which fizzes: CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.|Minerals; Types of Chemical Reactions
+237|It's thought to be a giant shell of icy bodies, the source of comets that take thousands of years or more to return.|Solar System
+238|Even the brightest quasar is about magnitude 13, far too dim for your eyes, because they're so distant.|Galaxies & Cosmology
+239|Venus's thick CO₂ air traps heat, so it's about 465°C, hotter than Mercury.|Solar System; Greenhouse Effect
+240|Residence time = amount ÷ rate = 6 × 10⁸ ÷ 2 × 10⁶ = 300.|
+241|The usual scientific answer is the mantle, because the Moon formed mostly from mantle rock blasted out by a giant impact, and it has little iron. So the listed answer, crust, looks wrong.|Earth's Interior; Solar System|!LIKELY WRONG: the Moon's overall composition is most like Earth's mantle, not its crust.
+242|It takes about 27 days, the same as one trip around Earth.|Moon Phases
+243|The ocean takes in about 90% of the extra heat, because water can hold so much.|Climate Change Evidence; Ocean Circulation
+244|Near the start, streams are steep and rocks haven't been worn down yet.|River Systems & Hydrology
+245|A cyclone is a low. Air flows in (converges) and spins counterclockwise in the north.|Weather Systems; Coriolis Effect
+246|Gravity pulls in, and pressure from the hot gas pushes out. When they're equal, the star stays the same size.|Stellar Evolution
+247|There are two high tides per lunar day, which is 24 hours and 50 minutes.|Tides
+248|Magma underground cools slowly, so crystals have time to grow.|Rock Cycle
+249|Brittle rock snaps. Deeper, hotter rock bends and folds instead.|Earthquakes & Seismic Waves; Plate Tectonics
+250|Silica links into chains in the melt, which makes it thick and sticky.|Volcanoes
+251|You need water vapor, something to push the air up, and air that keeps rising once it starts.|Weather Systems; Cloud Formation & Precipitation
+252|Moving air blurs the image long before a large mirror reaches its own limit. That's why telescopes go on mountains or in space.|Optics
+253|Rain slowly dissolves minerals from rock, and rivers carry the salt to the sea.|Weathering & Erosion; Water Cycle
+254|The sand is broken coral and shells, which are calcium carbonate.|Weathering & Erosion
+255|At night, the lower ionosphere fades, so AM waves bounce off the higher part and travel far.|Atmosphere Layers
+256|First comes a fringing reef, then a barrier reef as the island sinks. When it's gone, only a lagoon ringed by reef is left.|Plate Tectonics; Volcanoes
+257|These Hawaiian volcanoes have runny lava that makes wide, gentle slopes.|Volcanoes
+258|Pumping out groundwater lets soil pack down. Parts of California have sunk many meters.|Groundwater
+259|Air gets colder with height. Even at the equator, it's below freezing at 6,000 m, as on Chimborazo in Ecuador.|Glaciers & Ice Ages
+260|A coprolite is fossil poop, so it shows what the animal ate.|Fossils & Paleontology
+261|Sunlight crosses more air at sunset, so the blue is scattered away. Air molecules do most of it, and dust makes the colors stronger.|Atmosphere Layers; Optics|!Oversimplified: air molecules (Rayleigh scattering) cause most of the reddening. Dust only adds to it.
+262|Uranus takes 84 years to orbit. It finished its second trip in 1949, and the third ends around 2033.|Solar System
+263|This is where cold polar air meets warm, moist air, as in Tornado Alley.|Weather Systems
+264|Ocean temperature varies much more than salinity does, so it usually has the bigger effect.|Ocean Circulation
+265|The index tracks all the water coming in, going out and being stored, including what's already in the soil.|Water Cycle; Soil Formation & Types
+266|In the north, moving things curve right. In the south, they curve left.|Coriolis Effect
+267|Protons act like waves too, so there's a small chance that one slips through the barrier.|Nuclear Fusion; Modern Physics
+268|Both can suddenly push up a huge amount of water. Underwater landslides can too.|Ocean Waves & Tsunamis
+269|Currents carry Gulf water past Florida and up the East Coast, not south to Brazil.|Ocean Circulation
+270|Alaska sits over a subduction zone and has the most. California has the San Andreas Fault system.|Earthquakes & Seismic Waves
+271|Any round, uncharged, nonspinning mass has the same gravity outside it, described by Schwarzschild in 1916.|Special Relativity; Gravitational Fields
+272|The rating depends only on wind speed. Stronger houses stand up better to that wind.|Weather Systems
+273|Absolute magnitude is defined as how bright a star would look from 10 parsecs.|Star Life Cycles
+274|This water is salty, rich in oxygen and low in nutrients. It isn't the coldest layer, because Antarctic Bottom Water below it is colder.|Ocean Circulation
+275|Volcanic ash is glassy and breaks down easily into clay, such as bentonite.|Soil Formation & Types; Weathering & Erosion
+276|Lava and ash pile up into new mountains. Denudation wears them down.|Volcanoes
+277|Iron oxide is rust, and a little of it turns the rock pink or red.|Minerals; Rock Cycle
+278|The solar wind blows all the time. A flare is a sudden burst of light.|Solar System
+279|Warmer air can hold more vapor, so heating it makes it less likely to condense.|Cloud Formation & Precipitation
+280|Oxidized iron is rust, which is red.|Soil Formation & Types
+281|A tropical storm becomes a hurricane when its winds reach 74 mph.|Weather Systems
+282|Cold air is denser than warm air, and dry air is denser than moist air.|Weather Systems
+283|With no clouds, the ground loses heat fast, and with no wind, the cold air stays put at the bottom.|Weather Systems
+284|Lakes usually run short of phosphorus first. That's why fertilizer with phosphorus causes algae blooms.|Ecological Relationships
+285|Mammoths lived during the last few million years. The Devonian, 400 million years ago, was the age of fishes.|Fossils & Paleontology; Geologic Time Scale
+286|The calcite in limestone regrows into bigger, locked crystals.|Rock Cycle
+287|A base makes seawater less acidic, so it can take in more CO₂.|Carbon Cycle; Carbon Capture & Sequestration
+288|CFCs were used in spray cans and refrigerators. Their chlorine breaks ozone apart.|Ozone Layer
+289|Heavy rain washes nutrients out of tropical soil. Most of the nutrients are in the living plants.|Soil Formation & Types
+290|A black hole of about 4 million solar masses, called Sagittarius A*, is there.|Galaxies & Cosmology
+291|Iron and nickel are heavy, so they sank to the center while Earth was molten.|Earth's Interior
+292|The hot magma bakes the rock that it touches.|Rock Cycle
+293|Residence time = volume ÷ flow = 5 × 10¹² ÷ 5 × 10¹⁰ = 100.|River Systems & Hydrology
+294|Fluorite is calcium fluoride, CaF₂. The others contain CO₃.|Minerals
+295|L goes as R²T⁴: 5² × 2⁴ = 25 × 16 = 400.|Star Life Cycles
+296|Clay's pores are so tiny that water hardly gets through, so it blocks flow.|Groundwater
+297|Neutron stars are held up by neutrons. Electron degeneracy pressure holds up white dwarfs.|Star Life Cycles
+298|Mars is about 3.9 g/cm³. Mercury, Venus and Earth are all between 5.2 and 5.5.|Solar System
+299|Dark matter pulls things together, and dark energy pushes space apart.|Galaxies & Cosmology
+300|Hot stars are on the left and bright ones at the top.|Star Life Cycles
+301|Dust scatters blue light and lets red through. If the star's motion were the cause, its lines would shift too.|Galaxies & Cosmology; Doppler Effect
+302|As water slows, heavy grains drop first and fine ones last, so it goes from coarse up to fine.|Rock Cycle
+303|Water weakens the bonds in rock, and silica-rich rock melts at lower temperatures. Pressure raises the melting point.|Rock Cycle; Volcanoes
+304|Iron meteorites are thought to be pieces of the metal cores of broken-up asteroids.|Earth's Interior
+305|Distance = 1/0.333 = 3 parsecs. 3 × 3.26 ≈ 10 light years.|Stellar Evolution
+306|Meltwater under the ice lets the glacier slide over its bed.|Glaciers & Ice Ages
+307|At the ocean's pH of about 8, roughly 90% is bicarbonate, 9% carbonate and 1% dissolved CO₂ and carbonic acid.|Carbon Cycle
+308|Creep releases stress bit by bit, so it usually doesn't cause big earthquakes.|Earthquakes & Seismic Waves
+309|Both are glassy with a white streak. But only halite breaks into cubes.|Minerals
+310|A parabola is the exact border between a closed ellipse and an open hyperbola.|Circular Motion & Gravitation; Conic Sections
+311|Particles from the Sun hit gases 100 to 300 km up and make them glow.|Atmosphere Layers; Earth's Magnetic Field
+312|Olivine forms first in low-silica magma. Granite is full of silica, and the two don't form together.|Rock Cycle; Minerals
+313|Water absorbs red first, then yellow. Violet and blue go deeper, which is why the sea looks blue.|Electromagnetic Spectrum
+314|A hydrogen atom gives off this radio wave when its electron flips its spin. It's used to map the galaxy.|Bohr Model & Atomic Spectra; Galaxies & Cosmology
+315|Mercury's orbit is tilted 7°. Venus is next, at 3.4°.|Solar System
+316|From hottest to coolest: O, B, A, F, G, K, M.|Star Life Cycles
+317|Rigel (beta) is usually brighter than Betelgeuse (alpha), which varies.|Star Life Cycles
+318|Phyllite has shiny, wavy layers. It's between slate and schist.|Rock Cycle
+319|Air drops its rain going up a mountain and then warms as it sinks down the other side.|Weather Systems
+320|Venus has thousands of wide, gentle volcanoes made of runny basalt.|Volcanoes; Solar System
+321|"H II" means hydrogen that has lost its electron. These clouds glow pink.|Galaxies & Cosmology
+322|They're moving apart along the East Pacific Rise.|Plate Tectonics; Seafloor Spreading
+323|Each has a mid-ocean ridge where new crust forms.|Seafloor Spreading
+324|The pressure is 300 millibars everywhere on the chart. The lines show how high up you must go to reach it.|Weather Systems
+325|Air fills the top zone, water creeps up into the capillary fringe, and the bottom is full of water.|Groundwater
+326|At about 3,000 K, electrons joined nuclei to make atoms, so light could travel freely. We see it as the cosmic microwave background.|Galaxies & Cosmology
+327|Callisto is a moon of Jupiter, and its old, cratered surface shows no such activity.|Solar System
+328|In the north, water moves 90° to the right of the wind. Facing south, right is west. This causes upwelling.|Coriolis Effect; Ocean Circulation
+329|Mafic rocks have more iron and magnesium, which makes them denser and harder to melt. Felsic rocks have more silica.|Rock Cycle
+330|It drains about 40% of the lower 48 states.|River Systems & Hydrology
+331|Dry, sunny subtropics evaporate lots of water. Near the poles, melting ice and rain dilute it.|Ocean Circulation
+332|A shorter day just splits the light into shorter turns. The average drops only because the Sun was dimmer: 75%.|Greenhouse Effect
+333|Earth moves faster at perihelion, so its speed and kinetic energy differ. Angular momentum never changes.|Angular Momentum Conservation
+334|Jupiter spins once in just under 10 hours.|Solar System
+335|Rigel is a B star at about 12,000 K. Sirius is white, and the other two are orange and red.|Star Life Cycles
+336|The Crab was once a standard candle for X-ray telescopes, until small changes were noticed around 2010.|Electromagnetic Spectrum; Star Life Cycles

@@ -236,6 +236,9 @@ function loadQuestion() {
     askedQuestions.add(currentQuestion);
   }
 
+  // Fetch this subject's explanations now, so "WHY?" is ready when it's needed.
+  if (!hideAnswersMode) window.SBExplain?.load(levelOf(currentQuestion, currentSubjectName), currentSubjectName);
+
   const container = document.getElementById("QuestionContainer");
   container.innerHTML = "";
 
@@ -333,7 +336,27 @@ function checkAndShowAnswer() {
   answerEl.innerHTML = isCorrect
     ? "Correct!" + timeTag
     : (hideAnswersMode ? "Incorrect." : `Incorrect. The correct answer was: ${correctAnswer}`) + timeTag + overrideHTML;
+  addWhyBox(answerEl, record, !isCorrect);
   addSaveButton(record);
+}
+
+// Review sessions can mix both levels, so find which bank a question came from.
+function levelOf(question, subjectName) {
+  const here = l => subjectMap[l]?.[subjectName]?.[question] !== undefined;
+  return here(level) ? level : here("MS") ? "MS" : here("HS") ? "HS" : level || "HS";
+}
+
+// The "WHY?" box: explanation and study topic links. It would give the answer
+// away, so it stays off when answers are hidden.
+function addWhyBox(parent, record, open) {
+  if (!window.SBExplain || hideAnswersMode || !parent) return;
+  parent.appendChild(SBExplain.box({
+    level: levelOf(record.question, record.subjectName),
+    subject: record.subjectName,
+    question: record.question,
+    answer: record.correctAnswer,
+    open,
+  }));
 }
 
 // "☆ SAVE" under the answer, so the question can be found later in Progress → Saved.
@@ -372,6 +395,7 @@ function markPreviousCorrect() {
   const answerEl = document.getElementById("answer");
   answerEl.className = "correct";
   answerEl.innerHTML = "Marked Correct ✓";
+  addWhyBox(answerEl, record, true);
   addSaveButton(record);
 }
 
@@ -581,6 +605,8 @@ function showResults() {
         <button class="debrief-btn debrief-btn-secondary" onclick="location.href='index.html'">HOME</button>
       </div>
     </div>`;
+
+  container.querySelectorAll(".missed-card").forEach((card, i) => addWhyBox(card, missed[i], false));
 }
 
 
@@ -816,6 +842,8 @@ window.addEventListener("DOMContentLoaded", () => {
 
   document.addEventListener("keydown", e => {
     if (document.activeElement?.id === "OpenInput") return;
+    // Let Enter open the WHY? box or follow its links.
+    if (e.key === "Enter" && e.target.closest?.(".why")) return;
     if (e.key === "Enter") { e.preventDefault(); AddMCQuestion(); return; }
     if (questionType === "MC") {
       const map = { w: 0, x: 1, y: 2, z: 3 };

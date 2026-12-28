@@ -1,0 +1,165 @@
+0|Making heat takes a lot of power. A hair dryer uses about 1,200 to 1,800 watts, more than a typical vacuum, a desktop computer or a 60-watt bulb.|Energy Conservation at Home; Energy Units & Measurement (Basic)
+1|Methane is actually a stronger greenhouse gas than carbon dioxide: over 100 years, a ton of it traps roughly 25 to 30 times as much heat as a ton of CO₂. The listed answer doesn't match that, so treat this question with care.|Greenhouse Effect & Climate|!Methane's 100-year warming potential is about 25-30 times CO2, not one-fourth. The question or its choices look garbled.
+2|When this question was written, solar was still a tiny source compared with hydroelectric, biomass and wind. Solar has grown very quickly since then, so this is no longer true.|Renewable vs Non-Renewable (Basic); Solar & Wind Energy (Basic)|!Outdated: solar is no longer the smallest of these four in the US.
+3|Turbine blades that birds can hit belong to wind farms. Concentrating solar plants use mirrors, and their real concerns are heat, land use and cooling water.|Solar Energy (Detailed Basic); Energy & the Environment
+4|Infrared light from the Sun carries heat. Blocking it at the window keeps a building cooler, so less air conditioning is needed.|Heating & Cooling Systems; Heat Transfer (Basic)
+5|In the Sun's core, hydrogen nuclei join to make helium. This is fusion, and it releases huge amounts of energy.|Nuclear Fusion
+6|Biomass such as wood, ethanol and waste supplies only about 4 to 5% of the energy the U.S. uses.|Biomass Energy (Basic)
+7|Making ethanol uses only the starch in corn. The leftover protein, fat and fiber become "distillers grains," which are fed to cattle.|Biomass & Biofuels
+8|Incandescent bulbs last only about 1,000 hours, nowhere near a million. The other statements about them are true.|Light Bulbs & Lighting Efficiency
+9|Many poor and rural households cook and heat with wood, charcoal, crop waste or dung. All of these are biomass.|Biomass Energy (Basic)
+10|Typical solar panels turn only about 15 to 23% of sunlight into electricity, so a large area is needed.|Solar Energy (Detailed Basic)
+11|Nebraska is on the open Great Plains, the windiest of these regions. Winds get weaker toward the southeast, so Missouri, Arkansas and then Florida follow.|Wind Energy (Basic)
+12|Biomass comes from recently living things. Coal formed from plants millions of years ago, so it's a fossil fuel.|Biomass Energy (Basic); Fossil Fuels (Basic)
+13|Summer electricity use peaks in the hot afternoon and evening. Running big appliances after 8 pm eases the strain on the grid, leaving power for critical needs.|Energy Conservation at Home; Smart Grid & Demand Response
+14|Uranium is a metal mined from rock. Crude oil, charcoal and the ethanol in gasohol all come from once-living things.|Nuclear Power (Basic); Fossil Fuels (Basic)
+15|Every bit of energy from alternative sources is energy that doesn't have to come from burning fossil fuels.|Renewable vs Non-Renewable (Basic)
+16|A colder thermostat setting in summer makes the air conditioner work harder, which uses more energy. The other choices all save energy.|Energy Conservation at Home
+17|Biodiesel is a fuel for diesel engines made from renewable sources such as vegetable oil or animal fat. Raw oil has to be chemically changed first.|Biomass & Biofuels
+18|Wind pushes the blades and makes them spin, which is mechanical energy. A generator then turns that into electrical energy.|Wind Energy (Basic); Energy Transformations
+19|The question is about how you use the dryer you already have. Buying a new model isn't a way of using yours, but the sensor and a clean lint filter are.|Energy Conservation at Home
+20|Dams block fish such as salmon from swimming upstream to lay eggs, and turbines can injure fish passing through.|Hydroelectric Power (Basic); Energy & the Environment
+21|Washington, Oregon and Idaho have large rivers such as the Columbia, with many big dams. The Northwest makes about half of U.S. hydroelectric power.|Hydroelectric Power (Basic)
+22|In 1979, a reactor at Three Mile Island in Pennsylvania partly melted down. It's the most serious accident at a U.S. commercial nuclear plant.|Nuclear Power (Basic)
+23|Uranium, thorium and potassium in Earth's rocks slowly decay and give off heat. That keeps producing new heat, along with some left over from Earth's formation.|Geothermal Energy (Basic); Radioactive Decay
+24|Peak oil is the moment when oil production is at its highest. After it, production falls because the easy oil has been used.|Oil & Natural Gas (Basic)
+25|Natural gas is mostly methane, CH₄. Adding one oxygen atom to it makes methanol, CH₃OH, also called methyl alcohol.|Oil & Natural Gas (Basic); Organic Chemistry
+26|Sodium-ion batteries usually have an anode made of hard carbon, which has spaces that hold sodium ions while charging.|Batteries (Basic)
+27|The lowest-energy state of an atom or system is its ground state. Any higher level is an excited state.|Atomic Models
+28|All three groups have members that do photosynthesis: cyanobacteria (Bacteria), plants (Plantae) and algae (Protista).|Photosynthesis (Basic); Protists (Basic)
+29|"Tetra-" means four. A tetraquark has two quarks and two antiquarks.|Particle Physics
+30|Microalgae have cells with a nucleus, so they belong to Eukaryota (also called Eukarya).|Classification of Organisms; Protists (Basic)
+31|50 millikelvins is only 0.05 K. Subtract 273.15 to change kelvins to Celsius: 0.05 − 273.15 ≈ −273 °C.|Zeroth Law & Temperature Scales
+32|Planck's law gives how much radiation a black body gives off at each wavelength for a given temperature. It helped start quantum physics.|Light & Photons
+33|Every electron has a spin quantum number of 1/2. That's why it has two possible directions, "up" (+1/2) and "down" (−1/2).|Quantum Numbers
+34|One micron is 10⁻⁶ m and one picometer is 10⁻¹² m, so one micron is a million picometers. Ten microns is 10 million.|Exponents & Scientific Notation
+35|Each kind of bacteria has its own DNA sequences. The chip has DNA probes that stick to matching sequences and show which microbes are there.|DNA Structure; Bacteria
+36|More energy from sunlight hits Earth in about an hour or two than people use in a whole year.|Solar & Wind Energy (Basic)
+37|Wood and wood waste have long been the biggest part of U.S. biomass energy, used in homes, paper mills and power plants.|Biomass Energy (Basic)
+38|The U.S. passed Russia as the top natural gas producer about 2011, mainly because of fracking in shale.|Oil & Natural Gas (Basic)
+39|Boron absorbs neutrons very well. Putting it in the reactor removes neutrons that would cause more fission, so the reaction slows.|Nuclear Power (Basic)
+40|Coal gains carbon as it's buried deeper and heated longer. In order of carbon content: lignite, sub-bituminous, bituminous, anthracite.|Coal Formation & Uses
+41|Petroleum supplies more U.S. energy than any other source, because most cars, trucks and planes run on it.|Fossil Fuels (Basic)
+42|Bacteria break down buried trash without oxygen and give off biogas, a mix of mostly methane and carbon dioxide.|Biomass Energy (Basic)
+43|Joules and kilowatt-hours measure energy. A watt measures power, which is energy per second.|Energy Units & Measurement (Basic)
+44|Moving water has long made more of the world's renewable electricity than any other single source.|Hydroelectric Power (Basic)
+45|A transformer's turns ratio equals its voltage ratio: 440 ÷ 110 = 4, so it's 4 to 1. It steps the voltage down.|Transformers & Power Transmission (Basic)
+46|Lignin is the tough polymer that stiffens the thick walls of sclerenchyma cells. It's also what makes wood hard.|Plant Kingdom
+47|Above the tree line, it's too cold and the growing season is too short for trees. Warming can move that line higher.|Biomes
+48|Zeolites are full of tiny pores. That gives them a huge surface area where molecules can meet and react.|Reaction Rates (Basic)
+49|Earth's core is mostly iron, with some nickel. Iron is dense, so it sank to the center when the young Earth was molten.|Earth's Layers
+50|Photosynthesis starts when chlorophyll molecules absorb light. The other three processes don't need light.|Photosynthesis (Basic)
+51|The Hubble constant links how far away a galaxy is to how fast it's moving away, so it tells how fast the universe is expanding.|Galaxies & Cosmology
+52|Muscles use chemical energy stored in molecules such as ATP and turn it into motion, which is kinetic energy.|Energy in Living Systems; Energy Transformations
+53|Food stores energy in the bonds of its molecules. That's chemical energy, and your cells release it.|Energy in Living Systems
+54|Plants use light energy to build sugar from carbon dioxide and water during photosynthesis.|Photosynthesis (Basic)
+55|Heat makes steam, and the steam spins a turbine. That spinning is mechanical energy, which turns the generator.|Electricity Generation
+56|Temperature measures how fast a substance's molecules are moving on average. Faster molecules mean a higher temperature.|Heat & Temperature (Basic)
+57|Fossil fuels form from remains buried in layers of sediment, which harden into sedimentary rock. Heat and pressure in other rock types would destroy them.|Fossil Fuels (Basic); Rock Cycle (Basic)
+58|Coal often contains sulfur. Burning it makes sulfur dioxide, which turns into sulfuric acid in clouds and falls as acid rain.|Coal Formation & Uses; Acid Rain & Air Pollution
+59|Nuclei are all positive and repel each other. They need temperatures of over 100 million °C to move fast enough to fuse.|Nuclear Fusion
+60|Older alkaline batteries contained mercury, which is toxic and makes them harder to recycle safely.|Batteries (Basic)
+61|The water is held up high, so gravity can pull it down. That stored energy is gravitational potential energy.|Hydroelectric Power (Basic)
+62|A battery stores energy in chemicals and releases it as electricity through a reaction. A capacitor stores energy in an electric field instead.|Batteries (Basic)
+63|Most cars start with a 12-volt lead-acid battery because it's cheap and gives the large burst of current the starter needs.|Batteries (Basic)
+64|Trees can be regrown in a human lifetime. Coal, propane and diamonds take far longer to form.|Renewable vs Non-Renewable (Basic)
+65|Greenhouse gases trap some of Earth's heat. Without them, Earth's average would be about −18 °C, too cold for most life.|Greenhouse Effect & Climate
+66|The ozone layer blocks UV light, which causes skin cancer, cataracts and skin aging. Diabetes isn't caused by UV.|Ozone & Atmosphere Protection
+67|Rotting trash gives off methane, CH₄, the main part of natural gas. Landfills can collect it and burn it for energy.|Biomass Energy (Basic); Oil & Natural Gas (Basic)
+68|Estimates from the U.S. Energy Information Administration put China first in shale gas that could be recovered.|Oil & Natural Gas (Basic)
+69|Shale holds a lot of gas in tiny pores that don't connect well. Fracking cracks the rock so the gas can flow out.|Oil & Natural Gas (Basic)
+70|Coal is mostly carbon, so burning it makes the most CO₂. Wind, nuclear and geothermal give off very little.|Coal Formation & Uses; Greenhouse Effect & Climate
+71|Mirrors focus sunlight to heat a fluid such as molten salt. The energy is stored as heat, or thermal energy.|Solar Energy (Detailed Basic)
+72|Fracking uses high-pressure fluid to crack rock such as shale, which releases both trapped oil and natural gas.|Oil & Natural Gas (Basic)
+73|Losing 1 of 7 kilowatts leaves 6. Efficiency = 6 ÷ 7 = 0.857, or about 86%.|Transformers & Power Transmission (Basic); Percent Applications
+74|R-value tells how strongly a material resists heat flow through its area. A higher R-value means better insulation.|Insulators & Conductors (Energy)
+75|Nuclear plants split heavy uranium atoms, which is fission. Fusion joins light atoms and isn't used in power plants yet.|Nuclear Power (Basic)
+76|Lithium-ion batteries are light and hold a lot of energy for their weight, so they suit plug-in vehicles.|Batteries (Basic); Energy & Transportation
+77|100 watts is 0.1 kilowatt. Energy = power × time = 0.1 kW × 1 h = 0.1 kWh.|Energy Units & Measurement (Basic)
+78|When a uranium nucleus absorbs a neutron, it splits into smaller nuclei and releases energy. That's fission.|Nuclear Power (Basic)
+79|This was true around 2013, when wind made about 4% of U.S. electricity. It has since grown to about 10%.|Wind Energy (Basic); Electricity Generation Mix|!Outdated: wind is now about 10% of US electricity, which is also one of the choices.
+80|OPEC is a group of oil-producing countries, such as Saudi Arabia and Iraq, that work together on oil production.|Oil & Natural Gas (Basic)
+81|Rainwater trickling through trash picks up chemicals and becomes leachate. Landfills have liners to keep it out of groundwater.|Environmental Pollution; Groundwater
+82|A flywheel is a heavy spinning wheel. Speeding it up stores kinetic energy, and slowing it down gives the energy back.|Energy Storage: Pumped Hydro & Flywheels
+83|Silicon is a semiconductor. Sunlight knocks its electrons loose, which makes an electric current.|Solar Energy (Detailed Basic)
+84|Iceland sits on volcanic land with hot underground water, and it has many rivers fed by glaciers.|Geothermal Energy (Basic); Hydroelectric Power (Basic)
+85|Coal is mostly carbon, so it makes the most CO₂ for the energy it gives. Natural gas has the most hydrogen per carbon, so it makes the least.|Fossil Fuels (Basic); Greenhouse Effect & Climate
+86|Cattle give off methane and need a lot of land and feed, so beef has a large carbon footprint. The other choices lower yours.|Energy & the Environment
+87|Illinois has the most nuclear generation of any state, and Pennsylvania is second.|Nuclear Power (Basic)
+88|California has The Geysers, the largest group of geothermal power plants in the world.|Geothermal Energy (Basic)
+89|The parts of crude oil boil at different temperatures. Distillation heats the oil and collects each part as it condenses.|Oil & Natural Gas (Basic); Separation Techniques
+90|Montana holds about a quarter of all U.S. coal reserves, though Wyoming mines the most coal.|Coal Formation & Uses
+91|Peat is partly rotted plant material found in wetlands, and it's the first stage in making coal.|Coal Formation & Uses
+92|Methane, CH₄, is the simplest hydrocarbon. It makes up about 70 to 95% of natural gas.|Oil & Natural Gas (Basic)
+93|Photosystem II is in the thylakoid membranes of the chloroplast, where water is split to make oxygen.|Photosynthesis; Cell Structure
+94|Ganymede orbits Jupiter. It's the largest moon in the solar system and the only one known to have its own magnetic field.|Solar System Objects
+95|A nucleus is made of protons and neutrons. They're called composite because each is built from three quarks.|Atoms & Elements; Particle Physics
+96|CH₃ is a methyl group: one carbon with three hydrogens. CH₃Hg⁺ is methylmercury, which builds up in fish.|Organic Chemistry; Environmental Pollution
+97|Optimization means finding the best choice. A best-fit line is the one with the smallest total error from the points.|Linear Equations & Graphing; Sampling & Statistics
+98|In aerobic respiration, oxygen takes the electrons at the end of the electron transport chain and forms water.|Cellular Respiration
+99|The membrane is a thin plastic, often Nafion, that lets protons through but blocks electrons.|Hydrogen Fuel Cells; Polymers (Basic)
+100|In metal wires, the outer electrons are free to move. Their flow is the electric current.|Electricity (Basic)
+101|A turbine spins the generator (mechanical energy), and moving magnets and coils turn that motion into electricity.|Electric Motors & Generators
+102|Plants take in CO₂ as they grow, so burning them returns about the same amount. That's why biomass is counted as adding no extra greenhouse gases overall.|Biomass Energy (Basic); Carbon Cycle & Energy
+103|Conduction moves heat by touch, convection by moving fluids, and radiation by electromagnetic waves.|Heat Transfer (Basic)
+104|Wind power grew very quickly from a small start in 1990. By some measures solar panels grew even faster, so newer sources may give a different answer.|Wind Energy (Basic)|!Outdated or disputed: solar PV has had the faster growth rate since 1990 in IEA figures.
+105|Pumping water, often on a remote farm, doesn't need steady power or a grid connection. One stand-alone turbine is simple and enough.|Wind Energy (Basic)
+106|Birds are drawn to lights and hit tall towers. An unlighted, shorter tower is safest.|Energy & the Environment
+107|Black surfaces absorb almost all light that hits them. Light colors reflect more of it.|Solar Energy (Detailed Basic); Heat Transfer (Basic)
+108|U.S. power lines switch direction and back 60 times each second, or 60 hertz. Much of the world uses 50.|Electricity (Basic)
+109|Reclamation means returning mined land to a natural or useful state by reshaping and replanting it.|Coal Formation & Uses; Energy & the Environment
+110|Heating the rooms of a home takes the most energy. Water heating usually comes next.|Heating & Cooling Systems; Energy Conservation at Home
+111|Absorbed neutrons can't cause more fissions. Pushing the rods in slows the chain reaction.|Nuclear Power (Basic)
+112|Work = force × distance moved. The box doesn't move while he holds it, so he does 0 joules of work on it.|Work & Power (Basic)
+113|One Btu warms one pound of water by 1 °F. So 5 pounds × 20 °F = 100 Btu.|Energy Units & Measurement (Basic); Specific Heat & Calorimetry (Basic)
+114|A battery always pushes current the same way, from one terminal to the other. That's direct current, or DC.|Batteries (Basic)
+115|Fiberglass traps air, which slows heat well. Brick is in the middle, and steel, a metal, conducts heat easily.|Insulators & Conductors (Energy)
+116|This is the definition of the British thermal unit, or Btu. It equals about 1,055 joules.|Energy Units & Measurement (Basic)
+117|Regular gas is usually E10, with up to 10% ethanol. Flex-fuel cars can use E85, with up to 85%.|Energy & Transportation; Biomass Energy (Basic)
+118|A monitoring circuit watches each cell's voltage and temperature and shuts it off before it overheats.|Batteries (Basic)
+119|Modern shale gas began in the Barnett Shale near Fort Worth, Texas, which gave the state an early lead.|Oil & Natural Gas (Basic)
+120|CO₂ dissolves in seawater to form carbonic acid, which lowers the pH. That harms corals and shellfish.|Carbon Capture & Sequestration; pH Scale & Indicators
+121|An on-demand heater warms water only when you use it, so no energy is wasted keeping a full tank hot.|Energy Conservation at Home; Heating & Cooling Systems
+122|A fuel cell combines hydrogen with oxygen from the air. It makes electricity, with water as the only product.|Hydrogen Fuel Cells
+123|Clouds, ice, air and land reflect about 30% of sunlight back to space. This fraction is called Earth's albedo.|Greenhouse Effect & Climate
+124|The "E" stands for ethanol, an alcohol made mostly from corn in the U.S.|Biomass Energy (Basic)
+125|France gets around two-thirds or more of its electricity from nuclear power, more than any other country.|Nuclear Power (Basic)
+126|Making aluminum from ore takes a huge amount of electricity. Recycling it uses about 95% less energy.|Energy Conservation at Home
+127|Embodied energy is all the energy already "inside" a product from mining, making and processing it.|Carbon Footprint & Life Cycle
+128|Nearly all U.S. anthracite, the hardest coal, is in northeastern Pennsylvania.|Coal Formation & Uses
+129|Reactors use uranium and plutonium. Both are in the actinide row at the bottom of the periodic table.|Nuclear Power (Basic); Periodic Table
+130|Diesel from crude oil contains sulfur, but plant oils contain almost none. Less sulfur means less sulfur dioxide and less acid rain.|Biomass & Biofuels; Acid Rain & Air Pollution
+131|Hungary's Paks plant makes close to half of the country's electricity, the highest share of these four.|Nuclear Power (Basic)
+132|"Cryo-" means cold. Cryogenics covers temperatures below about −150 °C, such as liquid nitrogen and liquid helium.|Heat & Temperature (Basic)
+133|Hydroelectric makes the most of these renewable sources worldwide. Natural gas isn't renewable.|Hydroelectric Power (Basic)
+134|Coal formed from swamp plants buried long ago. Oil and gas came mostly from tiny ocean organisms.|Coal Formation & Uses
+135|Kilowatt-hours, Btu and joules all measure energy. Horsepower measures power, or how fast energy is used.|Energy Units & Measurement (Basic)
+136|Hydroelectric dams were the largest source for many decades. Wind passed them in the U.S. in 2019, so this answer is now out of date.|Hydroelectric Power (Basic); Electricity Generation Mix|!Outdated: wind passed hydroelectric in the US in 2019.
+137|One therm is 100,000 Btu. Natural gas bills often use therms.|Energy Units & Conversions
+138|Fossil fuels and nuclear power, which aren't renewable, supply about 90% of the energy used in the U.S.|Renewable vs Non-Renewable (Basic)
+139|Water held high behind a dam has gravitational potential energy. It becomes kinetic energy when it falls.|Hydroelectric Power (Basic)
+140|Biodiesel is made by reacting plant oil or animal fat with an alcohol, which makes long-chain alkyl esters.|Biomass & Biofuels
+141|Gluons carry the strong force that holds quarks together. In fact, the energy of the gluons and moving quarks makes up most of a nucleon's mass.|Particle Physics
+142|Steam reacts with methane: CH₄ + H₂O → CO + 3H₂. This is how most hydrogen is made today.|Hydrogen Fuel Cells
+143|Myoglobin stores oxygen in muscle. Like hemoglobin, it holds the oxygen with an iron atom in a heme group.|Protein Structure
+144|Neutrinos come in three flavors (electron, muon and tau) and can change from one to another as they travel.|Particle Physics
+145|The Tevatron at Fermilab smashed protons into antiprotons. The top quark was discovered there in 1995.|Particle Physics
+146|Magnesium is in Group 2, so it loses its two outer electrons and becomes Mg²⁺.|Ion Formation
+147|"Superluminal" means faster than light. Relativity says nothing carrying information can go faster than light.|Special Relativity
+148|A cofactor is a non-protein helper that an enzyme needs in order to work. Many come from vitamins.|Enzymes
+149|Graphene is a single layer of carbon atoms arranged in hexagons.|Carbon Chemistry (Basic)
+150|Nearly all enzymes are proteins. PRC2 is a group of proteins that turns genes off by marking histones.|Enzymes (Basic); Gene Regulation
+151|LCLS is an X-ray laser. X-rays have wavelengths about the size of atoms, so they can show a molecule's structure.|Electromagnetic Spectrum
+152|Dark energy is the name for whatever is making the universe expand faster and faster. It makes up about 68% of the universe.|Galaxies & Cosmology
+153|The Dirac equation describes spin-1/2 particles, called fermions. Quarks are fermions, but the photon, gluon and W are bosons.|Particle Physics
+154|Gadolinium is the only lanthanide listed, and it's used in MRI dyes because it's strongly magnetic.|Periodic Table
+155|Cobalt is rare and expensive, so removing it makes batteries cheaper. It doesn't raise energy density, and lithium-ion batteries are secondary (rechargeable) cells.|Batteries (Basic)
+156|The complex splits water: 2H₂O → O₂ + 4H⁺ + 4e⁻. This makes the oxygen plants give off.|Photosynthesis
+157|SIR stands for Susceptible, Infected and Recovered, the three groups people move between during an outbreak.|Human Immune System (Basic)
+158|A carboxyl group is −COOH. When a molecule loses it, it leaves as carbon dioxide. This is called decarboxylation.|Organic Chemistry
+159|Hafnia is a ceramic. Its strong bonds give it a very high melting point (about 2,800 °C), it's an electrical insulator, and it doesn't react easily.|Chemical Bonding (Basic)
+160|Parkinson's disease comes from losing dopamine-making neurons in the substantia nigra. It causes shaking and slow movement.|Nervous System
+161|Biopolymers are made by living things. Silk is a protein and DNA is a nucleic acid, but polyethylene is a man-made plastic.|Polymers (Basic); Natural vs Synthetic Materials
+162|Stratocumulus are low, lumpy cloud layers that cover huge areas of cool ocean and reflect sunlight.|Humidity & Clouds
+163|Noble gases have full outer shells, so their electrons are the hardest to remove. Ionization energy rises across a row and falls down a column.|Periodic Trends
+164|Most U.S. ethanol is made by fermenting the starch in corn kernels.|Biomass Energy (Basic)

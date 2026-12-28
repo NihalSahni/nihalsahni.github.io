@@ -1,0 +1,349 @@
+0|The beat frequency is the difference between the two pitches. The smaller it is, the closer they are.|Sound; Waves
+1|Free fall means only gravity acts. Orbiting satellites are nearly that. Weightlessness comes from falling, not from air canceling gravity, and terminal velocity needs air and enough time.|Gravitational Fields; Circular Motion & Gravitation
+2|Angular momentum is L = Iω. The moment of inertia, I, plays the part that mass plays in p = mv.|Angular Momentum Conservation; Rotational Motion
+3|In a transverse wave, the motion is sideways to the wave's direction. Sound and P waves are longitudinal instead.|Waves
+4|d = ½gt², so 19.6 = 4.9t². t² = 4, and t = 2 seconds.|Kinematics
+5|You can choose where potential energy is zero, so its value says nothing about force. Force depends on how the energy changes with position.|Work, Energy & Power
+6|The second law says equal areas in equal times, not equal distances. Planets move faster when they're closer to the Sun.|Circular Motion & Gravitation
+7|The critical angle is where sin θ = 1/2.5 = 0.4, so θ is about 24°.|Optics
+8|Cathode rays are beams of electrons. Thomson bent them with electric and magnetic fields to find their charge-to-mass ratio.|Modern Physics
+9|√(5² + 5²) = √50 = 5√2.|Vectors & Scalars
+10|A dielectric is an insulator. Its molecules line up against the field, so the plates can hold more charge at the same voltage.|Capacitors
+11|Gravity is so weak that G is hard to measure in a lab. We know it to only about 4 or 5 digits.|Gravitational Fields
+12|d = v₀t + ½at²: 45 = 5v₀ + 25, so v₀ = 4.|Kinematics
+13|v² = 2ad = 2 × 16 × 0.5 = 16, so v = 4.|Kinematics
+14|Thermal energy is the energy of the random motion of a system's particles.|Thermodynamics
+15|The coulomb measures charge. One coulomb is one ampere for one second.|Electrostatics
+16|The speed changes by 40 km/h in 80 seconds. 40 ÷ 80 = 0.5.|Kinematics
+17|"Instantaneous" means at one instant. It's the slope of the position graph at that point.|Kinematics
+18|J.J. Thomson found the electron in 1897. The muon came in 1936, and the others later.|Particle Physics
+19|Slope is the change in velocity divided by time, which is what acceleration is.|Kinematics
+20|With constant acceleration, velocity changes in a straight line, so its average is halfway between the start and end.|Kinematics
+21|If the note matches the glass's natural frequency, the vibrations build up until it breaks.|Resonance & Standing Waves
+22|λ = v/f = 360 ÷ 600 = 0.6 m.|Waves
+23|Velocity × time is displacement, and that's the area under the graph.|Kinematics
+24|Momentum is a vector, so changing direction changes it even if the speed is the same.|Momentum & Impulse; Vectors & Scalars
+25|Mass is the amount of matter and doesn't depend on gravity. Only the weight would be half.|Newton's Laws
+26|Specific gravity is density ÷ water's density: 188 ÷ 62.4 ≈ 3.0.|Buoyancy & Archimedes
+27|The energy of an oscillator is ½kA², so half the amplitude gives (1/2)² = 1/4 of the energy.|Simple Harmonic Motion
+28|In series, add the reciprocals: 1/2 + 1/2.5 + 1/10 = 0.5 + 0.4 + 0.1 = 1. So C = 1.|Capacitors
+29|Beats come from a difference in frequency. When the pitches match, there are no beats.|Sound
+30|KE = qV = 1.6 × 10⁻¹⁹ × 5,000 = 8.0 × 10⁻¹⁶ J.|Electrostatics
+31|Water from the poles would spread out toward the equator, farther from Earth's axis. That raises the moment of inertia, while angular momentum stays the same.|Angular Momentum Conservation
+32|L = mvr = 3 × 10 × 10 = 300.|Angular Momentum Conservation
+33|Each photon's energy is hf. A higher frequency gives each electron more energy: KE = hf − work function.|Light & Photons; Modern Physics
+34|f = 900 × 350 ÷ (350 − 35) = 900 × 350/315 = 1,000 Hz. Approaching sounds are higher.|Doppler Effect
+35|ω = 2π/T = π. The maximum acceleration is ω²A = 5π².|Simple Harmonic Motion
+36|Charge = 2 × 10¹³ × 1.6 × 10⁻¹⁹ = 3.2 × 10⁻⁶ C. Divided by 15 s, that's about 0.2 microamperes.|Electric Circuits
+37|F = Δp/Δt = 0.025 × 4 ÷ 0.2 = 0.5 N. The soft sheet makes the stop longer, so the force is small.|Momentum & Impulse
+38|An electromagnet's field exists only while current flows, so you can switch it off.|Magnetism & Induction
+39|P = I²R = 16 × 2 = 32 W. 32 × 45 s = 1,440 J.|Electric Power & Energy
+40|Specific heat is the heat needed to raise each unit of mass by one degree. Changing state is latent heat.|Heat & Specific Heat Capacity
+41|At constant velocity, the pull equals friction. μ = 60 ÷ (20 × 9.8) ≈ 0.3.|Friction
+42|Two 10-ohm resistors in parallel make 5 ohms. I = 100 ÷ 5 = 20 A.|Electric Circuits
+43|The first rock is always moving faster than the second by the same amount, so it keeps pulling ahead.|Kinematics
+44|When the forces balance, there's no acceleration, so the speed stops changing. That's terminal velocity.|Friction; Newton's Laws
+45|Inertia is Newton's first law: things keep doing what they're doing unless a force acts.|Newton's Laws
+46|It moves down the lane (translation) and spins (rotation).|Rotational Motion
+47|The center of mass depends only on how the mass is spread out, not on gravity.|Torque & Rotational Equilibrium
+48|The weights pull against each other, so only the difference moves them. a = g(m₁ − m₂)/(m₁ + m₂), which is less than g.|Newton's Laws
+49|Acceleration is the change in velocity divided by the time it takes.|Kinematics
+50|It slips when tan θ = μ. The angle with a tangent of 0.7 is about 35°.|Friction
+51|The water adds 9.8 atmospheres: 9.8 × 1.01 × 10⁵ ÷ (1,000 × 9.8) = 101 m.|Pressure; Fluid Mechanics
+52|It's Avogadro's number times the electron's charge, about 96,485 coulombs per mole.|Electrostatics; Electrochemistry
+53|An alpha particle is a helium nucleus, with 2 protons and 2 neutrons. Those are 4 baryons, and it has no electrons.|Particle Physics; Nuclear Physics
+54|Unpolarized light vibrates in all directions. On average, half of it lines up with the filter.|Optics
+55|V = W/q = 15 ÷ 3 = 5 volts.|Electrostatics
+56|Light from your feet reflects at a point halfway between your feet and your eyes, and the same goes for the top of your head. So you need half your height.|Optics
+57|In a velocity selector, v = E/B = 3.0 × 10⁵ ÷ 0.2 = 1.5 × 10⁶ m/s, or 1,500 km/s.|Magnetism & Induction
+58|10 × log₁₀(2) = 3.01 decibels.|Sound; Logarithms
+59|A smaller Earth would spin faster to keep its angular momentum, so its day shortens and its spin energy grows. Its orbit doesn't change.|Angular Momentum Conservation
+60|Work depends on how you get from one state to another. The others depend only on the state itself.|Thermodynamics; First Law of Thermodynamics
+61|The velocity is a constant 3, so there's no acceleration.|Kinematics; Derivatives
+62|The force goes as 1/r². Half the distance gives 4 times the force.|Electrostatics
+63|One photon has hc/λ ≈ 2 × 10⁻¹⁹ J. Times 6 × 10²³ is about 120,000 J.|Light & Photons
+64|Curved spacetime is from general relativity, which explains gravity. The other three come from special relativity.|Special Relativity
+65|A photon hits an electron, gives it some energy and leaves with a longer wavelength.|Modern Physics; Light & Photons
+66|The rocket equation is Δv = v(exhaust) × ln(m₀/m). Δv is directly proportional to the exhaust velocity.|Momentum & Impulse
+67|Falling takes the same 4 seconds. 3.4 × 4 = 13.6 m.|Projectile Motion
+68|950 × 2π ÷ 60 ≈ 99.5, which rounds to 100.|Rotational Motion
+69|It's a ratio of two densities, so it has no units and can't be negative.|Buoyancy & Archimedes
+70|W = Fd cos θ = 200 × 3 × 0.5 = 300 J.|Work, Energy & Power
+71|The slope of velocity over time is acceleration.|Kinematics
+72|P = I²R = (0.02)² × 50,000 = 20 W.|Electric Power & Energy
+73|The pressure is the same on both: 50/30 = m/75, so m = 125.|Pressure; Fluid Mechanics
+74|Melting takes 50 × 80 = 4,000 cal. Each gram of boiling water gives 100 cal as it cools to 0°C, so you need 40 g.|Heat & Specific Heat Capacity
+75|C = κε₀A/d, so capacitance goes up in step with the dielectric constant.|Capacitors
+76|P = Fv cos θ = 300 × 2 × (√2/2) = 300√2.|Work, Energy & Power
+77|v² = 2gh = 2 × 9.8 × 2.5 = 49, so v = 7.|Kinematics
+78|Around a full loop, the rises and drops in voltage cancel. This is conservation of energy.|Electric Circuits
+79|20 W × 5,000 h = 100 kWh. 100 × $0.15 = $15.|Electric Power & Energy
+80|14 W × 2,000 h = 28,000 Wh = 28 kWh.|Electric Power & Energy
+81|The second law says entropy goes up in real processes, so they can't be perfectly undone.|Second Law of Thermodynamics; Entropy
+82|They're 2 and 3 Earth radii from the center. The ratio is (3/2)² = 9/4, for equal masses.|Gravitational Fields
+83|V = nRT/P. If T is 0, an ideal gas would have no volume. A real gas would turn liquid or solid first.|Gas Laws
+84|They have the same mass but opposite charge. So only gravity treats them the same.|Particle Physics
+85|8 × d = 20 × (7 − d). 28d = 140, so d = 5.|Torque & Rotational Equilibrium
+86|Position × momentum has units of joule seconds, the same as angular momentum. The others work out to joules.|Dimensional Analysis
+87|Parallel branches connect to the same two points, so they have the same voltage.|Electric Circuits
+88|k = R/N. It's the gas constant for one particle.|Thermodynamics; Gas Laws
+89|v = √(GM/r). The satellite's own mass isn't in it, so the speeds are equal.|Circular Motion & Gravitation
+90|E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ ÷ 10⁻⁶ ≈ 2 × 10⁻¹⁹ J.|Light & Photons
+91|The upward speed is 60 × sin 30° = 30. 30 ÷ 9.8 ≈ 3 seconds.|Projectile Motion
+92|E = hf, so h = E/f. Joules ÷ (1/seconds) = joule seconds.|Light & Photons; Dimensional Analysis
+93|A capacitor's voltage depends on its charge, which takes time to build up. An inductor does the same for current.|Capacitors; RC & LR Circuits
+94|As it drops, air spins the rotor, so potential energy becomes the rotor's kinetic (mechanical) energy.|Work, Energy & Power
+95|Kepler's three laws describe elliptical orbits, equal areas in equal times, and how period depends on distance.|Circular Motion & Gravitation
+96|Light travels about 3 × 10⁸ m/s, which is 300,000 km/s.|Electromagnetic Spectrum
+97|The kelvin is the SI base unit. It starts at absolute zero.|Zeroth Law & Temperature Scales
+98|Fusion joins small nuclei into a bigger one. It powers the Sun.|Nuclear Fusion
+99|A free-body diagram shows an object with arrows for each force on it.|Newton's Laws
+100|Specific gravity is a substance's density divided by water's.|Buoyancy & Archimedes
+101|1/16 is four halvings. 4 × 19 = 76 seconds.|Radioactive Decay
+102|F = qvB. This magnetic force is always perpendicular to the motion, so it bends the path.|Magnetism & Induction
+103|Mass doesn't change with gravity. Only weight does.|Newton's Laws
+104|All three have a direction as well as a size.|Vectors & Scalars
+105|Kepler's second law: equal areas in equal times.|Circular Motion & Gravitation
+106|Flux measures how much of the field passes through a surface.|Electrostatics
+107|Friction must hold up the weight: μ × 50 = 2 × 9.8, so μ = 0.392.|Friction
+108|Diamagnetic materials, such as water and copper, make a weak field against the outside one and are pushed away.|Magnetism & Induction
+109|300 ÷ 60 = 5 half-lives. 1,000 ÷ 32 ≈ 31 g.|Radioactive Decay
+110|The part underwater is 800/1,000 = 80%, so 20% floats above.|Buoyancy & Archimedes
+111|It joins the strong, weak and electromagnetic forces. Adding gravity would make a "theory of everything."|Particle Physics
+112|W = Fd cos θ = 10 × 3 × 0.5 = 15 J. The time doesn't matter.|Work, Energy & Power
+113|Velocity is how fast position changes, and that rate is a derivative.|Derivatives; Kinematics
+114|F = kx = 300 × 0.05 = 15 N. a = 15 ÷ 6 = 2.5.|Simple Harmonic Motion; Newton's Laws
+115|g = GM/r². For g to be 1/3 as big, r² must be 3 times bigger, so r is √3 times.|Gravitational Fields
+116|In a uniform field, the pulls on the two ends cancel but still twist (torque = pE sin θ). In an uneven field, one end is pulled harder.|Electrostatics
+117|Static friction is usually stronger than kinetic, so 3 is false. Friction turns motion into heat, and tires need its grip to roll.|Friction
+118|Field and potential are measured per unit of charge. Potential energy is qV, so it depends on the charge.|Electrostatics
+119|In general relativity, gravitational waves travel at light speed. A 2017 neutron star merger confirmed it.|Special Relativity; Galaxies & Cosmology
+120|Gravity pulls the leaves down while the like charges push them apart. They stop where the two balance.|Electrostatics
+121|It floats, so its mass is 300 g (the water displaced), and its volume is 400 cm³. 300 ÷ 400 = 0.75.|Buoyancy & Archimedes
+122|I = Q/t = 100 ÷ 0.5 = 200 A.|Electric Circuits
+123|If you push on an enclosed fluid that can't be squeezed, the pressure spreads equally everywhere.|Pressure; Fluid Mechanics
+124|This is Archimedes' principle: the upward force equals the weight of the fluid pushed aside.|Buoyancy & Archimedes
+125|She's slowing down, so her acceleration points opposite to her motion.|Kinematics; Vectors & Scalars
+126|A magnetic field pushes only on moving charges, and a neutron has no charge.|Magnetism & Induction
+127|The needle's area is (1/10)² = 1/100 of the barrel's, so water must move 100 times faster.|Fluid Mechanics
+128|The upward force holding the bottle is perpendicular to its motion, and its speed doesn't change. So no work is done.|Work, Energy & Power
+129|The Maxwell-Boltzmann distribution shows how many gas particles move at each speed at a given temperature.|Thermodynamics; Gas Laws
+130|Q = It = 6 × 60 = 360 C.|Electric Circuits
+131|Going up one octave doubles the frequency.|Sound
+132|Thrust = exhaust speed × mass flow. 600 = 5 × flow gives 120 kg/s, and a kilogram of water is a liter.|Momentum & Impulse
+133|One atmosphere is 760 mm Hg. 1.2 × 760 = 912.|Pressure
+134|A full cycle is 360°, so 180° is halfway.|Electric Circuits
+135|λ = v/f = 360 ÷ 60 = 6 m.|Waves
+136|One atmosphere is about 1,013 millibars. 900 ÷ 1,013 ≈ 0.9.|Pressure
+137|The primary colors of light are red, green and blue (RGB), which your eyes' cones detect.|Optics; Electromagnetic Spectrum
+138|Waves from the two slits add in some spots and cancel in others.|Diffraction & Interference
+139|White reflects every color. If only green shines on it, only green bounces back.|Optics
+140|Paint absorbs, or subtracts, some colors of light. Mixing paints subtracts more. Mixing light is additive.|Optics
+141|A force is a push or a pull. A net force makes things accelerate.|Newton's Laws
+142|"Centripetal" means toward the center.|Circular Motion & Gravitation
+143|Newton's third law says forces come in equal and opposite pairs.|Newton's Laws
+144|Distance ÷ time for the whole trip is average speed. Velocity would use displacement and direction.|Kinematics
+145|Lightning is a huge spark that evens out the charge.|Electrostatics
+146|Each color bends by a different amount in glass, so they spread out.|Optics
+147|Violet has the highest frequency of visible light, and E = hf.|Electromagnetic Spectrum
+148|The string must hold the yo-yo's weight and also speed it up: T = m(g + a).|Newton's Laws
+149|She pushes the ball forward, and the ball pushes her back equally.|Newton's Laws
+150|Absolute zero is 0 K, or −273.15°C.|Zeroth Law & Temperature Scales
+151|Hotter molecules move faster and push out harder, so the air expands if it can.|Gas Laws; Thermal Expansion
+152|The Reynolds number is inertial forces ÷ viscous forces. A high number means inertia wins, and the flow gets turbulent.|Fluid Mechanics
+153|I = V/R. Twice the voltage and half the resistance gives 2 × 2 = 4 times.|Electric Circuits
+154|Both have a charge of −1. But a muon is about 207 times heavier and lasts only about 2 microseconds.|Particle Physics
+155|Glass is amorphous, with no regular crystal pattern, so it softens slowly instead of melting at one temperature.|Phase Diagrams
+156|The photon carries the electromagnetic force, and it has no charge.|Particle Physics
+157|It says no two fermions, such as electrons, can be in the same quantum state. That's why electrons fill shells.|Quantum Numbers
+158|f = 1/T = 1 ÷ (2 × 10⁻⁸) = 5 × 10⁷ Hz = 50 MHz.|Waves
+159|ΔS = Q/T = 80 ÷ 273 ≈ 0.29.|Entropy
+160|The field pushes the electron along, which does work and gives it kinetic energy. It moves toward higher potential.|Electrostatics
+161|Kepler's second law says a planet is slowest when it's farthest away. Its angular momentum never changes.|Circular Motion & Gravitation
+162|In transverse waves, the medium moves sideways to the wave. In longitudinal ones, it moves back and forth along it.|Waves
+163|Bernoulli's equation keeps pressure, kinetic energy and height energy adding to a constant.|Fluid Mechanics
+164|Waves simply add together where they overlap.|Diffraction & Interference; Waves
+165|Helmholtz free energy, A = U − TS, is the most work you can get at constant temperature.|Thermodynamic Spontaneity
+166|In steady flight the forces balance: thrust against drag, and lift against weight.|Fluid Mechanics; Newton's Laws
+167|C = ε₀A/d = 8.85 × 10⁻¹² × 1 ÷ 10⁻⁶ = 8.85 microfarads.|Capacitors
+168|"Multi-" means many. It measures resistance, current and voltage.|Electric Circuits
+169|It drops 20 × sin 30° = 10 m. W = mgh = 0.5 × 9.8 × 10 = 49 J.|Work, Energy & Power
+170|A flywheel is a heavy spinning wheel. Its energy is ½Iω².|Energy Storage: Pumped Hydro & Flywheels; Rotational Motion
+171|Use kelvins: 800 K and 400 K. Efficiency = 1 − 400/800 = 50%.|Thermodynamic Efficiency
+172|1/5 + 1/8 + 1/20 = 0.375, so R = 2.67 ohms. P = I²R = 100 × 2.67 ≈ 267 W.|Electric Circuits; Electric Power & Energy
+173|In one period, a wave goes one wavelength: 340 ÷ 5,000 = 0.068 m = 6.8 cm.|Sound; Waves
+174|100,000 ÷ 25,000 = 4 half-lives. (1/2)⁴ = 1/16.|Radioactive Decay
+175|Work = 4,000 × 6 = 24,000 J. Over 300 seconds, that's 80 W.|Work, Energy & Power
+176|The Sun pulls straight toward itself, so it can't twist the orbit. With no torque, angular momentum stays the same.|Angular Momentum Conservation
+177|k = mω² = 2 × 36 = 72.|Simple Harmonic Motion
+178|The strong force between quarks doesn't fade with distance. Pulling them apart takes so much energy that new quarks form.|Particle Physics
+179|Unpaired electrons act like tiny magnets that line up with an outside field.|Magnetism & Induction
+180|The ends are both nodes, so there's always one more node than antinodes.|Resonance & Standing Waves
+181|ΔL/L = αΔT. That's the material's constant times the temperature change. Length cancels out in a fraction.|Thermal Expansion
+182|A proton turns into a neutron (beta-plus decay). Only the weak force can change one kind of quark into another.|Radioactive Decay; Particle Physics
+183|mg cos 30° ÷ mg sin 30° = 1/tan 30° = √3.|Newton's Laws; Friction
+184|The average speed is 120/12 = 10. That's halfway between v₀ and 13, so v₀ = 7.|Kinematics
+185|1/2 + 1/10 + 1/40 = 25/40, so R = 40/25 = 8/5.|Electric Circuits
+186|Power is energy divided by time, in watts.|Work, Energy & Power
+187|Eight springs share the weight, so each holds 1/8 of it and stretches 2 ÷ 8 = 0.25 m.|Simple Harmonic Motion
+188|In 1900, Planck proposed that energy comes in packets of size hf. That began quantum physics.|Modern Physics; Light & Photons
+189|The Schrödinger equation describes how a particle's wave function changes.|Modern Physics; Quantum Numbers
+190|In 1897, Thomson showed that cathode rays are made of tiny negative particles.|Modern Physics
+191|T = 2π√(L/g) for small swings, and Foucault's pendulum in 1851 showed that Earth turns.|Simple Harmonic Motion
+192|Light knocks electrons out of the metal if each photon has enough energy.|Light & Photons; Modern Physics
+193|Momentum is conserved: 80 × 4.5 = 360 = 180v, so v = 2.|Momentum & Impulse
+194|v = v₀ + at = 3 + 1.6 × 5 = 11.|Kinematics
+195|A cubic meter of water is 1,000 kg. 1,000 kg × 1 × 5°C = 5,000 kcal.|Heat & Specific Heat Capacity
+196|P = Fv = 4,000 × 30 = 120,000 W.|Work, Energy & Power
+197|Floating at rest means the forces balance, so buoyancy equals weight.|Buoyancy & Archimedes
+198|2,000 cal melts only 2,000 ÷ 80 = 25 g of ice. Ice is still there, so it stays at 0°C.|Heat & Specific Heat Capacity
+199|The orbit depends on the Sun's mass and the distance to its center, not its size.|Gravitational Fields; Circular Motion & Gravitation
+200|This is the Stefan-Boltzmann law: P = σAT⁴.|Heat Transfer; Thermodynamics
+201|Where a fluid speeds up, its pressure drops. This is part of how wings get lift.|Fluid Mechanics
+202|The changing field pushes electrons around in swirls, like eddies in a river.|Magnetic Flux & Faraday's Law
+203|Snell's law: n × sin 30° = sin 45°, so n = 0.707 ÷ 0.5 = √2.|Optics
+204|The forces cancel, but if they act at different points, they still make the object spin.|Torque & Rotational Equilibrium
+205|Inside, the pull grows in step with r, so the potential goes as r². Outside, it acts like a point mass: 1/r.|Gravitational Fields
+206|Germanium is a semiconductor, so it conducts least. Metals conduct better when cold because their atoms vibrate less.|Electric Circuits
+207|Mercury vapor gives off UV light, and the phosphor coating turns it into visible light.|Light & Photons
+208|A photon must be absorbed to give its energy to an electron and free it.|Photovoltaic Effect
+209|In the wave model, electrons are spread out in orbitals. A photon with the right energy can lift one to a higher level.|Bohr Model & Atomic Spectra; Quantum Numbers
+210|Constant angular momentum means equal areas are swept in equal times, which is the second law.|Angular Momentum Conservation; Circular Motion & Gravitation
+211|The candela is one of the seven SI base units. It's roughly the brightness of a candle.|Dimensional Analysis; Optics
+212|Mercury is 13.6 times denser than water, so water must stand 13.6 times higher to make the same pressure.|Pressure; Fluid Mechanics
+213|In parallel, capacitors just add: 3 + 5 + 6 + 8 = 22.|Capacitors
+214|=HSPhysics:119|Special Relativity; Galaxies & Cosmology
+215|A shorter wavelength means more energy. 500 nm really is green, while red light is around 700 nm.|Electromagnetic Spectrum
+216|A weber is one tesla times one square meter.|Magnetic Flux & Faraday's Law
+217|X-rays have the highest frequency here, and photon energy is hf.|Electromagnetic Spectrum
+218|Each alpha takes away 4, and beta decay doesn't change the mass number. 238 − 16 = 222.|Radioactive Decay
+219|The speed stays the same, so the kinetic energy and turning rate do too. The velocity's direction does change.|Circular Motion & Gravitation
+220|Dispersion splits the colors, and light reflects off the back inside of each drop. That reflection is internal, but strictly it isn't total, since some light gets out.|Optics|!Common mix-up: the reflection inside a raindrop is internal but not total. The listed answer calls it total.
+221|A diode lets current go one way and blocks it the other way.|Electric Circuits
+222|a = F/m = 500 ÷ 10 = 50.|Newton's Laws
+223|Water freezes and boils 100°C apart, or 180°F apart. 180 ÷ 100 = 1.8.|Zeroth Law & Temperature Scales
+224|(140 − 32) × 5/9 = 108 × 5/9 = 60.|Zeroth Law & Temperature Scales
+225|A watt is a joule per second, and an hour has 3,600 seconds.|Energy Units & Conversions
+226|A metric ton is about 2,200 pounds. 500 billion × 2,200 = 1,100 trillion.|Dimensional Analysis
+227|Radium-226 gives off an alpha particle and becomes radon-222.|Radioactive Decay
+228|It can be turning, like a car going around a curve. Changing direction is acceleration, even at a steady speed.|Kinematics; Circular Motion & Gravitation
+229|The carrier is the photon, which has no charge and no mass.|Particle Physics
+230|10 × log₁₀(10,000) = 10 × 4 = 40.|Sound; Logarithms
+231|C = κε₀A/d. Moving the plates farther apart lowers it.|Capacitors
+232|Angular momentum stays the same: 2.5 × 5 = 1.5ω, so ω ≈ 8.|Angular Momentum Conservation
+233|Distant supernovas looked dimmer than expected, so the expansion must be speeding up. The cause is called dark energy.|Galaxies & Cosmology
+234|The average rate is 10 rpm for half a minute, or 5 turns. 5 × 2π × 0.5 ≈ 16 m.|Rotational Motion
+235|In series the resistors add to 30 ohms. V = 6 × 30 = 180.|Electric Circuits
+236|For R × F, the k part is (1)(−3) − (4)(2) = −11.|Vectors
+237|The electric field comes out along the y-axis. The magnetic field is always perpendicular to it and to the beam, so it's along the x-axis.|Optics
+238|a = dv/dt = 4t = 8 at t = 2. F = 5 × 8 = 40 N.|Newton's Laws; Derivatives
+239|V = Q/C = 12 ÷ 1 = 12.|Capacitors
+240|A resistor is described by its resistance and its power rating, not a voltage.|Electric Circuits
+241|The oil's index of refraction is close to glass's, so less light bends away between the slide and lens.|Optics
+242|The visible hydrogen lines are the Balmer series. The brightest is red, at 656 nm (from n = 3 to n = 2).|Bohr Model & Atomic Spectra
+243|Acetone can't hydrogen bond with itself, so its molecules escape most easily.|Intermolecular Forces
+244|1,000 kg × 1,000 g = 1,000,000 g.|Dimensional Analysis
+245|The spring squeezes until it pushes back with 1,000 pounds, and it passes that same force to the piston.|Newton's Laws
+246|The table lists an average of natural isotopes. A little carbon-13 raises it to about 12.011.|Nuclear Physics; Atomic Structure
+247|The first overtone has two loops, with nodes at both ends and in the middle.|Resonance & Standing Waves
+248|Friction = μmg = 0.10 × 500 × 9.8 = 490 N.|Friction
+249|An alpha particle is a helium nucleus: 2 protons and 2 neutrons.|Radioactive Decay
+250|Less than a gram of matter became energy, since E = mc² makes a huge amount from a tiny mass.|Special Relativity; Nuclear Fission
+251|The six are up, down, charm, strange, top and bottom. "Weird" was made up.|Particle Physics
+252|Surfaces grip more when they aren't sliding, so static friction is the bigger one.|Friction
+253|If the plane falls at g, just like its passengers, the floor doesn't push on them and they float.|Gravitational Fields; Kinematics
+254|With no string pulling it inward, inertia carries the ball straight along the tangent.|Circular Motion & Gravitation; Newton's Laws
+255|Salt splits into ions, which carry charge through water. Sugar and alcohol don't form ions.|Solutions & Concentration
+256|Coulomb's law has 1/r², so the force grows as the distance shrinks.|Electrostatics
+257|Halfway is 12.5 m high. 33 × 9.8 × 12.5 ≈ 4,000 J = 4 kJ.|Work, Energy & Power
+258|For an open pipe, f = v/(2L) = 343 ÷ 6 ≈ 57 Hz.|Resonance & Standing Waves; Sound
+259|Momentum is conserved when nothing outside pushes on the system. Internal forces cancel in pairs.|Momentum & Impulse
+260|I = (2/5)mr² = 0.4 × 2.5 × 0.09 = 0.09.|Rotational Motion
+261|Energy goes as 13.6/n². With n = 2, it's 13.6 ÷ 4 = 3.4.|Bohr Model & Atomic Spectra
+262|KE = ½ × 1 × 0.64 = 0.32 J. Over 0.020 s, that's 16 W.|Work, Energy & Power
+263|Take torques about the left end: 3T = 600(1) + 200(1.5) = 900, so T = 300 N.|Torque & Rotational Equilibrium
+264|The voltage depends on how fast the flux changes (field, area, turns and speed). Resistance only affects the current.|Magnetic Flux & Faraday's Law
+265|Helios is the Greek word for the Sun. Helium was seen there before it was found on Earth.|Bohr Model & Atomic Spectra
+266|The rod pushes more electrons down into the leaves, so they spread farther apart.|Electrostatics
+267|Momentum is mass × velocity. Neither one depends on gravity.|Momentum & Impulse
+268|F = kq₁q₂/r², where r is the distance between the charges.|Electrostatics
+269|The henry is named for Joseph Henry. A coil has 1 henry if a change of 1 ampere per second makes 1 volt.|RC & LR Circuits; Magnetism & Induction
+270|100 seconds is two half-lives. 1/4 is left, so 3/4 has decayed.|Radioactive Decay
+271|Length contraction happens only along the direction of motion. The box is falling, so that's its height.|Special Relativity
+272|tan θ = v²/(rg). With tan 45° = 1, v = √(62.5 × 10) = 25.|Circular Motion & Gravitation
+273|Fermions have half-integer spins, which can also be 3/2 or 5/2.|Particle Physics; Quantum Numbers
+274|The delay is d(n₁ − n₂)/c = 6 × 10⁻⁷ × 0.54 ÷ (3 × 10⁸) ≈ 1 × 10⁻¹⁵ s.|Optics
+275|Closed orbits are ellipses. A circle is only one special case, which needs exactly the right speed.|Circular Motion & Gravitation
+276|L = L₀√(1 − v²/c²) = 100√(1 − 3/4) = 50.|Special Relativity
+277|Their momentums are equal and opposite: 150 × 1 = 50 × v, so v = 3.|Momentum & Impulse
+278|It's slowest when it's farthest: a(1 + e) = 0.4 × 1.2 = 0.48.|Circular Motion & Gravitation
+279|Far from the loop, it acts like a magnetic dipole, whose field drops as 1/r³.|Magnetism & Induction
+280|Bernoulli: ΔP = ½ρ(v₁² − v₂²) = 500 × (9 − 225) = −108,000. Faster water has lower pressure.|Fluid Mechanics
+281|In an adiabatic process, no heat goes in or out, so Q = 0.|First Law of Thermodynamics
+282|From rest, distance goes as t². 4 times the time gives 16 times the distance: 80 m.|Kinematics
+283|Δx·Δp ≥ ħ/2, where ħ is h/2π, the reduced Planck constant.|Modern Physics
+284|v = A√(k/m) = 0.02 × √400 = 0.4.|Simple Harmonic Motion
+285|The car is attached, so it only needs enough energy to reach the top, 40 m up: v = √(2 × 9.8 × 40) = 28.|Work, Energy & Power
+286|Entropy can also be defined from the microscopic arrangements: S = k ln W.|Entropy
+287|The comb's charge shifts the charges inside the paper, so the near side is opposite and gets pulled.|Electrostatics
+288|Millikan balanced the drops' weight with an electric force, which gave him the charge of an electron.|Modern Physics; Electrostatics
+289|Despite its name, emf is a voltage, not a force. It's the battery's voltage when no current flows.|Electric Circuits
+290|The second overtone is the third harmonic: 3 × 20 = 60 Hz. λ = 2L/3 = 1 ÷ 3 m ≈ 33 cm.|Resonance & Standing Waves
+291|Shock absorbers let the springs bounce but quickly take the energy away.|Simple Harmonic Motion
+292|mgh = 100 × 9.8 × 20 = 19,600 J, which is a drop in potential energy.|Work, Energy & Power
+293|A few alpha particles bounced back, so the atom's positive charge had to be packed into a tiny nucleus.|Atomic Structure; Nuclear Physics
+294|2πr = 20π, so r = 10. v = √(2 × 9.8 × 10) = 14.|Work, Energy & Power
+295|100°C + 273 = 373 K.|Zeroth Law & Temperature Scales
+296|Multiply them: 0.45 × 0.85 × 0.15 ≈ 0.057, or 6%.|Thermodynamic Efficiency
+297|F = mv²/r = 10 × 400 ÷ 50 = 80 N.|Circular Motion & Gravitation
+298|Ice stays at 0°C until it has all melted. The heat goes into melting, not warming.|Heat & Specific Heat Capacity
+299|tan θ = μ = √3/3, so θ = 30°.|Friction
+300|It's moving down, so its velocity is down. It's slowing, so its acceleration is the opposite way, up.|Kinematics
+301|It's like a sonic boom made of light. It's the blue glow in reactor pools.|Particle Physics; Light & Photons
+302|ΔP = ρgh = 1,000 × 9.8 × 100 = 980,000 Pa.|Pressure
+303|Heat depends on the path taken, so it isn't a property of the state.|First Law of Thermodynamics
+304|Pascal's law is how hydraulic lifts and brakes work.|Pressure; Fluid Mechanics
+305|Acceleration × time is velocity gained, and that's the area. (Strictly, it's the change in velocity.)|Kinematics
+306|The two rotate opposite ways, so their sideways parts cancel and leave back-and-forth motion along one line.|Optics
+307|Momentum is conserved: 10,000 × 2 = 15,000v, so v ≈ 1.3.|Momentum & Impulse
+308|Bending around edges and canceling out are things waves do, and each photon's energy is hf.|Diffraction & Interference; Light & Photons
+309|Laminar flow is smooth, with layers that slide past each other. The opposite is turbulent.|Fluid Mechanics
+310|T = 2π√(L/g). Mass doesn't matter, and √4 = 2 doubles the period.|Simple Harmonic Motion
+311|At the triple point, solid, liquid and gas exist together. For water it's 0.01°C.|Phase Diagrams
+312|Three 90-ohm resistors in parallel make 30 ohms. 10 ÷ 30 ≈ 0.3 A.|Electric Circuits
+313|They swirl in loops in the metal, and they're used in brakes and metal detectors.|Magnetic Flux & Faraday's Law
+314|A phasor's length is the amplitude, and its angle is the phase.|Electric Circuits; Complex Numbers
+315|Period goes as √L, so length goes as T²: (3/4)² = 9/16.|Simple Harmonic Motion
+316|Bohr's electrons circled in fixed paths called orbits. Orbitals came later, with quantum mechanics.|Bohr Model & Atomic Spectra
+317|After 8 alpha and 6 beta decays, uranium-238 becomes stable lead-206.|Radioactive Decay
+318|1/9 − 1/15 = 2/45, so the image is 22.5 cm away. It's 22.5/15 = 1.5 times bigger, 9 cm. Real images are inverted.|Optics
+319|d = ½gt² = 4.9 × 100 = 490 m.|Kinematics
+320|F is along v × B. (i + j) × i = −k, which is the negative z direction.|Magnetism & Induction; Vectors
+321|k = mω² = 100. Energy = ½kx² = 50 × 0.01 = 0.5 J.|Simple Harmonic Motion
+322|Boron has one fewer outer electron than silicon, so it leaves positive "holes."|Photovoltaic Effect
+323|Gravity gives the downward part: tan 30° = mg/50, so m = 50 × 0.577 ÷ 9.8 ≈ 3 kg.|Newton's Laws; Vectors & Scalars
+324|Impulse is force × time, and it equals the change in momentum.|Momentum & Impulse
+325|The total charge is 1.5C + 3.5C = 5C, and the total capacitance is 2C. V = 2.5.|Capacitors
+326|R = V/I = 8 ÷ 4 = 2.|Electric Circuits
+327|v = πd × 15 = 3.14 × 0.2 × 15 ≈ 9.4, which rounds to 9.|Rotational Motion
+328|You end where you began, so your displacement is 0. Velocity uses displacement, not distance.|Kinematics; Vectors & Scalars
+329|The parallel pair adds to 6. In series with 3: (3 × 6) ÷ (3 + 6) = 2.|Capacitors
+330|In 1820, Oersted saw that electric current makes a magnetic field, which links electricity and magnetism.|Magnetism & Induction
+331|The solid sphere has the smallest moment of inertia for its mass (2/5), so less energy goes into spinning.|Rotational Motion
+332|T = 2π√(L/g). A longer string swings slower, and mass doesn't matter.|Simple Harmonic Motion
+333|Δp = ∫3t² dt = t³ from 0 to 2 = 8.|Momentum & Impulse; Integrals
+334|a = F × (1/m). Plot a against 1/m, and the slope is F.|Newton's Laws
+335|They're still speeding up, but less and less as air resistance grows. Gravity stays the same.|Friction; Newton's Laws
+336|V = kq/r. The field, not the potential, goes as 1/r².|Electrostatics
+337|The source sets the frequency, so the period stays the same. Speed changes, so wavelength must too.|Waves; Optics
+338|The period depends only on length and gravity, so equal frequencies mean equal lengths.|Simple Harmonic Motion
+339|a = g(sin 30° − 0.25 cos 30°) = 9.8 × 0.283 ≈ 3.|Friction; Newton's Laws
+340|m = F/a = 56 ÷ 8 = 7.|Newton's Laws
+341|U = −GMm/r, so it goes as r to the −1.|Gravitational Fields
+342|Dispersion means each color bends by a slightly different amount, which spreads them out.|Optics
+343|The second law comes from conservation of angular momentum, so it works for circles, ellipses and even open paths.|Angular Momentum Conservation; Circular Motion & Gravitation
+344|For small swings, the period barely depends on how wide you swing. For big ones, wider swings take longer.|Simple Harmonic Motion
+345|g = 9.8 × 6/27 ≈ 2.2.|Gravitational Fields
+346|From the ground, the fast-moving muons' clocks run slow, so they live long enough to reach us.|Special Relativity
+347|Its thin leaves spread apart when they're charged.|Electrostatics
+348|A compressor squeezes gas to a higher pressure instead of making a vacuum. The others are all vacuum pumps.|Pressure

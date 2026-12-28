@@ -1,0 +1,219 @@
+0|Sound intensity level is measured in decibels (dB). Hertz measures frequency, watts measure power, and amplitude isn't a unit.|Sound (Basic)
+1|Displacement is the straight-line distance from start to finish. Going 6 meters around a 6-meter circle brings you back to the start, so it's 0.|Distance vs Displacement
+2|The speed of light is fixed at exactly 299,792,458 m/s, so a meter is how far light goes in 1/299,792,458 of a second.|Dimensional Analysis
+3|Acceleration = force ÷ mass = 15 N ÷ 10 kg = 1.5 m/s².|Newton's Laws (Basic)
+4|Metals conduct heat well because their electrons move freely. Glass, plastic and trapped air are all insulators.|Transfer of Thermal Energy
+5|Squeezing a spring takes work, and that work is stored in it. Energy = ½kx², so more compression means more stored energy.|Mechanical Energy
+6|Frequency is how many cycles happen each second. One hertz (Hz) is one cycle per second.|Waves (Basic)
+7|Momentum = mass × velocity = 20 kg × 3 m/s = 60 kg·m/s.|Momentum (Basic)
+8|Impulse equals the change in momentum, so it has the same units. It's also force × time (N·s).|Momentum & Impulse
+9|Ohm's law: V = IR = 3 mA × 2 Ω = 6 mV.|Circuits (Detail)
+10|v² = v₀² + 2gh, so v₀² = 20² − 2(9.8)(10) = 204. The square root is about 14 m/s.|Kinematics
+11|Cloud droplets scatter all colors of light in every direction, and all colors together look white. Smooth liquid water lets light pass straight through.|Light (Basic)
+12|Momentum = mass × velocity. The cars have 10, 15 and 20 ton·m/s, so the order is 1, 2, 3.|Momentum (Basic)
+13|From F = ma, one newton is 1 kg × 1 m/s².|Newton's Laws (Basic)
+14|Time = distance ÷ speed = 5 ÷ 20 = 0.25 hour, which is 15 minutes.|Motion & Speed
+15|Diffraction is waves bending around edges and through openings. Sound does this a lot because its wavelengths are large.|Wave Properties (Detail); Diffraction & Interference
+16|The joule is the SI unit of energy. Volts measure voltage, pascals measure pressure and degrees measure temperature.|Work & Energy (Basic)
+17|The law of reflection says the angle of reflection equals the angle of incidence, so it's also 27°.|Mirrors & Lenses (Basic)
+18|Gas particles are far apart, so they can be squeezed together. Gases do flow like fluids too, but "highly compressible" is the property that sets them apart.|Pressure & Fluids (Basic)|!Choice Y ("They behave like a fluid") is also true, since gases are fluids.
+19|Both floors are the same temperature, but concrete pulls heat out of your foot faster. Your skin feels that heat loss as cold.|Transfer of Thermal Energy
+20|Viscosity is a fluid's resistance to flowing. Molasses has a high viscosity, so it pours slowly.|Fluid Mechanics
+21|Light changes speed and bends when it goes between water, glass and air. This bending is refraction.|Light (Basic)
+22|From longest to shortest wavelength: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma. Only microwaves are longer than visible.|Electromagnetic Spectrum
+23|The table pushes up on the box with a normal force equal to its weight, so the forces balance.|Types of Forces
+24|To speed you up, the scale must push harder than your weight. The reading equals m(g + a), so it's greater.|Newton's Laws
+25|Stretching stores energy in the band. Because it's stored and not moving, it's elastic potential energy.|Mechanical Energy
+26|Potential energy is stored energy. Examples include gravitational (a raised book), chemical (food) and nuclear.|Work & Energy (Basic)
+27|Momentum is defined as mass × velocity, p = mv.|Momentum (Basic)
+28|Water vapor in the air touches the cold glass, cools and turns into liquid. Gas to liquid is condensation.|Latent Heat (Basic); States of Matter
+29|The decibel scale measures how loud sound is. Every 10 dB means 10 times the intensity.|Sound (Basic)
+30|Current is measured in amperes (amps). Ohms measure resistance and watts measure power.|Electricity (Basic)
+31|Power = voltage × current, so current = 200 W ÷ 100 V = 2 A.|Electric Power & Energy
+32|Density doesn't depend on how much you have. Water is about 1 g/cm³, aluminum 2.7, silver 10.5 and gold 19.3.|Density & Floating/Sinking
+33|Friction between the tires and road pushes the car toward the inside of the turn. Without it, the car would slide straight.|Friction
+34|A lever and a ramp (inclined plane) are simple machines. A bicycle is a compound machine made of several.|Simple Machines
+35|Work = force × distance. The block doesn't move, so no work is done on it.|Work & Power (Basic)
+36|Centripetal means "center-seeking." This inward force keeps bending the object's path into a circle.|Circular Motion (Basic)
+37|Before firing, total momentum is zero. The bullet goes forward, so the gun must go backward to keep the total at zero.|Momentum (Basic)
+38|Mass itself is a form of energy. Even an object at rest has rest energy equal to mc².|Special Relativity
+39|When air resistance grows to match gravity, the net force is zero and the speed stops changing. That's terminal velocity.|Air Resistance & Terminal Velocity
+40|Alpha decay gives off 2 protons and 2 neutrons, a total mass of 4. So 17 − 4 = 13.|Nuclear Physics
+41|Inertia is resistance to a change in motion. The more mass an object has, the more inertia it has.|Newton's Laws (Basic)
+42|Moving toward or away from a sound source changes the pitch you hear. This is the Doppler effect.|Doppler Effect
+43|Each proton and neutron is made of three quarks held together by gluons.|Particle Physics
+44|An up quark has charge +2/3 and a down quark −1/3. Two ups and one down give +1, which is a proton.|Particle Physics
+45|The base unit of mass is the kilogram, not the gram. The meter, second and ampere are all base units.|Dimensional Analysis
+46|On a ramp, only part of the weight presses into the surface. The normal force is mg cos θ, which is less than mg.|Types of Forces
+47|Heat of fusion is the energy needed to melt a solid. Here, "fusion" means melting.|Latent Heat (Basic)
+48|Gravity pulls the satellite toward the planet, which keeps curving its path into an orbit.|Gravity & Orbits (Basic)
+49|Water's density is about 1 g/cm³, so one cubic centimeter has a mass of 1 gram.|Density & Floating/Sinking
+50|The results match each other, so they're precise. But they're far from the true 12 volts, so they aren't accurate.|Dimensional Analysis
+51|Light in a glass fiber hits the edge at a shallow angle and keeps bouncing back inside. That carries signals a long way.|Optics
+52|In a double-blind study, neither the subjects nor the investigators running it know who got which treatment. Of these choices, the statisticians are the ones who need the group information.|Sampling & Statistics|!Debatable: planners often hold the key, and statisticians are sometimes blinded too.
+53|A swim bladder changes how much gas a fish holds. That changes its overall density so it can float at any depth.|Fish & Amphibians; Density & Floating/Sinking
+54|The independent variable is the one you choose to change. You pick the drop height, then measure the bounce.|Data & Graphs
+55|Specific heat is the heat needed to warm 1 gram by 1 degree. The smallest number, 10, needs the least.|Specific Heat & Calorimetry (Basic)
+56|The dependent variable is what you measure. Plant height depends on temperature, which is what you change.|Data & Graphs
+57|Sound travels by particles bumping each other. In air they're far apart, so it's slowest there and faster in liquids and solids.|Sound (Basic)
+58|"Bit" is short for "binary digit." It can be only 0 or 1.|Place Value & Number Systems
+59|Potential energy depends on position or shape, such as a raised rock or a stretched spring.|Mechanical Energy
+60|Gravity is the only one of the four that's strong over such huge distances between objects with no overall charge.|Gravity & Orbits (Basic)
+61|Mechanical advantage = output force ÷ input force. It tells how many times a machine multiplies your force.|Machines & Mechanical Advantage
+62|Ideal mechanical advantage ignores friction. In real machines, some of your force is spent overcoming it.|Machines & Mechanical Advantage
+63|Inertia depends only on mass. 4 kg is the most; 5 newtons of iron is only about 0.5 kg.|Newton's Laws (Basic)
+64|Each pigment absorbs some colors of light. More pigments absorb more light, so the mix looks darker.|Color & Electromagnetic Waves
+65|A red object reflects red light. Under red light, it reflects that light to your eyes and still looks red.|Color & Electromagnetic Waves
+66|Acceleration is the change in velocity divided by the time it takes. It includes speeding up, slowing down and turning.|Motion & Speed
+67|Mass doesn't change from planet to planet; only weight does. 1 kilogram is always 1,000 grams.|Gravity (Basic)
+68|Lower viscosity means it flows more easily. Water flows easily, olive oil is thicker, and honey is thickest.|Fluid Mechanics
+69|A fixed pulley only changes the direction of your pull. It doesn't multiply force, so the advantage is 1.|Simple Machines
+70|Newton's third law: every action has an equal and opposite reaction, and the two forces act on different objects.|Newton's Laws (Basic)
+71|When two crests line up, they add to make a bigger wave. That's constructive interference.|Wave Properties (Detail)
+72|Work needs movement in the direction of the force. Holding a box still moves it nowhere, so no work is done.|Work & Power (Basic)
+73|Simple machines, such as levers and ramps, change how strong a force is or which way it points.|Simple Machines
+74|The six simple machines are the lever, wedge, pulley, wheel and axle, inclined plane and screw.|Simple Machines
+75|Specific gravity compares a material's density to water's. Above 1 it sinks in water, and below 1 it floats.|Density & Floating/Sinking
+76|Acceleration = (final velocity − initial velocity) ÷ time. Average speed isn't in the formula.|Motion & Speed
+77|The car stops, but nothing stops the passengers, so inertia keeps them moving at the same speed until they hit something.|Newton's Laws (Basic)
+78|Horizontal speed stays constant while gravity changes the vertical speed. Together they always trace a parabola.|Projectile Motion (Basic)
+79|Acceleration is a change in velocity. If velocity is constant, nothing changes, so it's zero.|Motion & Speed
+80|Acceleration = change in velocity ÷ time = 30 ÷ 10 = 3 m/s².|Motion & Speed
+81|The law of conservation of energy says energy only changes form. The total stays the same.|Conservation of Energy (Basic)
+82|One coulomb is the charge that flows when 1 ampere runs for 1 second.|Electricity (Basic)
+83|Electric force depends on 1 ÷ distance². Half the distance gives 1 ÷ (½)² = 4 times the force.|Electrostatics
+84|Light goes 3 × 10⁸ m/s, and two-thirds of that is 2 × 10⁸ m/s.|Exponents & Scientific Notation
+85|In iron, nickel and cobalt, groups of atoms line up their magnetism and stay that way. This is ferromagnetism.|Magnets & Electromagnetism
+86|Pressure put on a trapped fluid spreads equally in every direction. Hydraulic brakes use this with a liquid.|Pressure & Fluids (Basic)
+87|Spring energy is ½kx², where x is the stretch from its rest position. So it depends on x squared.|Simple Harmonic Motion
+88|Current needs charges that can move. In insulators, the electrons are held tightly by their atoms.|Electricity (Basic); Insulators & Conductors (Energy)
+89|A generator spins magnets or coils, and that motion makes electricity. A motor does the opposite.|Electric Motors & Generators
+90|Distance = speed × time = 30 × 20 = 600 meters.|Motion & Speed
+91|Electrons are negative and protons are positive. Neutrons have no charge.|Atoms & Elements
+92|Efficiency = useful work out ÷ energy in × 100%. Some energy is always lost, often as heat.|Machines & Mechanical Advantage
+93|Braking changes speed, and orbiting changes direction. Both are accelerations. Constant velocity means no acceleration.|Motion & Speed; Circular Motion (Basic)
+94|Density = mass ÷ volume. It tells how tightly matter is packed.|Density
+95|d = ½gt², so t = √(2 × 320 ÷ 9.8) ≈ 8.1, or about 8 seconds.|Kinematics
+96|Resistors in series just add: 3 + 2 = 5 Ω.|Circuits (Detail)
+97|4 × 5,730 = 22,920 years. By then, only 1/16 of the carbon-14 is left.|Radioactivity (Basic)
+98|Pressure = force ÷ area. The same force on a smaller area makes more pressure, like a sharp nail.|Pressure & Fluids (Basic)
+99|Loudness rises by equal steps each time intensity is multiplied by 10. That's a logarithmic scale, measured in decibels.|Sound (Basic)
+100|Kinetic energy = ½mv². Doubling the speed makes it 4 times as large.|Mechanical Energy
+101|Kinetic energy is the energy of motion. It equals ½mv².|Mechanical Energy
+102|Acceleration = (49 − 4) ÷ 15 = 45 ÷ 15 = 3 cm/s².|Motion & Speed
+103|Sound is a mechanical wave that needs matter to travel through. The other three can cross empty space.|Electromagnetic Spectrum; Sound (Basic)
+104|Hydrogen bonds hold water molecules together. A lot of heat goes into breaking them instead of raising the temperature.|Water Chemistry; Specific Heat & Calorimetry (Basic)
+105|Water molecules at the surface pull on each other and act like a stretched skin that holds up light insects.|Water Chemistry; Pressure & Fluids (Basic)
+106|A straight wire's magnetic field forms circles around it. Point your right thumb along the current and your fingers curl the way the field goes.|Magnets & Electromagnetism
+107|The child weighs 30 × 9.8 ≈ 300 N. By Newton's third law, the child pulls on Earth just as hard.|Newton's Laws (Basic)
+108|Work = force × distance = 80 N × 2 m = 160 J.|Work & Power (Basic)
+109|Pressure = force ÷ area = 500 ÷ 300 ≈ 1.7 N/cm².|Pressure & Fluids (Basic)
+110|Coulomb's law says electric force depends on the size of the two charges and the distance between them.|Electricity & Static Charge
+111|Sound moves fastest in solids and slowest in gases: about 6,400 m/s in aluminum, 1,500 in water and 346 in air.|Sound (Basic)
+112|Force = charge × electric field = 2 C × 1 V/m = 2 N.|Electrostatics
+113|Specific gravity is a material's density compared with water's density. It has no units.|Density & Floating/Sinking
+114|A pendulum's period is 2π√(L/g). Only the length and gravity matter; the mass cancels out.|Simple Harmonic Motion
+115|A geostationary satellite orbits above the equator once a day, matching Earth's spin, so it stays over one spot.|Gravity & Orbits (Basic)
+116|In 1900, Max Planck suggested that energy comes in small packets, E = hf. That began quantum physics.|Light & Photons
+117|Kinetic energy is ½mv², so constant mass and speed keep it constant. Its height could still change, and balanced forces could be acting.|Mechanical Energy
+118|Multiply the two lenses: 10 × 40 = 400 times.|Mirrors & Lenses (Basic)
+119|A bigger amplitude means particles vibrate more, so the wave carries more energy and sounds louder.|Energy in Waves
+120|The bottom of the wheel is still for an instant, and the center moves at the bike's speed. The top moves at twice that speed.|Rotational Motion
+121|"Iso-" means same and "baric" means pressure. An isobaric process keeps pressure constant.|Thermodynamics
+122|Light is made of electric and magnetic fields that vibrate together. It has no charged particles.|Color & Electromagnetic Waves
+123|In a third-class lever, you push between the fulcrum and the load. Tweezers do this; a seesaw is first class and a wheelbarrow is second.|Simple Machines
+124|Two equal parallel lines show a capacitor's two plates. A battery symbol has one long and one short line.|Circuits (Detail); Capacitors
+125|Amplitude is the height from the middle to a crest, which is half the crest-to-trough distance.|Waves (Basic)
+126|Mechanical advantage = output ÷ input = 120 ÷ 24 = 5.|Machines & Mechanical Advantage
+127|Where the waves add you see bright spots, and where they cancel you see dark ones. This is an interference pattern.|Diffraction & Interference
+128|Input devices send information into a computer. A printer only puts information out. A speaker does too, so this question has two good answers.|Data & Graphs|!Two correct choices: a speaker is also an output device, not an input device.
+129|Red, green and blue are the primary colors of light. Equal amounts of all three make white.|Color & Electromagnetic Waves
+130|"Centrifugal" means "center-fleeing." It isn't a real force; her body is just trying to keep moving in a straight line.|Circular Motion (Basic)
+131|A pure tone has only one frequency. Real instruments always add overtones, but a synthesizer can make a single sine wave.|Sound (Basic)
+132|Specific gravity compares density with water, which is about 1 g/cm³.|Density & Floating/Sinking
+133|The kilogram and second are base units. The newton (kg·m/s²) and hertz (1/s) are built from them.|Dimensional Analysis
+134|Power is how fast work is done. The same work done faster takes more power.|Work & Power (Basic)
+135|m = F ÷ a = 200 ÷ 25 = 8 kg, which is 8,000 grams.|Newton's Laws (Basic)
+136|A 12-ounce can is about 12 centimeters (4.8 inches) tall.|Scale Drawings & Measurement
+137|Turning liquid into gas is vaporization, so the energy needed is the heat of vaporization. Heat of fusion is for melting.|Latent Heat (Basic)
+138|Every energy change wastes some energy as heat that's hard to use. The total stays the same, but the useful part shrinks.|Second Law of Thermodynamics
+139|Constant acceleration raises the velocity by the same amount each second, so the graph is a straight line going up.|Motion & Speed
+140|A proton is about 1.7 femtometers across, and a femtometer is 10⁻¹⁵ m. The last two choices aren't real units.|Nuclear Physics
+141|Current = voltage ÷ resistance. Circuit B has half the resistance, so it has twice the current.|Circuits (Detail)
+142|In series, two bulbs have twice the resistance, so less current flows and they also share the voltage. Each bulb is dimmer.|Circuits (Detail)
+143|Work equals the change in kinetic energy: ½ × 3 × 4² = 24 J. You don't need the distance.|Work & Energy (Basic)
+144|An electroscope has two thin metal leaves. When it's charged, they get the same charge and push apart.|Electricity & Static Charge
+145|Period = 1 ÷ frequency = 1 ÷ 10⁸ Hz = 1.0 × 10⁻⁸ s.|Waves (Basic)
+146|Current through the galvanometer's coil makes it a small magnet, which turns the needle. More current turns it more.|Magnets & Electromagnetism
+147|Each domain is a tiny magnet. In a plain nail they point in random directions and cancel out.|Magnets & Electromagnetism
+148|Iron, cobalt and nickel are strongly magnetic. Titanium is only very weakly attracted to magnets.|Magnets & Electromagnetism
+149|Voltage is energy per charge. One volt is one joule per coulomb.|Electricity (Basic)
+150|Static electricity is charge that builds up and stays on an object. Moving charge is current.|Electricity & Static Charge
+151|Roger Bacon, a monk in the 1200s, drew on scholars such as Ibn al-Haytham and urged people to test ideas with experiments.|Proof Techniques
+152|Light separates into colors (dispersion) as it bends in a raindrop, then reflects off the back of the drop toward you.|Light (Basic)
+153|People hear about 20 to 20,000 hertz. Only 1,000 is in that range.|Sound (Basic)
+154|Bernoulli's principle says faster-moving fluid has lower pressure. The other choices describe different ideas, such as buoyancy.|Fluid Mechanics
+155|Pointing the same way, they add to 16. Pointing opposite ways, they give 12. Any other angle lands in between.|Vectors & Scalars
+156|Earth's field is about twice as strong at the poles as at the equator, so this statement is false.|Earth's Magnetic Field
+157|Radio waves have the longest wavelengths, from about a millimeter to many kilometers.|Electromagnetic Spectrum
+158|Momentum = mass × velocity = 25 × 25 = 625 N·s.|Momentum (Basic)
+159|A reflected wave stays in the same material, so its speed doesn't change. It can lose amplitude because the wall absorbs some energy.|Wave Properties (Detail)
+160|John Dalton is known for atomic theory. Ampère, Volta and Franklin all studied electricity.|Atomic Models
+161|0.60 kg is 600 g, and 1 cm³ is 1 mL. Density = 600 ÷ 300 = 2.0 g/mL.|Density
+162|Venus has a little less mass than Earth, so you must be closer to Venus for the pulls to match.|Gravity (Basic)
+163|Once it leaves your hand, only gravity acts on it. The acceleration is 9.8 m/s² downward either way.|Gravity (Basic)
+164|Glass, mica and quartz hold their electrons tightly. Copper is a metal and conducts very well.|Electricity (Basic)
+165|Vectors have direction. Velocity and acceleration do, but mass and speed are only amounts.|Vectors & Scalars
+166|All light moves at the same speed in a vacuum, about 3 × 10⁸ m/s. Frequency, wavelength and energy differ between colors.|Light & Photons
+167|Efficiency = useful work ÷ energy in = 4,500 ÷ 7,500 = 0.60, or 60%.|Machines & Mechanical Advantage
+168|Entropy measures disorder, or how spread out energy is. The second law says the universe's entropy never goes down.|Entropy
+169|Water's density is 1 gram per cubic centimeter. That's how the gram was first defined.|Density & Floating/Sinking
+170|Joining light nuclei to make a heavier one is fusion. It powers the Sun.|Nuclear Energy (Basic)
+171|A neutron hits a uranium nucleus and splits it. That releases more neutrons, which split more nuclei.|Nuclear Energy (Basic)
+172|In feet, g is about 32 ft/s². t = √(2 × 100 ÷ 32) = √6.25 = 2.5 seconds.|Kinematics
+173|A hypothesis is a testable explanation for something specific. A broad, well-tested explanation is a theory.|Proof Techniques
+174|One quadrillionth is 10⁻¹⁵, which is "femto-." Pico is 10⁻¹², atto is 10⁻¹⁸ and zepto is 10⁻²¹.|Scientific Notation (Detail)
+175|Resistance is measured in ohms (Ω), named for Georg Ohm. One ohm is one volt per ampere.|Electricity (Basic)
+176|AM changes the wave's amplitude (height) to carry sound. FM changes its frequency.|Waves (Basic)
+177|One pascal is one newton per square meter. The others measure pressure too, but they aren't the SI unit.|Pressure & Fluids (Basic)
+178|A manometer is often a U-shaped tube of liquid. Gas pressure pushes the liquid higher on one side.|Pressure & Fluids (Basic)
+179|A straight position-time line has a constant slope, so the velocity is constant and there's no acceleration.|Motion & Speed
+180|The heavier ball keeps moving right but slows to 1/3 of its speed, while the lighter one shoots ahead at 4/3 of it.|Momentum & Impulse
+181|Gamma rays are the photons with the most energy. They come from the nucleus.|Electromagnetic Spectrum
+182|Mechanical advantage = wheel radius ÷ axle radius = 6 ÷ 2 = 3.|Simple Machines
+183|Static friction acts on things that aren't sliding. Once they move, it's called kinetic friction.|Friction
+184|A 10-pound weight balances 30 pounds, so the force is multiplied by 30 ÷ 10 = 3.|Simple Machines
+185|At the top, the ball is highest and slowest. Its kinetic energy has turned into gravitational potential energy.|Mechanical Energy
+186|Electric and magnetic fields push on charged particles. An X-ray is made of photons, which have no charge.|Electromagnetic Spectrum
+187|A distance divided by a time is a speed. Acceleration would need time squared.|Motion & Speed
+188|All three are false. Gravity keeps things in orbit, objects at rest can have balanced forces, and gravity acts without touching.|Forces
+189|Insulators don't let current flow easily. That's why wires are covered with rubber or plastic.|Electricity (Basic)
+190|A hydrometer measures density compared with water. Volume = mass ÷ density, so you also need the mass.|Density
+191|Centripetal means "toward the center." It's the force that keeps something moving in a circle.|Circular Motion (Basic)
+192|Heat capacity depends on how much stuff there is. A nail is tiny, a liter of water holds more heat, and the whole atmosphere holds the most.|Specific Heat & Calorimetry (Basic)
+193|Kinetic energy depends on speed squared. Twice the speed means 4 times the energy: 4 × 1,200 = 4,800 J.|Mechanical Energy
+194|Work = mgh = 10 × 9.8 × 2 = 196 J.|Work & Power (Basic)
+195|Action and reaction forces act between the same two objects. Her arm pushes the ball, so the ball pushes back on her arm.|Newton's Laws (Basic)
+196|Wavelength = h ÷ momentum, so more momentum means a shorter wavelength. The momenta are 1, 10 and 5, so the order is 2, 3, 1.|Modern Physics
+197|Heat = mass × specific heat × temperature change = 500 × 1 × 65 = 32,500 calories, or 32.5 kilocalories.|Specific Heat & Calorimetry (Basic)
+198|Mass numbers must balance: 235 + 1 = 236. Then 236 − 92 − 3 = 141.|Nuclear Fission
+199|Light is transverse because its fields vibrate sideways to its motion. Sound and P waves are longitudinal.|Waves (Basic)
+200|The centripetal force points to the center and keeps changing the particle's direction.|Circular Motion (Basic)
+201|Energy goes up as wavelength goes down: infrared, then ultraviolet, then gamma.|Electromagnetic Spectrum
+202|Nucleons are the particles in a nucleus. Protons are positive and neutrons are neutral.|Atoms & Elements
+203|Constant velocity means no acceleration. Drag from the air exactly balances the thrust.|Newton's Laws (Basic)
+204|In a longitudinal wave, particles move back and forth along the wave's direction. Pressure waves do this.|Waves (Basic)
+205|Overlapping waves add together at each point. This is the principle of superposition.|Wave Properties (Detail)
+206|A capacitor stores energy by holding opposite charges on two plates.|Capacitors
+207|A transistor can make a signal stronger or switch it on and off. Computer chips hold billions of them.|Circuits (Detail)
+208|A mile is 1,760 yards, so 1,600 yards is shorter. A mile is also about 1.6 km, so 2 km is longest.|Scale Drawings & Measurement
+209|High conductivity goes with low resistance. (Strictly, the exact inverse of resistance is called conductance.)|Electricity (Basic)|!Strictly, the inverse of resistance is conductance; conductivity is the inverse of resistivity.
+210|In a metal, loosely held electrons move and carry the current. The positive nuclei stay in place.|Electricity (Basic)
+211|The SI base unit of temperature is the kelvin. The meter, kilogram and mole are all SI base units.|Dimensional Analysis|!Degree Celsius is officially an SI derived unit, just not a base unit.
+212|Multiply m/s by 3.6: 5 × 3.6 = 18 km/h.|Dimensional Analysis
+213|A floating object's density divided by water's density equals the fraction underwater. 45% of 1 g/cm³ is 0.45 g/cm³.|Density & Floating/Sinking
+214|a = F ÷ m = 1,000 ÷ 200 = 5 m/s².|Newton's Laws (Basic)
+215|Sound makes molecules vibrate back and forth, and each one passes the motion to the next.|Sound (Basic)
+216|The passenger moves along with the train, so there's no motion between them and the source, and no Doppler effect.|Doppler Effect
+217|Sound is a mechanical wave that needs matter. The others are all electromagnetic waves.|Electromagnetic Spectrum
+218|Stored energy is ½kx². For the same stretch, doubling k doubles the energy, which is a linear increase.|Simple Harmonic Motion

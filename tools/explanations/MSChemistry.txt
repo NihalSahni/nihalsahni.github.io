@@ -1,0 +1,211 @@
+0|Higher pH means more basic. Bleach is about 11 to 13, baking soda about 8 to 9, sea water about 8 and lemon juice about 2.|pH Scale & Indicators
+1|Carbon-14 has 6 protons and nitrogen-14 has 7. In beta decay, a neutron turns into a proton and gives off an electron.|Radioactivity (Basic)
+2|A colloid has tiny particles that stay spread out and scatter light. Milk has bits of fat and protein in water. The other three are solutions.|Solubility & Solutions; Colloidal Systems
+3|In 1917 to 1919, Rutherford showed that nuclei contain positive particles, which he named protons.|Atomic Models
+4|Ag is silver and NO₃⁻ is the nitrate ion. Name the metal first: silver nitrate.|Naming Compounds (Basic)
+5|Dry ice is frozen CO₂. It's "dry" because it turns straight into gas instead of melting.|States of Matter
+6|In going from CO₂ to CH₃OH, carbon gains electrons (its oxidation state drops from +4 to −2). A reaction that moves electrons is redox.|Oxidation & Reduction (Basic)
+7|A pH below 7 is acidic. Vinegar contains acetic acid, while the other three are basic.|Acids & Bases (Basic)
+8|Hydrogen is 2 of water's 18 g/mol: 2 ÷ 18 ≈ 11%. To one significant figure, that's 10%.|Percentage Composition & Empirical Formulas
+9|Graphene is a sheet of carbon just one atom thick. It's extremely strong and conducts very well.|Carbon Chemistry (Basic)
+10|The atomic number is the number of protons in each atom's nucleus. It's what makes the atom molybdenum.|Atoms & Elements
+11|The balanced equation is CH₄ + 2O₂ → CO₂ + 2H₂O. Methane has a coefficient of 1.|Chemical Reactions & Equations; Combustion (Basic)
+12|Complete combustion of any hydrocarbon makes only carbon dioxide and water.|Combustion (Basic)
+13|Melting, boiling and freezing don't make a new substance. The others can be signs that one has formed.|Physical vs Chemical Changes
+14|A chemical property tells how a substance reacts to form something new. Density, melting point and shine are physical properties.|Physical vs Chemical Changes
+15|Fluorine pulls on shared electrons more than any other element. It has a value of about 4.0.|Periodic Trends
+16|Electronegativity rises from left to right across a row. All four are in row 2, and beryllium is farthest left.|Periodic Trends
+17|Strong acids split up completely in water. Phosphoric acid only partly does, so it's weak.|Acids & Bases
+18|A Brønsted-Lowry acid gives away an H⁺. Phosphate, PO₄³⁻, has no hydrogen to give.|Acids & Bases
+19|A compound always has the same ratio of elements, such as 2 hydrogens to 1 oxygen in water.|Elements, Compounds & Mixtures
+20|Physical methods such as spinning can separate a mixture but not a compound, which needs a chemical reaction.|Elements, Compounds & Mixtures; Separation Techniques
+21|In each energy level, s is the lowest subshell, followed by p, d and f. The very lowest is 1s.|Electron Configuration
+22|In chromatography, a moving liquid or gas carries the mixture past a still material. Parts that stick more move slower and separate.|Separation Techniques
+23|Helium's shell is already full with 2 electrons, so it has no pull for an extra one.|Periodic Trends
+24|A normal battery runs out because its chemicals are sealed inside. A fuel cell keeps running as long as fuel is added.|Electrochemistry (Basic)
+25|A Lewis base donates an electron pair, and a Lewis acid accepts one. Protons are used in the Brønsted-Lowry definition.|Acids & Bases
+26|About three-quarters of the elements are metals, so nonmetals don't predominate.|Periodic Table; Properties of Metals & Nonmetals
+27|Chlorine is in period 3, so it has room for more than 8 electrons around it, as in ClF₃. Period 2 elements don't.|Lewis Structures
+28|Boyle's law says P₁V₁ = P₂V₂. Squeezing a gas into less space raises its pressure.|Gases (Basic Properties)
+29|Ice, water and steam are all H₂O. Only the state changes, so it's a physical change.|Physical vs Chemical Changes
+30|Entropy measures disorder, or how many ways the particles and energy can be arranged.|Thermodynamic Spontaneity
+31|Of these four, carbon is farthest to the right and near the top, so it has the highest value (2.55). Boron is 2.04.|Periodic Trends
+32|Barium burns pale green. Potassium burns violet and lithium burns red.|Flame Tests & Metal Identification
+33|Add one of each: 22.99 + 35.45 = 58.44 g/mol.|Percentage Composition & Empirical Formulas
+34|Hydrogen is +1 when bonded to a nonmetal. In NH₃, three hydrogens at +1 balance nitrogen at −3.|Oxidation States
+35|An acid and a base make a salt and water: HNO₃ + NaOH → NaNO₃ + H₂O.|Acids & Bases (Basic)
+36|Vinegar is acidic (about 2.5), milk is slightly acidic (about 6.6) and ammonia is basic (about 11).|pH Scale & Indicators
+37|Statements 1 and 2 are true. Statement 3 is false because thermal energy depends on the amount, and two liters has more particles.|States of Matter
+38|Stomach acid is HCl: Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O. The salt is magnesium chloride.|Acids & Bases (Basic)
+39|CCl₄ is symmetrical, so its polar bonds cancel and only London forces are left. The other two are polar molecules.|Intermolecular Forces; Molecular Geometry (VSEPR)
+40|Carboxyl, amide and ester groups all contain a carbon double-bonded to an oxygen (C=O).|Organic Chemistry
+41|Titanium, atomic number 22, was named for the Titans of Greek mythology.|Periodic Table
+42|With 4 valence electrons, each carbon can make 4 bonds. That lets it link into long, branching chains.|Carbon Chemistry (Basic); Polymers (Basic)
+43|A graduated cylinder has marks, or "graduations," that show the volume.|Density
+44|Boiling chips give bubbles a place to start. That stops the liquid from suddenly boiling over and splashing.|States of Matter
+45|Crushing exposes more of the tablet's surface, so more of it can react or dissolve at once.|Reaction Rates (Basic)
+46|Hydrogen makes up about 75% of the normal matter in the universe by mass. It formed soon after the Big Bang.|Atoms & Elements
+47|A graduated cylinder is a tall tube with volume marks. You read it at the bottom of the curved surface.|Density
+48|Air is about 78% nitrogen and 21% oxygen. 78 ÷ 21 is close to 4 to 1.|Environmental Chemistry
+49|Steel can make sparks when it hits something. Bronze is softer and doesn't spark.|Alloys & Material Properties
+50|Carbon can bond with itself and many other elements to form the large molecules that living things need.|Carbon Chemistry (Basic)
+51|Going right, more protons pull on electrons in the same shell, so the atom gets smaller.|Periodic Trends
+52|Chlorine's atomic number is 17. A neutral atom has the same number of electrons as protons.|Atoms & Elements
+53|Group 17 elements are called halogens. They have 7 valence electrons and react easily.|Periodic Table
+54|Argon is a noble gas and hardly reacts. Chlorine, iodine and fluorine are all very reactive halogens.|Periodic Table
+55|"Poly-" means many, so a polymer of styrene is polystyrene. Styrofoam is made from it.|Polymers (Basic)
+56|Fluoride helps rebuild tooth enamel in a form that resists acid better.|Chemical Bonding (Basic)
+57|0 K is absolute zero, −273.15 °C. Particles have the least possible motion there.|Gases (Basic Properties)
+58|A metric ton is 1,000 kilograms, and each kilogram is 1,000 grams: 1,000 × 1,000 = 1 million.|Conservation of Mass & Moles (Basic)
+59|A compound has two or more elements bonded together, as in H₂O and CO₂. Antimony and mercury are elements.|Elements, Compounds & Mixtures
+60|Paper is made from wood fibers. Their main material is cellulose, a chain of glucose units.|Polymers (Basic)
+61|1 milliliter is exactly 1 cubic centimeter, so 100 mL = 100 cm³.|Density
+62|Water's density is about 1 g/mL, so 355 mL has a mass of about 355 grams.|Density
+63|Burning a fuel with oxygen to give carbon dioxide, water and heat is combustion.|Combustion (Basic)
+64|In a suspension, the particles are big enough to sink over time, so you have to shake it.|Solubility & Solutions
+65|The curved surface is the meniscus. Water curves up at the glass, so you read the lowest point.|Density
+66|Mg makes a 2+ ion and Cl makes a 1− ion. It takes two chlorides to balance one magnesium: MgCl₂.|Chemical Formulas & Equations; Ion Formation
+67|Move the decimal 3 places right to get 6.34, then lower the exponent by 3: 10⁸ becomes 10⁵.|Scientific Notation (Detail)
+68|10.1 × 1.201 = 12.1301. The least precise number has 3 significant figures, so round to 12.1.|Scientific Notation (Detail)
+69|"Hetero-" means different. A heterogeneous mixture has parts you can tell apart, such as salad.|Elements, Compounds & Mixtures
+70|Cars use lead-acid batteries because they give a strong burst of current. They're too heavy for small devices.|Electrochemistry (Basic)
+71|Rock salt, also called halite, is sodium chloride, NaCl. It's the same compound as table salt.|Chemical Formulas & Equations
+72|Thorium, uranium and plutonium are in the actinide row, elements 89 to 103, in period 7.|Periodic Table
+73|Opposite charges attract. A positive and a negative ion held together that way form an ionic bond.|Chemical Bonding (Basic)
+74|Metals react by losing electrons. The more easily a metal loses them, the more active it is.|Properties of Metals & Nonmetals
+75|The question is worded oddly, but the energy that turns ice into water at 0 °C is the heat of fusion. It loosens the attractions between molecules.|States of Matter; Phase Diagrams|!The wording is garbled: heat of fusion is an energy, not a type of bond.
+76|The Sun is about 74% hydrogen and 24% helium by mass. Fusion turns hydrogen into helium.|Atoms & Elements
+77|A milligram is a thousandth of a gram and a microgram is a millionth, so 1 mg = 1,000 μg.|Conservation of Mass & Moles (Basic)
+78|Metals have electrons that move freely. That makes them shiny and good at carrying electricity and heat.|Properties of Metals & Nonmetals
+79|Bronze is copper mixed with tin. Copper with zinc makes brass.|Alloys & Material Properties
+80|Shine and good conductivity are typical of metals, thanks to their freely moving electrons.|Properties of Metals & Nonmetals
+81|Carbon makes four strong bonds, so it forms the backbone of proteins, fats, sugars and DNA.|Carbon Chemistry (Basic)
+82|The four common states are solid, liquid, gas and plasma. Plasma is a gas so hot that its atoms lose electrons.|States of Matter
+83|Steel is mostly iron, with a little carbon added to make it stronger.|Alloys & Material Properties
+84|Stainless steel has at least about 10.5% chromium. It forms a thin oxide layer that stops rust.|Alloys & Material Properties; Corrosion & Rusting
+85|Tylenol is a brand name. The drug in it is acetaminophen, called paracetamol in many countries.|Organic Chemistry
+86|The s subshell has one orbital, and each orbital holds 2 electrons.|Electron Configuration
+87|All metals conduct heat and electricity. But mercury melts below room temperature, and gold hardly reacts.|Properties of Metals & Nonmetals
+88|The number of protons sets the element. Changing neutrons makes an isotope, and changing electrons makes an ion.|Atoms & Elements
+89|The atomic number is the number of protons. The periodic table is arranged in this order.|Periodic Table
+90|Each oxygen atom usually has 8 neutrons, but isotopes can have 9 or 10. An O₂ molecule has two atoms, so usually 16.|Isotopes
+91|The 12th element has atomic number 12, so it has 12 protons. It's magnesium.|Periodic Table
+92|Neutrons = mass − atomic number = 79 − 34 = 45.|Atoms & Elements
+93|A solution is evenly mixed and doesn't separate. A suspension settles over time.|Solubility & Solutions
+94|They sit side by side in the same row, and rows are called periods. Columns are groups.|Periodic Table
+95|Charles's law links volume and temperature at constant pressure. Boyle's holds temperature constant, and Gay-Lussac's holds volume constant.|Gas Laws
+96|pH + pOH = 14 at 25 °C, so pOH = 14 − 2 = 12.|Acid-Base Equilibria
+97|"Mono-" means one and "-mer" means part. Many monomers join to make a polymer.|Polymers (Basic)
+98|Electrons are found in a cloud around the nucleus. Protons and neutrons are inside the nucleus.|Atomic Models
+99|Sodium gives an electron to chlorine. That makes Na⁺ and Cl⁻, which attract each other.|Chemical Bonding (Basic)
+100|The solute is what gets dissolved, such as salt. The solvent, such as water, does the dissolving.|Solubility & Solutions
+101|Glucose is C₆H₁₂O₆, ethanol is C₂H₅OH and acetic acid is CH₃COOH. All have only C, H and O.|Organic Chemistry
+102|2H₂O → 2H₂ + O₂. Each mole of water gives one mole of H₂.|Conservation of Mass & Moles (Basic)
+103|Each Mg₃N₂ has 3 magnesium atoms, so two of them have 2 × 3 = 6.|Chemical Formulas & Equations
+104|Sodium chloride is NaCl, so add one of each: 22.99 + 35.45 = 58.44 g/mol.|Percentage Composition & Empirical Formulas
+105|One proton and no electrons gives a charge of +1. A positive ion is a cation.|Ion Formation
+106|Each carbon in diamond shares electrons with four others. These strong covalent bonds make diamond very hard.|Chemical Bonding (Basic); Carbon Chemistry (Basic)
+107|"Iso-" means same and "therm" means heat. Isothermic means the temperature stays the same.|Energy in Chemical Reactions
+108|The substance that does the dissolving is the solvent. Iodine is the solute.|Solubility & Solutions
+109|Two substances join to make one: 4Al + 3O₂ → 2Al₂O₃. That's synthesis.|Types of Chemical Reactions (Basic)
+110|A catalyst speeds up a reaction by lowering its activation energy, and it isn't used up.|Reaction Rates (Basic)
+111|Most elements are solids at room temperature. Only 11 are gases, and just 2 are liquids.|Periodic Table
+112|Nucleons are protons and neutrons. Only protons have a charge, and it's positive.|Atoms & Elements
+113|The common isotope is nitrogen-14, with 7 protons and 7 neutrons.|Isotopes
+114|Elements in a group have the same number of outer electrons, and those are the ones used in bonding.|Periodic Table
+115|Mass = protons + neutrons = 7 + 6 = 13. Charge = 7 − 8 = −1.|Ion Formation
+116|Every hydrogen atom has 1 proton. Tritium is heavier only because it has 2 neutrons.|Isotopes
+117|Distillation heats a liquid mixture so the part with the lowest boiling point turns to gas first.|Separation Techniques
+118|Most elements are metals, and nearly all metals are solid at room temperature.|Periodic Table; States of Matter
+119|A pH of 7 is neutral, like pure water. Below 7 is acidic and above 7 is basic.|pH Scale & Indicators
+120|pH is the negative of the exponent: −log(10⁻¹³) = 13. This is very basic.|pH Scale & Indicators
+121|Reactants are on the left side of the arrow, before the reaction. Products are on the right.|Chemical Reactions & Equations
+122|The first level has only the 1s orbital, which holds 2 electrons.|Electron Configuration
+123|Statement 2 is false because ordinary hydrogen has no neutrons. Statement 3 describes isotopes.|Atoms & Elements; Isotopes
+124|Both have 5 protons. Boron-10 has 5 neutrons and boron-11 has 6.|Isotopes
+125|Metals are good conductors of both electricity and heat, since free electrons carry both.|Properties of Metals & Nonmetals
+126|Isotopes have the same number of protons but different numbers of neutrons.|Isotopes
+127|Sodium is in Group 1, so it has one outer electron, which it loses easily.|Periodic Table
+128|Atomic masses are about 7 for lithium, 64 for copper and 133 for cesium.|Periodic Table
+129|Each pH step is 10 times. A difference of 3 is 10 × 10 × 10 = 1,000 times.|pH Scale & Indicators
+130|Divide every number by 6, the largest that goes into 6, 12 and 6. That gives CH₂O.|Percentage Composition & Empirical Formulas
+131|Changing size, such as by cutting, is only physical. The other three can hint at a new substance.|Physical vs Chemical Changes
+132|Activation energy is the hill a reaction must climb. A taller hill means fewer molecules make it over, so the reaction is slower.|Reaction Rates (Basic)
+133|Butylamine is a four-carbon chain with an NH₂ group. All of its bonds are single.|Organic Chemistry
+134|Organic chemistry is the study of carbon compounds, such as those in living things, fuels and plastics.|Carbon Chemistry (Basic)
+135|Mercury is a liquid metal. Methane (boils at −162 °C) and ammonia (−33 °C) are gases.|States of Matter
+136|Two protons makes it helium. With two neutrons, it's helium-4.|Atoms & Elements
+137|Atomic number 6 means 6 protons. The mass is about 12, so 12 − 6 = 6 neutrons.|Atoms & Elements
+138|Bromine and mercury are the only two elements that are liquid under standard conditions. Chlorine is a gas and selenium is a solid.|Periodic Table; States of Matter
+139|Long carbon chains form the backbone of the big molecules of life, such as fats and proteins.|Carbon Chemistry (Basic)
+140|Protons = atomic number = 79. Neutrons = 197 − 79 = 118.|Atoms & Elements
+141|Alkali metals are in Group 1. Lithium is at the top, so it's the lightest.|Periodic Table
+142|A solid that appears when two liquids mix is a precipitate, which shows a new substance formed. The others are physical changes.|Physical vs Chemical Changes
+143|An Erlenmeyer flask is cone-shaped with a narrow neck, so you can swirl it without spilling.|Titration & Indicators
+144|Bromine is a red-brown liquid at room temperature. The others are gases.|States of Matter
+145|Pulp is made of large bits that settle over time, so you shake the juice. Oil and water just separate into layers.|Solubility & Solutions
+146|CFCs release chlorine atoms high in the air. One chlorine atom can destroy thousands of ozone molecules.|Environmental Chemistry
+147|Silicon is a common semiconductor whose conductivity can be controlled, so it's used in most computer chips.|Properties of Metals & Nonmetals
+148|pH measures how many hydrogen ions are in a solution. A lower pH means more acidic.|pH Scale & Indicators
+149|The scale usually runs from 0 (very acidic) to 14 (very basic), with 7 in the middle.|pH Scale & Indicators
+150|Soda has carbon dioxide dissolved under pressure. Opening the can lets the gas escape, and gas has mass.|Gases (Basic Properties); Solubility & Solutions
+151|Dry ice is solid carbon dioxide, CO₂. It turns straight into gas at −78 °C.|States of Matter
+152|Dissolved salt gets in the way of ice crystals forming, so water has to be colder to freeze. That's why salt melts icy roads.|Water Chemistry; Colligative Properties
+153|A hydrogen atom has one proton and one electron. Take away the electron and only a proton is left: H⁺.|Ion Formation
+154|Sodium reacts quickly with air and water, so it's always found in compounds. Gold and silver barely react.|Properties of Metals & Nonmetals
+155|M₁V₁ = M₂V₂: 10 × V = 3 × 2, so V = 0.6 L = 600 mL.|Solutions & Concentration
+156|Mercury and bromine are the only two. Cesium and gallium melt just above room temperature, at about 28 to 30 °C.|Periodic Table
+157|1 → 0.5 → 0.25 → 0.125 is 3 half-lives. 3 × 19 = 57 minutes.|Radioactivity (Basic)
+158|A catalyst speeds up the forward and reverse reactions equally, so the equilibrium doesn't change.|Reaction Rates (Basic); Chemical Equilibrium
+159|As hot sugar syrup cools, the sugar comes out of solution as tiny crystals. That's what makes fudge.|Solubility & Solutions
+160|Rhodium, element 45, is in the middle block of the table with the transition metals.|Periodic Table
+161|The difference between the two electrodes pushes electrons through the wire. It's called the cell voltage or cell potential.|Electrochemistry (Basic)
+162|A hydrate has water molecules built into its structure, such as CuSO₄·5H₂O.|Naming Compounds (Basic)
+163|The ideal gas law is PV = nRT. With n and R fixed, P, V and T are left.|Gas Laws
+164|Benzene's electrons are shared evenly around the ring. All six carbon bonds are the same length, between a single and a double bond.|Organic Chemistry
+165|When an ionic compound dissolves, its ions pull apart. This is dissociation.|Solubility & Solutions
+166|Allotropes are different forms of the same element. Diamond and graphite are both pure carbon.|Carbon Chemistry (Basic)
+167|Air is about 78% nitrogen, 21% oxygen, 0.9% argon and 0.04% carbon dioxide.|Environmental Chemistry
+168|Mass spectrometry separates particles by mass, so it can count each kind of atom. The others need whole molecules.|Spectroscopy
+169|Going straight from solid to gas is sublimation. Dry ice does this at normal pressure.|States of Matter
+170|In chemistry, organic means carbon-based, usually with hydrogen too.|Carbon Chemistry (Basic)
+171|Methane burns with just a spark to start it, so it doesn't need a catalyst.|Combustion (Basic)
+172|An alcohol such as ethanol, and water, each have elements bonded in fixed ratios. Soil and milk are mixtures.|Elements, Compounds & Mixtures
+173|Graphite has flat sheets of hexagons that slide over each other. Diamond is a rigid 3D network.|Carbon Chemistry (Basic)
+174|Atoms bonded together into one unit make a molecule, such as H₂O with its three atoms.|Elements, Compounds & Mixtures
+175|Halite is rock salt, NaCl, so it's sodium and chlorine.|Chemical Formulas & Equations
+176|Magnesium is Mg²⁺ and nitrate is NO₃⁻. Two nitrates balance one magnesium: Mg(NO₃)₂.|Chemical Formulas & Equations
+177|Hydrogen and oxygen atoms bond to make a new substance, water, so it's a chemical reaction.|Physical vs Chemical Changes
+178|Each nitrogen needs 3 more electrons to have 8, so the two atoms share 3 pairs. That's a triple bond.|Lewis Structures
+179|Tungsten has the highest melting point of any metal, about 3,400 °C, so it can glow without melting.|Alloys & Material Properties
+180|The coefficient is the big number in front, such as the 2 in 2H₂O. A subscript counts atoms in one molecule.|Chemical Reactions & Equations
+181|Mixing acid and water gives off heat. Adding acid slowly to lots of water spreads the heat so it doesn't splatter.|Acids & Bases (Basic)
+182|Entropy counts how many ways a system can be arranged. More ways means more disorder.|Thermodynamic Spontaneity
+183|Boiling and cutting don't make new substances. Frying an egg changes its proteins, which is a chemical change.|Physical vs Chemical Changes
+184|Sodium and chloride ions have opposite charges and attract, which makes an ionic bond.|Chemical Bonding (Basic)
+185|A watermelon has seeds, rind and flesh you can see. Mayonnaise and vinegar look the same all through.|Elements, Compounds & Mixtures
+186|A lower pH is more acidic. From least to most acidic: pH 13, 7, 2.|pH Scale & Indicators
+187|CH₄ + 2O₂ → CO₂ + 2H₂O. The carbon ends up in carbon dioxide.|Combustion (Basic)
+188|"Exo-" means out. Exothermic reactions give off heat, such as burning.|Energy in Chemical Reactions
+189|Boiling and sublimation pull particles apart, which takes energy. Freezing gives off energy.|States of Matter
+190|Sand doesn't dissolve, so a filter catches it and lets the water through.|Separation Techniques
+191|Molar masses: water 18, carbon monoxide 28, hydrogen peroxide 34, carbon dioxide 44 g/mol.|Percentage Composition & Empirical Formulas
+192|Chadwick discovered the neutron in 1932. It explained why atoms weigh more than their protons alone.|Atomic Models
+193|Reactants are the starting substances. They're used up to make products.|Chemical Reactions & Equations
+194|Nonmetals tend to gain electrons and become negative ions (anions). Malleability and conductivity are metal properties.|Properties of Metals & Nonmetals
+195|Elements in the same column have the same number of outer electrons, so they react alike.|Periodic Table
+196|Count the carbons: methane 1, ethane 2, propane 3, butane 4.|Organic Chemistry
+197|Amines are based on ammonia, NH₃, with carbon groups replacing some of the hydrogens.|Organic Chemistry
+198|Enthalpy (H) is a system's heat content at constant pressure. Entropy measures disorder.|Thermochemistry
+199|Gases have the most entropy, then liquids, then solids. Graphite is solid, water is liquid and ethane is a gas.|Thermodynamic Spontaneity
+200|Reduction is gaining electrons. Remember OIL RIG: oxidation is losing, reduction is gaining.|Oxidation & Reduction (Basic)
+201|An ether has an oxygen between two carbon groups. Methoxyethane is CH₃−O−CH₂CH₃.|Organic Chemistry
+202|Ammonium is NH₄⁺ and sulfate is SO₄²⁻. Two ammoniums balance one sulfate: (NH₄)₂SO₄.|Chemical Formulas & Equations
+203|Boron has 5 electrons. Fill 1s with 2, 2s with 2 and put the last one in 2p.|Electron Configuration
+204|All three are on the right side of the periodic table with the nonmetals.|Properties of Metals & Nonmetals
+205|Diamond and graphite are both pure carbon. Topaz is a mineral made of aluminum, silicon, oxygen and fluorine.|Carbon Chemistry (Basic)
+206|Acetone dissolves nail polish well and evaporates quickly.|Organic Chemistry
+207|"Eth-" means two carbons. Ethanol is CH₃CH₂OH.|Organic Chemistry
+208|Particles in a solid still vibrate, so they do have kinetic energy.|States of Matter
+209|Stars are made of plasma, and they hold most of the ordinary matter we can see.|States of Matter
+210|Exergonic reactions have a negative ΔG. They release usable energy, are spontaneous, have K above 1, and can power reactions that need energy.|Thermodynamic Spontaneity

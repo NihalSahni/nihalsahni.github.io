@@ -1,0 +1,357 @@
+0|Increasing by 125% means keeping the original 100% and adding 125% more. That's 225%, or 2.25 times.|
+1|The vertex is at x = −b/(2a) = 16/(−8) = −2. Then y = −4(4) + 32 − 9 = 7.|Quadratic Equations
+2|The discriminant is b² − 4ac = 25 − 4(1)(8) = −7. Negative means there are no real roots.|Quadratic Equations
+3|y = √(100 − x²) is the top half of a circle with radius 10. From −10 to 0 is a quarter of the circle: ¼π(10²) = 25π.|Integrals
+4|Put x − 2 into g: (x − 2)² − 2(x − 2) − 4 = x² − 4x + 4 − 2x + 4 − 4 = x² − 6x + 4.|Functions & Transformations
+5|Acceleration is the second derivative. p′ = 3t² − 10t − 3 and p″ = 6t − 10. At t = 4, that's 14.|Derivatives
+6|FOIL: 6x² − 4x + 9x − 6 = 6x² + 5x − 6.|
+7|A quadrilateral fits in a circle only if its opposite angles add to 180°. A rectangle's always do (90° + 90°); the others' don't have to.|
+8|Expand: cos²x − 2 sin x cos x + sin²x = 1 − 2(−1/6) = 4/3.|Trigonometry
+9|Inside the brackets is −2x − 1, so the left side is −4x − 2. Then −4x − 2 = 4 − 2x gives −2x = 6, so x = −3.|
+10|For a circle of radius r, the outer square has side 2r and area 4r². The inner square has diagonal 2r and area 2r². The ratio is 2 to 1.|
+11|Complete the squares: (x − 4)² + (y + 3)² = 11 + 16 + 9 = 36. The center is (4, −3) and the radius is √36 = 6.|Conic Sections
+12|Multiply top and bottom by the conjugate, 5 + 2i. The top is 20 + 8i + 15i − 6 = 14 + 23i, and the bottom is 25 + 4 = 29.|Complex Numbers
+13|Factor: (x + 4)(x − 4) ÷ [x(x − 4)]. The (x − 4) cancels, leaving (x + 4)/x.|Rational Functions
+14|Test each point in 2x − 3y. For (1, −14/3), it's 2 + 14 = 16, not −12. The others all give −12.|
+15|b² − 4ac = 16 − 4(1)(10) = −24.|Quadratic Equations
+16|x³ − 1 = (x − 1)(x² + x + 1), so the fraction is x² + x + 1. Its derivative is 2x + 1, which is 15 at x = 7.|Derivatives
+17|The slope is the derivative: F′(x) = −200 − 10x. At x = 4, that's −240.|Derivatives
+18|The differences are 9 and 7. Distance = √(81 + 49) = √130.|
+19|A number is divisible by 8 if its last three digits are. 456 ÷ 8 = 57 and 152 ÷ 8 = 19 work, but 532 ÷ 8 = 66.5.|Number Theory
+20|Multiply matching parts and add: (−4)(3) + (3)(−6) + (5)(7) = −12 − 18 + 35 = 5.|Vectors
+21|Integrate both sides: ∫(2x + 1) dx = x² + x + c.|Differential Equations
+22|sec²(3π/4) = 2, csc²(π/4) = 2 and cos²(4π) = 1. So 2 − 2 − 1 = −1.|Trigonometry
+23|The line crosses the y-axis at −5 and the x-axis at −5/3, sloping down. When x is positive, y is always negative, so it never enters quadrant I.|
+24|Squared side lengths: 45, 50 and 41. The longest (√50) joins (4, 8) and (3, 1), so it's opposite (−2, 5).|
+25|Try both cases. 6x − 3 = 5x − 7 gives x = −4, but then 6x − 3 is negative, which is impossible. 6x − 3 = 7 − 5x gives x = 10/11.|Absolute Value & Inequalities
+26|b² − 4ac = 36 − 4(1)(15) = −24.|Quadratic Equations
+27|f(1) = 5(1) − 11(1) + 3 = −3.|Functions & Transformations
+28|The wall height is opposite the angle, and the ladder is the hypotenuse. Sine is opposite over hypotenuse, so use inverse sine.|Trigonometry
+29|The slope of the line is the change in y for each extra x. So each additional box adds 1.9 minutes.|Statistics
+30|b² − 4ac = 36 − 4(1)(7) = 8.|Quadratic Equations
+31|f(−2) = 4(−8) − 4(4) + 10 = −32 − 16 + 10 = −38.|Functions & Transformations
+32|A parabola that opens up has its lowest point at x = −b/(2a) = 6/2 = 3.|Quadratic Equations
+33|The top needs x ≥ −4. The bottom needs x ≥ 4, but it can't be 0, so x must be greater than 4.|Functions & Transformations; Rational Functions
+34|The center is the midpoint, so the other end is 2 × center − endpoint: (6 − 5, 8 + 6, −14 − 2) = (1, 14, −16).|
+35|The first derivative is 6x² + 4. The second is 12x.|Derivatives
+36|The bottom factors as (2x − 5)(x + 7) and the top as (x + 7)(x − 7). x + 7 cancels, which leaves a hole there, so the only asymptote is x = 5/2.|Rational Functions
+37|f is falling, and falling faster each step. It dropped 3 from x = 4 to 5, so it must drop more than 3 next, to below 6. Only 3 works.|Derivatives
+38|Factor by grouping: x²(x + 7) − 9(x + 7) = (x + 7)(x + 3)(x − 3). The negative solutions are −7 and −3.|Polynomial Division
+39|x³ + 27 = (x + 3)(x² − 3x + 9), so the fraction is x² − 3x + 9. Its derivative, 2x − 3, is 11 at x = 7.|Derivatives
+40|Multiply by 3.6 to change m/s to km/h: 2,000 × 3.6 = 7,200.|
+41|You need two numbers that multiply to 48 and add to 19: 16 and 3.|Quadratic Equations
+42|5181 ÷ 33 = 157 exactly. Its digits add to 15 (divisible by 3), and 5 − 1 + 8 − 1 = 11 (divisible by 11).|Number Theory
+43|240 = 16 × 15 = 2⁴ × 3 × 5.|Number Theory
+44|A square's diagonal is side × √2. So the side is 12√2 ÷ √2 = 12.|
+45|Multiply the leading digits: 3 × 3 × 3 × 1 = 27. Add the powers: 4 + 3 + 1 − 1 = 7. 27 × 10⁷ = 2.7 × 10⁸.|
+46|The powers of x go down from 6 to 0 while y goes up from 0 to 6. The last term is y⁶, with coefficient 1.|Binomial Theorem
+47|Distribute: −0.03A + 1.2. Then 12.03A − 0.03A = 12A, leaving 12A − 4.03B + 1.2.|
+48|0.04% is 0.0004. One-fifth of that is 0.00008 = 8 × 10⁻⁵.|
+49|Exterior angles always add to 360°. 360 ÷ 40 = 9 sides.|
+50|The square's side is 6 ÷ √2 = 3√2, which is also the circle's diameter. Circumference = πd = 3π√2.|
+51|Make d = 0 so nothing is subtracted. Then the best choice is 1 × 3² = 9, which beats 1 × 2³ = 8 and 2 × 3¹ = 6.|
+52|The absolute value is never negative, but −x² + x is positive only between 0 and 1, where it's at most 1/4. There, the absolute value is at least 3, so they never meet.|Absolute Value & Inequalities; Quadratic Equations
+53|The vertex is halfway between −5 and 3, at x = −1. Then y = 8 + (4)(−4) = −8.|Quadratic Equations
+54|f″(x) = 2x − 2, which is 0 at x = 1 and changes sign there. f(1) = 1/3 − 1 − 35 = −107/3.|Derivatives
+55|A vertical stretch by 5 multiplies the function by 5. A shift right by π/2 replaces x with x − π/2.|Functions & Transformations
+56|Write the line as x − y + 1 = 0. The distance from the origin is 1 ÷ √(1² + 1²) = 1/√2 = √2/2.|
+57|x = −b/(2a) = −4/(−6) = 2/3. Then y = −4/3 + 8/3 − 10 = −26/3.|Quadratic Equations
+58|=HSMath:0|
+59|The exterior angles add to 360°, and 360 ÷ 20 parts = 18. They're 90°, 126° and 144°. The smallest interior angle is 180 − 144 = 36°.|
+60|Area = ½ × base × height, so height = 2 × 144 ÷ 36 = 8.|
+61|The first six are 4, 6, 8, 9, 10 and 12. You need 2³ (from 8), 3² (from 9) and 5 (from 10): 8 × 9 × 5 = 360.|Number Theory
+62|You can start at any of the 8 vertices and go in either direction: 8 × 2 = 16.|Combinatorics (Advanced)
+63|=HSMath:1|Quadratic Equations
+64|The total must be 5 × 6 = 30. The four known numbers add to 18, so the fifth is 12.|Statistics
+65|Adding all three pair sums gives 56, twice the total, so the total is 28. The numbers are 28 − 16 = 12, 28 − 17 = 11 and 28 − 23 = 5. 12 × 11 × 5 = 660.|
+66|=HSMath:2|Quadratic Equations
+67|=HSMath:3|Integrals
+68|Each term is the sum of the two before it. The 11th is 11 + 18 = 29, and the 12th is 18 + 29 = 47.|Sequences & Series
+69|=HSMath:4|Functions & Transformations
+70|A number is divisible by 3 if its digits add to a multiple of 3. 7 + 6 + 1 + 2 = 16, which isn't.|Number Theory
+71|=HSMath:5|Derivatives
+72|Work backward: 124 ÷ 4 = 31, plus 2 is 33. The teacher wanted (33 − 4) × 2 = 58.|
+73|=HSMath:6|
+74|=HSMath:7|
+75|Squaring a number doubles every exponent in its factorization, so they're all even. For example, 36 = 2² × 3².|Number Theory
+76|Average value = integral ÷ width of the interval = 24 ÷ (8 − 4) = 6.|Integrals
+77|=HSMath:8|Trigonometry
+78|=HSMath:9|
+79|Each zero needs a factor of 5 paired with a 2. 5, 10, 15 and 20 give one 5 each, and 25 gives two: 6 in total.|Number Theory
+80|A positive sec θ means cosine is positive (quadrants I and IV). A negative cot θ means sine and cosine have opposite signs, so it's IV.|Trigonometry
+81|=HSMath:12|Complex Numbers
+82|Cross-multiply: 13x − 13y = 9x + 9y. So 4x = 22y, and x/y = 22/4 = 11/2.|
+83|Slope = (y − 7) ÷ (−2 − 4) = −2/3. So y − 7 = 4, and y = 11.|
+84|Square first: (2 × 10¹⁰)² = 4 × 10²⁰. Then 6 × 4 = 24 and 12 + 20 = 32, so 24 × 10³² = 2.4 × 10³³.|
+85|It's a perfect square: 81x² = (9x)², 100y² = (10y)², and the middle term is 2(9x)(10y) = 180xy.|
+86|7³ = 343 and 5³ = 125, so the cube root is 7/5.|
+87|Multiply each pair: 28x⁶ + 16x⁵ + 7x⁴ + 4x³. Remember to add the exponents.|
+88|Matching letters are in the same order: A–E, B–F, D–G. So AB matches EF.|
+89|=HSMath:13|Rational Functions
+90|Average speed is total distance ÷ total time: 4 miles ÷ 80 minutes (4/3 hour) = 3 mph.|
+91|a₂ = 5 + 2(3) = 11, and a₃ = 5 + 2(11) = 27.|Recurrence Relations
+92|Keep the original 100% and add 250%. That's 350%, or 3.5 times.|
+93|Each side is 48 ÷ 4 = 12. The diagonals cross at right angles and cut each other in half, so half the other one is √(12² − 7²) = √95. The full length is 2√95.|
+94|18 = 2 × 3² and 142 = 2 × 71. The only factor they share is 2.|Number Theory
+95|=HSMath:14|
+96|=HSMath:15|Quadratic Equations
+97|=HSMath:16|Derivatives
+98|3³ = 27 and 5² = 25, so it's 3 + 2 = 5.|Logarithms
+99|=HSMath:17|Derivatives
+100|60! ÷ 59! = 60, and 3! = 6. 60 ÷ 6 = 10.|Probability & Combinations
+101|Commutative means the order doesn't matter. 5 − 3 isn't the same as 3 − 5, but adding and multiplying work either way.|
+102|=HSMath:18|
+103|The null hypothesis says there's no effect or relationship. A test looks for strong enough evidence to reject it.|Statistics
+104|A type I error is rejecting a null hypothesis that's true. Here the null is "innocent," and they convicted an innocent person.|Statistics
+105|The only way to fail is all tails: (1/2)⁴ = 1/16. So the answer is 1 − 1/16 = 15/16.|Probability & Combinations
+106|=HSMath:20|Vectors
+107|=HSMath:21|Differential Equations
+108|The parentheses hold 2√x. Then √x × 2√x = 2x.|
+109|Use the chain rule: 2(3x + 1) × 3 = 6(3x + 1) = 18x + 6.|Derivatives
+110|The midpoint is (−1, 9). The segment's slope is 2/10 = 1/5, so the perpendicular slope is −5. y − 9 = −5(x + 1) gives y = −5x + 4.|
+111|100^(2x) = 10^(4x), so its log is 4x. 4x = 2 gives x = 1/2.|Logarithms
+112|=HSMath:22|Trigonometry
+113|=HSMath:23|
+114|=HSMath:24|
+115|cos 2x = 1 − 2 sin²x, so sin x − 2 sin²x = 0. That means sin x = 0 or sin x = 1/2, and the smallest positive angle is 30°.|Trigonometry
+116|Each interval is 2 wide, with left ends at 2, 4, 6 and 8. 2 × (4 + 16 + 36 + 64) = 240.|Numerical Methods; Integrals
+117|There are only five regular polyhedra, with 4, 6, 8, 12 and 20 faces. They add to 50.|
+118|An even function has f(−x) = f(x). Cosine does, and the others are odd.|Functions & Transformations; Trigonometry
+119|The red suits have 2, 4, 6, 8 and 10 in hearts and diamonds, which is 10 cards. 10/52 = 5/26.|Probability & Combinations
+120|=HSMath:25|Absolute Value & Inequalities
+121|Order doesn't matter: C(7, 2) = (7 × 6) ÷ 2 = 21.|Probability & Combinations
+122|The last digits of powers of 7 repeat: 7, 9, 3, 1. 99 ÷ 4 leaves a remainder of 3, so it's the third one, 3.|Number Theory
+123|In the worst case you pull all 18 white and blue socks first. Two more must both be red: 18 + 2 = 20.|Probability & Combinations
+124|=HSMath:26|Quadratic Equations
+125|The inner circle has radius 5 and area 25π. The outer one has radius 5√2 (half the diagonal) and area 50π. The difference is 25π.|
+126|=HSMath:30|Quadratic Equations
+127|The antiderivative is x³/3 + 2x. From 1 to 4: (64/3 + 8) − (1/3 + 2) = 21 + 6 = 27.|Integrals
+128|=HSMath:27|Functions & Transformations
+129|There are 4 steps from the 4th term to the 8th. (31 − 7) ÷ 4 = 6.|Sequences & Series
+130|Rewrite as a power: x + 5 = 3⁴ = 81, so x = 76.|Logarithms
+131|Expand: 1 − 2 sin x cos x = 1 − 2(1/5) = 3/5.|Trigonometry
+132|Let x = 0.1818…. Then 100x − x = 18, so x = 18/99 = 2/11.|
+133|y′ = 3x² + 2x, which is 5 at x = 1. Then y − 2 = 5(x − 1) gives y = 5x − 3.|Derivatives
+134|A negative derivative means f always decreases. So its largest value, 8, is at the left end, x = 2.|Derivatives
+135|The slant height is the hypotenuse: √(7² + 14²) = √245 ≈ 15.7, which rounds to 16.|
+136|6! ÷ 4! = 6 × 5 = 30, since the 4! cancels.|Probability & Combinations
+137|Multiply by the conjugate, 1 − 5i. The top is 23 − 115i + 11i + 55 = 78 − 104i, and the bottom is 26. That gives 3 − 4i.|Complex Numbers
+138|=HSMath:32|Quadratic Equations
+139|=HSMath:33|Functions & Transformations
+140|Take the cube root first: 27^(1/3) = 3. Then 3⁴ = 81.|
+141|=HSMath:34|
+142|=HSMath:35|Derivatives
+143|Each month has one fewer choice: 10 × 9 × 8 × 7 = 5,040.|Probability & Combinations
+144|The line goes up and crosses the y-axis at 5. When x is positive, y is always positive, so it never enters quadrant 4.|
+145|Powers of 9 end in 9, then 1, over and over. Even powers, such as 66, end in 1.|Number Theory
+146|Flip and multiply: 4/15 × 25/6 = 100/90 = 10/9.|
+147|xy³ is constant: 3 × 64 = 192. When y = 3, x = 192/27 = 64/9.|
+148|Reflecting across the y-axis flips the sign of x: (−7, 6). Moving down 2 gives (−7, 4).|Functions & Transformations
+149|=HSMath:36|Rational Functions
+150|A sum of 11 can be made the most ways: 10 of the 100 rolls, from 1 + 10 to 10 + 1.|Probability & Combinations
+151|8 = 2³, so 8^(log₂ 5) = (2^(log₂ 5))³ = 5³ = 125.|Logarithms
+152|V = πr²h. Doubling r multiplies V by 4, and dividing h by 4 cancels it.|
+153|80% of 5 is 4 right, so exactly 1 is wrong. Any of the 5 questions could be the wrong one.|Probability & Combinations
+154|f′(x) = 2x + eˣ, so f′(0) = 1. g′(x) = −2/x³, so g′(1) = −2.|Derivatives
+155|An inscribed angle is half the arc it opens to, so that arc is 70°. Arc ABC goes the other way around, through B: 360 − 70 = 290°.|
+156|=HSMath:38|Polynomial Division
+157|Cosine repeats every 2π. It's even, has no asymptotes and is smooth everywhere.|Trigonometry
+158|i² = −1, i³ = −i and i⁴ = 1. So 4i − 3 − 2i + 1 = −2 + 2i.|Complex Numbers
+159|Each 3-point try is worth 0.20 × 3 = 0.6 points on average, and each 2-point try is 0.30 × 2 = 0.6. So 30 × 0.6 = 18 either way.|
+160|Add the exponents of 2: 1 + 1/2 + 1/4 + 1/8 + … = 2. So it's 2² = 4.|Sequences & Series
+161|"Hexa-" means six and "decimal" means ten, so it's base 16. The digits are 0 to 9 and A to F.|Number Bases & Modular Arithmetic
+162|One mile in 75 seconds is 3,600 ÷ 75 = 48 miles in an hour.|
+163|Swap x and y: x = 1/(y + 3). Then y + 3 = 1/x, so y = 1/x − 3 = (1 − 3x)/x.|Functions & Transformations
+164|Closed means the answer is always in the set. Subtracting can leave it: 2 − 5 = −3, which isn't positive.|Set Theory
+165|For a cube with side s, the space diagonal is s√3 and a face diagonal is s√2.|
+166|You stop after 2 only if the first two are both white: 2/5 × 1/4 = 1/10.|Probability & Combinations
+167|The square's area is (2r)² = 4r². Each circle covers a quarter circle inside it, and four quarters make one whole circle, πr².|
+168|The change is 45. 45 ÷ 225 = 0.20, or 20%.|
+169|The square's side is √10, so the loop is 4√10 long. A circle holds the most area: C²/(4π) = 160/(4π) = 40/π.|
+170|By the fundamental theorem of algebra, a degree 5 polynomial has 5 complex zeros, counting repeats.|Polynomial Division; Complex Numbers
+171|The region is a 2-by-1 rectangle with a half circle of radius 1 removed: 2 − π/2 ≈ 0.43.|Integrals
+172|The phone keeps 90% of its value each month: 1,000 × 0.9³ = $729.|Sequences & Series
+173|y″ = −sin x. It's positive where sine is negative, which is from π to 2π.|Derivatives; Trigonometry
+174|y = kx, with k = 96 ÷ 8 = 12. Then y = 12 × 30 = 360.|
+175|From the second equation, x = 17 − 5y. Then 85 − 25y − 3y = 1, so y = 3 and x = 2.|
+176|2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 + 29 = 129. Divided by 10, that's 12.9.|Number Theory; Statistics
+177|A square can end only in 0, 1, 4, 5, 6 or 9. So nothing squared ends in 27.|Number Theory
+178|They separate at 20 + 30 = 50 mph. 10 ÷ 50 = 0.2 hour, or 12 minutes.|
+179|f′(x) = −sin x / cos x = −tan x. At π/3, that's −√3.|Derivatives; Trigonometry
+180|f′(x) = 6x − 1, so f′(3) = 17.|Derivatives
+181|Expand: 1 − 2 sin x cos x = 1 − 4/9 = 5/9.|Trigonometry
+182|The double angle formula is cos 2x = 2cos²x − 1. With a = cos x, it's 2a² − 1.|Trigonometry
+183|The base's area is (√3/4)x². Multiply by the height, x, to get x³√3/4.|
+184|Isaac Newton and Gottfried Leibniz each developed calculus on their own in the late 1600s.|Derivatives; Integrals
+185|325 = 25 × 13 = 5² × 13, so the exponent is 2.|Number Theory
+186|This is the Taylor series for eˣ. Factorials grow faster than any power, so it converges for every x.|Taylor & Maclaurin Series
+187|Subtracting 5 from everything slides the data down, so the mean drops by 5. The spread doesn't change.|Statistics
+188|Use disks: π∫(x³)² dx = π∫x⁶ dx from 0 to 2 = π × 2⁷/7 = 128π/7.|Integrals
+189|Arc length = rθ = 2 × π/3 = 2π/3.|Trigonometry
+190|With the same diameter, a cone holds 1/3 of a cylinder of its height. The cup equals 5/3 inches of the cylinder, and 10 ÷ 5/3 = 6.|
+191|f(3) = 5(9) − 6(3) + 2 = 45 − 18 + 2 = 29.|Functions & Transformations
+192|It's 0/0, so use L'Hôpital's rule: (1 + cos x)/eˣ. At x = 0, that's 2/1 = 2.|Limits & Continuity
+193|Multiplying by a positive number or adding a constant doesn't change how closely two sets follow a line. R stays the same.|Statistics
+194|Either √(6 − x) = 0, so x = 6, or you can divide by it to get x = 1. Both work, so there are 2.|
+195|Arc length = rθ, so r = 3 ÷ 0.5 = 6 feet.|Trigonometry
+196|The mean and range both use the highest value, so they change. The median and interquartile range depend only on the middle of the data.|Statistics
+197|Slope = (2 − 1) ÷ (6 − 2) = 1/4.|
+198|The last digits of powers of 3 repeat: 3, 9, 7, 1. 33 ÷ 4 leaves a remainder of 1, so it's 3.|Number Theory
+199|Rewrite as a power: x − 6 = 2⁴ = 16, so x = 22.|Logarithms
+200|1,449 = 3² × 7 × 23. The distinct primes add to 3 + 7 + 23 = 33.|Number Theory
+201|Sum = a/(1 − r), so 1 − r = (5/4) ÷ (13/7) = 35/52. Then r = 17/52.|Sequences & Series
+202|A pyramid whose base has n sides has 2n edges, so n = 18. It has 18 base vertices plus the top: 19.|
+203|=HSMath:163|Functions & Transformations
+204|b⁻³ = 1/27 means b³ = 27, so b = 3.|Logarithms
+205|The antiderivative is −cos(3x)/3. From 0 to π/3: 1/3 − (−1/3) = 2/3.|Integrals
+206|(2 + bi)² must equal ±8i. That needs 4 − b² = 0, so b = 2 or −2. Check: (2 + 2i)² = 8i, and (8i)² = −64.|Complex Numbers
+207|cos(−π) = −1, cos 0 = 1 and cos π = −1. So it goes up, then down.|Trigonometry
+208|Magnitude = √(5² + 12²) = √169 = 13.|Vectors
+209|There's one solution when b² − 4ac = 0: 49 + 20k = 0, so k = −49/20.|Quadratic Equations
+210|Write 4 as 2²: 2^(x+1) = 2^(2x+6). So x + 1 = 2x + 6, and x = −5.|Logarithms
+211|e² is just a number, so the derivative of x times a constant is that constant.|Derivatives
+212|The graph makes two triangles, each with base 2 and height 2, so area 2. The total is 4.|Integrals; Absolute Value & Inequalities
+213|On the x-axis, y = 0. That leaves 3x − 24 = 0, so x = 8.|
+214|Inside is 2√A. Squaring gives 4A.|
+215|2x − 9 is either 9 or −9, so x = 9 or x = 0.|Quadratic Equations
+216|The areas are 216, 225, 49π ≈ 154 and 64π ≈ 201. The 15-inch square is largest.|
+217|Here x = 108. He pays 108 ÷ 12 = 9 cents each and sells for 108 ÷ 9 = 12 cents, a profit of 3 cents.|
+218|The top is 2(3x − 1)(x + 1), and the bottom is −4x(3x − 1). Cancel to get −(x + 1)/(2x).|Rational Functions
+219|=HSMath:31|Functions & Transformations
+220|13 of the 52 cards are hearts: 13/52 = 1/4.|Probability & Combinations
+221|The tagged share should match: 7/50 = 60/N. So N = 3,000 ÷ 7 ≈ 429, or about 400.|Statistics
+222|A vector has size and direction, such as velocity. A scalar has only size.|Vectors
+223|Multiplying a vector by −1 keeps its length and turns it around.|Vectors
+224|Reflecting across the x-axis flips the sign of y.|Functions & Transformations
+225|Move terms: 4y = 8x³ + 16x. Divide by 4: y = 2x³ + 4x.|
+226|Factor: (3x − 4)(x + 2) = 0, so x = 4/3 or −2.|Quadratic Equations
+227|In this form, the number multiplying (x + 2) is the slope, 7. The −5 only moves the line down.|
+228|Line 1's slope is 2 ÷ 2 = 1. From (8, 20), going 6 right and 6 up lands on (14, 26).|
+229|Multiplying by 1 changes nothing. As a complex number, 1 is 1 + 0i.|Complex Numbers
+230|Group: x²(x + 3) − 5(x + 3) = (x + 3)(x² − 5). Then x² − 5 = (x + √5)(x − √5).|Polynomial Division
+231|1,035 = 3² × 5 × 23, so the largest prime factor is 23.|Number Theory
+232|They must be close to 15. 13 + 17 = 30, and there are no primes between them.|Number Theory
+233|The line's slope is −2/3. A perpendicular slope is the negative reciprocal, 3/2.|
+234|An internal common tangent crosses between the two circles. An external one stays on one side of both.|
+235|The triangles are similar: height/100 = 6/8, so height = 75 feet.|
+236|x² − 3x = x(x − 3) = 0, so x = 0 or 3. Don't divide by x, or you'll lose the 0.|Quadratic Equations
+237|Take out 12: 12(x² + 2x − 3). Then factor: 12(x + 3)(x − 1).|Quadratic Equations
+238|(x² − 9)/(x − 3) = x + 3 when x isn't 3. As x gets close to 3, that approaches 6.|Limits & Continuity
+239|Add the squares from 1 to 10: n(n + 1)(2n + 1)/6 = 10 × 11 × 21 ÷ 6 = 385.|Sequences & Series
+240|Add 6π to get an equal angle: 4π/3. Its cosine is −1/2.|Trigonometry
+241|tan(3π/4) = −1. Arctan only gives angles between −π/2 and π/2, so it's −π/4.|Trigonometry
+242|The integral from 0 to 5 is the two parts added: 12 + ? = 10, so it's −2.|Integrals
+243|Let u = eˣ: 8u − u² = 16, so (u − 4)² = 0 and u = 4. Then x = ln 4.|Logarithms; Quadratic Equations
+244|Tangent is an odd function. Over an interval that's even on both sides of 0, the areas cancel.|Integrals
+245|Combine: log₂[(x + 5)/(x − 1)] = 2, so (x + 5)/(x − 1) = 4. Then x + 5 = 4x − 4, and x = 3.|Logarithms
+246|The change of base rule says log_b(a) = log(a)/log(b).|Logarithms
+247|Four sides use 28 cm. The other two share 100 − 28 = 72, so each is 36.|
+248|Factor: (x − 19)(x − 1) = 0.|Quadratic Equations
+249|80 = 16 × 5, so √(80a²b⁴c³) = 4ab²c√(5c). Multiply by 2 to get 8ab²c√(5c).|
+250|Subtract the parts separately: 11 + 3 = 14 and −4 − 3 = −7.|Complex Numbers
+251|Collect the x terms: 8/3 must be less than x/2, so x is more than 16/3.|Absolute Value & Inequalities
+252|3-4-5 is a right triangle, so the legs are base and height: ½ × 3 × 4 = 6.|
+253|The third angle is 180 − 40 − 110 = 30°. An arc is twice its inscribed angle, so it's 60°.|
+254|When you count both ends, add 1: 35 − 25 + 1 = 11.|
+255|She needs $150 + $500 = $650. 650 ÷ 4 = 162.5, so she must sell 163.|
+256|120 = 2³ × 3 × 5 and 165 = 3 × 5 × 11. They share 3 × 5 = 15.|Number Theory
+257|tan x × sin x cos x = sin²x, and cot x × sin x cos x = cos²x. They add to 1.|Trigonometry
+258|The exterior angles of any convex polygon add to 360°, no matter how many sides it has.|
+259|cos a ÷ tan a = cos²a/sin a, and 1 − cos²a = sin²a. Multiply to get cos²a sin a.|Trigonometry
+260|A power of a power multiplies the exponents: (5²)³ = 5⁶. All the choices equal 5⁶ except 5⁵.|
+261|The derivative is the slope. A positive slope everywhere means the function is going up.|Derivatives
+262|Use shells: 2π∫x ln x dx from 1 to e = 2π[(x²/2)ln x − x²/4] = 2π(e²/4 + 1/4) = ½π(e² + 1).|Integration Techniques
+263|Powers of i repeat every 4. 17 leaves a remainder of 1, so i¹⁷ = i.|Complex Numbers
+264|By definition, (1 + k/n)ⁿ approaches eᵏ. Here k = 3.|Limits & Continuity
+265|The strength depends on the distance from 0. The sign only tells the direction.|Statistics
+266|Split it into two geometric series: 1/(1 − 3/5) + 1/(1 − 4/5) = 2.5 + 5 = 7.5.|Sequences & Series
+267|f′(x) = 6x² + 10x. At x = −1, that's 6 − 10 = −4.|Derivatives
+268|The pieces must match at x = 2: 2c² = 5c + 3. Then (2c + 1)(c − 3) = 0, so c = −1/2 or 3.|Limits & Continuity
+269|Taking a derivative undoes an integral, so you get x⁴ back.|Integrals; Derivatives
+270|Complete the squares: (x − 8)² + (y + 6)² = −75 + 64 + 36 = 25. The radius is 5 and the center is (8, −6).|Conic Sections
+271|x¹ = 7, so x = 7. The log of any base to itself is 1.|Logarithms
+272|The diagonal's ratio number is √(9 + 16 + 144) = 13. 26 ÷ 13 = 2, so the height is 12 × 2 = 24.|
+273|This is the squeeze theorem. f is trapped between two functions that both go to M, so it goes to M too.|Limits & Continuity
+274|You can only take the log of a positive number: 3x − 1 must be more than 0, so x is more than 1/3.|Logarithms; Functions & Transformations
+275|Each vertex connects by a diagonal to all but 3 vertices (itself and its two neighbors). n − 3 = 8, so n = 11.|
+276|Sums of 10, 11 and 12 can happen in 3 + 2 + 1 = 6 ways. 6/36 = 1/6.|Probability & Combinations
+277|1 + 1 + 1 = 3, so 111 is divisible by 3: 111 = 3 × 37.|Number Theory
+278|268 + n = 5(32 + n) gives 268 − 160 = 4n, so n = 27.|
+279|On the x-axis, y = 0. Then 3x = 18, so x = 6.|
+280|Blue is 20% and orange is 40%. 0.2 × 0.4 = 0.08 = 2/25.|Probability & Combinations
+281|Cubes with one red face are in the middle of each big face, a 2-by-2 block. 6 faces × 4 = 24.|
+282|r = √(3² + 3²) = 3√2, and the angle is arctan(3/3) = π/4.|Polar Coordinates
+283|You pay 0.90 × 0.80 = 0.72 of the price, which is a 28% discount.|
+284|x − 1 must be more than 2 or less than −2. So x is more than 3 or less than −1.|Absolute Value & Inequalities
+285|The number of games is n(n − 1)/2 = 45. So n(n − 1) = 90, and n = 10.|Probability & Combinations
+286|f(x + 2) = √(2 − (x + 2)) = √(−x). Setting that to 1 gives x = −1.|Functions & Transformations
+287|IQ = kt². 75 = 25k, so k = 3. Then 3 × 8² = 192.|
+288|dy/dx = −4 cos x sin x = −2 sin 2x. At π/4, that's −2.|Derivatives; Trigonometry
+289|The extra 4 adds a rectangle that's 3 wide: 4 × 3 = 12. 18 + 12 = 30.|Integrals
+290|The ladder is the hypotenuse: L² = 6² + (L − 2)². That simplifies to 4L = 40, so L = 10.|
+291|In reduced row echelon form, the first nonzero number in each row is a 1, called a leading 1.|Matrices
+292|The derivative at a point is the tangent line's slope: (3 − (−6)) ÷ (1 − (−2)) = 9/3 = 3.|Derivatives
+293|A point is inside if x² + y² is less than 25. For (4, 2√2), it's 16 + 8 = 24. The first two points are exactly on the circle.|Conic Sections
+294|By the law of sines, the diameter = side ÷ sin(opposite angle) = 14 ÷ 0.5 = 28.|Trigonometry
+295|It simplifies to "x is less than x²". That's true for all negative x, since x² is positive. At x = 0 both sides are 0, so it fails.|Absolute Value & Inequalities
+296|72 teams play 36 games. The 36 winners plus 28 byes make 64, who play 32 games, then the last 32 play 16. 36 + 32 + 16 = 84.|
+297|Each side is 52 ÷ 4 = 13, and a square's diagonal is side × √2.|
+298|Work backward: 43 × 3 = 129, plus 9 is 138. The teacher wanted (138 − 3) ÷ 9 = 15.|
+299|The conjugate is 3 + 4i. Its modulus is √(3² + 4²) = 5, the same as for the original.|Complex Numbers
+300|Subtract the ways to get 0 heads (1) or 1 head (5): 1 − 6/32 = 26/32 = 13/16.|Probability & Combinations
+301|The left side is (y − x)/(xy). Flip both sides to get z = xy/(y − x).|Rational Functions
+302|Check the last three digits. 424 ÷ 8 = 53 and 216 ÷ 8 = 27 work, but 322 ÷ 8 = 40.25.|Number Theory
+303|The total can be anything from 12 (all 2s) to 18 (all 3s). That's 7 values.|
+304|1,800 = 2³ × 3² × 5². Add 1 to each exponent and multiply: 4 × 3 × 3 = 36.|Number Theory
+305|Interior angles add to (6 − 2) × 180 = 720°. 720 ÷ 6 = 120°.|
+306|y′ = −3x² = −12, which is negative, so it's decreasing. y″ = −6x = 12, which is positive, so it's concave up.|Derivatives
+307|The given line has slope 4/5, so a perpendicular one has slope −5/4. 5x + 4y = 10 does.|
+308|A translation slides a figure without changing its size or shape, so all four stay the same.|Functions & Transformations
+309|The degree is the highest exponent, which is 8.|Polynomial Division
+310|She earns 24 × $2.50 = $60, 16 × $1.25 = $20 and 8 × $1 = $8, for $88. The cookies cost 48 × $0.75 = $36. The profit is $52.|
+311|−4 is on the negative real axis, which separates quadrant 2 (above) from quadrant 3 (below).|Complex Numbers
+312|The absolute value must equal 28, so 4 − 3x is 28 or −28. That gives x = −8 or x = 32/3.|Absolute Value & Inequalities
+313|C(12, 2) = (12 × 11) ÷ 2 = 66.|Probability & Combinations
+314|xy² is constant: 3 × 16 = 48. When y = 6, x = 48/36 = 4/3.|
+315|a² + b² = 36(cos²θ + sin²θ) = 36, and √36 = 6.|Trigonometry
+316|With 2,017 numbers, the middle one is the 1,009th. The 1,009th even number is 2 × 1,009 = 2,018.|Statistics
+317|It has 6 triangular sides plus the hexagon base: 7.|
+318|There are 6 doubles and 5 ways to roll 8, but 4-4 is counted twice. 6 + 5 − 1 = 10, and 10/36 = 5/18.|Probability & Combinations
+319|Do the exponent first: 3² = 9. Then 4 × 9 = 36.|
+320|Work backward: 168 ÷ 4 = 42, plus 5 is 47. The teacher wanted (47 − 4) × 5 = 215.|
+321|The radius is 14, and x² + y² = r² = 196.|Conic Sections
+322|Multiply the first by 7 and the second by 3: 35x − 21y = 42 and 12x − 21y = 15. Subtract: 23x = 27, so x = 27/23.|
+323|Every number from 1 to 10 is equally likely, so the average is (1 + 10) ÷ 2 = 5.5.|Probability Distributions
+324|Integrate three times: 6t³ → 6t⁴/4 → 6t⁵/20 → 6t⁶/120 = t⁶/20.|Integrals
+325|An antilog undoes a log. The antilog base 9 of 2 is 9² = 81.|Logarithms
+326|75% is left each day. 36 ÷ 0.75 ÷ 0.75 = 64.|
+327|Add matching parts: 8 − 6 = 2 and 3 − 7 = −4.|Vectors
+328|The inner circle has radius 6 and area 36π. The outer one has radius 6√2 and area 72π. The difference is 36π.|
+329|The differences are 9 and 2. Distance = √(81 + 4) = √85.|
+330|The sides are a, 4a and 30. Two sides must add to more than the third: a + 30 must beat 4a, so a is under 10. With a = 9, it's 9 + 36 + 30 = 75.|
+331|This is the sine difference formula: sin(A − B) = sin A cos B − cos A sin B. 47 − 11 = 36.|Trigonometry
+332|By the remainder theorem, plug in x = −3: 162 − 81 + 21 − 3 = 99.|Polynomial Division
+333|One-third percent is 1/300. 6 ÷ (1/300) = 1,800.|
+334|683 ÷ 14.8 ≈ 46.1, so try 46. 683 ÷ 46 ≈ 14.848, which rounds to 14.8.|
+335|7 + 5 = 12, and 12 − 8 = 4.|Number Bases & Modular Arithmetic
+336|The derivative is the tangent's slope: (−4 − 5) ÷ (4.5 + 3) = −9/7.5 = −6/5.|Derivatives
+337|For numbers ending in 5, multiply 11 × 12 = 132, then write 25 after it: 13,225.|
+338|The last 10% scored 9. 0.15(6) + 0.40(7) + 0.35(8) + 0.10(9) = 7.4.|Statistics
+339|The determinant is ad − bc = (−4)(2) − (−5)(−8) = −8 − 40 = −48.|Matrices
+340|r = √(25 + 144) = 13. Sine = y/r = −12/13, and tangent = y/x = 12/5.|Trigonometry
+341|There are 4 steps from the 4th to the 8th term. (39 − 15) ÷ 4 = 6.|Sequences & Series
+342|Complete the squares: (x − 4)² + (y + 9)² = −66 + 16 + 81 = 31. The radius is √31 and the center is (4, −9).|Conic Sections
+343|The complement is everything not in the set: 42 − 19 = 23.|Set Theory
+344|Both are one less than a multiple: the number plus 1 is divisible by 5 and by 7. 35 − 1 = 34.|Number Bases & Modular Arithmetic
+345|LCM × GCD = the product of the numbers. 5k × GCD = 80k, so GCD = 16.|Number Theory
+346|Slope = −2/3. At x = 0, t = −5/3, so y = 10/3 − 7 = −11/3.|Parametric Equations
+347|Orthogonal vectors have a dot product of 0: 36a + 540 = 0, so a = −15.|Vectors
+348|7³³ ends in 7 (33 leaves remainder 1), and 8⁵⁵ ends in 2 (55 leaves remainder 3). 7 × 2 = 14, which ends in 4.|Number Theory
+349|A number times its conjugate is a² + b²: (√7)² + 2² = 7 + 4 = 11.|Complex Numbers
+350|Let u = x³ − 4, so x² dx = du/3. As x goes from 2 to ∛13, u goes from 4 to 9. (1/3)(2/3)(27 − 8) = 38/9.|Integration Techniques
+351|The first derivative is −3 sin 3x, and the second is −9 cos 3x. Its amplitude is 9.|Derivatives; Trigonometry
+352|14 points make C(14, 2) = 91 pairs. The 3 in a line make 1 line instead of 3, and the 4 in a line make 1 instead of 6. 91 − 2 − 5 = 84.|Combinatorics (Advanced)
+353|The height of an equilateral triangle is side × √3/2: 4√2 × √3/2 = 2√6.|
+354|0.31818… = 3/10 + 18/990 = 297/990 + 18/990 = 315/990 = 7/22.|
+355|The digits are 2, 2, 0, 0, and the number can't start with 0. That leaves 2002, 2020 and 2200.|Combinatorics (Advanced)
+356|All the same color: 2 × C(8, 5) ÷ C(16, 5) = 112/4,368 = 1/39. So not all the same is 38/39.|Probability & Combinations

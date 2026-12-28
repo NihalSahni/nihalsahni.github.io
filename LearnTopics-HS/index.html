@@ -83,6 +83,7 @@
       .a-concepts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 0.7rem; }
 
       .a-concept-card { background: var(--surface); border: 1px solid color-mix(in srgb, var(--muted) 20%, transparent); border-radius: 4px; overflow: hidden; transition: border-color 0.15s; }
+      .a-concept-card.linked { border-color: var(--text); box-shadow: 0 0 14px color-mix(in srgb, var(--text) 25%, transparent); }
       .a-concept-card.open { border-color: color-mix(in srgb, var(--muted) 40%, transparent); }
       .a-concept-term-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.7rem 1rem; cursor: pointer; transition: background 0.15s; user-select: none; }
       .a-concept-term-row:hover { background: rgba(255,255,255,0.03); }
@@ -787,6 +788,23 @@
       updateWordsBtn();
       renderModeAOverview();
       buildFCDeck();
+      openFromLink();
+
+      // ?subject=Biology&topic=Meiosis, from the WHY? box in Practice: open that card.
+      function openFromLink() {
+        var params = new URLSearchParams(location.search);
+        var term = params.get('topic'), asked = params.get('subject');
+        if (!term) return;
+        var has = function(s) { return CONCEPTS[s] && getItems(s).some(function(c) { return c.term === term; }); };
+        var subject = has(asked) ? asked : Object.keys(CONCEPTS).filter(has)[0];
+        if (!subject) return;
+        setSubject(subject);
+        document.querySelectorAll('#a-concepts-grid .a-concept-card').forEach(function(card) {
+          if (card.querySelector('.a-concept-term-text').textContent !== term.toUpperCase()) return;
+          card.classList.add('open', 'linked');
+          card.scrollIntoView({ block: 'center' });
+        });
+      }
 
     </script>
     <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js',{scope:'/'});</script>

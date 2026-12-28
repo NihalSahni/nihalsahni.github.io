@@ -505,6 +505,12 @@ ${SUBJECTS.filter(s => s.slug !== subj.slug).map(s => `          <a href="${page
 `;
 }
 
+// build-explanations.js reuses the explanations above.
+if (require.main !== module) {
+  module.exports = { PAGES, SUBJECTS };
+  return;
+}
+
 let count = 0;
 for (const L of Object.keys(LEVELS)) {
   for (const subj of SUBJECTS) {
