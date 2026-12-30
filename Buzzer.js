@@ -162,6 +162,8 @@ function bzInitTopics() {
     mount: $('topic-picker'),
     subjects: () => bzLevel ? bzSubjects.map(s => s.name) : [],
     items: n => SBTopics.bankItems(n, BZ_SUBJECTS[bzLevel][n]),
+    ready: n => SBBank.ready(bzLevel, n),
+    load: n => SBBank.load(bzLevel, n),
     need: () => bzTotalRounds,
     empty: 'Pick your level and at least one subject to choose topics.',
   });
@@ -189,8 +191,19 @@ function bzStatus() {
 
 // ══ GAME START ════════════════════════════════════════════════════════════════
 
+let bzWaiting = false;
 function bzStart() {
   if (!bzLevel || bzSubjectNames.size === 0) { beep(200, 200); return; }
+  const names = bzSubjects.map(s => s.name);
+  if (!SBBank.ready(bzLevel, names)) {
+    if (bzWaiting) return;
+    bzWaiting = true;
+    const label = $('BzLaunch').innerHTML;
+    $('BzLaunch').textContent = 'LOADING…';
+    const done = () => { bzWaiting = false; $('BzLaunch').innerHTML = label; };
+    SBBank.load(bzLevel, names).then(() => { done(); bzStart(); }, () => { done(); SBBank.failed(); });
+    return;
+  }
   // A narrow topic can hold fewer questions than the match length.
   bzTotalRounds = Math.min(bzTotalRounds, bzSubjects.reduce((n, s) => n + bzKeys(s).length, 0));
   ['ranks','SubjectContainer','TopicPanel','RoundCount','ModePanel','MatchTypePanel','DifficultyPanel','bz-status','BzLaunch']

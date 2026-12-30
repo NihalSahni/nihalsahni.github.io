@@ -18,7 +18,7 @@
     return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
   }
 
-  // Pages that load question.js can look a question up in the bank. Saved copies
+  // Pages that have loaded a bank (bank.js) can look a question up in it. Saved copies
   // (review queue, saved list) may be missing their level or hold an answer
   // that has been corrected since.
   function bankAnswer(level, subject, question) {

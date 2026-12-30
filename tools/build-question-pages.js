@@ -5,6 +5,7 @@
 // Questions are picked by their position in question.js (Object.keys order).
 // The script checks each one still exists and stops if anything is off, so
 // re-run it after editing question.js:   node tools/build-question-pages.js
+// (and node tools/build-banks.js, which makes the files the site downloads).
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');

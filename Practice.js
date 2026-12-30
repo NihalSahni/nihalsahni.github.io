@@ -140,8 +140,29 @@ function getSelectedAnswer(question) {
   return "";
 }
 
+let waitingForQuestions = false;
+
 function AddMCQuestion() {
   if (!reviewMode && (level === "" || selectedSubjects.length === 0)) return;
+
+  // The questions download when they're first needed.
+  const names = selectedSubjects.map(s => s.name);
+  if (!sessionStarted && !SBBank.ready(level, names)) {
+    if (waitingForQuestions) return;
+    waitingForQuestions = true;
+    const label = submitBtn.innerHTML;
+    submitBtn.innerHTML = "LOADING…";
+    SBBank.load(level, names).then(() => {
+      waitingForQuestions = false;
+      submitBtn.innerHTML = label;
+      if (!sessionStarted) AddMCQuestion();
+    }, () => {
+      waitingForQuestions = false;
+      submitBtn.innerHTML = label;
+      SBBank.failed();
+    });
+    return;
+  }
 
   if (pendingResults) {
     pendingResults = false;
@@ -474,8 +495,20 @@ function savePracticeStats() {
 }
 
 function startReviewMode() {
+  if (sessionStarted || waitingForQuestions) return;
+  const saved = loadReviewQueue();
+  if (saved.length === 0) { beep(200, 200); return; }
+  // The banks hold any corrected answers. Without them, the saved ones will do.
+  waitingForQuestions = true;
+  SBBank.loadFor(saved).catch(() => {}).then(() => {
+    waitingForQuestions = false;
+    beginReview();
+  });
+}
+
+function beginReview() {
   reviewQueue = loadReviewQueue();
-  if (reviewQueue.length === 0) { beep(200, 200); return; }
+  if (reviewQueue.length === 0) return;
   reviewMode = true;
   hideAnswersMode = false;   // reviewing is for learning the answers
   sessionReviewQueue = [...reviewQueue];
@@ -693,6 +726,8 @@ function initTopics() {
     mount,
     subjects: () => level === "" ? [] : selectedSubjects.map(s => s.name),
     items: n => SBTopics.bankItems(n, subjectMap[level][n], matchesFilter),
+    ready: n => SBBank.ready(level, n),
+    load: n => SBBank.load(level, n),
     need: () => survivalMode ? 0 : maxQuestions,
     empty: "Pick your level and at least one subject to choose topics.",
   });

@@ -5,6 +5,7 @@
 //
 // Source: tools/explanations/<level><subject>.txt, one line per question:
 //   index|explanation|Study Topic; Study Topic|!note about a doubtful question
+// Run tools/build-banks.js too after editing question.js.
 // index is the question's place in question.js (Object.keys order). If you add
 // or remove questions there, add new ones at the END so these still line up.
 // An explanation of "=MSEnergy:18" reuses the text of that other question.
@@ -81,7 +82,7 @@ function pickTopics(level, terms, where) {
   return [...first, ...rest].filter(t => !seen.has(t[0]) && seen.add(t[0])).slice(0, MAX_TOPICS);
 }
 
-let total = 0, noTopic = 0;
+let total = 0, noTopic = 0, unexplained = 0;
 const out = {};
 for (const level of ['MS', 'HS']) {
   for (const { key, slug } of SUBJECTS) {
@@ -91,7 +92,8 @@ for (const level of ['MS', 'HS']) {
     const topicIndex = new Map();
     Object.keys(site[set]).forEach((question, i) => {
       const entry = source[set][i];
-      if (!entry) { problems.push(`${set} ${i}: no explanation`); return; }
+      // Newer questions may not have one yet; the page shows LOOK IT UP instead.
+      if (!entry) { unexplained++; return; }
       let text = written.get(i) || entry.text;
       if (text[0] === '=') {
         const [other, n] = text.slice(1).split(':');
@@ -125,7 +127,7 @@ fs.mkdirSync(path.join(ROOT, 'explanations'), { recursive: true });
 for (const name of Object.keys(out)) {
   fs.writeFileSync(path.join(ROOT, 'explanations', name + '.json'), JSON.stringify(out[name]));
 }
-console.log(`built ${total} explanations in ${Object.keys(out).length} files (${noTopic} without a study topic, ${flags.length} flagged)`);
+console.log(`built ${total} explanations in ${Object.keys(out).length} files (${noTopic} without a study topic, ${flags.length} flagged, ${unexplained} questions have none yet)`);
 if (process.argv.includes('--flags')) {
   for (const f of flags) console.log(`\n${f.set} ${f.i}${f.overridden ? ' [uses build-question-pages text]' : ''}\n  Q: ${f.question}\n  A: ${f.answer}\n  ${f.note}`);
 }

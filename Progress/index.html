@@ -248,7 +248,7 @@
       <footer>Science Bowl Practice &nbsp;·&nbsp; STUDY HARD. KNOW MORE. WIN.</footer>
     </div>
 
-    <script src="/question.js"></script>
+    <script src="/bank.js"></script>
     <script src="/bookmarks.js"></script>
     <script src="/explain.js"></script>
     <script src="/Flashcards.js"></script>
@@ -796,6 +796,10 @@
       renderStreak();
       renderRQ();
       svRender();
+      // Draw again once the banks for these questions arrive, as they hold any
+      // corrected answers.
+      var mine = loadRQ().concat(SBBookmarks.all().filter(function (b) { return b.type === 'question'; }));
+      if (mine.length) SBBank.loadFor(mine).then(function () { renderRQ(); svRender(); }, function () {});
       if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
       if (location.hash === '#review') document.getElementById('review').scrollIntoView();
 

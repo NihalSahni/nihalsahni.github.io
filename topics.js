@@ -1417,6 +1417,10 @@
   // opts.need()     optional: how many questions are wanted, for a "too few" note
   // opts.short      optional: what that note says
   // opts.empty      optional: text shown when no subject is chosen
+  // opts.load(s)    optional: for big question banks, returns a promise that the
+  //                 questions have arrived; opts.ready(s) says if they have.
+  //                 A subject is then only loaded and sorted when its topics
+  //                 are showing or one has been chosen.
   // Nothing selected in a subject means all of its topics.
   function picker(opts) {
     var chosen = {};   // subject -> { topicId: true }
@@ -1436,6 +1440,11 @@
       return !rows[s] || !ids(s).length || topicIds.some(function (id) { return chosen[s][id]; });
     }
     function allows(s, q, a) { return !rows[s] || !ids(s).length || has(s, ofQuestion(s, q, a)); }
+
+    // With big banks, only a subject narrowed to chosen topics can run short.
+    function mightRunShort() {
+      return !opts.load || opts.subjects().every(function (s) { return ids(s).length && items[s]; });
+    }
 
     function matching() {
       return opts.subjects().reduce(function (n, s) {
@@ -1472,7 +1481,7 @@
         });
       });
       var need = opts.need ? opts.need() : 0;
-      note.textContent = need && matching() < need ? (opts.short || 'Not many questions on this, so it will be shorter than you picked.') : '';
+      note.textContent = need && mightRunShort() && matching() < need ? (opts.short || 'Not many questions on this, so it will be shorter than you picked.') : '';
     }
 
     function button(text) {
@@ -1498,11 +1507,6 @@
         return;
       }
       subjects.forEach(function (s) {
-        items[s] = opts.items(s);
-        var used = {};
-        items[s].forEach(function (t) { t.forEach(function (id) { used[id] = true; }); });
-        ids(s).forEach(function (id) { if (!used[id]) delete chosen[s][id]; });
-
         var row = document.createElement('details');
         row.className = 'tp-row';
         row.open = subjects.length === 1 || !!opened[s];
@@ -1522,28 +1526,59 @@
         var all = button('ALL');
         all.addEventListener('click', function () { chosen[s] = {}; paint(); changed(); });
         box.appendChild(all);
-        var btns = [];
-        list(s).forEach(function (t) {
-          if (!used[t.id]) return;
-          var b = button(t.name);
-          b.dataset.topic = t.id;
-          b.addEventListener('click', function () {
-            chosen[s] = chosen[s] || {};
-            if (chosen[s][t.id]) delete chosen[s][t.id]; else chosen[s][t.id] = true;
-            paint();
-            changed();
-          });
-          btns.push(b);
-          box.appendChild(b);
-        });
         row.appendChild(box);
         root.appendChild(row);
-        rows[s] = { now: now, all: all, btns: btns };
+        rows[s] = { now: now, all: all, btns: [], row: row, box: box };
+        row.addEventListener('toggle', function () { if (row.open) fill(s); });
+        if (!opts.load || row.open || ids(s).length) fill(s);
       });
       note.className = 'tp-note';
       note.setAttribute('role', 'status');
       root.appendChild(note);
       paint();
+    }
+
+    // Sort a subject's questions into topics and add its buttons.
+    function fill(s) {
+      var r = rows[s];
+      if (!r || r.filled) return;
+      if (opts.load && !opts.ready(s)) {
+        if (r.waiting) return;
+        r.waiting = document.createElement('span');
+        r.waiting.className = 'tp-empty';
+        r.waiting.textContent = 'Loading topics…';
+        r.box.appendChild(r.waiting);
+        opts.load(s).then(function () {
+          if (rows[s] !== r) return;          // redrawn while we waited
+          r.waiting.remove();
+          r.waiting = null;
+          fill(s);
+          paint();
+        }, function () {
+          if (rows[s] !== r) return;
+          r.waiting.textContent = "Couldn't load the topics. Check your internet connection.";
+        });
+        return;
+      }
+      r.filled = true;
+      items[s] = opts.items(s);
+      var used = {};
+      items[s].forEach(function (t) { t.forEach(function (id) { used[id] = true; }); });
+      ids(s).forEach(function (id) { if (!used[id]) delete chosen[s][id]; });
+      list(s).forEach(function (t) {
+        if (!used[t.id]) return;
+        var b = button(t.name);
+        b.dataset.topic = t.id;
+        b.setAttribute('aria-pressed', chosen[s] && chosen[s][t.id] ? 'true' : 'false');
+        b.addEventListener('click', function () {
+          chosen[s] = chosen[s] || {};
+          if (chosen[s][t.id]) delete chosen[s][t.id]; else chosen[s][t.id] = true;
+          paint();
+          changed();
+        });
+        r.btns.push(b);
+        r.box.appendChild(b);
+      });
     }
 
     function changed() { if (opts.onChange) opts.onChange(); }

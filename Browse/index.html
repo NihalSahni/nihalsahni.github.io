@@ -11,19 +11,19 @@
   <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Browse nearly 4,000 Science Bowl questions from official NSB sets. Filter by level, subject and study topic, or search, then tap one for the answer and why." />
+  <meta name="description" content="Browse over 23,000 Science Bowl questions from official NSB sets. Filter by level, subject and study topic, or search, then tap one for the answer and why." />
   <meta name="keywords" content="science bowl questions list, browse science bowl questions, science bowl question bank, science bowl answer key, science bowl questions and answers, science bowl questions with explanations, science bowl questions by topic" />
   <link rel="canonical" href="https://sciencebowlpractice.org/Browse/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sciencebowlpractice.org/Browse/" />
   <meta property="og:site_name" content="Science Bowl Practice" />
   <meta property="og:title" content="Science Bowl Questions With Answers Explained" />
-  <meta property="og:description" content="Search the full bank of nearly 4,000 questions from official National Science Bowl sets. Tap any question to see the answer, a short explanation and links to study topics." />
+  <meta property="og:description" content="Search the full bank of over 23,000 questions from official National Science Bowl sets. Tap any question to see the answer, with explanations and study topic links for thousands of them." />
   <meta property="og:image" content="https://sciencebowlpractice.org/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://sciencebowlpractice.org/og-image.jpg" />
   <meta name="twitter:title" content="Science Bowl Questions With Answers Explained" />
-  <meta name="twitter:description" content="Search the full bank of nearly 4,000 questions from official National Science Bowl sets. Tap any question to see the answer, a short explanation and links to study topics." />
+  <meta name="twitter:description" content="Search the full bank of over 23,000 questions from official National Science Bowl sets. Tap any question to see the answer, with explanations and study topic links for thousands of them." />
   <title>Science Bowl Questions With Answers Explained</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
@@ -150,7 +150,7 @@
     "url": "https://sciencebowlpractice.org/Browse/",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web Browser",
-    "description": "Browse the full bank of nearly 4,000 questions from official National Science Bowl sets, filtered by level, subject and study topic. Tap any question to see the answer and an explanation.",
+    "description": "Browse the full bank of over 23,000 questions from official National Science Bowl sets, filtered by level, subject and study topic. Tap any question to see the answer, with explanations for thousands of them.",
     "learningResourceType": "Practice Problem",
     "educationalLevel": ["Middle School", "High School"],
     "teaches": ["Biology", "Chemistry", "Physics", "Earth and Space Science", "Energy", "Math"],
@@ -181,10 +181,10 @@
       <p class="page-sub">// TAP A QUESTION TO SEE THE ANSWER AND WHY //</p>
     </div>
     <p class="browse-intro">
-      Read through more than 3,800 real Science Bowl questions from official
+      Read through more than 23,000 real Science Bowl questions from official
       National Science Bowl sets, for both middle school and high school.
       Pick a level and subject, search for a keyword, and tap any question to
-      see the answer and a short explanation of why it's right. It's the fastest way to see what each subject really asks.
+      see the answer, with a short explanation of why it's right for thousands of them. It's the fastest way to see what each subject really asks.
     </p>
 
     <div class="related-links-panel" style="margin-top:0;margin-bottom:1.5rem">
@@ -284,7 +284,7 @@
     </section>
   </div>
 
-  <script src="/question.js"></script>
+  <script src="/bank.js"></script>
   <script src="/topics.js"></script>
   <script src="/bookmarks.js"></script>
   <script src="/explain.js"></script>
@@ -313,6 +313,7 @@
     let activeLevel = 'MS';
     let activeSubj = 'All';
     let searchTerm = '';
+    const PAGE_SIZE = 100;
 
     function shuffle(arr) {
       for (let i = arr.length - 1; i > 0; i--) {
@@ -332,14 +333,25 @@
       items: s => SBTopics.bankItems(s, banks[activeLevel][s]),
       onChange: () => render(),
       empty: 'Pick a subject to filter by topic.',
+      ready: s => SBBank.ready(activeLevel, s),
+      load: s => SBBank.load(activeLevel, s),
     });
 
     function render() {
       const list = document.getElementById('q-list');
       const lv = activeLevel;
-      list.innerHTML = '';
       let count = 0;
       const subjects = activeSubj === 'All' ? Object.keys(banks[activeLevel]) : [activeSubj];
+
+      if (!SBBank.ready(lv, subjects)) {
+        list.innerHTML = '<div class="empty-msg">LOADING QUESTIONS…</div>';
+        document.getElementById('count-num').textContent = '…';
+        SBBank.load(lv, subjects).then(render, () => {
+          list.innerHTML = '<div class="empty-msg">COULDN\'T LOAD THE QUESTIONS. CHECK YOUR INTERNET CONNECTION AND RELOAD.</div>';
+        });
+        return;
+      }
+      list.innerHTML = '';
 
       let allEntries = [];
       subjects.forEach(subj => {
@@ -348,9 +360,21 @@
       });
       shuffle(allEntries);
 
-      allEntries.forEach(({ q, a, subj }) => {
-          if (searchTerm && !q.toLowerCase().includes(searchTerm) && !a.toLowerCase().includes(searchTerm)) return;
-          count++;
+      const matches = searchTerm
+        ? allEntries.filter(({ q, a }) => q.toLowerCase().includes(searchTerm) || a.toLowerCase().includes(searchTerm))
+        : allEntries;
+      count = matches.length;
+
+      // Thousands of cards at once would freeze the page, so add them in batches.
+      let shown = 0;
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'level-btn';
+      more.style.cssText = 'display:block;margin:1.5rem auto';
+      more.addEventListener('click', addBatch);
+
+      function addBatch() {
+        matches.slice(shown, shown + PAGE_SIZE).forEach(({ q, a, subj }) => {
           const card = document.createElement('div');
           card.className = 'q-card';
           card.innerHTML = `
@@ -373,8 +397,15 @@
             }
             card.querySelector('.q-toggle').textContent = card.classList.contains('open') ? 'HIDE' : 'REVEAL';
           });
-          list.appendChild(card);
-      });
+          list.insertBefore(card, more);
+        });
+        shown = Math.min(shown + PAGE_SIZE, matches.length);
+        more.textContent = 'SHOW MORE (' + (matches.length - shown) + ' LEFT)';
+        if (shown >= matches.length) more.remove();
+      }
+
+      list.appendChild(more);
+      addBatch();
 
       document.getElementById('count-num').textContent = count;
       if (count === 0) {

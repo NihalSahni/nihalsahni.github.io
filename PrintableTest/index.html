@@ -238,7 +238,7 @@
     </div>
   </div>
 
-  <script src="/question.js"></script>
+  <script src="/bank.js"></script>
   <script src="/topics.js"></script>
   <script>
     const banks = {
@@ -272,6 +272,8 @@
       items: s => SBTopics.bankItems(s, banks[activeLevel][s]),
       need: () => questionCount,
       short: 'Not enough questions on this. Pick more topics or lower the number of questions.',
+      ready: s => SBBank.ready(activeLevel, s),
+      load: s => SBBank.load(activeLevel, s),
     });
 
     const slider = document.getElementById('q-count-slider');
@@ -320,6 +322,17 @@
       if (activeSubjects.size === 0) {
         errEl.textContent = 'Select at least one subject.';
         errEl.style.display = 'block';
+        return;
+      }
+
+      const names = [...activeSubjects];
+      if (!SBBank.ready(activeLevel, names)) {
+        const btn = document.getElementById('gen-btn');
+        const label = btn.innerHTML;
+        btn.disabled = true;
+        btn.textContent = 'LOADING…';
+        const done = () => { btn.disabled = false; btn.innerHTML = label; };
+        SBBank.load(activeLevel, names).then(() => { done(); btn.click(); }, () => { done(); SBBank.failed(); });
         return;
       }
 

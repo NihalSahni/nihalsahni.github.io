@@ -18,12 +18,12 @@
   <meta property="og:url" content="https://sciencebowlpractice.org/Online/" />
   <meta property="og:site_name" content="Science Bowl Practice" />
   <meta property="og:title" content="Play Science Bowl Online — Live Multiplayer Matches" />
-  <meta property="og:description" content="Create a room, share the code and play live. Toss-ups, bonus questions, team captains, team chat, a match report and a leaderboard, with every question explained at the end." />
+  <meta property="og:description" content="Create a room, share the code and play live. Toss-ups, bonus questions, team captains, team chat, a match report and a leaderboard, with every question and answer to review at the end." />
   <meta property="og:image" content="https://sciencebowlpractice.org/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://sciencebowlpractice.org/og-image.jpg" />
   <meta name="twitter:title" content="Play Science Bowl Online — Live Multiplayer Matches" />
-  <meta name="twitter:description" content="Create a room, share the code and play live. Toss-ups, bonus questions, team captains, team chat, a match report and a leaderboard, with every question explained at the end." />
+  <meta name="twitter:description" content="Create a room, share the code and play live. Toss-ups, bonus questions, team captains, team chat, a match report and a leaderboard, with every question and answer to review at the end." />
   <title>Play Science Bowl Online — Live Multiplayer Matches</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet" />
@@ -458,7 +458,7 @@
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Web Browser",
     "description": "Live multiplayer Science Bowl matches on questions from official National Science Bowl sets. Create a room, share the code, and play toss-ups and bonuses with your team.",
-    "featureList": ["Private rooms with a code, or public rooms anyone can join", "Toss-ups and bonus questions", "Team captains and team chat", "Read questions aloud", "Match report by player and subject", "Leaderboard", "Answers and explanations for every question after the match"],
+    "featureList": ["Private rooms with a code, or public rooms anyone can join", "Toss-ups and bonus questions", "Team captains and team chat", "Read questions aloud", "Match report by player and subject", "Leaderboard", "Every question and answer to review after the match"],
     "learningResourceType": "Simulation",
     "educationalLevel": ["Middle School", "High School"],
     "audience": { "@type": "EducationalAudience", "educationalRole": "student" },
@@ -764,7 +764,7 @@
   </div><!-- /screen-game -->
 
   <script src="/settings.js"></script>
-  <script src="/question.js"></script>
+  <script src="/bank.js"></script>
   <script src="/topics.js"></script>
   <script src="/explain.js"></script>
   <script>
@@ -829,12 +829,26 @@
     mount: document.getElementById('rm-topics'),
     subjects: () => settings.level ? (settings.subjects || []).filter(n => ALL_SUBS.includes(n)) : [],
     items: n => SBTopics.bankItems(n, OL_SUBJECTS()[n]),
+    ready: n => SBBank.ready(settings.level || 'HS', n),
+    load: n => SBBank.load(settings.level || 'HS', n),
     onChange: rmSendTopics,
     // Bonuses come from the same questions, so a match can need twice as many.
     need: () => (settings.rounds || 20) * (bonusesOn() ? 2 : 1),
     short: 'Not many questions on this, so the match may end early.',
     empty: 'Pick a level and at least one subject to choose topics.',
   });
+  // Only the host picks questions, so only the host has to download them.
+  let loadingBank = false;
+  function withQuestions(run) {
+    const lv = settings.level || 'HS';
+    const subs = (settings.subjects || []).filter(n => ALL_SUBS.includes(n));
+    if (SBBank.ready(lv, subs)) { run(); return; }
+    if (loadingBank) return;
+    loadingBank = true;
+    SBBank.load(lv, subs).then(
+      () => { loadingBank = false; run(); },
+      () => { loadingBank = false; SBBank.failed(); });
+  }
   function bonusesOn() { return serverHasBonuses && settings.bonuses !== false; }
   function rmSendTopics() {
     settings.topics = rmTopics.get();
@@ -1453,7 +1467,7 @@
   }
 
   function launchGame() {
-    wsend({ type: 'start' });
+    withQuestions(() => wsend({ type: 'start' }));
   }
 
   function copyRoomCode() {
@@ -1494,7 +1508,7 @@
     renderGameRoster();
     updateScores();
     olCountdown(() => {
-      if (isHostFlag) olPickAndSendQuestion();
+      if (isHostFlag) withQuestions(olPickAndSendQuestion);
     });
     beep(880, 200);
   }
@@ -2018,9 +2032,12 @@
   function olNext() {
     if (!isHostFlag) return;
     eid('NextBtn').style.display = 'none';
-    if (bonusPending && olSendBonus()) return;
-    gPhase = 'READING';
-    olPickAndSendQuestion();
+    // A player who took over as host mid-match may not have the questions yet.
+    withQuestions(() => {
+      if (bonusPending && olSendBonus()) return;
+      gPhase = 'READING';
+      olPickAndSendQuestion();
+    });
   }
 
   // A random unused question in the toss-up's subject, from the topics the host
