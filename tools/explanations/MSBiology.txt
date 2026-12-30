@@ -406,3 +406,2266 @@
 405|Sucrose is table sugar.|Carbohydrates
 406|"Omni-" means all, so omnivores eat both plants and animals.|Mammals; Ecosystems & Food Webs
 407|"Hetero-" means other. Heterotrophs eat others, and autotrophs feed themselves.|Ecosystems & Food Webs
+408|The nucleus keeps chromosomes separate from the cytoplasm.|Cell Structure
+409|Hemoglobin carries oxygen.|Blood & Circulatory Fluids
+410|Adults usually have 32 teeth, including wisdom teeth.|Human Digestive System
+411|There are two canines on top and two on the bottom.|Human Digestive System
+412|The heart is mainly cardiac muscle.|Human Circulatory System
+413|In a two-part name, the first is the genus and the second the species.|Classification of Organisms
+414|All living things are made of cells.|Cell Theory
+415|Chloroplasts carry out photosynthesis.|Photosynthesis (Basic)
+416|Egg white is albumen, mostly water and protein.|Protein Structure
+417|Enzymes are biological catalysts.|Enzymes (Basic)
+418|A blow to the head can injure the brain: a concussion.|Human Nervous System
+419|Spiders bite with chelicerae, which carry fangs.|Arthropods
+420|The nucleolus builds ribosome parts.|Cell Structure
+421|Meiosis makes eggs and sperm in the ovaries and testes.|Meiosis
+422|The male gamete is sperm and the female gamete is the egg.|Meiosis
+423|Tendons join muscle to bone.|Human Skeletal System
+424|Plasma is the liquid part of blood.|Blood & Circulatory Fluids
+425|Nearly all enzymes are proteins.|Enzymes (Basic)
+426|A bacteriophage is a virus that infects bacteria.|Viruses (Basic)
+427|Growing tall lets a tree reach more light than its neighbors.|Adaptations
+428|Young fern leaves curl like the head of a fiddle.|Plant Kingdom
+429|Frogs are amphibians.|Reptiles & Birds
+430|A 12-ounce soda has about 150 calories, more than the others.|Carbohydrates
+431|Spiders have eight legs, or four pairs.|Arthropods
+432|Bivalves have two hinged shells. Squid and snails do not.|Animal Kingdom
+433|A salt grain is largest, then pollen, then a platelet.|Cell Structure
+434|Human cells have no cell wall.|Cell Structure
+435|Inter- means between.|Cell Structure
+436|Normal body temperature is about 37°C.|Homeostasis
+437|Thin capillary walls let gases pass.|Human Circulatory System
+438|The hypothalamus acts as the body's thermostat.|Thermoregulation
+439|A pilus is a thin, hollow, hair-like tube.|Bacteria
+440|Legumes make pods: peas, soybeans and peanuts. Rice is a grain.|Plant Kingdom
+441|The thymus sits behind the breastbone in the upper chest.|Human Immune System (Basic)
+442|Red blood cells are packed with hemoglobin.|Blood & Circulatory Fluids
+443|Prokaryotes have no membrane-bound organelles such as Golgi.|Bacteria
+444|Insects have six legs. Crayfish are crustaceans.|Arthropods
+445|Sharks have open gill slits without covers.|Fish & Amphibians
+446|Mendel studied inheritance in pea plants.|Genetics Basics
+447|The thumb has two bones. Other fingers have three.|Human Skeletal System
+448|Equal forward and reverse rates is equilibrium.|Enzymes (Basic)
+449|Lanolin comes from sheep, silk from silkworms and jute from a plant.|Plant Kingdom
+450|The frontal bone is the forehead.|Human Skeletal System
+451|The ilium is the large hip bone of the pelvis.|Human Skeletal System
+452|Apis means bee.|Animal Kingdom
+453|The large central vacuole holds the cell's fluid.|Cell Structure
+454|Mosses have no xylem. Ferns and conifers do.|Plant Kingdom
+455|The adrenal glands make cortisol.|Endocrine System
+456|Feathers insulate, attract mates and allow flight.|Reptiles & Birds
+457|Sessile animals stay fixed in place.|Animal Behavior
+458|Adenine pairs with thymine.|DNA Structure
+459|The swim bladder holds gas for buoyancy.|Fish & Amphibians
+460|Spiders circulate hemolymph.|Arthropods
+461|Rough endoplasmic reticulum makes proteins for export.|Cell Structure
+462|Every amino acid has an amino and a carboxyl group.|Protein Structure
+463|Red blood cells bend into a sickle shape.|Genetics Basics
+464|Carotenoids give orange colors.|Photosynthesis (Basic)
+465|Mosses make eggs in an archegonium.|Plant Reproduction
+466|Beetles have two pairs: hard covers and flying wings.|Arthropods
+467|Most mammals have seven neck vertebrae.|Mammals
+468|A water molecule, then a virus, a mosquito and a mouse spleen.|Exponents & Scientific Notation
+469|Nerve cells pass chemical signals across synapses.|Human Nervous System
+470|Dendrites branch like a tree and bring signals in.|Human Nervous System
+471|Myelin wraps the axons of neurons.|Human Nervous System
+472|Centrioles have no membrane around them.|Cell Structure
+473|Fiber tracheids mainly strengthen wood.|Transpiration & Plant Transport
+474|A school microscope can show bacteria but not ribosomes or viruses.|Cell Theory
+475|Adipose tissue is fat storage.|Lipids
+476|The bilayer is made of phospholipids.|Cell Membrane
+477|Keratin forms long fibers, as in hair.|Protein Structure
+478|Plants store glucose as starch and animals as glycogen.|Carbohydrates
+479|Cartilage is a connective tissue.|Human Skeletal System
+480|Adenine is a DNA base.|Protein Structure
+481|Calcium is the most plentiful mineral, mostly in bones.|Human Skeletal System
+482|Gametes have half the usual 46: 23.|Meiosis
+483|Crossing over swaps pieces between paired chromosomes.|Meiosis
+484|RNA uses uracil in place of thymine.|DNA Structure
+485|The carboxyl of one amino acid joins the amino group of the next.|Protein Structure
+486|The haploid plant that makes gametes is the gametophyte.|Plant Reproduction
+487|Jellyfish, corals and sea anemones are all cnidarians.|Animal Kingdom
+488|The Gram stain sorts bacteria into two groups.|Bacteria
+489|Bacteria have membranes and ribosomes but no mitochondria or chloroplasts.|Cell Structure
+490|A change in the DNA sequence is a mutation.|DNA & Heredity
+491|Spinning separates blood parts by density.|Blood & Circulatory Fluids
+492|Animals store long-term energy as fat.|Lipids
+493|Stomata open and close to let gases through.|Transpiration & Plant Transport
+494|Malaria means "bad air" in Italian.|Protists (Basic)
+495|Raw spinach is mostly water, only about 7 calories.|Carbohydrates
+496|Growing cells in the lab is called culture.|Bacteria
+497|The molecule an enzyme works on is its substrate.|Enzymes (Basic)
+498|Chickenpox is caused by the varicella virus.|Viruses (Basic)
+499|In lupus the immune system attacks the body.|Human Immune System (Basic)
+500|Trypsin is a digestive enzyme, so it is a protein.|Protein Structure
+501|Eggs and sperm are haploid.|Meiosis
+502|The Sun is about halfway through its life.|Data & Graphs
+503|Hydrozoan polyps and medusae are both diploid.|Animal Kingdom
+504|Meiosis is part of sexual reproduction.|Reproductive Strategies
+505|Muscle tone is the slight tension in resting muscle.|Muscle Tissue
+506|Efferent nerves carry signals away from the brain.|Human Nervous System
+507|Coelacanths are fish once known only from fossils.|Fish & Amphibians
+508|A fern spore grows into a small gametophyte.|Plant Reproduction
+509|Pine and hemlock bear cones.|Plant Kingdom
+510|Cranberries are grown in bogs.|Plant Kingdom
+511|Anthocyanins give red colors.|Photosynthesis (Basic)
+512|Lamarck proposed that acquired traits are inherited.|Evolution & Natural Selection
+513|Bacteria have ribosomes but no mitochondria or chloroplasts.|Bacteria
+514|Rhinoviruses cause colds.|Viruses (Basic)
+515|Vaccines exist for chickenpox and diphtheria, but not for HIV or the common cold.|Human Immune System (Basic)
+516|Stomata are on leaves and stems, not roots.|Transpiration & Plant Transport
+517|The root cap protects the growing tip.|Plant Kingdom
+518|DNA's sugar is deoxyribose.|DNA Structure
+519|Palms and maples are flowering plants.|Plant Kingdom
+520|Phylogeny groups organisms by ancestry.|Classification of Organisms
+521|Both come from the same ancestral limb.|Evolution & Natural Selection
+522|The hellbender is a giant salamander.|Fish & Amphibians
+523|Hellbenders need clean, oxygen-rich water.|Biodiversity & Extinction
+524|The pituitary releases both hormones.|Endocrine System
+525|Ribosomes are RNA plus protein.|Cell Structure
+526|Chickenpox spreads through the air.|Viruses (Basic)
+527|The sickle trait helps resist malaria.|Natural Selection
+528|Crocodiles and dinosaurs belong to the same group, the archosaurs.|Reptiles & Birds
+529|From biggest group to smallest: kingdom, phylum, order, family.|Classification of Organisms
+530|A cup of sugar is almost pure carbohydrate.|Carbohydrates
+531|Thermophiles love heat, as in hot springs.|Bacteria
+532|Ferns have no seeds, so they are not gymnosperms.|Plant Kingdom
+533|You control skeletal muscle.|Muscle Tissue
+534|Each duplicated chromosome has two sister chromatids.|Mitosis (Basic)
+535|Animal cells are usually about 5 to 20 micrometers.|Cell Theory
+536|Sticky pollen clings to insects.|Plant Reproduction
+537|Glucose is a single unit, not a polymer.|Carbohydrates
+538|These are all names for grassland regions.|Biomes
+539|The taiga, or boreal forest, is the largest land biome.|Biomes
+540|An autoclave sterilizes with steam under pressure.|Bacteria
+541|The strongest student objective is usually 100×, used with oil.|Cell Theory
+542|Food goes duodenum, jejunum, ileum, then colon.|Human Digestive System
+543|Thick walls keep xylem tubes from collapsing as water is pulled up.|Transpiration & Plant Transport
+544|Snake teeth are not made of keratin.|Mammals
+545|Saffron comes from the saffron crocus.|Plant Kingdom
+546|Auxin makes stems bend toward light.|Phototropism & Plant Responses
+547|Sugars and RNA are polar. Lipids are not.|Lipids
+548|Every DNA nucleotide has a phosphate.|DNA Structure
+549|Lipids are nonpolar and dissolve in nonpolar solvents.|Lipids
+550|Living things obey thermodynamics like everything else.|Energy in Living Systems
+551|Gastrulation forms the three germ layers.|Animal Kingdom
+552|All chordates have pharyngeal (gill) slits at some stage.|Animal Kingdom
+553|The spleen removes damaged red blood cells.|Blood & Circulatory Fluids
+554|Adrenaline, dopamine and serotonin carry nerve signals.|Human Nervous System
+555|Only single bonds means saturated.|Lipids
+556|Pairing of matching chromosomes happens in meiosis.|Meiosis
+557|The DNA doubles to 92 and the cell does not split.|Mitosis (Basic)
+558|The amino acid order is the primary structure.|Protein Structure
+559|A protein that loses its shape is denatured.|Protein Structure
+560|pH changes and heat unfold proteins. Cooling usually does not.|Protein Structure
+561|The nuclear membrane breaks up into the endoplasmic reticulum system.|Mitosis (Basic)
+562|A germ must fit a receptor to get into a cell.|Viruses (Basic)
+563|Science ideas must be testable.|Data & Graphs
+564|B vitamins dissolve in water.|Human Digestive System
+565|Type B blood carries anti-A antibodies.|Blood & Circulatory Fluids
+566|Most human DNA is not genes.|DNA & Heredity
+567|The Calvin cycle builds sugar without using light directly.|Photosynthesis (Basic)
+568|Swan-necked flasks let air in but kept microbes out.|Cell Theory
+569|Oxygen takes electrons and protons to make water.|Cellular Respiration (Basic)
+570|The citric acid cycle releases CO2.|Cellular Respiration (Basic)
+571|Melamine-contaminated pet food caused the 2007 deaths.|Human Digestive System
+572|Melamine is rich in nitrogen, which fakes a high protein test.|Protein Structure
+573|Spinning in a density gradient separated heavy and light DNA.|DNA Structure
+574|Collagen is a tough, insoluble fiber.|Protein Structure
+575|Vitamin A is needed for night vision.|Sensory Systems
+576|The glycemic index measures how fast food raises blood sugar.|Carbohydrates
+577|Cells spend most of the cycle in interphase.|Mitosis (Basic)
+578|Chromosomes are chromatin: roughly half DNA and half protein.|DNA Structure
+579|Strict anaerobes avoid oxygen, which is lowest at the bottom.|Bacteria
+580|NAD+ carries electrons as NADH.|Cellular Respiration (Basic)
+581|Most bones come from mesoderm.|Animal Kingdom
+582|Outer ectoderm, middle mesoderm, inner endoderm.|Animal Kingdom
+583|DNA has phosphorus. Proteins usually have sulfur instead.|DNA Structure
+584|Sulfur is in proteins but not DNA, so sulfur-35 tagged the coat.|DNA & Heredity
+585|Both are amino acids we must get from food.|Protein Structure
+586|Cod liver oil is very rich in vitamin D.|Human Skeletal System
+587|Mitochondria make most ATP using oxygen.|Mitochondria
+588|NAD+ accepts electrons and is made from niacin.|Cellular Respiration (Basic)
+589|ATP links energy-releasing and energy-using reactions.|ATP & Energy Currency
+590|Red blood cells have no nucleus and eggs are haploid.|Meiosis
+591|Bacterial ribosomes are smaller than eukaryotic ones.|Cell Structure
+592|Oxidases remove electrons.|Enzymes (Basic)
+593|Plant membranes use other sterols, not mainly cholesterol.|Cell Membrane
+594|The plant you see is the sporophyte.|Plant Reproduction
+595|The amniotic egg freed reptiles, birds and mammals from laying in water.|Reptiles & Birds
+596|Each turn releases two CO2.|Cellular Respiration (Basic)
+597|Growing tips of roots and shoots are meristems.|Plant Kingdom
+598|Bacteria belong to Monera.|Classification of Organisms
+599|Humans are Homo sapiens.|Classification of Organisms
+600|Too little vitamin D causes soft bones.|Human Skeletal System
+601|Sunlight helps skin make vitamin D.|Human Body Systems
+602|The stapes is a tiny bone in the middle ear.|Sensory Systems
+603|Malus is the apple genus.|Plant Kingdom
+604|The gap between neurons is the synapse.|Human Nervous System
+605|The cerebral cortex handles higher thinking.|Human Nervous System
+606|Growth toward or away from a stimulus is a tropism. Movement of a free cell is a taxis.|Phototropism & Plant Responses
+607|The leg bones meet the thigh bone at the knee.|Human Skeletal System
+608|Robert Hooke named cells in 1665.|Cell Theory
+609|The main types are O, A, B and AB.|Blood & Circulatory Fluids
+610|The thyroid is in the front of the neck.|Endocrine System
+611|Encephalon means brain.|Human Nervous System
+612|The lens near the specimen is the objective.|Cell Theory
+613|"Formatism" is not a kind of symbiosis.|Symbiosis
+614|Melanin colors the skin and increases with sun.|Human Body Systems
+615|Chains of amino acids are proteins.|Protein Structure
+616|Neurotransmitters carry the signal across.|Human Nervous System
+617|All four are fungi.|Fungi (Basic)
+618|Animal cells have no cell wall.|Cell Structure
+619|Darwin's mechanism is natural selection.|Natural Selection
+620|The aorta leaves the left ventricle.|Human Circulatory System
+621|Ticks spread Rocky Mountain spotted fever.|Arthropods
+622|Fleas spread plague.|Arthropods
+623|Prions are misfolded proteins that spread disease.|Protein Structure
+624|Mendel bred pea plants.|Genetics Basics
+625|Intercellular fluid lies between cells.|Human Body Systems
+626|The three muscle types are smooth, skeletal and cardiac.|Muscle Tissue
+627|The expected answer is ovary, a main part of the carpel.|Plant Reproduction
+628|Rods work in dim light without color.|Sensory Systems
+629|DNA is copied before mitosis, during interphase.|Mitosis (Basic)
+630|A pineapple forms from many flowers joined.|Plant Reproduction
+631|A species name is genus plus species.|Classification of Organisms
+632|Their experiments argued against spontaneous generation.|Cell Theory
+633|The spleen filters old red blood cells.|Human Immune System (Basic)
+634|Silk, especially spider silk, is extremely strong for its weight.|Protein Structure
+635|A potato is a tuber.|Plant Kingdom
+636|Patella is the kneecap, scapula the shoulder blade and hallux the big toe.|Human Skeletal System
+637|Carbon dioxide and water with light make sugar and oxygen.|Photosynthesis (Basic)
+638|Photosynthesis released most of Earth's oxygen.|Photosynthesis (Basic)
+639|Osmosis is water crossing a semi-permeable membrane.|Osmosis & Diffusion (Basic)
+640|Pasteurizing heats milk to kill most germs without boiling.|Bacteria
+641|Of these choices, breast cancer causes the most deaths at that age.|Human Body Systems
+642|Cotton fibers surround the seeds in the pod.|Plant Kingdom
+643|Antibiotics do not work on viruses like influenza.|Viruses (Basic)
+644|Chlorophyll captures light.|Photosynthesis (Basic)
+645|Lice live on the outside of the body.|Symbiosis
+646|Sperm usually meets the egg in the fallopian tube.|Human Body Systems
+647|Insulin lowers blood sugar.|Endocrine System
+648|Same ancestral structure makes them homologous.|Evolution & Natural Selection
+649|Mitochondria and chloroplasts have their own DNA.|DNA & Heredity
+650|The phellogen makes cork.|Plant Kingdom
+651|A flower's stalk is the peduncle.|Plant Reproduction
+652|Read water at the bottom of the curve.|Data & Graphs
+653|The dog learned to link a sound with food.|Animal Behavior
+654|Hand washing is the best way to stop spread.|Human Immune System (Basic)
+655|The nucleolus makes ribosome subunits.|Cell Structure
+656|Crossing over happens in meiosis.|Meiosis
+657|Ribosomes stud rough ER.|Cell Structure
+658|Low dopamine causes Parkinson's disease.|Human Nervous System
+659|Anabaena is a cyanobacterium.|Protists (Basic)
+660|Hepatic means liver, cardiac heart and epidermis skin.|Human Body Systems
+661|Fungal spores drift on the air.|Fungi (Basic)
+662|Start low, then use only the fine knob at high power.|Cell Theory
+663|The simple equation uses 6 CO2 and 6 water.|Photosynthesis (Basic)
+664|Antibodies are proteins made by plasma cells.|Human Immune System (Basic)
+665|Cactus spines are modified leaves.|Adaptations
+666|Macrophages are the big eaters of the immune system.|Human Immune System (Basic)
+667|Corn (Zea mays) is a monocot.|Plant Kingdom
+668|Much of the DNA does not code for protein.|DNA & Heredity
+669|The membrane lets some things through and is a lipid bilayer with proteins.|Cell Membrane
+670|Cells share the same genes but use different ones.|DNA & Heredity
+671|Passive transport needs no cell energy.|Osmosis & Diffusion (Basic)
+672|A reading with a known cause of error can be discarded if she explains why and checks by repeating.|Data & Graphs
+673|Carbohydrates usually give about half of the calories people eat.|Carbohydrates
+674|Both are long chains of glucose.|Carbohydrates
+675|The control group is the baseline for comparison.|Data & Graphs
+676|Intra- means within.|Cell Structure
+677|Mitosis makes two identical daughter nuclei.|Mitosis (Basic)
+678|Leaves do most of a plant's photosynthesis.|Plant Kingdom
+679|Chloroplasts make sugar using light.|Photosynthesis (Basic)
+680|Deciduous trees drop their leaves each winter.|Biomes
+681|E. coli is a bacterium.|Bacteria
+682|Cotton fibers are almost pure cellulose.|Carbohydrates
+683|Cells give off carbon dioxide, which the lungs breathe out.|Human Respiratory System
+684|Barnacles and corals catch food from the water.|Animal Kingdom
+685|The biceps humeri is in the upper arm.|Muscle Tissue
+686|Insects have more known species than any other class.|Arthropods
+687|Centipedes are not insects. The others are.|Arthropods
+688|A clam digs in with its muscular foot.|Animal Kingdom
+689|Oysters and clams have two shells.|Animal Kingdom
+690|Bees and wasps are in the same order.|Arthropods
+691|The objective is near the slide and the ocular is near your eye.|Cell Theory
+692|Rod-shaped bacteria are bacilli.|Bacteria
+693|Rabbits are lagomorphs, not rodents.|Mammals
+694|From largest: phylum, class, order, family.|Classification of Organisms
+695|Animals with a tough outer covering, such as nematodes and lobsters, molt.|Animal Kingdom
+696|Blood flowing through open spaces is an open system.|Arthropods
+697|Objectives usually magnify more than the eyepiece.|Cell Theory
+698|Most dietary carbohydrates break down to glucose.|Carbohydrates
+699|Messenger RNA carries codons.|DNA & Heredity
+700|An anticodon has three bases.|DNA & Heredity
+701|Monocot leaves have parallel veins.|Plant Kingdom
+702|These are monocots, with one seed leaf.|Plant Kingdom
+703|Turtles are reptiles. Frogs and salamanders are amphibians.|Reptiles & Birds
+704|Fleas are insects. The others are arachnids.|Arthropods
+705|A radula scrapes up food.|Animal Kingdom
+706|The esophagus runs behind the windpipe to the stomach.|Human Digestive System
+707|Agar plates are used to grow microbes.|Bacteria
+708|Proteins are chains of amino acids.|Protein Structure
+709|Transfer RNA delivers amino acids.|DNA & Heredity
+710|Organ meats such as spleen are very high in iron.|Human Digestive System
+711|Rice is the staple for about half the world.|Plant Kingdom
+712|Plant cells have a cell wall outside the membrane.|Cell Structure
+713|Plant walls are mostly cellulose.|Carbohydrates
+714|Permafrost is permanently frozen ground in the tundra.|Biomes
+715|Bacteria swim with flagella.|Bacteria
+716|Sound passes the hammer, anvil, stapes, then oval window.|Sensory Systems
+717|Insects have a head, thorax and abdomen.|Arthropods
+718|Malpighian tubules remove wastes in insects.|Excretory System
+719|The flash reflects off the blood-rich retina.|Sensory Systems
+720|Sperm carry half the usual number: 23.|Meiosis
+721|Type O red cells lack A and B antigens.|Blood & Circulatory Fluids
+722|Spider silk is protein.|Protein Structure
+723|The stamen is the male part of a flower.|Plant Reproduction
+724|Most dicots have a main taproot.|Plant Kingdom
+725|Cherry and apple leaves are single blades with pinnate veins.|Plant Kingdom
+726|Most enzymes are proteins.|Enzymes (Basic)
+727|Pheromones send signals to others of the species.|Animal Behavior
+728|Shedding the exoskeleton is molting.|Arthropods
+729|Talons are made of keratin.|Reptiles & Birds
+730|Water leaves the cell toward the concentrated solution.|Osmosis & Diffusion (Basic)
+731|Blood from the body returns to the right atrium.|Human Circulatory System
+732|Vitamin E is fat soluble.|Lipids
+733|Fruits are rich in these compounds.|Human Digestive System
+734|Two guard cells surround each pore.|Transpiration & Plant Transport
+735|Tracheids and vessel elements are dead when they carry water.|Transpiration & Plant Transport
+736|Enzymes are protein catalysts built from amino acids.|Enzymes (Basic)
+737|Most of the eye is filled with jelly-like vitreous humor.|Sensory Systems
+738|Antibiotics do not treat viruses such as hepatitis C.|Viruses (Basic)
+739|DDT harmed raptor populations.|Environmental Pollution
+740|DDT builds up higher in food chains.|Ecosystems & Food Webs
+741|Palms are tropical trees.|Biomes
+742|Heat-loving organisms are thermophiles.|Bacteria
+743|Earthworm embryos develop in a cocoon, not in a nephrostome.|Animal Kingdom
+744|All offspring show white, so white is dominant.|Genetics Basics
+745|A Secchi disk measures water clarity.|Ocean Layers & Zones
+746|RNA bases are A, U, C and G.|DNA Structure
+747|The thyroid uses iodine to control metabolism.|Endocrine System
+748|An ecosystem is living things interacting with their surroundings.|Ecosystems & Food Webs
+749|Xylem and phloem carry fluids.|Transpiration & Plant Transport
+750|Auxin causes bending toward light.|Phototropism & Plant Responses
+751|Mutations are changes in DNA, a nucleic acid.|DNA & Heredity
+752|Fats give about 9 calories per gram, more than the others.|Lipids
+753|Lichens thrive in tundra where few plants can.|Symbiosis
+754|Red blood cells are made in bone marrow.|Blood & Circulatory Fluids
+755|Iron in heme binds oxygen.|Blood & Circulatory Fluids
+756|Riboflavin is vitamin B2.|Human Digestive System
+757|Pasteurizing kills the Brucella bacteria.|Bacteria
+758|Two different alleles make a heterozygote.|Genetics Basics
+759|Meiosis 1 halves the number to 23.|Meiosis
+760|Potassium helps nerves, muscles and fluid balance.|Homeostasis
+761|The optic nerves run from eyes to brain.|Sensory Systems
+762|Pulmonary veins carry oxygen-rich blood from the lungs.|Human Circulatory System
+763|A bull's-eye rash is a sign of Lyme disease.|Bacteria
+764|Lyme disease is bacterial, so it is treated with antibiotics.|Bacteria
+765|Lymphocytes direct immune responses.|Human Immune System (Basic)
+766|Acetylcholine excites muscles and neurons.|Human Nervous System
+767|Vitamin E is the antioxidant found in oils and nuts.|Lipids
+768|Thyroid hormone controls metabolism.|Endocrine System
+769|Arthropod exoskeletons are made of chitin.|Arthropods
+770|ATP is ready to use immediately.|ATP & Energy Currency
+771|The adrenal medulla makes epinephrine.|Endocrine System
+772|Helpful mutations spread through survival and reproduction.|Natural Selection
+773|Food passes the esophagus, duodenum, jejunum, then ileum.|Human Digestive System
+774|The clear blister fluid is serum.|Blood & Circulatory Fluids
+775|Ribosomes match tRNA to mRNA and build protein.|Cell Structure
+776|The nucleolus makes ribosome parts.|Cell Structure
+777|The pupil's size, set by the iris, controls light.|Sensory Systems
+778|The fovea is packed with cones.|Sensory Systems
+779|Fruit flies are the classic genetics insect.|Genetics Basics
+780|They are cheap, breed fast and have many young.|Genetics Basics
+781|The liver makes bile.|Human Digestive System
+782|Bile enters the small intestine.|Human Digestive System
+783|All three are fungal skin infections.|Fungi (Basic)
+784|Antibodies are proteins, built from amino acids.|Human Immune System (Basic)
+785|Half red offspring means the white parent carries a red allele.|Genetics Basics
+786|Cesium is not needed by the body.|Human Body Systems
+787|Pores let molecules such as mRNA pass.|Cell Structure
+788|Thymine is in DNA. RNA uses uracil.|DNA Structure
+789|A scanning electron microscope shows surface detail.|Cell Theory
+790|A red blood cell is about 8 micrometers across.|Blood & Circulatory Fluids
+791|Lignin stiffens xylem.|Transpiration & Plant Transport
+792|Heartwood is dead and no longer carries water.|Transpiration & Plant Transport
+793|Grasses come first, then shrubs, pines and finally oaks.|Ecological Succession
+794|Leaves attach at nodes.|Plant Kingdom
+795|The leaf stalk is the petiole.|Plant Kingdom
+796|PCR copies DNA, a genetics tool.|DNA & Heredity
+797|The oxygen comes from splitting water.|Photosynthesis (Basic)
+798|Sponges have no true tissues.|Animal Kingdom
+799|Cells differ because different genes are active.|DNA & Heredity
+800|DNA doubles to 92 and stays in one cell.|Mitosis (Basic)
+801|The cornea is the clear front of the eye.|Sensory Systems
+802|From the top: cervical, thoracic, lumbar, sacral.|Human Skeletal System
+803|Messenger RNA carries the gene's message.|DNA & Heredity
+804|The Golgi packages proteins.|Cell Structure
+805|Niche, population, community, then biosphere.|Ecosystems & Food Webs
+806|A species can interbreed and have fertile young.|Classification of Organisms
+807|Both benefit: mutualism.|Symbiosis
+808|Ribose is in RNA and deoxyribose, a form of it, is in DNA.|DNA Structure
+809|Jean must carry a blue allele, and Tommy has two, so half the children would be blue-eyed.|Genetics Basics
+810|A TEM sends electrons through a thin slice.|Cell Theory
+811|A centrifuge spins samples to separate them.|Cell Theory
+812|Old phloem is pushed out into the bark and does not build up like wood.|Transpiration & Plant Transport
+813|Parts in 4s or 5s mean a dicot, with ringed bundles and a taproot.|Plant Kingdom
+814|Bacteriophages infect and kill bacteria.|Viruses (Basic)
+815|Salt draws water out of cells.|Osmosis & Diffusion (Basic)
+816|The rabbit is the primary consumer, so the wolf eating it is secondary.|Ecosystems & Food Webs
+817|A parasite gains while its host is harmed.|Symbiosis
+818|A keystone species has a big effect on its whole community.|Ecosystems & Food Webs
+819|Pure lines of either color breed true, so he cannot tell which is dominant.|Genetics Basics
+820|DNA has been copied, but there are still 2n chromosomes.|Mitosis (Basic)
+821|The SA node is the heart's pacemaker.|Human Circulatory System
+822|The spleen sits under the left lower ribs.|Human Immune System (Basic)
+823|Sieve tubes carry sugar.|Transpiration & Plant Transport
+824|Only flowering plants, such as monocots and cacti, make true flowers.|Plant Kingdom
+825|Tryptophan is an amino acid.|Protein Structure
+826|Differentiation is becoming specialized.|DNA & Heredity
+827|46 chromosomes with two chromatids each is 92.|Mitosis (Basic)
+828|Collagen forms fibers between cells.|Protein Structure
+829|Actin and myosin slide past each other.|Muscle Tissue
+830|Autotrophs using light do photosynthesis.|Photosynthesis (Basic)
+831|Photosynthesis releases oxygen.|Photosynthesis (Basic)
+832|The parasite gains and the host is harmed.|Symbiosis
+833|Toxins build up up the chain, so producers hold the least.|Ecosystems & Food Webs
+834|Six legs means an insect.|Arthropods
+835|Spiders are arachnids.|Arthropods
+836|Genes carry inherited information.|DNA & Heredity
+837|Microtubules are made of alpha and beta tubulin.|Cell Structure
+838|Mammals appeared after the other groups listed.|Evolution & Natural Selection
+839|A pollen grain's cell divides to make two sperm.|Plant Reproduction
+840|Thick fur and fat help in cold northern forests and tundra.|Biomes
+841|Meat eaters are carnivores.|Ecosystems & Food Webs
+842|All three hunt other animals.|Ecosystems & Food Webs
+843|A microbiologist studies microbes.|Bacteria
+844|Plasmids carry a few extra genes.|Bacteria
+845|Foxes eat the plant eater, so they are secondary consumers.|Ecosystems & Food Webs
+846|10% of 1,000,000 is 100,000.|Ecosystems & Food Webs
+847|The hip is a ball-and-socket joint.|Human Skeletal System
+848|The spleen recycles old red cells.|Blood & Circulatory Fluids
+849|Amylase breaks down starch.|Human Digestive System
+850|Prokaryotes have no nucleus.|Bacteria
+851|Glycolysis makes ATP this way in the cytoplasm.|Cellular Respiration (Basic)
+852|Descent with modification is evolution.|Evolution & Natural Selection
+853|Intestines use smooth muscle.|Muscle Tissue
+854|The same organ in a close relative is most alike.|Classification of Organisms
+855|A species can produce fertile offspring together.|Classification of Organisms
+856|Crayfish wear a hard outer skeleton.|Arthropods
+857|Mitochondria carry out most of respiration.|Mitochondria
+858|Cells make tissues, tissues make organs and organs make systems.|Human Body Systems
+859|A bone is an organ; the system is skeletal.|Human Body Systems
+860|Animals are mostly water.|Human Body Systems
+861|The nucleolus makes ribosomes.|Cell Structure
+862|Energy is lost at each step, so chains stay short.|Ecosystems & Food Webs
+863|A niche is an organism's role and way of life.|Ecosystems & Food Webs
+864|Glucose stores chemical energy in its bonds.|Energy in Living Systems
+865|Copepods are tiny crustaceans.|Arthropods
+866|Yeasts are fungi.|Fungi (Basic)
+867|Fungi are closer to animals than to plants.|Fungi (Basic)
+868|This was not a reason at the time, since such animals were not yet approved as food.|DNA & Heredity
+869|Scientists can choose or test how viable the fish are, but not what happens in the wild.|DNA & Heredity
+870|Fruits and vegetables supply vitamins and minerals.|Human Digestive System
+871|Bread, vegetables and fish give carbs, vitamins and protein.|Human Digestive System
+872|A dichotomous key uses paired choices.|Classification of Organisms
+873|Maple leaves have veins fanning from the base.|Plant Kingdom
+874|Gas exchange happens in alveoli.|Human Respiratory System
+875|Soil remains after a fire, so it is secondary succession.|Ecological Succession
+876|An oak makes its own food.|Ecosystems & Food Webs
+877|The oxygen comes from water.|Photosynthesis (Basic)
+878|ATP is the usual energy carrier.|ATP & Energy Currency
+879|ATP is adenosine triphosphate.|ATP & Energy Currency
+880|Both are kinds of joints.|Human Skeletal System
+881|These are the four tissue types.|Human Body Systems
+882|Bacteria are prokaryotes.|Classification of Organisms
+883|Eukaryotes have a nucleus and membrane-bound organelles.|Cell Structure
+884|Early eukaryotes came from prokaryotes.|Protists (Basic)
+885|Protists need moist places.|Protists (Basic)
+886|Phosphates feed algal blooms.|Environmental Pollution
+887|Endocytosis uses energy.|Osmosis & Diffusion (Basic)
+888|Nitrogen is in proteins and causes the bends.|Carbon & Nitrogen Cycles
+889|The platypus and echidnas lay eggs.|Mammals
+890|Corn A is pollinated only by Corn B, so the kernels are hybrids.|Plant Reproduction
+891|Hybrid vigor makes the offspring stronger.|Genetics Basics
+892|Adenine pairs with thymine.|DNA Structure
+893|DNA's bases are A, G, T and C.|DNA Structure
+894|These foods are made with bacteria.|Bacteria
+895|Antibiotics do not work on viruses.|Viruses (Basic)
+896|Both parents feed purple martin young.|Reptiles & Birds
+897|Brontosaurus was long considered the same as Apatosaurus.|Fossils (Basic)
+898|Apatosaurus ate only plants.|Fossils (Basic)
+899|Water crossing a membrane is osmosis.|Osmosis & Diffusion (Basic)
+900|The expected answer is active transport, since all need energy.|Osmosis & Diffusion (Basic)
+901|Height varies smoothly over a range.|Genetics Basics
+902|mRNA is translated into protein.|DNA & Heredity
+903|Seeds and spores can come from sexual or asexual processes.|Reproductive Strategies
+904|Apomixis makes seeds without fertilization; it does not spread them.|Plant Reproduction
+905|Bb × Bb gives 3 brown in 4.|Genetics Basics
+906|All brown young suggests BB × bb.|Genetics Basics
+907|A cladogram branches at new traits.|Classification of Organisms
+908|Cladograms show order and relationships, not the benefits of traits.|Classification of Organisms
+909|Chordates have a dorsal nerve cord.|Animal Kingdom
+910|Chloroplasts and mitochondria were once free-living bacteria.|Cell Structure
+911|All four are roots.|Plant Kingdom
+912|A kohlrabi bulb and an asparagus spear are both stems.|Plant Kingdom
+913|Land soaked most of the year is a wetland.|Biomes
+914|Bogs are acidic, peaty and full of sphagnum.|Biomes
+915|Muscle is its own tissue type.|Muscle Tissue
+916|The outer ear and epiglottis have elastic cartilage.|Human Skeletal System
+917|A karyotype pictures the chromosomes.|DNA & Heredity
+918|Down syndrome is an extra chromosome 21.|Genetics Basics
+919|The bladder is part of the urinary system.|Human Digestive System
+920|The trachea carries air.|Human Respiratory System
+921|Proteins use 20 common amino acids.|Protein Structure
+922|Translation starts with methionine.|DNA & Heredity
+923|Fungi have walls and are heterotrophs, as are some protists.|Classification of Organisms
+924|Slime molds are protists, not true fungi.|Protists (Basic)
+925|The immune system fights pathogens.|Human Immune System (Basic)
+926|HIV attacks helper T cells.|Human Immune System (Basic)
+927|Cystic fibrosis causes thick mucus.|Genetics Basics
+928|Sons get their X from the mother, who has no colorblind gene.|Genetics Basics
+929|The somatic system controls voluntary muscles.|Human Nervous System
+930|The hypothalamus sets the body's temperature.|Thermoregulation
+931|Jenner used cowpox to protect against smallpox.|Human Immune System (Basic)
+932|The pancreas makes enzymes and insulin.|Human Digestive System
+933|Pancreatic cancer often spreads before it is found.|Cell Cycle & Cancer
+934|This is vaccination.|Human Immune System (Basic)
+935|The first vaccine targeted smallpox.|Human Immune System (Basic)
+936|Cells are mostly water.|Cell Structure
+937|Blood is filtered in the renal corpuscle.|Excretory System
+938|Mature red blood cells have no nucleus and cannot divide.|Mitosis (Basic)
+939|Spermatocytes undergo meiosis to make sperm.|Meiosis
+940|Jellyfish are cnidarians.|Animal Kingdom
+941|Jellyfish are in phylum Cnidaria.|Animal Kingdom
+942|Plants photosynthesize and also respire, so they use and make both gases.|Cellular Respiration (Basic)
+943|Thylakoids hold the chlorophyll that captures light.|Photosynthesis (Basic)
+944|Blood carries these things around the body.|Human Circulatory System
+945|Hemoglobin carries oxygen.|Blood & Circulatory Fluids
+946|Tonsils are lymph tissue that traps germs.|Human Immune System (Basic)
+947|American eels live in fresh water and spawn in the sea.|Fish & Amphibians
+948|Bacteria split in two.|Bacteria
+949|Chytrid damages the skin that amphibians breathe and drink through.|Fungi (Basic)
+950|Giraffes chew cud. Rhinos and zebras do not.|Mammals
+951|Adult echinoderms have five-part radial symmetry.|Animal Kingdom
+952|Xylem carries water and phloem carries sugar.|Transpiration & Plant Transport
+953|Geraniums are dicots.|Plant Kingdom
+954|Regrowing a lost part is regeneration.|Reproductive Strategies
+955|The hypothalamus controls the pituitary.|Endocrine System
+956|Heat lovers are thermophiles.|Bacteria
+957|Many of the most heat-loving microbes are Archaea, not Eubacteria.|Bacteria
+958|The Krebs cycle releases free energy, so the change is negative.|Cellular Respiration (Basic)
+959|The bones of the palm are metacarpals.|Human Skeletal System
+960|Each foot has 14 toe bones.|Human Skeletal System
+961|Genomes are made of nucleic acid, not protein.|Viruses (Basic)
+962|Fruit bats, not monkeys, are the likely natural source.|Viruses (Basic)
+963|Enzymes are proteins made of amino acids.|Enzymes (Basic)
+964|Leucine is an essential amino acid.|Protein Structure
+965|Fungus and root partnerships are mycorrhizae.|Symbiosis
+966|Roots are underground and do not photosynthesize.|Symbiosis
+967|At metaphase chromosomes line up in the middle.|Mitosis (Basic)
+968|Crossing over happens in prophase I.|Meiosis
+969|Salmon have bony skeletons.|Fish & Amphibians
+970|Fish that return to fresh water to spawn are anadromous.|Fish & Amphibians
+971|Fungi with no known sexual stage were called imperfect fungi.|Fungi (Basic)
+972|Penicillin comes from the mold Penicillium.|Fungi (Basic)
+973|Amphibians have been declining worldwide.|Biodiversity & Extinction
+974|Apoda are the caecilians, with tentacles and sometimes scales.|Fish & Amphibians
+975|Both came from the same ancestral organ.|Evolution & Natural Selection
+976|Same job but different origins: analogous.|Evolution & Natural Selection
+977|Sons get one of the mother's two X chromosomes.|Genetics Basics
+978|A leaf attached with no stalk is sessile.|Plant Kingdom
+979|Serrate is toothed, entire is smooth and lobed has shallow divisions.|Plant Kingdom
+980|A gene's location is its locus.|DNA & Heredity
+981|The two families are true owls and barn owls.|Reptiles & Birds
+982|Grunion ride waves ashore at high tide to bury their eggs in the sand.|Reptiles & Birds
+983|A small circle of extra DNA is a plasmid.|Bacteria
+984|Squid and chitons are mollusks. Sea stars and cucumbers are echinoderms.|Animal Kingdom
+985|The eye has far more rods than cones.|Sensory Systems
+986|Cone-bearing needle trees are conifers.|Plant Kingdom
+987|Oxygen takes the electrons at the end.|Cellular Respiration (Basic)
+988|Scallops have many well-developed eyes.|Animal Kingdom
+989|Rabbits are lagomorphs.|Mammals
+990|Typhoid is caused by Salmonella Typhi.|Bacteria
+991|Entamoeba is an amoeba. The others are algae.|Protists (Basic)
+992|Most carp are freshwater fish.|Fish & Amphibians
+993|Fertilization inside a donor's body is in vivo.|Reproductive Strategies
+994|Paraquat binds to soil and quickly becomes inactive there.|Environmental Pollution
+995|All four are present from birth.|Genetics Basics
+996|From warmest: rainforest, temperate forest, taiga, tundra.|Biomes
+997|Crab spiders ambush prey.|Animal Kingdom
+998|The lamprey gains and the trout is harmed.|Symbiosis
+999|A colony with castes and few breeders is eusocial.|Animal Behavior
+1000|Fungus plus alga is a lichen.|Symbiosis
+1001|This hanging lichen is called witch's hair.|Symbiosis
+1002|Impetigo causes red sores and crusts on children's faces.|Bacteria
+1003|Mostly white nails can signal liver disease.|Human Body Systems
+1004|Elephants carry young about 22 months.|Mammals
+1005|Phobaeticus stick insects are among the longest.|Arthropods
+1006|Proboscis monkeys usually move on all fours.|Mammals
+1007|Raccoons are carnivorans.|Mammals
+1008|Family is below order, class and phylum.|Classification of Organisms
+1009|The Golgi packages and ships molecules.|Cell Structure
+1010|Black-footed ferrets live alone.|Mammals
+1011|The beaver is the largest.|Mammals
+1012|The ER has a single membrane.|Cell Structure
+1013|Engulfing is phagocytosis.|Human Immune System (Basic)
+1014|The liver has these four lobes.|Human Digestive System
+1015|Females make the larger gamete; the other two have exceptions.|Reproductive Strategies
+1016|This is pink eye, or conjunctivitis.|Sensory Systems
+1017|Retrievers and shepherds are the usual guide dogs.|Mammals
+1018|Microtubules are hollow tubes.|Cell Structure
+1019|Cellulose is a carbohydrate.|Lipids
+1020|Light, carbon dioxide and temperature set the rate.|Photosynthesis (Basic)
+1021|Light reactions occur on thylakoid membranes.|Photosynthesis (Basic)
+1022|Neurons meet at a synapse.|Human Nervous System
+1023|Water flows in, so the cell swells.|Osmosis & Diffusion (Basic)
+1024|A karyotype is a picture of the chromosomes sorted in order.|DNA & Heredity
+1025|Going against the gradient needs energy.|Osmosis & Diffusion (Basic)
+1026|Leukemia is cancer of white blood cells.|Cell Cycle & Cancer
+1027|These five make up most living matter.|Carbon & Nitrogen Cycles
+1028|Round bacteria are cocci.|Bacteria
+1029|Bacteriophages only infect bacteria.|Viruses (Basic)
+1030|Polar water does not mix with nonpolar lipids.|Lipids
+1031|Echinoderms move with a water vascular system.|Animal Kingdom
+1032|Lungs ventilate in and out without countercurrent flow.|Human Respiratory System
+1033|AUG starts translation.|DNA & Heredity
+1034|Zooxanthellae are algae that photosynthesize for the coral.|Symbiosis
+1035|A downward-facing mouth suits bottom feeding.|Fish & Amphibians
+1036|The hard outer skeleton protects but must be shed to grow.|Arthropods
+1037|Weak sunlight limits how much plants can produce.|Biomes
+1038|The pericycle is the outer layer of the stele.|Plant Kingdom
+1039|Pacific salmon include Chinook, coho, sockeye, chum and pink.|Fish & Amphibians
+1040|Squid are cephalopods.|Animal Kingdom
+1041|Cephalopods pump blood through closed vessels.|Animal Kingdom
+1042|Mitochondria are inherited only from the mother.|Genetics Basics
+1043|The survivors multiply and may be more resistant.|Natural Selection
+1044|The bones are the malleus, incus and stapes.|Sensory Systems
+1045|Cannonball jellyfish rarely sting people.|Animal Kingdom
+1046|Materpiscis fossils show an unborn embryo.|Fossils (Basic)
+1047|Mycology studies fungi.|Fungi (Basic)
+1048|Lactose splits into glucose and galactose.|Carbohydrates
+1049|Phosphorus usually limits growth in fresh water.|Ecosystems & Food Webs
+1050|Galapagos penguins range just north of the equator.|Reptiles & Birds
+1051|Bile breaks fat into small droplets.|Human Digestive System
+1052|A few founders carry only part of the variation.|Evolution & Natural Selection
+1053|Each new DNA molecule keeps one old strand.|DNA Structure
+1054|Calcium triggers contraction.|Muscle Tissue
+1055|Phosphorus has no major gas form.|Carbon & Nitrogen Cycles
+1056|A muscle fiber is one cell with many nuclei.|Muscle Tissue
+1057|The nucleolus builds ribosome subunits.|Cell Structure
+1058|Ligase seals the gaps in the new strand.|DNA Structure
+1059|Plasmodesmata are channels between plant cells.|Cell Structure
+1060|Lancelets filter feed, have colorless blood, no true heart and a tail.|Animal Kingdom
+1061|Cancer of epithelial cells is carcinoma.|Cell Cycle & Cancer
+1062|Plant cells build a cell plate to divide.|Mitosis (Basic)
+1063|Sea stars are echinoderms.|Animal Kingdom
+1064|A frameshift changes every codon after it.|DNA & Heredity
+1065|Meiosis happens in germ cells, not body cells.|Meiosis
+1066|The tuatara is the last of an ancient reptile group.|Reptiles & Birds
+1067|Oxygen is most of our mass, largely in water.|Human Body Systems
+1068|Ferns have vascular tissue, so they are not bryophytes.|Plant Kingdom
+1069|Monotremes lay eggs. Other mammals give birth.|Mammals
+1070|Both have their own DNA and divide on their own.|Cell Structure
+1071|That limit is the carrying capacity.|Population Dynamics
+1072|Llamas are camelids.|Mammals
+1073|Helicase unzips DNA.|DNA Structure
+1074|Legumes such as peas add usable nitrogen to the soil.|Carbon & Nitrogen Cycles
+1075|Turning organic nitrogen into ammonium is mineralization.|Carbon & Nitrogen Cycles
+1076|RNA's pyrimidines are cytosine and uracil.|DNA Structure
+1077|Fish scales add growth rings.|Fish & Amphibians
+1078|Primary uses ATP directly; secondary rides an ion gradient.|Osmosis & Diffusion (Basic)
+1079|Horses, zebras, onagers and tapirs have an odd number of toes. Alpacas have two.|Mammals
+1080|G = C = 27%, leaving 46% split between A and T.|DNA Structure
+1081|Deserts are dry with mineral-rich, low-humus soil.|Biomes
+1082|Most plant cells have no centrioles.|Cell Structure
+1083|Duck and frog webbed feet evolved separately for swimming.|Evolution & Natural Selection
+1084|This wave is peristalsis.|Human Digestive System
+1085|The lagging strand is made in Okazaki fragments.|DNA Structure
+1086|A cell with the right receptor is a target cell.|Endocrine System
+1087|Only AA lacks B and C: 1 - 0.4² = 84%.|Genetics Basics
+1088|Actin works with myosin.|Muscle Tissue
+1089|These are radiotrophic fungi.|Fungi (Basic)
+1090|Promoter binding is part of transcription.|DNA & Heredity
+1091|Releasing vesicle contents outside is exocytosis.|Cell Membrane
+1092|Eels are bony fish.|Fish & Amphibians
+1093|Some proteins need helper chaperonins to fold correctly.|Protein Structure
+1094|Prions are only protein.|Viruses (Basic)
+1095|The expected answer is chlorophyll, which drops before leaves fall.|Phototropism & Plant Responses
+1096|Bald eagles also scavenge and steal food.|Reptiles & Birds
+1097|RNA can both store information and catalyze reactions.|DNA & Heredity
+1098|Respiration releases carbon dioxide.|Carbon & Nitrogen Cycles
+1099|The Calvin cycle runs in the stroma.|Photosynthesis (Basic)
+1100|The pine tree is the diploid sporophyte.|Plant Reproduction
+1101|The mass of threads is the mycelium.|Fungi (Basic)
+1102|Alpha helices and beta strands are the secondary structures.|Protein Structure
+1103|Very high heat denatures most enzymes.|Enzymes (Basic)
+1104|The blight was caused by a water mold, a protist.|Protists (Basic)
+1105|Fungi with no known sexual stage were the imperfect fungi.|Fungi (Basic)
+1106|Random mating by itself does not change allele frequencies.|Evolution & Natural Selection
+1107|A karyotype shows extra or missing chromosomes.|Genetics Basics
+1108|Viruses have protein coats; viroids are bare RNA.|Viruses (Basic)
+1109|Telomerase adds repeats to chromosome ends.|DNA Structure
+1110|Light-making enzymes are luciferases.|Enzymes (Basic)
+1111|The aorta leaves the left ventricle and runs down to the abdomen.|Human Circulatory System
+1112|Atlantic cod and red snapper have been heavily overfished.|Biodiversity & Extinction
+1113|Antifreeze proteins with sugars attached are glycoproteins.|Adaptations
+1114|Di means two and ptera means wings.|Arthropods
+1115|A glowing lure draws prey close.|Adaptations
+1116|Spindle microtubules move chromosomes.|Mitosis (Basic)
+1117|Polyploid plants can become new species in the same place.|Evolution & Natural Selection
+1118|Naked mole rats barely regulate their own temperature.|Thermoregulation
+1119|Sharks are cartilaginous fish, Chondrichthyes.|Fish & Amphibians
+1120|Cetaceans are baleen or toothed whales.|Mammals
+1121|Several codons differing in the third base give the same amino acid.|DNA & Heredity
+1122|The California condor has the widest wings.|Reptiles & Birds
+1123|The pupa stage is where the body is rebuilt.|Arthropods
+1124|Platelets help blood clot.|Blood & Circulatory Fluids
+1125|Aldosterone keeps sodium and excretes potassium.|Endocrine System
+1126|Sea urchins have no branched tentacles.|Animal Kingdom
+1127|Eating insects is entomophagy.|Arthropods
+1128|Sisters share all of the father's half and half of the mother's: 75%.|Genetics Basics
+1129|Exons carry the protein code.|DNA & Heredity
+1130|Caecilians have no legs.|Fish & Amphibians
+1131|Each new molecule has one old strand and one labeled strand.|DNA Structure
+1132|Wide, open vessels move water fastest.|Transpiration & Plant Transport
+1133|Development without fertilization is parthenogenesis.|Reproductive Strategies
+1134|Myelin lets signals jump along the axon.|Human Nervous System
+1135|Auxin helps form callus at a graft.|Phototropism & Plant Responses
+1136|The hypothalamus makes them and the posterior pituitary releases them.|Endocrine System
+1137|The leatherback is Dermochelys.|Reptiles & Birds
+1138|Horned pondweed handles salty water best of these.|Adaptations
+1139|The reticulated python is the longest.|Reptiles & Birds
+1140|Respiration with other final acceptors is anaerobic respiration.|Cellular Respiration (Basic)
+1141|Pangolins are covered in keratin scales.|Mammals
+1142|The Calvin cycle turns carbon dioxide into sugar.|Photosynthesis (Basic)
+1143|Cholesterol keeps cold membranes from packing tightly.|Cell Membrane
+1144|Tight junctions seal cells together so water cannot leak between.|Cell Membrane
+1145|Actinomycetes, centipedes, isopods and some bivalves can live in soil.|Decomposition & Nutrient Cycling
+1146|A- means without and ptery means wing.|Arthropods
+1147|Hedgehogs are Erinaceidae.|Mammals
+1148|Ampullae of Lorenzini sense electric fields.|Sensory Systems
+1149|Most living cephalopods are coleoids.|Animal Kingdom
+1150|Manatees are sirenians.|Mammals
+1151|Cladocerans and adult copepods are the larger plankton.|Ocean Layers & Zones
+1152|The nervous system comes from ectoderm.|Human Body Systems
+1153|Acetylcholine triggers skeletal muscle.|Human Nervous System
+1154|A Barr body is a switched-off X chromosome.|Genetics Basics
+1155|Pancreatic lipase digests fats.|Human Digestive System
+1156|Without the antibiotic, keeping the plasmid gives no advantage, so it gets lost.|Natural Selection
+1157|The esophagus belongs to the digestive system.|Human Respiratory System
+1158|Plasma is mostly water.|Blood & Circulatory Fluids
+1159|An undivided blade is a simple leaf.|Plant Kingdom
+1160|Leeches have a sucker at both ends.|Animal Kingdom
+1161|Egg, larva, pupa, then adult.|Arthropods
+1162|All living things metabolize, keep balance and remove wastes. Not all ingest food.|Cell Theory
+1163|Bacteria have no membrane-bound nucleus.|Bacteria
+1164|Fluffy down traps warm air.|Reptiles & Birds
+1165|Hollow bones save weight.|Adaptations
+1166|Incisors cut.|Mammals
+1167|Non-living parts are abiotic.|Ecosystems & Food Webs
+1168|Tundra gets very little precipitation.|Biomes
+1169|Beavers, muskrats and salamanders live in wetlands.|Biomes
+1170|A pink blend is incomplete dominance, not sex linkage.|Genetics Basics
+1171|Evaporation from leaves pulls water up.|Transpiration & Plant Transport
+1172|Nutrients and space rarely allow long rapid growth in nature.|Bacteria
+1173|A hypothesis is a testable explanation.|Data & Graphs
+1174|The stamen makes pollen.|Plant Reproduction
+1175|Leopards are their own species.|Mammals
+1176|This is a vaccine.|Human Immune System (Basic)
+1177|Thymine is a pyrimidine.|DNA Structure
+1178|Compare moths on modified and unmodified wheat.|Data & Graphs
+1179|Seeds, footprints and teeth can fossilize. Cave art is human-made.|Fossils (Basic)
+1180|The Siberian tiger is the biggest.|Mammals
+1181|Invasive species usually tolerate a wide range of conditions.|Biodiversity & Extinction
+1182|Chimpanzees are our closest relatives.|Evolution & Natural Selection
+1183|Iron binds oxygen.|Blood & Circulatory Fluids
+1184|Insulin moves glucose into cells.|Endocrine System
+1185|Ethylene breaks down the cells at the base of the leaf, so it drops.|Phototropism & Plant Responses
+1186|Down syndrome is an extra chromosome 21.|Genetics Basics
+1187|Plasmodium is a protist.|Protists (Basic)
+1188|mRNA carries the message.|DNA & Heredity
+1189|Carotene is orange.|Photosynthesis (Basic)
+1190|The stomach side is ventral.|Human Body Systems
+1191|The set of alleles is the genotype.|Genetics Basics
+1192|The brain suffers first without oxygen.|Homeostasis
+1193|RNA in a protein coat is a virus.|Viruses (Basic)
+1194|Wort is an old word for plant or herb.|Plant Kingdom
+1195|HIV is a retrovirus.|Viruses (Basic)
+1196|Shared genes are the strongest evidence of common ancestry.|Evolution & Natural Selection
+1197|Toadstools are club fungi.|Fungi (Basic)
+1198|The Adam's apple is the front of the voice box.|Human Respiratory System
+1199|Blooms of dinoflagellates cause red tides.|Protists (Basic)
+1200|Hydrogen bonds hold base pairs and the helix together.|DNA Structure
+1201|Cheetah claws stay partly out for grip.|Mammals
+1202|Whale pelvic bones are leftovers from land ancestors.|Evolution & Natural Selection
+1203|Plants mostly have fibrous roots or a taproot.|Plant Kingdom
+1204|Ribosomes make proteins.|Cell Structure
+1205|From broadest: domain, phylum, order, family, genus.|Classification of Organisms
+1206|Wasps can sting more than once.|Arthropods
+1207|Hornets eat flies, caterpillars and sap, not mainly pollen.|Arthropods
+1208|A cell between divisions is in interphase.|Mitosis (Basic)
+1209|Tuna are ray-finned fish.|Fish & Amphibians
+1210|Christmas Island red crabs march to the sea each year.|Animal Behavior
+1211|Hornworts are bryophytes.|Plant Kingdom
+1212|We lack an enzyme to break cellulose's bonds.|Carbohydrates
+1213|Stomach and vessel walls have smooth muscle.|Muscle Tissue
+1214|Wind-pollinated flowers need no color or scent.|Plant Reproduction
+1215|Hair is made of keratin.|Protein Structure
+1216|Two capital letters is homozygous dominant.|Genetics Basics
+1217|Botulism is caused by a bacterium.|Bacteria
+1218|Galactose plus glucose is lactose.|Carbohydrates
+1219|How leaves are arranged is a reliable clue.|Plant Kingdom
+1220|Plants can respond by growth to all of these.|Phototropism & Plant Responses
+1221|The stigma catches pollen.|Plant Reproduction
+1222|You change the chemical, measure the apples and keep the rest the same.|Data & Graphs
+1223|Mitochondrial DNA comes from the mother.|DNA & Heredity
+1224|The lateral line senses water movement.|Sensory Systems
+1225|Messenger RNA carries the code.|DNA & Heredity
+1226|All three first appeared in the Precambrian.|Geologic Time (Basic)
+1227|Tiny midges pollinate cacao.|Symbiosis
+1228|One benefits and the other is unaffected.|Symbiosis
+1229|Baleen whales feed in cold water, breed in warm water, have wide jaws and see underwater.|Mammals
+1230|Forming a new species is speciation.|Evolution & Natural Selection
+1231|Lipids give 9 kilocalories per gram.|Lipids
+1232|Millipedes eat plants and decaying matter.|Decomposition & Nutrient Cycling
+1233|Eastern purple martins nest almost only in human-made houses.|Reptiles & Birds
+1234|The expected false statement is the jumping distance.|Mammals
+1235|Prophase, metaphase, anaphase, telophase.|Mitosis (Basic)
+1236|Chytrid fungus has wiped out many amphibians.|Fungi (Basic)
+1237|Parallel veins are a monocot trait.|Plant Kingdom
+1238|The types are A, B, AB and O.|Blood & Circulatory Fluids
+1239|Without transcription there is no ribosomal RNA.|DNA & Heredity
+1240|AA and Aa show the trait: 3 of 4.|Genetics Basics
+1241|Ravens are songbirds by classification, and the largest.|Reptiles & Birds
+1242|Down syndrome is an extra chromosome.|Genetics Basics
+1243|It uses light for energy but needs carbon from others.|Bacteria
+1244|21 base pairs make 7 codons.|DNA & Heredity
+1245|Sclerenchyma is support tissue.|Transpiration & Plant Transport
+1246|Building larger molecules is anabolic.|Cellular Respiration (Basic)
+1247|Their eggs and sperm are incompatible.|Evolution & Natural Selection
+1248|Parts growing at different rates is allometric growth.|Human Body Systems
+1249|Growth hormone comes from the pituitary.|Endocrine System
+1250|Rough ER makes membrane proteins.|Cell Structure
+1251|Cones belong to gymnosperms.|Plant Reproduction
+1252|Different organisms evolve at different rates.|Evolution & Natural Selection
+1253|Selection against both extremes is stabilizing.|Natural Selection
+1254|E. coli is Gram-negative, so it stains pink.|Bacteria
+1255|Small pieces slip through the gel fastest.|DNA & Heredity
+1256|The pyrimidines are cytosine, thymine and uracil.|DNA Structure
+1257|The stomach is very acidic.|Human Digestive System
+1258|Prokaryotes usually have a circular chromosome.|Bacteria
+1259|Extra chromosome sets often give bigger, heavier produce.|Plant Reproduction
+1260|The globe skimmer's round trip takes several generations.|Arthropods
+1261|Huntington's disease is dominant.|Genetics Basics
+1262|Each daughter has a 50% chance of getting the carrier X.|Genetics Basics
+1263|"Monopod" is not a class of mollusk.|Animal Kingdom
+1264|The stiff cell wall pushes back as water flows in.|Osmosis & Diffusion (Basic)
+1265|The SA node is in the right atrium.|Human Circulatory System
+1266|Biofilm cells sit in a sticky sugar layer.|Bacteria
+1267|Hot vents are extreme environments.|Bacteria
+1268|The membrane pulling away is plasmolysis.|Osmosis & Diffusion (Basic)
+1269|There are 20 standard amino acids.|Protein Structure
+1270|A positively charged side chain is basic.|Protein Structure
+1271|Bark includes phloem and cork.|Plant Kingdom
+1272|A movement not aimed by the stimulus is nastic.|Phototropism & Plant Responses
+1273|An epiphyte just perches on another plant.|Symbiosis
+1274|Homeotic genes decide which body part grows where.|DNA & Heredity
+1275|The lens stiffens with age.|Sensory Systems
+1276|Lemurs are prosimians.|Mammals
+1277|DNA is negative, so current pulls it toward the positive end.|DNA & Heredity
+1278|Flukes are trematodes.|Animal Kingdom
+1279|A and B antigens are sugars.|Blood & Circulatory Fluids
+1280|Glycolysis nets 2 ATP.|Cellular Respiration (Basic)
+1281|Mimosa pudica comes from the Americas.|Phototropism & Plant Responses
+1282|Turner syndrome has a single X.|Genetics Basics
+1283|Carrageenan comes from red seaweed.|Carbohydrates
+1284|The expected answer is radial, the echinoderm pattern.|Animal Kingdom
+1285|Morels, powdery mildew and blue-green mold are sac fungi.|Fungi (Basic)
+1286|Chlamydomonas, diatoms and Spirogyra photosynthesize.|Protists (Basic)
+1287|Melatonin helps reset the body clock.|Endocrine System
+1288|Bacteria are round, rod-shaped or spiral.|Bacteria
+1289|In type 1 the pancreas makes little or no insulin.|Endocrine System
+1290|The allantois handles gas and waste, like part of a placenta.|Reproductive Strategies
+1291|Centrioles help organize the spindle.|Mitosis (Basic)
+1292|Phloem pressure moves sugar, not water up the xylem.|Transpiration & Plant Transport
+1293|Adding or removing a base shifts the reading frame.|DNA & Heredity
+1294|Pink flowers from red and white are the classic example.|Genetics Basics
+1295|The hyoid is a bone in the neck.|Sensory Systems
+1296|Mosses have swimming sperm and a haploid main plant.|Plant Reproduction
+1297|The duodenum comes first.|Human Digestive System
+1298|Uracil is in RNA.|DNA Structure
+1299|The phosphate head is polar and the fatty tails are not.|Cell Membrane
+1300|Amylase digests starch.|Human Digestive System
+1301|Poison concentrating up the food chain is biomagnification.|Environmental Pollution
+1302|Epinephrine treats anaphylaxis.|Human Immune System (Basic)
+1303|It speeds the heart, reduces swelling and opens airways.|Endocrine System
+1304|The sympathetic system widens pupils.|Human Nervous System
+1305|Water sticks to itself and to the tube walls.|Transpiration & Plant Transport
+1306|Red wolves still survive, though endangered.|Biodiversity & Extinction
+1307|Introns are cut out.|DNA & Heredity
+1308|PCR copies DNA many times.|DNA & Heredity
+1309|Root tips make cytokinin.|Phototropism & Plant Responses
+1310|Fermentation recycles NAD+ so glycolysis can continue.|Cellular Respiration (Basic)
+1311|Affinity chromatography purifies a protein by what it binds.|Protein Structure
+1312|A bacterial chromosome has one origin.|DNA Structure
+1313|3,792 amino acids ÷ 3.6 is 1,053 full turns.|Protein Structure
+1314|A pilus links two bacteria for DNA transfer.|Bacteria
+1315|Pyruvate accepts the electrons.|Cellular Respiration (Basic)
+1316|Speech is fluent, so Broca's area works.|Human Nervous System
+1317|One ancestor spreading into many niches is adaptive radiation.|Evolution & Natural Selection
+1318|Chlorophyll absorbs red and blue best.|Photosynthesis (Basic)
+1319|One gene masking another is epistasis.|Genetics Basics
+1320|The aqueous humor builds up and raises eye pressure.|Sensory Systems
+1321|RNA has a phosphate in every unit.|DNA Structure
+1322|Petals, leaf veins and bundles are the usual clues.|Plant Kingdom
+1323|Glutamate is the main excitatory transmitter.|Human Nervous System
+1324|Daughters get the father's affected X and half get the mother's too.|Genetics Basics
+1325|T cells attack foreign tissue.|Human Immune System (Basic)
+1326|Gram staining depends on the cell wall.|Bacteria
+1327|The leafy moss is the gametophyte.|Plant Reproduction
+1328|Rw × ww gives only pink and white.|Genetics Basics
+1329|Snails, some dinoflagellates and jellyfish spend time on the bottom.|Ocean Layers & Zones
+1330|This is the Hardy-Weinberg equation.|Evolution & Natural Selection
+1331|Pineapple uses CAM photosynthesis.|Adaptations
+1332|Wet, mild Pacific Northwest forest is the northwestern coniferous forest.|Biomes
+1333|Plants time flowering by day length.|Phototropism & Plant Responses
+1334|NAD+ takes electrons in the Krebs cycle.|Cellular Respiration (Basic)
+1335|If all four gametes are affected, the pair failed to separate in anaphase I.|Meiosis
+1336|Monocots have one seed leaf, parallel veins and one-pored pollen.|Plant Kingdom
+1337|Many heterokonts live in fresh water.|Protists (Basic)
+1338|The corpus callosum connects the two halves.|Human Nervous System
+1339|Gut bacteria make vitamin K.|Human Digestive System
+1340|Beriberi is caused by too little thiamine, vitamin B1.|Human Digestive System
+1341|One gene with many effects is pleiotropy.|Genetics Basics
+1342|The middle term must be 2pq.|Evolution & Natural Selection
+1343|Photosystem II splits water.|Photosynthesis (Basic)
+1344|Birds that eat the common seeds well survive and breed more.|Natural Selection
+1345|Bone marrow makes blood cells and platelets.|Blood & Circulatory Fluids
+1346|Taq polymerase from a hot spring bacterium survives the heat.|DNA & Heredity
+1347|Plasma cells make antibodies.|Human Immune System (Basic)
+1348|The nervous system comes from ectoderm.|Human Nervous System
+1349|Corals and jellyfish have attached stages.|Animal Kingdom
+1350|Lipase breaks down fat.|Human Digestive System
+1351|Eosinophils attack worms.|Human Immune System (Basic)
+1352|Hydrogen bonds hold helices and sheets.|Protein Structure
+1353|Pregnancy tests detect hCG.|Endocrine System
+1354|IgA is the antibody in secretions.|Human Immune System (Basic)
+1355|The Krebs cycle runs in the mitochondrial matrix.|Mitochondria
+1356|Phenylalanine must come from food.|Protein Structure
+1357|A string of adenines, the poly-A tail, is added.|DNA & Heredity
+1358|Using chemicals to block other plants is allelopathy.|Adaptations
+1359|Cnidarians have polyp and medusa forms.|Animal Kingdom
+1360|The hippocampus, important for memory, is hit early.|Human Nervous System
+1361|Humid air lets stomata stay open for more gas exchange.|Transpiration & Plant Transport
+1362|Organisms, communities, ecosystems, then the biosphere.|Ecosystems & Food Webs
+1363|Warm with very heavy rain is tropical rainforest.|Biomes
+1364|Fruit flies reproduce far fastest.|Population Dynamics
+1365|Animal cells lack a cell wall.|Cell Structure
+1366|Weather affects a population however crowded it is.|Population Dynamics
+1367|Disease is not part of cell theory.|Cell Theory
+1368|Nectar attracts pollinators that carry pollen between matching flowers.|Plant Reproduction
+1369|Sinking dead plankton feeds the sea floor.|Ocean Layers & Zones
+1370|RNA contains ribose.|DNA Structure
+1371|Adding a phosphate to ADP makes ATP.|ATP & Energy Currency
+1372|Random predation does not isolate groups into new species.|Evolution & Natural Selection
+1373|Meiosis makes haploid sex cells.|Meiosis
+1374|Ribosomes contain RNA, not DNA.|Cell Structure
+1375|They take nectar without carrying pollen.|Symbiosis
+1376|Semicircular canals are in the inner ear.|Sensory Systems
+1377|A son's X comes from his mother.|Genetics Basics
+1378|She gets the father's affected X and has a 1 in 2 chance from her mother.|Genetics Basics
+1379|To pass to offspring, they live in the ovaries.|Symbiosis
+1380|Making haploid offspring is not one of its usual tricks.|Symbiosis
+1381|The slimy coat protects but is not mainly a food reserve.|Bacteria
+1382|Neither the subjects nor the people running the tests know who gets what.|Data & Graphs
+1383|A heritable change in DNA is a mutation.|DNA & Heredity
+1384|Selecting for the average removes extremes and variety.|Natural Selection
+1385|Angiosperms have flowers and fruit.|Plant Kingdom
+1386|Bigger pieces stay closer to the well: 3000, 2000, 1500, 1000.|DNA & Heredity
+1387|Shingles is the chickenpox virus waking up.|Viruses (Basic)
+1388|Getting energy from chemicals is chemosynthesis.|Energy in Living Systems
+1389|Yy × yy gives half yellow and half green.|Genetics Basics
+1390|Non-vascular plants lack xylem and phloem.|Transpiration & Plant Transport
+1391|Armadillos can carry leprosy.|Mammals
+1392|Chloroplasts came from cyanobacteria.|Cell Structure
+1393|Unused energy leaves as heat.|Ecosystems & Food Webs
+1394|Leaf droppers are deciduous and cone bearers coniferous.|Plant Kingdom
+1395|The cold, short tundra season limits growth.|Biomes
+1396|Plants open stomata when they lose little water.|Transpiration & Plant Transport
+1397|Separation by a barrier leads to allopatric speciation.|Evolution & Natural Selection
+1398|These are the chordate features.|Animal Kingdom
+1399|Chromatography separates proteins.|Protein Structure
+1400|Rickets is soft bones from too little vitamin D.|Human Skeletal System
+1401|People bred the wild plant for different parts.|Evolution & Natural Selection
+1402|Douglas fir is a conifer.|Plant Kingdom
+1403|Asbestos causes mesothelioma.|Cell Cycle & Cancer
+1404|F1 × F1 gives 3 tall to 1 short.|Genetics Basics
+1405|People pass it on before symptoms appear.|Natural Selection
+1406|Helices are secondary structure.|Protein Structure
+1407|The expected answer is yeast fermentation, which uses no oxygen.|Cellular Respiration (Basic)
+1408|Blue-green "algae" are cyanobacteria.|Bacteria
+1409|The population shifted toward one form: directional.|Natural Selection
+1410|In commensalism one gains and the other is unharmed.|Symbiosis
+1411|It gets 31 from the donkey and 32 from the horse.|Meiosis
+1412|A codon is three bases.|DNA & Heredity
+1413|Fat-soluble toxins stay stored in the body.|Environmental Pollution
+1414|The umbrella form is the medusa.|Animal Kingdom
+1415|Ethylene ripens fruit.|Phototropism & Plant Responses
+1416|Big animals once spread large seeds such as avocado pits.|Symbiosis
+1417|The expected answer is diffusion, driven by random molecular motion.|Osmosis & Diffusion (Basic)
+1418|Water supplies electrons and H+; it does not turn NADPH back into NADP+.|Photosynthesis (Basic)
+1419|Many genes together give a bell curve.|Genetics Basics
+1420|C6H12O2 is not needed; sugar is a product.|Photosynthesis (Basic)
+1421|A botanical fruit develops from a flower's ovary and holds seeds.|Plant Reproduction
+1422|Catalase splits hydrogen peroxide into water and oxygen.|Enzymes (Basic)
+1423|Plankton drift with the water.|Ocean Layers & Zones
+1424|Ferns reproduce by spores, not seeds.|Plant Kingdom
+1425|Restriction enzymes cut at specific sequences.|DNA & Heredity
+1426|You are recessive, so each parent carries one recessive allele.|Genetics Basics
+1427|Bristlecone pines live over 4,500 years.|Plant Kingdom
+1428|Mad cow disease is caused by prions.|Viruses (Basic)
+1429|An AB parent always gives A or B, so O is impossible.|Genetics Basics
+1430|Archaea are closer to eukaryotes than to bacteria.|Classification of Organisms
+1431|This is endosymbiotic theory.|Cell Theory
+1432|Puffer fish contain tetrodotoxin.|Fish & Amphibians
+1433|All are extinct birds.|Biodiversity & Extinction
+1434|Bacteria do not do meiosis.|Bacteria
+1435|Phospholipids are not the part that specifically boosts fluidity.|Cell Membrane
+1436|Magnolias have flowers.|Plant Kingdom
+1437|HAB means harmful algal bloom.|Ocean Layers & Zones
+1438|Hemoglobin binds carbon monoxide very tightly.|Blood & Circulatory Fluids
+1439|These are bryophytes.|Plant Kingdom
+1440|Virchow said all cells come from cells.|Cell Theory
+1441|The hair shaft shields the DNA.|DNA & Heredity
+1442|Both begin with glycolysis.|Cellular Respiration (Basic)
+1443|Legumes have nitrogen-fixing nodules.|Carbon & Nitrogen Cycles
+1444|Viruses, symbiotic bacteria, free bacteria, then multicellular life.|DNA & Heredity
+1445|Lysosomes digest material.|Cell Structure
+1446|The expected false statement is the daily amount.|Human Digestive System
+1447|64 codons minus 3 stops is 61.|DNA & Heredity
+1448|E. coli has one circular chromosome.|Bacteria
+1449|Duchenne weakness is usually equal on both sides.|Genetics Basics
+1450|DNA wraps around histones.|DNA Structure
+1451|Plasmodium is a single-celled parasite.|Protists (Basic)
+1452|A short summer forces one burst of breeding.|Biomes
+1453|Tapeworms are flatworms.|Animal Kingdom
+1454|Carotenoids are red-orange helper pigments.|Photosynthesis (Basic)
+1455|Koalas, wallabies and wombats are marsupials. Platypuses lay eggs.|Mammals
+1456|Mysticetes filter food with baleen.|Mammals
+1457|Sea anemones are cnidarians.|Animal Kingdom
+1458|Termites rely on gut protists to digest wood.|Symbiosis
+1459|Monocots do not make true wood; many dicots do.|Plant Kingdom
+1460|Moving uphill needs transport proteins that use energy.|Cell Membrane
+1461|Blue whales eat mostly krill.|Mammals
+1462|In mosses the main plant is the gametophyte.|Plant Reproduction
+1463|Bile breaks fat into droplets.|Human Digestive System
+1464|Foxglove contains heart poisons.|Plant Kingdom
+1465|One of each chromosome pair means haploid.|Meiosis
+1466|Bb × bb gives half Bb and half bb.|Genetics Basics
+1467|Building DNA from nucleotides joins them, the opposite of hydrolysis.|DNA Structure
+1468|Alkaloids are mostly plant compounds.|Plant Kingdom
+1469|Recombination shuffles alleles.|Meiosis
+1470|Dermatitis is skin inflammation.|Human Body Systems
+1471|The lac operon is a bacterial system.|DNA & Heredity
+1472|Skeletal muscle is striped with many nuclei.|Muscle Tissue
+1473|Jellies sting with nematocysts.|Animal Kingdom
+1474|Compare mimics with plainly tasty-looking decoys to see if mimicry protects.|Data & Graphs
+1475|The Calvin cycle makes sugar from carbon dioxide.|Photosynthesis (Basic)
+1476|Clownfish start male and can become female.|Reproductive Strategies
+1477|Sea urchins are echinoderms.|Animal Kingdom
+1478|Viruses of bacteria are bacteriophages.|Viruses (Basic)
+1479|Ectoderm is an animal tissue layer.|Plant Kingdom
+1480|Amylase works on starch, and spaghetti is starchy.|Human Digestive System
+1481|Bacteria do not undergo meiosis.|Bacteria
+1482|They divide on their own schedule.|Mitochondria
+1483|Cellulase breaks down cellulose.|Enzymes (Basic)
+1484|Divers reduce blood flow to limbs to save oxygen.|Adaptations
+1485|A large oily liver gives sharks lift.|Fish & Amphibians
+1486|Sulfate can accept electrons in place of oxygen.|Cellular Respiration (Basic)
+1487|Cross-pollination gives RR, Rr and rr.|Genetics Basics
+1488|Nudibranchs are sea slugs, a kind of gastropod.|Animal Kingdom
+1489|In vitro means in glass, outside the body.|Cell Theory
+1490|Pieces that break off can grow into new algae.|Reproductive Strategies
+1491|Echinoderms have a water vascular system.|Animal Kingdom
+1492|A product shutting down its own pathway is negative feedback.|Homeostasis
+1493|Cyanobacteria are bacteria, not protists; the other statements are true.|Bacteria
+1494|Both A and B show fully: codominance.|Genetics Basics
+1495|The pilot whale has teeth.|Mammals
+1496|Using oxygen is respiration, not production.|Ecosystems & Food Webs
+1497|The pituitary sits in a hollow of the sphenoid bone.|Human Skeletal System
+1498|DD × Dd gives half Dd.|Genetics Basics
+1499|The sea otter is the smallest marine mammal.|Mammals
+1500|G1 is the growth phase before DNA copying.|Mitosis (Basic)
+1501|Carriers may gain protection against some diseases.|Natural Selection
+1502|Lightning also turns nitrogen gas into usable forms.|Carbon & Nitrogen Cycles
+1503|Somatic mutations are picked up during life.|DNA & Heredity
+1504|Two heterozygous genes give 2 × 2 = 4 kinds.|Genetics Basics
+1505|Pineapple is a CAM plant.|Adaptations
+1506|Sulfur bacteria use sunlight.|Bacteria
+1507|Lactose is glucose plus galactose.|Carbohydrates
+1508|A cell's position exposes it to different signals.|DNA & Heredity
+1509|Many Golgi vesicles become or join lysosomes.|Cell Structure
+1510|The middle leaf tissue is mesophyll.|Photosynthesis (Basic)
+1511|Blue marlin need lots of oxygen.|Ocean Layers & Zones
+1512|Oranges supply vitamin C.|Human Digestive System
+1513|Xylem carries water and phloem carries sugary sap.|Transpiration & Plant Transport
+1514|Sister chromatids do not separate in anaphase I.|Meiosis
+1515|Cyclins and their kinases drive the cycle.|Cell Cycle & Cancer
+1516|Water flows in and raises the pressure.|Osmosis & Diffusion (Basic)
+1517|The four are epithelial, connective, muscle and nervous.|Human Body Systems
+1518|They pump protons, and the gradient drives ATP synthesis.|ATP & Energy Currency
+1519|Photosystem II, carriers, photosystem I, then NADPH.|Photosynthesis (Basic)
+1520|Parathyroid hormone raises blood calcium.|Endocrine System
+1521|Sharks and rays are cartilaginous fish.|Fish & Amphibians
+1522|The water-avoiding tails point inward.|Cell Membrane
+1523|Chitin is a structural carbohydrate in animals.|Carbohydrates
+1524|The vaquita is the smallest porpoise.|Mammals
+1525|Amylose is a form of starch.|Carbohydrates
+1526|A missing piece of chromosome 5 causes it.|Genetics Basics
+1527|Aspartame contains phenylalanine.|Protein Structure
+1528|Lenticels are pores in bark.|Transpiration & Plant Transport
+1529|These organelles have no peptidoglycan.|Cell Structure
+1530|Mosses lack vascular tissue.|Plant Kingdom
+1531|One gamete gets both copies and the other none.|Meiosis
+1532|Fixing carbon dioxide into sugar is carbon fixation.|Photosynthesis (Basic)
+1533|Conifers are woody trees and shrubs without vines, bulbs or rhizomes.|Plant Kingdom
+1534|Both colors show: codominance.|Genetics Basics
+1535|The sphenoid sinus is deepest.|Human Skeletal System
+1536|Shingles is caused by a virus.|Viruses (Basic)
+1537|The switched-off X is a Barr body.|Genetics Basics
+1538|Garter snakes release a smelly musk when handled.|Reptiles & Birds
+1539|The hyoglossus moves the tongue.|Muscle Tissue
+1540|Insects make up a large majority of animals and well over half of known species.|Arthropods
+1541|Denitrifiers return nitrogen gas, N2, to the air.|Carbon & Nitrogen Cycles
+1542|The parathyroids sit behind the thyroid.|Endocrine System
+1543|Pellagra is a lack of niacin, vitamin B3.|Human Digestive System
+1544|DNA carries inherited information.|DNA & Heredity
+1545|The carpel encloses the ovules.|Plant Reproduction
+1546|Bacteria came first.|Geologic Time (Basic)
+1547|Prokaryotes have no mitochondria.|Cell Structure
+1548|The Golgi modifies and sorts.|Cell Structure
+1549|Turtles depend on outside heat.|Thermoregulation
+1550|The thing you change is the independent variable.|Data & Graphs
+1551|Leaves hold the most chlorophyll.|Photosynthesis (Basic)
+1552|Mosquitoes spread malaria.|Arthropods
+1553|Angiosperms have seeds inside fruit.|Plant Kingdom
+1554|The skin is the integumentary system.|Human Body Systems
+1555|All four are extinct.|Biodiversity & Extinction
+1556|Lysosomes hold digestive enzymes.|Cell Structure
+1557|Meiosis makes four cells from one.|Meiosis
+1558|A rod shape is a bacillus.|Bacteria
+1559|Algae and other phytoplankton do most of the producing.|Ecosystems & Food Webs
+1560|Xylem is vascular tissue.|Transpiration & Plant Transport
+1561|Molecules make cells, cells make tissues, tissues make organs.|Human Body Systems
+1562|This is photosynthesis.|Photosynthesis (Basic)
+1563|DNA polymerase builds DNA on a template.|DNA Structure
+1564|Darwin compared nature's choosing with breeders' choosing.|Natural Selection
+1565|Bacteria and archaea dominate vent life.|Ocean Layers & Zones
+1566|The ovule becomes the seed.|Plant Reproduction
+1567|Oxygen accepts the last electrons.|Cellular Respiration (Basic)
+1568|Homologs pair in prophase I.|Meiosis
+1569|Sharks, like fish, have a lateral line.|Sensory Systems
+1570|These are bacteriophages.|Viruses (Basic)
+1571|The liver stores glycogen.|Human Digestive System
+1572|A control differs only in lacking the additive.|Data & Graphs
+1573|Plants are multicellular photosynthesizing eukaryotes.|Plant Kingdom
+1574|In the deep sea, light comes from living things.|Ocean Layers & Zones
+1575|Robert Koch grew pure cultures of disease bacteria.|Bacteria
+1576|Fungi must take in food made by others.|Fungi (Basic)
+1577|Sea stars pry oysters open.|Ecosystems & Food Webs
+1578|Buffers hold pH steady.|Homeostasis
+1579|Myelin insulates axons.|Human Nervous System
+1580|Viruses are by far the most numerous.|Viruses (Basic)
+1581|Plants need carbon dioxide and water.|Photosynthesis (Basic)
+1582|Of these, collagen is the protein that gives skin its stretchy strength.|Protein Structure
+1583|These were called Fungi imperfecti.|Fungi (Basic)
+1584|Pheromones carry signals over long distances.|Animal Behavior
+1585|Insulin lowers blood sugar.|Endocrine System
+1586|A keystone species shapes its whole community.|Ecosystems & Food Webs
+1587|Matching chromosomes from each parent are homologous.|Meiosis
+1588|Southern bluefin tuna has been badly overfished.|Biodiversity & Extinction
+1589|These are the four big biological molecules.|Carbohydrates; Lipids
+1590|A blend of red and white is incomplete dominance.|Genetics Basics
+1591|The lateral line senses water movement.|Sensory Systems
+1592|The Gulf of Mexico has a large yearly dead zone.|Environmental Pollution
+1593|Feeding on dead matter is saprophytic.|Fungi (Basic)
+1594|Growth happens at the apical meristem.|Plant Kingdom
+1595|Tree of heaven is not in the walnut family.|Plant Kingdom
+1596|Stromatolites are built by microbes, with records over 3.5 billion years.|Fossils (Basic)
+1597|Basophils are the rarest white blood cells.|Blood & Circulatory Fluids
+1598|Vascular plants have conducting tissue and can have secondary growth.|Transpiration & Plant Transport
+1599|The biceps femoris is a hamstring in the thigh.|Muscle Tissue
+1600|Deer mice spread hantavirus.|Viruses (Basic)
+1601|All are invasive species.|Biodiversity & Extinction
+1602|Membrane-bound structures are organelles.|Cell Structure
+1603|The lateral line detects vibrations.|Sensory Systems
+1604|A mycorrhiza is a partnership between a fungus and plant roots.|Symbiosis
+1605|Mutation creates new genetic material.|Natural Selection
+1606|Lateritic soils form where heavy warm rain leaches them.|Biomes
+1607|Swollen veins with bad valves are varicose veins.|Human Circulatory System
+1608|Digestion involves absorption, not adsorption.|Human Digestive System
+1609|Mendel showed dominant and recessive genes.|Genetics Basics
+1610|The right ventricle pumps to the lungs.|Human Circulatory System
+1611|Coral reefs grow in shallow neritic waters.|Ocean Layers & Zones
+1612|Osmoconformers match the water around them.|Osmosis & Diffusion (Basic)
+1613|Plant walls are made of cellulose.|Carbohydrates
+1614|The N≡N triple bond is very hard to break.|Carbon & Nitrogen Cycles
+1615|Bacteria turn alcohol into vinegar.|Bacteria
+1616|Tiny animals between sand grains are meiofauna.|Ocean Layers & Zones
+1617|The vascular cambium is secondary growth tissue.|Transpiration & Plant Transport
+1618|Light reactions use thylakoid membranes and the rest happens in the stroma.|Photosynthesis (Basic)
+1619|Plant cells use peroxisomes in photorespiration.|Cell Structure
+1620|The nucleolus makes ribosomes.|Cell Structure
+1621|Leafy sea dragons look like seaweed.|Adaptations
+1622|Splitting with water is hydrolysis.|Carbohydrates
+1623|The four are protists, plants, animals and fungi.|Classification of Organisms
+1624|The tube drains the middle ear to the throat and evens pressure.|Sensory Systems
+1625|Primary succession starts from bare rock.|Ecological Succession
+1626|A carapace is the shell over a crayfish's front.|Arthropods
+1627|"Cellular" is not a connective tissue class.|Human Body Systems
+1628|Substrates usually bind with weak forces.|Enzymes (Basic)
+1629|Nitrogenase is damaged by oxygen.|Carbon & Nitrogen Cycles
+1630|Only eukaryotes have a nucleus.|Cell Structure
+1631|RNA is actually less stable than DNA.|DNA Structure
+1632|Sea otters live in kelp forests.|Ecosystems & Food Webs
+1633|The integuments around the ovule form the seed coat.|Plant Reproduction
+1634|Ribosomes make rough ER rough.|Cell Structure
+1635|Fertilizer runoff feeds algae that use up oxygen.|Environmental Pollution
+1636|Chlorophyll b shifts absorption toward 460 nm.|Photosynthesis (Basic)
+1637|Seasonal allergies are immune reactions.|Human Immune System (Basic)
+1638|Blue crabs live in salt marshes.|Ecosystems & Food Webs
+1639|Nitrate accepts electrons from sulfide.|Carbon & Nitrogen Cycles
+1640|Natural selection drives adaptation.|Natural Selection
+1641|Muscles produce movement.|Muscle Tissue
+1642|Transcriptomics studies RNA.|DNA & Heredity
+1643|The measured result goes on the y-axis.|Data & Graphs
+1644|DNA has phosphate groups.|DNA Structure
+1645|Most phosphorus is locked in rock.|Carbon & Nitrogen Cycles
+1646|Several chains together is quaternary structure.|Protein Structure
+1647|From smallest: myoglobin, ribosome, mitochondrion, nucleus.|Cell Structure
+1648|A periwinkle is a small sea snail.|Animal Kingdom
+1649|Bleached corals expel the algae; they do not necessarily die.|Symbiosis
+1650|The expected answer is alligators.|Biomes
+1651|Chlorophyll glows under laser light.|Photosynthesis (Basic)
+1652|The brain has no lymph node clusters.|Human Immune System (Basic)
+1653|The parts are duodenum, jejunum and ileum.|Human Digestive System
+1654|Many corals release eggs and sperm together into the sea.|Reproductive Strategies
+1655|Ribosomes make proteins.|Cell Structure
+1656|Overshooting resources leads to a crash.|Population Dynamics
+1657|Taking in potassium balances the outside salt.|Osmosis & Diffusion (Basic)
+1658|The stain depends on the cell wall.|Bacteria
+1659|Dunkleosteus was a huge armored fish.|Fossils (Basic)
+1660|Only tyrosine of the four is aromatic.|Protein Structure
+1661|Triacylglycerols are fats, not steroids.|Lipids
+1662|Warm sand gives more females.|Reptiles & Birds
+1663|Diatom shells are glass, not calcium carbonate.|Environmental Pollution
+1664|The Krebs cycle does not release water.|Cellular Respiration (Basic)
+1665|Chimaeras are cartilaginous fish too.|Fish & Amphibians
+1666|Similar results from separate origins is convergent evolution.|Evolution & Natural Selection
+1667|Apis mellifera is the honey bee.|Arthropods
+1668|Mutation adds new variation.|Natural Selection
+1669|Myelin and width both speed signals.|Human Nervous System
+1670|Duchenne often comes from deleted pieces of the dystrophin gene.|Genetics Basics
+1671|A to G swaps similar bases, the most common kind.|DNA & Heredity
+1672|All four set fungi apart from plants.|Fungi (Basic)
+1673|Microtubules move chromosomes.|Mitosis (Basic)
+1674|The wall supports and the membrane filters.|Cell Structure
+1675|Testing predictions from a hypothesis is deductive.|Data & Graphs
+1676|Birds have four-chambered hearts.|Reptiles & Birds
+1677|The liver and kidneys clear hormones.|Endocrine System
+1678|Both kinds of cells can have flagella.|Cell Structure
+1679|A larva turning into a very different adult through a pupa is metamorphosis.|Arthropods
+1680|Eggs and sperm carry one set of chromosomes.|Meiosis
+1681|Petrels can dive for fish.|Reptiles & Birds
+1682|Flatworms have no blood vessels.|Animal Kingdom
+1683|Sponges lack true tissues.|Animal Kingdom
+1684|Bleaching is the loss of the coral's algae.|Symbiosis
+1685|This is PCR.|DNA & Heredity
+1686|Aging and dropping of parts is senescence.|Phototropism & Plant Responses
+1687|Perfect means it has both sexes, so the missing part is petals or sepals.|Plant Reproduction
+1688|The lobes are frontal, parietal, occipital and temporal.|Human Nervous System
+1689|Yeast is a fungus that makes bread rise.|Fungi (Basic)
+1690|All of it together is the genome.|DNA & Heredity
+1691|Cystic fibrosis is inherited.|Genetics Basics
+1692|All can reach people from animals.|Viruses (Basic)
+1693|Only cells that make sex cells do meiosis.|Meiosis
+1694|Antibodies belong to adaptive immunity.|Human Immune System (Basic)
+1695|The anticodon pairs with AUG: 5' CAU 3'.|DNA & Heredity
+1696|Ribosomes are too small for light microscopes.|Cell Theory
+1697|Eutrophication means too many nutrients.|Environmental Pollution
+1698|Lanolin comes from sheep.|Mammals
+1699|Cells come from other cells, not from nothing.|Cell Theory
+1700|The lagging strand must be made in pieces.|DNA Structure
+1701|Cerebellum means little brain.|Human Nervous System
+1702|Flowering plants lack centrioles.|Cell Structure
+1703|Translation starts with methionine.|DNA & Heredity
+1704|Transcription just copies a cell's own DNA into RNA.|Bacteria
+1705|Phytoplankton release the compound that makes DMS.|Protists (Basic)
+1706|Old red cells are destroyed in the spleen.|Blood & Circulatory Fluids
+1707|Small gases such as ethane are used up quickly.|Environmental Pollution
+1708|A frameshift garbles everything after it.|DNA & Heredity
+1709|Seawater has plenty of sulfur.|Ecosystems & Food Webs
+1710|Tiktaalik links fish and four-legged animals.|Fossils (Basic)
+1711|Voluntary and involuntary movement control is mainly elsewhere.|Human Nervous System
+1712|Equal inputs and outputs is a steady state.|Ecosystems & Food Webs
+1713|Squalene is plentiful in shark liver.|Lipids
+1714|The three are microfilaments, intermediate filaments and microtubules.|Cell Structure
+1715|Viroids are bare RNA with no coat.|Viruses (Basic)
+1716|A harmless copycat is Batesian mimicry.|Adaptations
+1717|The human genome has about 3.2 billion base pairs.|DNA & Heredity
+1718|Passed from parents means heritable.|Genetics Basics
+1719|The gallbladder sits under the liver.|Human Digestive System
+1720|The liver has four lobes.|Human Digestive System
+1721|DNA is deoxyribonucleic acid.|DNA Structure
+1722|Neurons have these parts.|Human Nervous System
+1723|Prophase, metaphase, anaphase, telophase.|Mitosis (Basic)
+1724|Sea urchins are covered in spines.|Animal Kingdom
+1725|A ring muscle that opens and closes is a sphincter.|Muscle Tissue
+1726|The zygomatic bone is the cheekbone.|Human Skeletal System
+1727|Newer counts find about as many bacteria as human cells, not ten times more.|Bacteria
+1728|They showed plants and animals are made of cells.|Cell Theory
+1729|The abomasum is the true stomach.|Mammals
+1730|What you choose to differ is the independent variable.|Data & Graphs
+1731|Fires do not make the climate rainier.|Ecological Succession
+1732|The membrane controls traffic.|Cell Membrane
+1733|Crows are not raptors.|Reptiles & Birds
+1734|DNA strands and ribosomes are too small to see.|Cell Theory
+1735|Amino acids are protein units.|DNA Structure
+1736|C4 plants use two cell types to save water.|Adaptations
+1737|Prokaryotic DNA floats in the cytoplasm.|Bacteria
+1738|The pineal gland makes melatonin.|Endocrine System
+1739|The top vertebra is the atlas.|Human Skeletal System
+1740|DNA carries heredity.|DNA & Heredity
+1741|Transfer RNA brings amino acids.|DNA & Heredity
+1742|All three move cells.|Cell Structure
+1743|Water rushes in and the cell bursts.|Osmosis & Diffusion (Basic)
+1744|Stamens make pollen.|Plant Reproduction
+1745|The dog is Canis lupus familiaris.|Classification of Organisms
+1746|Prokaryotes have no nucleus.|Cell Structure
+1747|Its loss would upset the whole ecosystem.|Ecosystems & Food Webs
+1748|Marsupials have pouches.|Mammals
+1749|Ligaments join bone to bone.|Human Skeletal System
+1750|Both carry genetic material.|Viruses (Basic)
+1751|Humans are mammals.|Classification of Organisms
+1752|Animal cells have no walls.|Cell Structure
+1753|Myelin makes white matter pale.|Human Nervous System
+1754|The disorder empties honey bee hives.|Arthropods
+1755|Sunlight is non-living.|Ecosystems & Food Webs
+1756|One seed leaf means monocot.|Plant Kingdom
+1757|Respiration makes ATP.|Cellular Respiration (Basic)
+1758|Gases enter through stomata.|Transpiration & Plant Transport
+1759|Secretion happens by exocytosis.|Cell Membrane
+1760|This is incomplete dominance.|Genetics Basics
+1761|Ears and nose are shaped by cartilage.|Human Skeletal System
+1762|Mitochondria do respiration.|Mitochondria
+1763|Growing in water without soil is hydroponics.|Plant Kingdom
+1764|Di means two: two seed leaves.|Plant Kingdom
+1765|Guard cells open and close stomata.|Transpiration & Plant Transport
+1766|The endodermis is the cortex's inner ring.|Transpiration & Plant Transport
+1767|Meiosis gives four cells.|Meiosis
+1768|Becoming specialized is differentiation.|DNA & Heredity
+1769|Oaks have xylem and phloem.|Plant Kingdom
+1770|Chitin is in fungal walls and insect skeletons.|Carbohydrates
+1771|Only a very small share of sharks are dangerous.|Fish & Amphibians
+1772|Plants and cyanobacteria make their own food.|Ecosystems & Food Webs
+1773|Endocrine glands release hormones.|Endocrine System
+1774|This is interstitial fluid.|Human Body Systems
+1775|Meristems are growing tissues.|Plant Kingdom
+1776|The cerebellum coordinates movement.|Human Nervous System
+1777|Bacteria split by binary fission.|Bacteria
+1778|Haversian canals run through compact bone.|Human Skeletal System
+1779|Pepsin works in the stomach's strong acid.|Enzymes (Basic)
+1780|This is transcription.|DNA & Heredity
+1781|The first arrivals are pioneer species.|Ecological Succession
+1782|Prophase, metaphase, anaphase, telophase.|Mitosis (Basic)
+1783|RNA contains ribose.|DNA Structure
+1784|Light-driven phosphorylation makes ATP.|Photosynthesis (Basic)
+1785|Extreme heat and urea unfold proteins. Mild salt does not.|Protein Structure
+1786|The citric acid cycle happens in mitochondria.|Mitochondria
+1787|Sponges are Porifera.|Animal Kingdom
+1788|The adrenal glands release both.|Endocrine System
+1789|Dendron means tree.|Plant Kingdom
+1790|Water is split using light.|Photosynthesis (Basic)
+1791|Observable traits make up the phenotype.|Genetics Basics
+1792|The triceps straightens the elbow.|Muscle Tissue
+1793|The epiphyte gains support and the tree is not much affected.|Symbiosis
+1794|Meristems give rise to all plant tissues.|Plant Kingdom
+1795|The chloroplast's fluid is the stroma.|Photosynthesis (Basic)
+1796|These are prion diseases.|Protein Structure
+1797|The group without the treatment is the control.|Data & Graphs
+1798|This network is the cytoskeleton.|Cell Structure
+1799|The pancreas makes glucagon.|Endocrine System
+1800|Microbes in the rumen make methane.|Carbon & Nitrogen Cycles
+1801|The epidermis is made of tightly packed epithelial cells.|Human Body Systems
+1802|An outgroup should be related but outside the group, like a wolf.|Classification of Organisms
+1803|Pollen moves from anther to stigma.|Plant Reproduction
+1804|This burst of new animals is the Cambrian explosion.|Geologic Time (Basic)
+1805|C. elegans is a worm, not a bacterium.|Classification of Organisms
+1806|Adjusting to stress within a lifetime is acclimatization.|Homeostasis
+1807|Ethylene and cytokinins are plant hormones.|Phototropism & Plant Responses
+1808|Leaflets spreading like fingers is palmate.|Plant Kingdom
+1809|Phosphatidylcholine is a phospholipid.|Cell Membrane
+1810|A and B are both expressed.|Genetics Basics
+1811|Helper T cells direct the others.|Human Immune System (Basic)
+1812|Parenchyma cells are fairly unspecialized.|Plant Kingdom
+1813|Amino acids contain no phosphorus.|Protein Structure
+1814|The domains are Bacteria, Archaea and Eukarya.|Classification of Organisms
+1815|Sieve tubes are cells, not organs.|Plant Kingdom
+1816|RNA catalysts are ribozymes.|Enzymes (Basic)
+1817|The medulla controls heart rate.|Human Nervous System
+1818|Aquaporins are water channels.|Cell Membrane
+1819|The sympathetic system handles fight or flight.|Human Nervous System
+1820|Vesicles hold neurotransmitters.|Human Nervous System
+1821|After mitosis the cell returns to interphase.|Mitosis (Basic)
+1822|Varicella zoster causes chickenpox.|Viruses (Basic)
+1823|The mitral and tricuspid lie between atria and ventricles.|Human Circulatory System
+1824|The stomach makes hydrochloric acid.|Human Digestive System
+1825|The Golgi packages proteins for export.|Cell Structure
+1826|Straining food from water is filter feeding.|Animal Kingdom
+1827|Elephantiasis and heartworm are caused by roundworms. The other two are caused by protists.|Animal Kingdom
+1828|This is Drosophila melanogaster.|Classification of Organisms
+1829|Cartilaginous fish have no true bones.|Fish & Amphibians
+1830|A circle traced by a limb is circumduction.|Human Skeletal System
+1831|Acetylcholine signals muscles.|Human Nervous System
+1832|Cells stretching accounts for most size increase.|Phototropism & Plant Responses
+1833|The names mean toothed and baleen whales.|Mammals
+1834|The thyroid takes up iodine.|Endocrine System
+1835|Valine, isoleucine and phenylalanine are nonpolar. Glutamate is charged.|Protein Structure
+1836|Aspergillus makes aflatoxin.|Fungi (Basic)
+1837|Meiosis makes four haploid cells.|Meiosis
+1838|Crossing with a recessive is a test cross.|Genetics Basics
+1839|Amoebas move with pseudopodia.|Protists (Basic)
+1840|Chitin is in both.|Carbohydrates
+1841|A sharp drop that skews alleles is a bottleneck.|Evolution & Natural Selection
+1842|Lupus and MS are autoimmune. AIDS is caused by a virus.|Human Immune System (Basic)
+1843|Thick peptidoglycan holds the purple stain.|Bacteria
+1844|Their young do much of their development outside the womb.|Mammals
+1845|Alcohols have an OH group.|Carbohydrates
+1846|These genes are on the X chromosome.|Genetics Basics
+1847|Tapeworms are flatworms.|Animal Kingdom
+1848|Glial cells support neurons.|Human Nervous System
+1849|Fibrinogen is a large protein that cannot diffuse through.|Cell Membrane
+1850|Only snails are gastropods.|Animal Kingdom
+1851|This is the blood-brain barrier.|Human Nervous System
+1852|Androgens such as testosterone are male hormones.|Endocrine System
+1853|Ferns spread spores.|Plant Reproduction
+1854|A painkiller that leaves you awake is an analgesic.|Human Body Systems
+1855|Jumping genes are transposons.|DNA & Heredity
+1856|These are bacteriophages.|Viruses (Basic)
+1857|Taxol treats cancer.|Cell Cycle & Cancer
+1858|The occipital lobe handles vision.|Human Nervous System
+1859|Agar comes from red seaweed.|Bacteria
+1860|Their skeletons are cartilage.|Fish & Amphibians
+1861|Parenchyma cells have thin walls and do most metabolism.|Plant Kingdom
+1862|Water conducts electricity.|Data & Graphs
+1863|Photosynthesis removes carbon dioxide.|Carbon & Nitrogen Cycles
+1864|A species close to being lost is endangered.|Biodiversity & Extinction
+1865|Humans have 23 pairs.|DNA & Heredity
+1866|Ursidae are the bears.|Mammals
+1867|Hair is mostly keratin.|Protein Structure
+1868|Indoleacetic acid is an auxin.|Phototropism & Plant Responses
+1869|Hydrogen bonds soak up heat.|Energy in Living Systems
+1870|Protein catalysts are enzymes.|Enzymes (Basic)
+1871|More nutrients support more bacteria.|Bacteria
+1872|Mass extinction wipes out biodiversity.|Biodiversity & Extinction
+1873|Mephitids are skunks.|Mammals
+1874|Eukaryotes have a nucleus.|Cell Structure
+1875|A lacrimator causes tears.|Sensory Systems
+1876|The jejunum is the middle part.|Human Digestive System
+1877|Blood is a connective tissue.|Blood & Circulatory Fluids
+1878|Extra arrivals explain the growth.|Population Dynamics
+1879|Both gaining is mutualism.|Symbiosis
+1880|Monocytes become macrophages.|Human Immune System (Basic)
+1881|The expected answer is those with immune disorders.|Bacteria
+1882|A random loss of half changes allele frequencies by chance.|Evolution & Natural Selection
+1883|Asexual offspring are nearly identical.|Reproductive Strategies
+1884|Photosynthesis stores light as chemical energy.|Energy in Living Systems
+1885|"Null sampling" is not a method.|Data & Graphs
+1886|Chloroplasts do photosynthesis.|Photosynthesis (Basic)
+1887|Bacteria have no nucleus.|Bacteria
+1888|Their bodies cannot physically mate.|Evolution & Natural Selection
+1889|This is ontogeny.|Reproductive Strategies
+1890|Muscles make lactic acid without enough oxygen.|Cellular Respiration (Basic)
+1891|Rivers carry nutrients into estuaries.|Ecosystems & Food Webs
+1892|Kingdom, class, genus, species.|Classification of Organisms
+1893|Mitochondria release energy.|Mitochondria
+1894|The full tube is the alimentary canal.|Human Digestive System
+1895|This is demography.|Population Dynamics
+1896|Number per volume is density.|Population Dynamics
+1897|GABA is the main inhibitory transmitter.|Human Nervous System
+1898|Mitochondria do respiration.|Mitochondria
+1899|Using energy against a gradient is active transport.|Osmosis & Diffusion (Basic)
+1900|The sarcomere is the contracting unit.|Muscle Tissue
+1901|Food goes crop, stomach, gizzard, intestine.|Reptiles & Birds
+1902|Darwin's finches helped shape his idea.|Natural Selection
+1903|Insects do most pollinating.|Plant Reproduction
+1904|The goal is diversity of all life.|Biodiversity & Extinction
+1905|Interferons warn cells about viruses.|Human Immune System (Basic)
+1906|The mycelium's huge surface absorbs food.|Fungi (Basic)
+1907|The radicle becomes the root.|Plant Reproduction
+1908|Hydroxyapatite is the hard mineral of bones and teeth.|Human Skeletal System
+1909|Asexual fungal spores are usually haploid.|Fungi (Basic)
+1910|Heme holds the iron in hemoglobin.|Blood & Circulatory Fluids
+1911|Only mutation creates brand new alleles.|DNA & Heredity
+1912|Clover's root bacteria fix nitrogen.|Carbon & Nitrogen Cycles
+1913|Beta cells make insulin.|Endocrine System
+1914|Ecotourism is the least harmful of these.|Biodiversity & Extinction
+1915|Retroviruses copy RNA back into DNA.|Viruses (Basic)
+1916|The control group gets the placebo.|Data & Graphs
+1917|Oncogenes drive uncontrolled growth.|Cell Cycle & Cancer
+1918|Human activity has greatly changed nutrient cycles.|Carbon & Nitrogen Cycles
+1919|Introns are spliced out.|DNA & Heredity
+1920|Darwin's idea is about populations changing.|Evolution & Natural Selection
+1921|The chin is part of the mandible.|Human Skeletal System
+1922|The cerebrum is the largest part.|Human Nervous System
+1923|The seed leaf is the cotyledon.|Plant Reproduction
+1924|The upper arm bone is the humerus.|Human Skeletal System
+1925|Egg plus sperm makes a zygote.|Reproductive Strategies
+1926|Ligaments hold bones together.|Human Skeletal System
+1927|Natural leaf drop is abscission.|Phototropism & Plant Responses
+1928|White blood cells fight infection.|Blood & Circulatory Fluids
+1929|Cones see color.|Sensory Systems
+1930|Look over the outside before cutting.|Data & Graphs
+1931|The water amount is what she changes.|Data & Graphs
+1932|He developed the theory years after returning.|Evolution & Natural Selection
+1933|Mast cells release histamine.|Human Immune System (Basic)
+1934|The body splits beta-carotene to make vitamin A.|Human Digestive System
+1935|The leaf stalk is the petiole.|Plant Kingdom
+1936|Photosynthetic bacteria have these membrane folds.|Bacteria
+1937|Detritus is dead, decaying matter.|Decomposition & Nutrient Cycling
+1938|The plant gives off oxygen.|Photosynthesis (Basic)
+1939|Porcupines gnaw bark, which can ring a tree.|Mammals
+1940|Amylase is an enzyme.|Enzymes (Basic)
+1941|Needing more magnification means it is smaller.|Exponents & Scientific Notation
+1942|The small intestine digests food.|Human Digestive System
+1943|Vent microbes depend on high temperature.|Ecosystems & Food Webs
+1944|Crustacean walking legs are mainly on the thorax, and this is the expected answer.|Arthropods
+1945|The tick gains and the cow is harmed.|Symbiosis
+1946|Pair each base, using U for A: AUG-UGU-CCC.|DNA & Heredity
+1947|A wide base means many births.|Population Dynamics
+1948|Archaea and Eukarya are closest.|Classification of Organisms
+1949|Busy cells need more mitochondria.|Mitochondria
+1950|Coral skeletons are calcium carbonate.|Animal Kingdom
+1951|Rebuilding whole ecosystems is hardest.|Biodiversity & Extinction
+1952|Relatives share alleles, so recessive disorders show more.|Genetics Basics
+1953|Hosts and parasites evolving together is coevolution.|Evolution & Natural Selection
+1954|Skates have cartilage skeletons.|Fish & Amphibians
+1955|The keel is part of the breastbone.|Reptiles & Birds
+1956|This is a double-blind study.|Data & Graphs
+1957|Spiders and scorpions have book lungs.|Arthropods
+1958|Some RNA acts as a catalyst.|DNA & Heredity
+1959|The clavicles fuse into the wishbone.|Reptiles & Birds
+1960|Without natural enemies they spread.|Biodiversity & Extinction
+1961|Water-loving asparagine and lysine stay on the surface.|Protein Structure
+1962|The spleen is an immune organ.|Endocrine System
+1963|Fish, amphibians, crocodiles, then birds.|Evolution & Natural Selection
+1964|A wide base means a growing population.|Population Dynamics
+1965|The swelling is a goiter.|Endocrine System
+1966|Neutrophils are the most common.|Blood & Circulatory Fluids
+1967|An abnormal chromosome number is aneuploidy.|Genetics Basics
+1968|18 chromatids are 9 chromosomes.|Mitosis (Basic)
+1969|Cyan means blue.|Blood & Circulatory Fluids
+1970|All add surface area.|Cell Structure
+1971|Random changes are genetic drift.|Evolution & Natural Selection
+1972|All four are flowering plants.|Plant Kingdom
+1973|Lister brought antiseptics to surgery.|Cell Theory
+1974|The fungus grows in bird and bat droppings.|Fungi (Basic)
+1975|The cochlea is in the inner ear.|Sensory Systems
+1976|Pulmonary veins bring oxygen-rich blood from the lungs.|Human Circulatory System
+1977|Adenine is a purine.|DNA Structure
+1978|Bronchitis is swelling of the airway lining.|Human Respiratory System
+1979|A good hypothesis can be tested and could be shown wrong.|Data & Graphs
+1980|Chordata, Primate, Hominidae, sapiens.|Classification of Organisms
+1981|Graves' disease is an overactive thyroid.|Endocrine System
+1982|The epidermis makes the cuticle.|Plant Kingdom
+1983|Microbes are grown on agar.|Bacteria
+1984|Ear stones are otoliths.|Sensory Systems
+1985|Chaparral shrubs may release growth blockers.|Biomes
+1986|The small intestine absorbs most nutrients.|Human Digestive System
+1987|Tree rings are layers of xylem.|Transpiration & Plant Transport
+1988|A crescograph measures plant growth.|Phototropism & Plant Responses
+1989|Vesicles release the chemical by exocytosis.|Human Nervous System
+1990|The stapes in the ear is smallest.|Human Skeletal System
+1991|Extra membranes are left from one cell swallowing another that already had a plastid.|Cell Structure
+1992|Protein-coding parts change the least.|Evolution & Natural Selection
+1993|At carrying capacity growth levels off to zero.|Population Dynamics
+1994|They get heat from outside: ectothermic.|Thermoregulation
+1995|Theories change with new evidence.|Data & Graphs
+1996|Phagocytosis, babesiosis, transduction, then the double helix.|Cell Theory
+1997|Sharing food and space is competition.|Ecosystems & Food Webs
+1998|Crystal violet stains bacteria.|Bacteria
+1999|A copy in a silent region does little.|DNA & Heredity
+2000|A thallus is a simple plant-like body.|Plant Kingdom
+2001|Stuck clothing should not be pulled off.|Human Body Systems
+2002|Traits that help offspring survive spread.|Natural Selection
+2003|Glycolysis nets 2 ATP.|Cellular Respiration (Basic)
+2004|Total solutes match: 0.3 molar on both sides.|Osmosis & Diffusion (Basic)
+2005|The pores are stomata.|Transpiration & Plant Transport
+2006|Sister chromatids are copies with the same alleles.|Mitosis (Basic)
+2007|Breaking down for energy is catabolism.|Cellular Respiration (Basic)
+2008|One copy of the Huntington allele causes the disease.|Genetics Basics
+2009|Myoglobin is a protein.|Protein Structure
+2010|Otters are warm-blooded mammals.|Thermoregulation
+2011|A zygote can make every cell type.|Reproductive Strategies
+2012|A bacteriophage is a virus.|Viruses (Basic)
+2013|These form the cytoskeleton.|Cell Structure
+2014|6 CO2 + 6 H2O gives glucose and 6 O2.|Photosynthesis (Basic)
+2015|Antibodies are proteins.|Human Immune System (Basic)
+2016|Prokaryotes lack mitochondria.|Cell Structure
+2017|Bacteria have no nucleus.|Bacteria
+2018|All three are single-ring pyrimidines.|DNA Structure
+2019|Rough ER is studded with ribosomes.|Cell Structure
+2020|Pulmonary arteries carry blood to the lungs.|Human Circulatory System
+2021|In mitosis chromosomes are tightly packed.|DNA Structure
+2022|Ferns have vascular tissue.|Plant Kingdom
+2023|Lysosomes are sacs of digestive enzymes.|Cell Structure
+2024|20 codons plus one stop codon is 21 x 3 = 63 bases.|DNA & Heredity
+2025|Genes are first copied into messenger RNA.|DNA & Heredity
+2026|Egg cells develop in the ovaries.|Reproductive Strategies
+2027|Phloem carries sugars around the plant.|Transpiration & Plant Transport
+2028|Every child gets one dominant allele, so none can be recessive.|Genetics Basics
+2029|DNR is not a nucleic acid. ATP is a nucleotide.|DNA Structure
+2030|Glycolysis splits glucose into two pyruvates.|Cellular Respiration (Basic)
+2031|The mouth has no enzyme that digests protein.|Human Digestive System
+2032|NADPH donates electrons, so it is a reducing agent.|Photosynthesis (Basic)
+2033|Mitosis makes two identical cells.|Mitosis (Basic)
+2034|The Krebs cycle runs in mitochondria.|Mitochondria
+2035|Sunlight powers photosynthesis.|Photosynthesis (Basic)
+2036|The right ventricle sends blood to the lungs.|Human Circulatory System
+2037|Darwin wrote On the Origin of Species.|Natural Selection
+2038|Xylem moves water up from the roots.|Transpiration & Plant Transport
+2039|The small intestine absorbs most water, so trouble there causes watery stool.|Human Digestive System
+2040|Plants build their mass mostly from carbon dioxide in the air.|Photosynthesis (Basic)
+2041|Adding phosphate traps glucose inside the cell.|Cellular Respiration (Basic)
+2042|Bacterial ribosomes differ from ours.|Bacteria
+2043|Water flows in by osmosis until the cell bursts.|Osmosis & Diffusion (Basic)
+2044|Kidneys filter the blood.|Human Body Systems
+2045|Removing one extreme color pushes the population one way.|Natural Selection
+2046|E. coli, X chromosome, skin cell, then amoeba.|Cell Structure
+2047|Many extremophiles are Archaea.|Classification of Organisms
+2048|Both have nuclei and mitochondria. Only plants have chloroplasts.|Cell Structure
+2049|Bacteria divide by binary fission.|Bacteria
+2050|Mitosis gives two daughter cells.|Mitosis (Basic)
+2051|The pancreas supplies most protein-digesting enzymes.|Human Digestive System
+2052|This is glycolysis.|Cellular Respiration (Basic)
+2053|Ribosomes make the rough ER look rough.|Cell Structure
+2054|rRNA is made in the nucleolus.|Cell Structure
+2055|An onion is a bulb.|Plant Reproduction
+2056|The semicircular canals control balance.|Sensory Systems
+2057|Only Homo sapiens is still alive.|Classification of Organisms
+2058|Single-celled eukaryotes are mostly protists.|Protists (Basic)
+2059|Synapsis and crossing over happen in meiosis.|Meiosis
+2060|Both bring material into the cell: endocytosis.|Cell Membrane
+2061|Glycolysis happens in the cytosol.|Cellular Respiration (Basic)
+2062|Neurotransmitters cross the synapse.|Human Nervous System
+2063|Rosalind Franklin took the key X-ray images.|DNA Structure
+2064|These are bacteriophages.|Viruses (Basic)
+2065|Signaling yourself is autocrine.|Cell Membrane
+2066|Each turn makes one, so one glucose gives two.|Cellular Respiration (Basic)
+2067|Chloroplasts contain grana.|Photosynthesis (Basic)
+2068|It splits lactose.|Enzymes (Basic)
+2069|Sanger sequencing reads the order of bases in DNA.|DNA & Heredity
+2070|Red blood cells last about 120 days.|Blood & Circulatory Fluids
+2071|These enzymes attach amino acids to tRNA.|Enzymes (Basic)
+2072|Amylase breaks down starch.|Carbohydrates
+2073|Two sets of chromosomes is diploid.|Meiosis
+2074|The brown recluse has a dangerous venom.|Arthropods
+2075|Endocrine signals are hormones.|Endocrine System
+2076|Kinases add phosphate groups.|Enzymes (Basic)
+2077|The oxygen gas comes from splitting water.|Photosynthesis (Basic)
+2078|Basophils release histamine.|Human Immune System (Basic)
+2079|Chromatids separate in anaphase.|Mitosis (Basic)
+2080|An earthworm is held up by fluid pressure inside its body.|Animal Kingdom
+2081|Southern blots detect DNA.|DNA & Heredity
+2082|Legume roots house nitrogen-fixing bacteria.|Carbon & Nitrogen Cycles
+2083|Sclerenchyma has thick, woody walls.|Plant Kingdom
+2084|Leftover parts are vestigial.|Evolution & Natural Selection
+2085|Mitochondria make ATP.|Mitochondria
+2086|The cerebellum coordinates movement.|Human Nervous System
+2087|One gains and the other loses: parasitism.|Symbiosis
+2088|The heart has two atria and two ventricles.|Human Circulatory System
+2089|Glial cells feed and support neurons.|Human Nervous System
+2090|Cardiac and skeletal muscle are striped.|Muscle Tissue
+2091|These are the parts of a neuron.|Human Nervous System
+2092|Collagen gives bone its flexible framework.|Human Skeletal System
+2093|The liver makes most plasma proteins.|Blood & Circulatory Fluids
+2094|Ruminants have four chambers.|Mammals
+2095|The hypothalamus keeps the body balanced.|Homeostasis
+2096|The pancreas releases insulin and glucagon.|Endocrine System
+2097|Widening blood vessels is vasodilation.|Human Circulatory System
+2098|Thrombocytes, or platelets, help blood clot.|Blood & Circulatory Fluids
+2099|Sarcomeres make up skeletal muscle.|Muscle Tissue
+2100|Beetles wear their skeleton outside.|Arthropods
+2101|Jellyfish are cnidarians.|Animal Kingdom
+2102|Erythrocytes are red blood cells.|Blood & Circulatory Fluids
+2103|The pancreas sends bicarbonate to the small intestine.|Human Digestive System
+2104|Small helpers are cofactors.|Enzymes (Basic)
+2105|Neurons meet at synapses.|Human Nervous System
+2106|Meristems are where new growth happens.|Plant Kingdom
+2107|Filtered sap from sick tobacco leaves could still spread the disease.|Viruses (Basic)
+2108|Birds pass sperm through the cloaca.|Reptiles & Birds
+2109|Glands with ducts are exocrine.|Human Body Systems
+2110|Fungi can have dikaryotic cells.|Fungi (Basic)
+2111|The gallbladder stores bile.|Human Digestive System
+2112|Stomach acid is hydrochloric acid.|Human Digestive System
+2113|Electrons move from sugar to oxygen, so these are redox reactions.|Cellular Respiration (Basic)
+2114|An autoclave sterilizes with pressurized steam.|Data & Graphs
+2115|Xylem and phloem are the two vascular tissues.|Transpiration & Plant Transport
+2116|The pancreas makes glucagon.|Endocrine System
+2117|The endocrine system uses hormones.|Endocrine System
+2118|Epithelium covers surfaces and comes from all three layers.|Human Body Systems
+2119|The tiny fingers are villi.|Human Digestive System
+2120|Same length means isometric.|Muscle Tissue
+2121|These are retroviruses.|Viruses (Basic)
+2122|Response to touch is thigmotropism.|Phototropism & Plant Responses
+2123|Ligase joins DNA's backbone.|DNA & Heredity
+2124|The all-or-none signal is the action potential.|Human Nervous System
+2125|DNA is copied in S phase.|Cell Cycle & Cancer
+2126|Schwann cells make myelin.|Human Nervous System
+2127|The outer layer is the ectoderm.|Reproductive Strategies
+2128|Sponges are Porifera.|Animal Kingdom
+2129|HIV causes AIDS.|Viruses (Basic)
+2130|Archaeopteryx had feathers along with teeth and a long bony tail.|Fossils (Basic)
+2131|These are the three parts of the small intestine.|Human Digestive System
+2132|The esophagus carries food to the stomach.|Human Digestive System
+2133|Di means two.|Carbohydrates
+2134|Ventricles pump blood out of the heart.|Human Circulatory System
+2135|Binding at another site is allosteric.|Enzymes (Basic)
+2136|Once water is removed, carbon is the largest share.|Carbon & Nitrogen Cycles
+2137|Brown fat makes heat.|Thermoregulation
+2138|This is ATP.|Energy in Living Systems
+2139|Enzymes lower the activation energy.|Enzymes (Basic)
+2140|Mineralized collagen makes bone strong.|Human Skeletal System
+2141|A harmless animal copying a dangerous one is Batesian mimicry.|Adaptations
+2142|Bacteria have ribosomes but no membrane-bound organelles.|Bacteria
+2143|A chromosome map marks where genes are.|DNA & Heredity
+2144|46 minus 2 sex chromosomes is 44.|DNA & Heredity
+2145|A very small head is microcephaly.|Viruses (Basic)
+2146|Versions of a gene are alleles.|Genetics Basics
+2147|This happens in prophase.|Mitosis (Basic)
+2148|Visible traits are the phenotype.|Genetics Basics
+2149|Human fermentation makes lactic acid.|Cellular Respiration (Basic)
+2150|Many sugars linked is a polysaccharide.|Carbohydrates
+2151|DNA is made in S phase.|Cell Cycle & Cancer
+2152|Phospholipids form the bilayer.|Cell Membrane
+2153|It adds a phosphate to glucose.|Cellular Respiration (Basic)
+2154|Saliva starts breaking down starch in the mouth.|Human Digestive System
+2155|Water and proteins make hydrogen and nitrogen plentiful.|Carbon & Nitrogen Cycles
+2156|The cell wall supports the membrane from outside.|Cell Structure
+2157|The duodenum is the first part of the small intestine.|Human Digestive System
+2158|Breaking a molecule down is catabolic.|Cellular Respiration (Basic)
+2159|Two harmful species that look alike is Mullerian mimicry.|Adaptations
+2160|One parent with identical offspring is asexual reproduction.|Reproductive Strategies
+2161|The outer layer of skin is epithelial tissue.|Human Body Systems
+2162|Gas exchange happens in the alveoli.|Human Respiratory System
+2163|Prophase, metaphase, telophase.|Mitosis (Basic)
+2164|Exchange happens through thin capillary walls.|Human Circulatory System
+2165|Two cysteines can bond sulfur to sulfur.|Protein Structure
+2166|Animals are eukaryotes.|Classification of Organisms
+2167|The thin whitish layer holds the white blood cells.|Blood & Circulatory Fluids
+2168|The citric acid cycle runs in mitochondria.|Mitochondria
+2169|An extra or missing chromosome is aneuploidy.|Genetics Basics
+2170|The middle holds only fatty tails, which have hydrogen but no oxygen or phosphorus.|Cell Membrane
+2171|The Calvin cycle takes in carbon dioxide.|Photosynthesis (Basic)
+2172|Lipids include steroid hormones and stored fat.|Lipids
+2173|Skeletal muscle is voluntary.|Muscle Tissue
+2174|Eels are bilaterally symmetrical.|Animal Kingdom
+2175|Spiders spin silk with spinnerets.|Arthropods
+2176|The respiratory system removes carbon dioxide.|Human Respiratory System
+2177|Turner syndrome has a single X.|Genetics Basics
+2178|A cross of two carriers gives 75 percent dominant.|Genetics Basics
+2179|Segmented worms are annelids.|Animal Kingdom
+2180|An extra chromosome 21 causes Down syndrome.|Genetics Basics
+2181|She gets the father's affected X, and half the time the mother's too.|Genetics Basics
+2182|One trait is a monohybrid cross.|Genetics Basics
+2183|Mitochondria and chloroplasts were once free bacteria.|Cell Structure
+2184|Hemoglobin carries oxygen.|Blood & Circulatory Fluids
+2185|The crossing point is a chiasma.|Meiosis
+2186|Smooth muscle in vessel walls changes their width.|Muscle Tissue
+2187|Both are intermediate filaments.|Cell Structure
+2188|Animals with this kind of egg are amniotes.|Classification of Organisms
+2189|An egg-laying mammal is a monotreme.|Mammals
+2190|Programmed death is apoptosis.|Cell Cycle & Cancer
+2191|Each gamete gets one allele of each pair: segregation.|Genetics Basics
+2192|Glycolysis is in the cytoplasm.|Cellular Respiration (Basic)
+2193|Transfer RNA brings amino acids.|DNA & Heredity
+2194|A and D dissolve in fat.|Lipids
+2195|Beta cells of the islets make insulin.|Endocrine System
+2196|Hemoglobin has several chains together.|Protein Structure
+2197|Eukaryotic ribosomes are bigger, and bacteria start with a form of methionine.|Classification of Organisms
+2198|Water leaves in a hypertonic solution and the membrane pulls away.|Osmosis & Diffusion (Basic)
+2199|The lysosome digests what was swallowed.|Cell Structure
+2200|Undercooked pork can carry the worm.|Animal Kingdom
+2201|Broad leaves lose too much water in a desert.|Biomes
+2202|Nitrogen gas is turned into ammonia.|Carbon & Nitrogen Cycles
+2203|Lacteals are lymph vessels.|Human Body Systems
+2204|The hypothalamus controls body temperature.|Thermoregulation
+2205|A pairs with T.|DNA Structure
+2206|Only some archaea make methane this way.|Classification of Organisms
+2207|Homologs pair up in prophase I.|Meiosis
+2208|Frogs have two atria and one ventricle.|Fish & Amphibians
+2209|Elastin is in connective tissue.|Human Body Systems
+2210|One from each parent: two.|Genetics Basics
+2211|Of these, only the Krebs cycle releases carbon dioxide.|Cellular Respiration (Basic)
+2212|Joints are lubricated by synovial fluid.|Human Skeletal System
+2213|A cell signaling itself is autocrine.|Cell Membrane
+2214|Light-driven ATP making happens in chloroplasts.|Photosynthesis (Basic)
+2215|DNA polymerases build new DNA.|DNA Structure
+2216|Lined up in the middle is metaphase.|Mitosis (Basic)
+2217|Albumin is too big to pass easily.|Human Body Systems
+2218|The hip is a ball-and-socket joint.|Human Skeletal System
+2219|Walking slowly has no number.|Data & Graphs
+2220|The body makes more white blood cells.|Human Immune System (Basic)
+2221|FAD comes from riboflavin, a B vitamin.|Enzymes (Basic)
+2222|Moving a group within a molecule is isomerization.|Enzymes (Basic)
+2223|The spinal cord handles reflexes.|Human Nervous System
+2224|Blood from the body enters the right atrium.|Human Circulatory System
+2225|Hair keratin, milk casein and insulin are all proteins.|Protein Structure
+2226|DNA wrapped on histones forms chromosomes.|DNA Structure
+2227|A pinhole that blocks blur means confocal.|Cell Theory
+2228|Lizards are chordates.|Classification of Organisms
+2229|The open ocean is huge and tide zones are well mixed with air, but the open ocean holds little plant mass.|Biomes
+2230|Operons are typical of bacteria.|DNA & Heredity
+2231|The enzyme adds speed until heat unfolds it.|Enzymes (Basic)
+2232|A sea star is arranged around a center.|Animal Kingdom
+2233|Baro means pressure.|Homeostasis
+2234|The nuclei re-form in telophase.|Mitosis (Basic)
+2235|Fibroblasts make collagen.|Human Body Systems
+2236|Together the lungs outweigh the others.|Human Body Systems
+2237|Roots and leaves are organs. Tracheids are cells.|Plant Kingdom
+2238|Living in different places is habitat isolation.|Evolution & Natural Selection
+2239|Glycolysis makes pyruvate, ATP and NADH.|Cellular Respiration (Basic)
+2240|Woese identified the Archaea.|Classification of Organisms
+2241|Teeth that are all alike are homodont.|Fish & Amphibians
+2242|Kinases phosphorylate.|Protein Structure
+2243|Thick peptidoglycan holds the stain.|Bacteria
+2244|X-rays scattering from crystals reveal the shape.|Protein Structure
+2245|Chromatids reach the poles later, in anaphase.|Mitosis (Basic)
+2246|In corn and other monocots, the endosperm is a big store of starch.|Plant Reproduction
+2247|Charged arginine likes water. The others avoid it.|Protein Structure
+2248|With no nucleus, both steps happen at once.|Bacteria
+2249|Seaweed anchors with a holdfast.|Protists (Basic)
+2250|Dinosaurs died out at the end of the Cretaceous.|Geologic Time (Basic)
+2251|The ulnar nerve runs past the elbow.|Human Nervous System
+2252|Homo habilis is extinct.|Data & Graphs
+2253|Protons pile up inside the thylakoid.|Photosynthesis (Basic)
+2254|The Calvin cycle runs in chloroplasts.|Photosynthesis (Basic)
+2255|Water channels are aquaporins.|Cell Membrane
+2256|Vitamin C is needed to build collagen.|Human Body Systems
+2257|Seven helices means a G protein-coupled receptor.|Cell Membrane
+2258|One gene controlling another's effect is epistasis.|Genetics Basics
+2259|Transcription factors bind DNA to control genes.|DNA & Heredity
+2260|These are keratins.|Protein Structure
+2261|A codon is three bases.|DNA & Heredity
+2262|Stamens make pollen.|Plant Reproduction
+2263|The hypothalamus keeps the body steady.|Homeostasis
+2264|Down and Turner involve wrong chromosome numbers.|Genetics Basics
+2265|Zooplankton eat phytoplankton.|Ecosystems & Food Webs
+2266|Arteries carry the pulse.|Human Circulatory System
+2267|Smell receptors are in the nose.|Sensory Systems
+2268|Bacteria split by binary fission.|Bacteria
+2269|Beta cells release insulin.|Endocrine System
+2270|Root tips grow by mitosis.|Mitosis (Basic)
+2271|Hormone makers belong to the endocrine system.|Endocrine System
+2272|Soil remains, so it is secondary succession.|Ecological Succession
+2273|A few founders carrying a different mix is the founder effect.|Evolution & Natural Selection
+2274|15 beats x 6 = 90 per minute.|Human Circulatory System
+2275|These are index fossils.|Fossils (Basic)
+2276|Viruses have genes but no ribosomes.|Viruses (Basic)
+2277|The pericardium surrounds the heart.|Human Circulatory System
+2278|This is the endosymbiotic theory.|Cell Theory
+2279|Some need boosters. Vaccines also work against bacteria and do not cause autism.|Human Immune System (Basic)
+2280|Ginkgo has seeds without fruit.|Plant Kingdom
+2281|Sponges have choanocytes.|Animal Kingdom
+2282|A blend is incomplete dominance.|Genetics Basics
+2283|These are bacteriophages.|Viruses (Basic)
+2284|Temperature and sugar control push back to normal. Clotting builds on itself.|Homeostasis
+2285|Gene versions are alleles.|Genetics Basics
+2286|Bacteria have walls and ribosomes but no nucleus or mitochondria.|Bacteria
+2287|No backbone means invertebrate.|Animal Kingdom
+2288|Cells with nuclei are eukaryotic.|Cell Structure
+2289|Antibiotics do not work on viruses.|Viruses (Basic)
+2290|Water and heat break and remake hydrogen bonds.|Protein Structure
+2291|Glucose is a sugar.|Carbohydrates
+2292|Rapid spread into empty niches is adaptive radiation.|Evolution & Natural Selection
+2293|Flowering plants are by far the most diverse.|Plant Kingdom
+2294|Disease and predation hit harder in crowds. Disasters do not depend on crowding.|Population Dynamics
+2295|False feet are pseudopodia.|Protists (Basic)
+2296|Three quarters of 24 is 18.|Genetics Basics
+2297|Growing regions are meristems.|Plant Kingdom
+2298|Phylum, class, family, genus.|Classification of Organisms
+2299|MS damages myelin.|Human Nervous System
+2300|Plaques and tangles mark Alzheimer's disease.|Human Nervous System
+2301|Birds descend from dinosaurs.|Reptiles & Birds
+2302|Osmosis needs no energy.|Osmosis & Diffusion (Basic)
+2303|Spiders eat plant eaters. Grasshoppers and deer eat plants.|Ecosystems & Food Webs
+2304|A barrier to breeding is reproductive isolation.|Evolution & Natural Selection
+2305|Archaea are single cells, some make their own food, and they lack peptidoglycan.|Classification of Organisms
+2306|Honeybees waggle to share where food is.|Animal Behavior
+2307|The large intestine takes back water.|Human Digestive System
+2308|A stroke is a blocked or burst vessel in the brain.|Human Circulatory System
+2309|Yeast is a sac fungus.|Fungi (Basic)
+2310|A root and fungus partnership is a mycorrhiza.|Symbiosis
+2311|The palisade layer does most photosynthesis.|Photosynthesis (Basic)
+2312|Myosin pulls on actin.|Muscle Tissue
+2313|Amphibians breathe through moist skin.|Fish & Amphibians
+2314|Both are the liquid part of blood.|Blood & Circulatory Fluids
+2315|The larynx is part of the airway.|Human Digestive System
+2316|Rod-shaped means bacillus.|Bacteria
+2317|Thyroxine contains iodine.|Endocrine System
+2318|Ears and noses are shaped by cartilage.|Human Skeletal System
+2319|Lobsters and ants have outer skeletons. Tuna have inner ones.|Arthropods
+2320|Tanning lamps give off ultraviolet light.|Cell Cycle & Cancer
+2321|Only mosses lack vascular tissue.|Plant Kingdom
+2322|Plague spreads from rodents and fleas.|Bacteria
+2323|Tetanus is bacterial.|Viruses (Basic)
+2324|The sounds are valves closing.|Human Circulatory System
+2325|The glands get rid of extra salt.|Adaptations
+2326|Thick-walled dead support cells are sclerenchyma.|Plant Kingdom
+2327|Insects breathe through spiracles.|Arthropods
+2328|Nicotine acts like acetylcholine.|Human Nervous System
+2329|Dopamine is turned into norepinephrine.|Human Nervous System
+2330|Moving toward or from light is phototaxis.|Phototropism & Plant Responses
+2331|The attached form is a polyp.|Animal Kingdom
+2332|Dinoflagellates cause red tides.|Protists (Basic)
+2333|Skin is rich in keratin.|Protein Structure
+2334|The dormant survival form is an endospore.|Bacteria
+2335|AB has no anti-A or anti-B antibodies.|Blood & Circulatory Fluids
+2336|It must have oxygen: an obligate aerobe.|Cellular Respiration (Basic)
+2337|Protostome means mouth first.|Animal Kingdom
+2338|A dummy treatment is a placebo.|Data & Graphs
+2339|It makes the kidneys save water.|Endocrine System
+2340|Cristae belong to mitochondria.|Photosynthesis (Basic)
+2341|The scraping tongue is the radula.|Animal Kingdom
+2342|These are retroviruses.|Viruses (Basic)
+2343|The dark center wood is heartwood.|Transpiration & Plant Transport
+2344|The brown bear is Ursus arctos.|Classification of Organisms
+2345|Three cone types give color vision.|Sensory Systems
+2346|Together with the midbrain they form the brainstem.|Human Nervous System
+2347|The sympathetic division speeds things up.|Human Nervous System
+2348|The carpal tunnel is in the wrist.|Human Skeletal System
+2349|Elephants are placental mammals, while echidnas and parrots lay eggs.|Mammals
+2350|Different songs are a difference in behavior.|Evolution & Natural Selection
+2351|The allantois collects waste.|Reptiles & Birds
+2352|Brain ventricles hold cerebrospinal fluid.|Human Nervous System
+2353|Viral DNA hidden in a bacterium is a prophage.|Viruses (Basic)
+2354|The gizzard grinds food.|Animal Kingdom
+2355|Monocots have parallel veins, fibrous roots and scattered bundles.|Plant Kingdom
+2356|This is an amniotic egg.|Reptiles & Birds
+2357|Muscle and the circulatory system come from mesoderm.|Reproductive Strategies
+2358|Different species cannot produce fertile offspring.|Classification of Organisms
+2359|Humans remove nitrogen mainly as urea.|Human Body Systems
+2360|Restriction enzymes cut at set sequences.|DNA & Heredity
+2361|Humans are hominids.|Classification of Organisms
+2362|Opiates act like endorphins.|Human Nervous System
+2363|All three statements are correct.|Classification of Organisms
+2364|Flowering plants are angiosperms.|Plant Kingdom
+2365|Diatoms have glassy silica walls.|Protists (Basic)
+2366|This is anaphylaxis.|Human Immune System (Basic)
+2367|Red cells are made in bone marrow.|Blood & Circulatory Fluids
+2368|Coenzyme A carries the acetyl group.|Cellular Respiration (Basic)
+2369|Sharks and rays have cartilage skeletons.|Fish & Amphibians
+2370|Anthocyanins give reds and blues.|Plant Kingdom
+2371|These layers are the meninges.|Human Nervous System
+2372|Canines are for tearing.|Human Digestive System
+2373|All three need two copies of the allele.|Genetics Basics
+2374|The hypothalamus links nerves and hormones.|Endocrine System
+2375|Only sleeping sickness is protist. Botulism is bacterial and Zika is viral.|Protists (Basic)
+2376|They copy testosterone.|Endocrine System
+2377|Stimulus, transduction, transmission, interpretation.|Sensory Systems
+2378|Passive movement through proteins is facilitated diffusion.|Osmosis & Diffusion (Basic)
+2379|Dark moths hid better on sooty trees.|Natural Selection
+2380|Insects alone outnumber plant species.|Biodiversity & Extinction
+2381|The occipital lobe handles vision.|Human Nervous System
+2382|Atria receive blood.|Human Circulatory System
+2383|Adding one base shifts the reading frame.|DNA & Heredity
+2384|Neurons send electrical signals.|Human Nervous System
+2385|Transcription starts at promoters.|DNA & Heredity
+2386|Ureters carry urine to the bladder.|Human Body Systems
+2387|Four fused rings are the mark of steroids.|Lipids
+2388|Mushrooms are living.|Ecosystems & Food Webs
+2389|Fungus and root both benefit.|Symbiosis
+2390|The three organs are roots, stems and leaves.|Plant Kingdom
+2391|Stomach and arteries have smooth muscle.|Muscle Tissue
+2392|The right ventricle pumps to the lungs.|Human Circulatory System
+2393|Light reactions make ATP and NADPH.|Photosynthesis (Basic)
+2394|The earliest fish had armor and no jaws.|Fossils (Basic)
+2395|More prey lets predators grow, which then cuts the prey, and the cycle repeats.|Population Dynamics
+2396|Potatoes came from the Americas and can stay in the ground.|Plant Kingdom
+2397|E. coli is the standard lab bacterium.|Bacteria
+2398|Wood is xylem.|Transpiration & Plant Transport
+2399|Pellagra comes from too little niacin.|Human Digestive System
+2400|The nucleolus builds ribosomes.|Cell Structure
+2401|Flowers evolved along with insects.|Plant Reproduction
+2402|RNA uses uracil.|DNA Structure
+2403|Hair protein is made of amino acids, whose bonds are changed.|Protein Structure
+2404|Rusts and smuts are fungi.|Fungi (Basic)
+2405|Penicillin stops the cell wall from being built.|Bacteria
+2406|Silva means forest.|Plant Kingdom
+2407|The mother carries one affected X, so a son has a half chance.|Genetics Basics
+2408|A mutation is a change in DNA.|DNA & Heredity
+2409|The tick benefits and the deer is harmed.|Symbiosis
+2410|The liquid of unclotted blood is plasma.|Blood & Circulatory Fluids
+2411|Uvula, esophagus, duodenum, jejunum, ileum.|Human Digestive System
+2412|The cerebellum coordinates walking.|Human Nervous System
+2413|From outside in: epidermis, cortex, endodermis, xylem.|Transpiration & Plant Transport
+2414|Arthro means joint and itis means inflammation.|Human Skeletal System
+2415|It copies RNA back into DNA.|Enzymes (Basic)
+2416|The aorta carries oxygen-rich blood out of the heart.|Human Circulatory System
+2417|T is 15, so A is 15. The remaining 70 splits into 35 G and 35 C.|DNA Structure
+2418|Half of the 32 adult teeth are in the lower jaw.|Human Digestive System
+2419|The membrane is flexible, not rigid.|Cell Membrane
+2420|Photosynthesis released the oxygen.|Photosynthesis (Basic)
+2421|Gymnosperm means naked seed.|Plant Kingdom
+2422|Freud's three parts were id, ego and superego.|Human Nervous System
+2423|Obesity raises the risk of type 2 diabetes.|Homeostasis
+2424|Anthers make pollen.|Plant Reproduction
+2425|Round is coccus, rod is bacillus, spiral is spirillum.|Bacteria
+2426|Anopheles mosquitoes spread malaria.|Protists (Basic)
+2427|The spleen filters out old and damaged red cells.|Blood & Circulatory Fluids
+2428|The names count the seed leaves.|Plant Kingdom
+2429|The thymus sits behind the sternum and trains T cells.|Human Immune System (Basic)
+2430|Actin and myosin make muscles contract.|Muscle Tissue
+2431|Adding one base shifts everything after it.|DNA & Heredity
+2432|Lister introduced antiseptic surgery.|Cell Theory
+2433|Keeping conditions steady is homeostasis.|Homeostasis
+2434|Lacrimal glands make tears.|Sensory Systems
+2435|Rods and cones are in the retina.|Sensory Systems
+2436|Cellular respiration releases the energy.|Cellular Respiration (Basic)
+2437|Very little rain means desert.|Biomes
+2438|Viruses are far too small for light microscopes.|Viruses (Basic)
+2439|Transcribe, move to the cytoplasm, then translate.|DNA & Heredity
+2440|The cardiovascular system moves blood.|Human Circulatory System
+2441|Both alleles showing is codominance.|Genetics Basics
+2442|DNA and RNA are nucleic acids.|DNA Structure
+2443|The Eustachian tube joins the ear to the throat.|Sensory Systems
+2444|A lobster is bilateral.|Animal Kingdom
+2445|Pharynx, larynx, then bronchi.|Human Respiratory System
+2446|Nearly all species that ever lived are gone.|Biodiversity & Extinction
+2447|Chemical tags on histones control which genes are read.|DNA & Heredity
+2448|DNA is copied earlier, in S phase.|Mitosis (Basic)
+2449|Leaves make sugar in summer.|Transpiration & Plant Transport
+2450|Cowpox protected against smallpox.|Viruses (Basic)
+2451|Trilobites appeared in the Cambrian.|Geologic Time (Basic)
+2452|A two-part name is genus and species.|Classification of Organisms
+2453|Golden rice provides vitamin A.|DNA & Heredity
+2454|Endospores survive extreme heat.|Bacteria
+2455|The semicircular canals sense balance.|Sensory Systems
+2456|Fluorine, as fluoride, strengthens teeth.|Human Skeletal System
+2457|Meiosis makes gametes.|Meiosis
+2458|Algae and other protists do much of the ocean's photosynthesis.|Protists (Basic)
+2459|The mutation changes hemoglobin.|Genetics Basics
+2460|The other cones make pollen.|Plant Reproduction
+2461|White blood cells defend the body.|Human Immune System (Basic)
+2462|Vitamin D helps absorb calcium.|Endocrine System
+2463|These messengers are neurotransmitters.|Human Nervous System
+2464|Blood from the lungs enters the left atrium.|Human Circulatory System
+2465|Animal cells have no cell wall.|Bacteria
+2466|Both ventricles contract together.|Human Circulatory System
+2467|Eggs are made in the ovaries.|Meiosis
+2468|A change that increases itself is positive feedback.|Homeostasis
+2469|This is photosynthesis.|Photosynthesis (Basic)
+2470|Dead material from every level feeds detritivores.|Decomposition & Nutrient Cycling
+2471|Water moved across the membrane by osmosis.|Osmosis & Diffusion (Basic)
+2472|Type O can receive only type O.|Blood & Circulatory Fluids
+2473|This big change is metamorphosis.|Arthropods
+2474|Skin is the largest organ.|Human Body Systems
+2475|Two matching alleles is homozygous.|Genetics Basics
+2476|Alveoli are in the lungs.|Human Respiratory System
+2477|Protein catalysts are enzymes.|Enzymes (Basic)
+2478|Similar cells working together form a tissue.|Human Body Systems
+2479|Type 1 diabetes means too little insulin.|Endocrine System
+2480|Viruses have no walls or ribosomes, so block genome copying.|Viruses (Basic)
+2481|Axons and dendrites belong to neurons.|Human Nervous System
+2482|Both appeared in the Mesozoic.|Geologic Time (Basic)
+2483|Chromosomes are in the nucleus.|Cell Structure
+2484|The carbon comes from carbon dioxide.|Photosynthesis (Basic)
+2485|Many species dying quickly is a mass extinction.|Biodiversity & Extinction
+2486|Earthworms crawl with waves of muscle.|Animal Kingdom
+2487|This is natural selection.|Natural Selection
+2488|The iris widens and narrows the pupil.|Sensory Systems
+2489|Glycolysis starts with glucose.|Cellular Respiration (Basic)
+2490|Parkinson's kills dopamine neurons.|Human Nervous System
+2491|Kidneys make urine.|Human Body Systems
+2492|Aerobic respiration gives far more ATP.|Cellular Respiration (Basic)
+2493|One animal eating another is predation.|Ecosystems & Food Webs
+2494|Marsupials have a simple placenta and eutherians a full one. Monotremes lay eggs.|Mammals
+2495|The retina catches light.|Sensory Systems
+2496|This is reverse transcriptase.|Viruses (Basic)
+2497|Ribosomes are RNA and protein.|Cell Structure
+2498|The pancreas makes amylase and can leak it when damaged.|Human Digestive System
+2499|Resistance evolving has been watched directly.|Natural Selection
+2500|Iron particles may act like a compass.|Animal Behavior
+2501|Myelin makes signals travel faster.|Human Nervous System
+2502|Splitting in two is fission.|Bacteria
+2503|The axon carries signals away.|Human Nervous System
+2504|Crossing over happens in prophase I.|Meiosis
+2505|These are organelles.|Cell Structure
+2506|The Cretaceous ended with the dinosaur extinction.|Geologic Time (Basic)
+2507|Archaeopteryx is linked to the birds.|Fossils (Basic)
+2508|The triceps straightens the arm.|Muscle Tissue
+2509|The new copy is a sister chromatid.|Mitosis (Basic)
+2510|Harmful species that look alike show Mullerian mimicry.|Adaptations
+2511|Ants live in highly social colonies.|Animal Behavior
+2512|The medulla controls heartbeat and breathing.|Human Nervous System
+2513|Down syndrome is an extra chromosome 21.|Genetics Basics
+2514|Fish that keep mixing are not separated.|Evolution & Natural Selection
+2515|The sympathetic system handles stress.|Human Nervous System
+2516|Homologous pairs separate in anaphase I.|Meiosis
+2517|Visible light and lenses make a light microscope.|Cell Theory
+2518|Squid body fluids are about as salty as seawater.|Osmosis & Diffusion (Basic)
+2519|Gram staining sorts bacteria.|Bacteria
+2520|The eardrum passes sound inward.|Sensory Systems
+2521|An early stop codon cuts the protein short.|DNA & Heredity
+2522|One primary spermatocyte makes four sperm.|Meiosis
+2523|The stomach wall is smooth muscle.|Muscle Tissue
+2524|A cold conifer forest is taiga.|Biomes
+2525|The third type is cardiac muscle.|Muscle Tissue
+2526|Bright stripes warn of a sting.|Adaptations
+2527|Rhizobium fixes nitrogen.|Carbon & Nitrogen Cycles
+2528|Nearsightedness is corrected with a concave lens.|Sensory Systems
+2529|The cochlea turns sound into nerve signals.|Sensory Systems
+2530|Adenine pairs with thymine or uracil.|DNA Structure
+2531|Cnidarians are radially symmetrical.|Animal Kingdom
+2532|Shelled animals, then fish, then amphibians.|Geologic Time (Basic)
+2533|Breaking and reassembling is shotgun sequencing.|DNA & Heredity
+2534|Mosses lack vascular tissue.|Plant Kingdom
+2535|Both carry away nitrogen.|Human Body Systems
+2536|Mules are sterile, so no hybrid population builds up.|Evolution & Natural Selection
+2537|Both gaining is mutualism.|Symbiosis
+2538|Fertilization usually happens in the fallopian tube.|Reproductive Strategies
+2539|Favoring one extreme is directional selection.|Natural Selection
+2540|Heart and smooth muscle run automatically.|Muscle Tissue
+2541|Knees bend like a hinge.|Human Skeletal System
+2542|Coral skeletons are calcium carbonate.|Animal Kingdom
+2543|The two haploid cells are gametes.|Meiosis
+2544|A phosphate group is split off.|Energy in Living Systems
+2545|Antihistamines block histamine.|Human Immune System (Basic)
+2546|It was mainly a burst of new animals.|Geologic Time (Basic)
+2547|Plasmids come mostly from bacteria.|Bacteria
+2548|The adrenal glands make both.|Endocrine System
+2549|Cellulose is a chain of glucose.|Carbohydrates
+2550|Two yellow parents could both carry green, so none is always true.|Genetics Basics
+2551|The brain and spinal cord form the central nervous system.|Human Nervous System
+2552|A thin pointed beak suits catching insects.|Adaptations
+2553|Thigmo means touch.|Phototropism & Plant Responses
+2554|Three fatty acids make a triglyceride.|Lipids
+2555|The webbing cells die on purpose.|Cell Cycle & Cancer
+2556|Slugs and octopuses are both mollusks.|Animal Kingdom
+2557|One X chromosome is switched off.|DNA & Heredity
+2558|Yeast infection and ringworm are fungal. Tuberculosis is bacterial.|Fungi (Basic)
+2559|Their skeletons are cartilage.|Fish & Amphibians
+2560|Chromatids join at the centromere, and fibers attach at kinetochores.|Mitosis (Basic)
+2561|The first reptiles appeared in the Carboniferous.|Geologic Time (Basic)
+2562|The medulla runs the cough reflex.|Human Nervous System
+2563|Ciliary muscles change the lens shape.|Sensory Systems
+2564|Fight or flight does all three.|Human Nervous System
+2565|Three cone types give color vision.|Sensory Systems
+2566|All three statements are correct.|Carbohydrates
+2567|The light reactions make NADPH.|Photosynthesis (Basic)
+2568|Right ventricle, pulmonary vein, then left atrium.|Human Circulatory System
+2569|Kinases move phosphate groups.|Enzymes (Basic)
+2570|Fat-based hormones do not dissolve well in water.|Endocrine System
+2571|One copy causes Huntington's disease.|Genetics Basics
+2572|She gets O from one parent and A or B from the other.|Genetics Basics
+2573|The hypothalamus sets body temperature.|Thermoregulation
+2574|A half and half result means one parent is homozygous. Which color dominates is unknown.|Genetics Basics
+2575|The openings are stomata.|Transpiration & Plant Transport
+2576|They stop new viruses from breaking free.|Viruses (Basic)
+2577|These are index fossils.|Fossils (Basic)
+2578|Three bases add one amino acid without shifting the frame.|DNA & Heredity
+2579|Barbs cling to fur.|Plant Reproduction
+2580|15 of 60 is one quarter, so 200 is a quarter of 800.|Ratios & Proportions
+2581|These are made of keratin.|Protein Structure
+2582|The filament holds the anther, not the pistil.|Plant Reproduction
+2583|Cutting RNA in different ways is alternative splicing.|DNA & Heredity
+2584|Myofibrils are chains of sarcomeres.|Muscle Tissue
+2585|Shedding the outer skeleton is molting.|Arthropods
+2586|Homologs swap pieces by crossing over.|Meiosis
+2587|Animal cells have no cell wall.|Cell Structure
+2588|The DNA is the same, but which genes are used differs.|DNA & Heredity
+2589|Changes in DNA are mutations.|DNA & Heredity
+2590|These are bacteriophages.|Viruses (Basic)
+2591|Sharp canines suit a meat eater.|Adaptations
+2592|The retina detects light.|Sensory Systems
+2593|Guanine and adenine are both purines.|DNA Structure
+2594|Kelp is a brown alga, which is a protist.|Protists (Basic)
+2595|Mammary glands make milk.|Mammals
+2596|Some are eukaryotes, some have sex, and they feed in different ways.|Classification of Organisms
+2597|Halo means salt.|Adaptations
+2598|Together they form the brainstem.|Human Nervous System
+2599|Germinating seeds need to breathe.|Plant Reproduction
+2600|Antibodies belong to adaptive immunity.|Human Immune System (Basic)
+2601|A fatty acid is not built from repeating monomers.|Lipids
+2602|Half the offspring of two carriers are carriers.|Genetics Basics
+2603|Insects breathe through these tubes.|Arthropods
+2604|The soil survives, so plants can start again quickly.|Ecological Succession
+2605|This is the cytoskeleton.|Cell Structure
+2606|The third base often can change without changing the amino acid.|DNA & Heredity
+2607|Both are long sugar chains.|Carbohydrates
+2608|Bonding with the first thing seen is imprinting.|Animal Behavior
+2609|Pepsin starts digesting protein.|Human Digestive System
+2610|Helping others at your own cost is altruism.|Animal Behavior
+2611|Introns are cut out.|DNA & Heredity
+2612|All land plants, including mosses, protect their embryos.|Plant Kingdom
+2613|The openings are stomata.|Transpiration & Plant Transport
+2614|Sensory, interneuron, then motor.|Human Nervous System
+2615|A phosphate group switches the proteins on.|Protein Structure
+2616|All three get stronger in crowds.|Population Dynamics
+2617|G1, S and G2 make up interphase.|Cell Cycle & Cancer
+2618|The SA node is in the right atrium.|Human Circulatory System
+2619|Erythropoietin boosts red blood cell production.|Blood & Circulatory Fluids
+2620|Sulfur marks protein, which stays outside the bacteria.|Viruses (Basic)
+2621|The proteasome breaks proteins down.|Protein Structure
+2622|Surfactant keeps the alveoli from collapsing.|Human Respiratory System
+2623|Signals carried by blood are endocrine.|Endocrine System
+2624|Cambrian explosion, then mammals, then flowers.|Geologic Time (Basic)
+2625|It describes the plasma membrane.|Cell Membrane
+2626|T cells are shown short pieces of protein.|Human Immune System (Basic)
+2627|A crash that leaves few survivors is a bottleneck.|Evolution & Natural Selection
+2628|The beetle gains and the buffalo is unaffected.|Symbiosis
+2629|The ovaries make eggs.|Reproductive Strategies
+2630|RNA polymerase transcribes DNA.|Enzymes (Basic)
+2631|The end caps are telomeres.|DNA Structure
+2632|Different flowering seasons is isolation by time.|Evolution & Natural Selection
+2633|This is photosynthesis.|Photosynthesis (Basic)
+2634|Only ribosomes are in both.|Cell Structure
+2635|The pump uses ATP, so it is active transport.|Cell Membrane
+2636|Decarboxylation releases carbon dioxide.|Cellular Respiration (Basic)
+2637|The genus is the first part of the name.|Classification of Organisms
+2638|The limit is the carrying capacity.|Population Dynamics
+2639|The Golgi modifies proteins before export.|Cell Structure
+2640|Influenza is a virus.|Viruses (Basic)
+2641|Animals that stay put often filter food from water.|Animal Kingdom
+2642|Learning the home stream early is imprinting.|Animal Behavior
+2643|Their oily parts are held in the oily middle of the membrane.|Cell Membrane
+2644|Exchange happens in capillaries.|Human Circulatory System
+2645|Ribosomes read mRNA.|Cell Structure
+2646|The substrate binds at the active site.|Enzymes (Basic)
+2647|One sickle allele helps protect against malaria.|Natural Selection
+2648|Restriction enzymes cut DNA at set sites.|DNA & Heredity
+2649|Nitrogen bubbles out when pressure drops too fast.|Blood & Circulatory Fluids
+2650|Programmed cell death is apoptosis.|Cell Cycle & Cancer
+2651|Cristae are folds inside mitochondria.|Mitochondria
+2652|Water pressing on the wall is turgor pressure.|Osmosis & Diffusion (Basic)
+2653|The hypothalamus controls temperature.|Thermoregulation
+2654|The lens comes from ectoderm.|Reproductive Strategies
+2655|Zooplankton eat the producers.|Ecosystems & Food Webs
+2656|The swim bladder adjusts buoyancy.|Fish & Amphibians
+2657|Integrins link cells to the matrix.|Cell Membrane
+2658|Sharks and rays are cartilaginous fish. Hagfish are not.|Fish & Amphibians
+2659|Without enough oxygen, muscles make lactic acid.|Cellular Respiration (Basic)
+2660|The blastocyst implants.|Reproductive Strategies
+2661|Ethylene gas ripens fruit.|Phototropism & Plant Responses
+2662|A one-base difference is a single nucleotide polymorphism.|DNA & Heredity
+2663|It makes DNA from RNA, the reverse of the usual flow.|DNA & Heredity
+2664|Antihistamines calm allergic reactions.|Human Immune System (Basic)
+2665|Smallpox was wiped out by vaccination.|Viruses (Basic)
+2666|The cell waits until its DNA is fully copied.|Cell Cycle & Cancer
+2667|Runners make new plants without seeds.|Plant Reproduction
+2668|Weather and fire act regardless of crowding.|Population Dynamics
+2669|Day-active animals are diurnal.|Animal Behavior
+2670|Down traps warm air.|Reptiles & Birds

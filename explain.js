@@ -1,8 +1,8 @@
 // Answer explanations: the "WHY?" box under an answer.
 //
-// The text lives in /explanations/<level>-<subject>.json, one file per level
-// and subject so a session only downloads what it needs. Those files are built
-// by tools/build-explanations.js. Each question is looked up by a hash of its
+// The text lives in /explanations/<level>-<subject>/<0-7>.json: each level and
+// subject is split into small files so showing one explanation stays fast.
+// Those files are built by tools/build-explanations.js. Each question is looked up by a hash of its
 // text, so moving questions around in question.js can't mix explanations up.
 (function (root) {
   // cyrb53: a small, fast string hash. The build script checks for collisions.
@@ -17,6 +17,10 @@
     b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
     return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
   }
+
+  // Which of a subject's files holds the question with this hash.
+  const PARTS = 8;
+  const partOf = id => parseInt(id.slice(-3), 36) % PARTS;
 
   // Pages that have loaded a bank (bank.js) can look a question up in it. Saved copies
   // (review queue, saved list) may be missing their level or hold an answer
@@ -35,9 +39,9 @@
   }
 
   const files = {};
-  function load(level, subject) {
+  function load(level, subject, question) {
     if (!/^(MS|HS)$/.test(level) || !/^[A-Za-z]+$/.test(subject)) return Promise.resolve(null);
-    const name = level + '-' + subject;
+    const name = level + '-' + subject + '/' + partOf(hash(question));
     if (!files[name]) {
       files[name] = fetch('/explanations/' + name + '.json')
         .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -48,7 +52,7 @@
 
   // Resolves to { text, topics: [{ term, subject, level }] }, or null.
   function find(level, subject, question) {
-    return load(level, subject).then(file => {
+    return load(level, subject, question).then(file => {
       const hit = file && file.questions[hash(question)];
       if (!hit) return null;
       return {
@@ -151,7 +155,7 @@
     return wrap;
   }
 
-  const api = { levelOf, answerOf, card, recap, hash, load, find, box, topicUrl, searchUrl, reportUrl };
+  const api = { levelOf, answerOf, card, recap, hash, partOf, PARTS, load, find, box, topicUrl, searchUrl, reportUrl };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SBExplain = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,2870 @@
+ANSWERS CHANGED (390)
+
+MSBiology #487
+  Q: Name all of the following 3 organisms that belong to the phylum Cnidaria: jellyfish; sea anemones; corals
+  was: Jellyfish; corals
+  now: Jellyfish; sea anemones; corals
+
+MSBiology #606
+  Q: What is the common botanical term for the response a cell or plant has towards or away from a stimulus?
+  was: Taxis
+  now: Tropism or taxis
+
+MSBiology #672
+  Q: After taking 20 readings of the outside winter air temperature during an experiment, Kathy realizes that the first reading is more than 20% higher than all the following readings. She quickly remembers that she forgot to allow the thermometer, which was stored in a warm room, to adjust to the outside temperature. Which of the following is the most appropriate solution to her problem of what seems to be an experimental error: W) discuss the error with the other scientists and then discard the reading X) repeat the experiment, and if no other readings are unusually high she can discard the initial high reading as long as she explains why Y) repeat the experiment and average in the high reading Z) buy a new thermometer
+  was: repeat the experiment and average in the high reading
+  now: repeat the experiment, and if no other readings are unusually high she can discard the initial high reading as long as she explains why
+
+MSBiology #695
+  Q: Name all of the following 4 organisms that molt: nematode; clam; lobster; mollusk
+  was: Lobster
+  now: Nematode; lobster
+
+MSBiology #832
+  Q: In a parasitic relationship between two organisms, how many of the organisms benefit?
+  was: 0
+  now: 1
+
+MSBiology #883
+  Q: What are the two most defining features of a eukaryotic cell?
+  was: Nucleus
+  now: Nucleus and membrane-bound organelles
+
+MSBiology #966
+  Q: Which of the following choices does NOT represent a benefit of Mycorrhiza? W) Enhanced absorption of water X) Better survival of root diseases Y) Faster photosynthesis in the roots Z) Enhanced soil structure
+  was: Enhanced uptake of nitrogen
+  now: Faster photosynthesis in the roots
+
+MSBiology #981
+  Q: What are the common names of the two generally accepted families of living owls?
+  was: True
+  now: True owls and barn owls
+
+MSBiology #982
+  Q: Which of the following ocean animals lays its eggs on sandy beaches during very high tides? W) Sea turtle X) Sea star Y) Grunion Z) Sea anemone
+  was: Sea turtle
+  now: Grunion
+
+MSBiology #1144
+  Q: Which of the following junctions forms a water-tight seal? W) Gap junctions X) Plasmodesmata Y) Tight junctions Z) Adherent junctions
+  was: Adherent junctions
+  now: Tight junctions
+
+MSBiology #1185
+  Q: What plant hormone causes tree leaves to fall in the autumn?
+  was: Abscisic acid
+  now: Ethylene or ethene
+
+MSBiology #1264
+  Q: Which of the following structures keeps a plant cell from bursting when water enters it by osmosis? W) Cell wall X) Carrier protein Y) Sodium channel Z) Ribosome
+  was: Sodium channel
+  now: Cell wall
+
+MSBiology #1288
+  Q: What are the three basic shapes of bacteria?
+  was: Coccus
+  now: Coccus, bacillus, and spirillum
+
+MSBiology #1382
+  Q: Identify all of the following three parties who do NOT know which subjects are in which treatment groups in a double-blind study: 1) the subjects, 2) the investigators who give the treatments, 3) the company that prepared and coded the treatments.
+  was: 4
+  now: 1, 2
+
+MSBiology #1430
+  Q: Of the three taxonomic domains, there is evidence that two of these domains are more closely related when compared to the third domain. Which two domains are most closely related?
+  was: Eukarya
+  now: Archaea and Eukarya
+
+MSBiology #1437
+  Q: In marine biology, the acronym HAB is used to describe population increases of cyanobacteria, dinoflagellates and other similar life forms. HAB stands for what phrase?
+  was: Harmful algae
+  now: Harmful algal bloom
+
+MSBiology #1604
+  Q: Which of the following would be an example of a mycorrhizal symbiosis? W) A parasitic wasp laying eggs on a caterpillar X) A fungus growing on the roots of a pine tree and helping it take up water Y) Ants living in Acacia thorns and protecting the host plant Z) Ants that harvest honeydew from aphids feeding on plants
+  was: The bacterium Rhizobium infecting the roots of a peanut plant
+  now: A fungus growing on the roots of a pine tree and helping it take up water
+
+MSBiology #1618
+  Q: Within the chloroplast, where do the light-dependent reactions and light-independent reactions occur, respectively?
+  was: Thylakoid membranes
+  now: Thylakoid membranes and stroma
+
+MSBiology #1680
+  Q: What are the two types of human cells that are haploid?
+  was: Egg
+  now: Egg and sperm
+
+MSBiology #1717
+  Q: How many nucleotide base pairs are there in the haploid human genome? W) 320,000 base pairs X) 3.2 million base pairs Y) 3.2 billion base pairs Z) 3.2 trillion base pairs
+  was: 3.2 million base pairs
+  now: 3.2 billion base pairs
+
+MSBiology #1727
+  Q: Current estimates put the ratio of bacterial cells to human cells in a typical adult closest to which of the following? W) 1 to 1 X) 10 to 1 Y) 100 to 1 Z) 1000 to 1
+  was: 1 Human cell to 10 bacterial cells
+  now: 1 to 1
+
+MSBiology #1835
+  Q: Identify all of the following four amino acids that have a nonpolar side chain: 1) Valine; 2) Isoleucine; 3) Glutamate; 4) Phenylalanine.
+  was: 1, 3, 4
+  now: 1, 2, 4
+
+MSBiology #2066
+  Q: How many molecules of ATP, or GTP, are made directly in one turn of the citric acid cycle?
+  was: ONE
+  now: 1
+
+MSBiology #2080
+  Q: Which of the following organisms has a hydrostatic skeleton? W) Human X) Earthworm Y) Fish Z) Lobster
+  was: Sea star
+  now: Earthworm
+
+MSBiology #2352
+  Q: The ventricles in the brain are filled with what fluid?
+  was: Csf
+  now: Cerebrospinal fluid or CSF
+
+MSBiology #2395
+  Q: Which of the following best describes the graphs of predator and prey populations over time in the classic predator-prey model? W) Both stay as flat lines X) They rise and fall in repeating cycles, with predator peaks coming after prey peaks Y) They have no connection to each other Z) They reach their peaks at exactly the same times
+  was: When the graph of species A has a positive slope, the graph of species B has a negative slope
+  now: They rise and fall in repeating cycles, with predator peaks coming after prey peaks
+
+MSBiology #2416
+  Q: What is the name of the only blood vessel in the human body that carries oxygen-rich blood AWAY from the heart?
+  was: Pulmonary vein
+  now: Aorta
+
+MSBiology #2530
+  Q: Which nitrogenous base pairs with thymine in DNA and with uracil in RNA?
+  was: A
+  now: Adenine or A
+
+MSBiology #2551
+  Q: What part of the nervous system consists of the spinal cord and brain?
+  was: CNS
+  now: Central nervous system or CNS
+
+MSBiology #2612
+  Q: Kate is constructing a cladogram that includes angiosperms, conifers, ferns, and mosses. Which of the following was present in the common ancestor of all four groups? W) Flowers X) Embryos protected by the parent plant Y) Vasculature Z) Seeds
+  was: Stems
+  now: Embryos protected by the parent plant
+
+MSBiology #2662
+  Q: Individuals with a thymine at position 478 in the MC1R gene will have red hair and freckles, whereas other individuals may have a cytosine at this nucleotide position. What is the term for such genetic variants that are determined by one base change?
+  was: Single nucleotide polymorphism
+  now: Single nucleotide polymorphism or SNP
+
+MSPhysics #266
+  Q: Name all of the following 4 choices that are electromagnetic radiation: radio waves; x-rays; cathode rays; visible light
+  was: All
+  now: Radio waves; x-rays; visible light
+
+MSPhysics #484
+  Q: Thomas Edison improved upon a 50-year-old idea of electric light, inventing an electric lighting system that contained all the elements necessary to make incandescent light practical, safe, and economical. Which of the following was NOT included in his inventions? W) Parallel circuit X) Safety fuse Y) Light socket with on and off switches Z) Laser
+  was: Electric generator
+  now: Laser
+
+MSPhysics #514
+  Q: The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation? W) Leaving bare iron out in the rain X) Waxing a car Y) Putting lemon juice on exposed fruit Z) Spraying paint on metal objects
+  was: Anodizing aluminum
+  now: Leaving bare iron out in the rain
+
+MSPhysics #742
+  Q: What respective base units are used in the International System of Units for each of the following four measurements: 1) length, 2) mass, 3) temperature, 4) time.
+  was: 1, 2, 3, 4
+  now: Meter, kilogram, kelvin, second
+
+MSPhysics #997
+  Q: What two common safety devices are used to cut off the electrical supply if the current becomes too great for the device being powered?
+  was: Circuit breaker
+  now: Fuse and circuit breaker
+
+MSPhysics #1030
+  Q: Kinetic energy of an object is determined by what two properties of the object?
+  was: Speed
+  now: Mass and speed
+
+MSPhysics #1041
+  Q: Identify the last names of the scientists responsible for formalizing the scientific laws related to each of the following three physical phenomena: 1) Gravity; 2) Buoyancy principle; 3) Planetary motion.
+  was: 1, 2, 3
+  now: Newton, Archimedes, Kepler
+
+MSPhysics #1303
+  Q: Satellites cannot stay in orbit for long below about 150 kilometers above Earth. Which of the following best explains why? W) Earth's gravity becomes zero below that height X) Air resistance from the atmosphere would quickly make them fall Y) Rockets cannot reach speeds high enough Z) The Moon's gravity would pull them away
+  was: At this distance, they feel minimal air resistance from Earth's atmosphere
+  now: Air resistance from the atmosphere would quickly make them fall
+
+MSChemistry #286
+  Q: Which 2 of the following 4 choices represent standard conditions when working with gases: 1 atmosphere; 273 kelvin; 25°C; 760 atmospheres
+  was: 1 Atmosphere; 25°c
+  now: 1 atmosphere; 273 kelvin
+
+MSChemistry #304
+  Q: In grams per milliliter, which of the following is closest to the density of ice: W) 0.26 X) 0.92 Y) .99 Z) 3.00
+  was: .99
+  now: 0.92
+
+MSChemistry #461
+  Q: In an isolated system, no chemical reaction can increase the total amount of which of the following? W) Heat X) Pressure Y) Entropy Z) Energy
+  was: Pressure
+  now: Energy
+
+MSChemistry #476
+  Q: The powerful permanent magnets made from neodymium also contain boron and what other metal?
+  was: Cobalt
+  now: Iron
+
+MSChemistry #538
+  Q: Name three ferromagnetic elements.
+  was: Iron, nickel, cobalt, dysprosium, plutonium, and Gadolinium
+  now: Iron, nickel, cobalt, gadolinium, and dysprosium
+
+MSChemistry #566
+  Q: Name all of the following five substances that are crystalline forms of carbon: 1) diamond, 2) soot, 3) charcoal, 4) coal, 5) graphite.
+  was: Diamond, vitreous carbon, nanofoam, graphite
+  now: Diamond, graphite
+
+MSChemistry #573
+  Q: What is the molecular formula for amazonite?
+  was: KAlSi2O2
+  now: KAlSi3O8
+
+MSChemistry #700
+  Q: Which of the following is the best example of a suspension mixture? W) A bowl of mixed fruit X) Muddy water Y) Salt water Z) An ethanol and water mixture
+  was: An oil and vinegar salad dressing
+  now: Muddy water
+
+MSChemistry #824
+  Q: Giving your answers in scientific notation to two significant figures, how many atoms of nitrogen and oxygen, respectively, are found in one mole of dinitrogen tetraoxide?
+  was: Nitrogen: 1.2 × 10^24 oxygen: 2.4 × 10^24
+  now: Nitrogen: 1.2 × 10^24; oxygen: 2.4 × 10^24
+
+MSChemistry #1111
+  Q: Given that you have one mole of each of the following three substances at 4 degrees Celsius, rank them in terms of increasing temperature change when 100 calories of energy is transferred into them: 1) Copper; 2) Nitrogen gas kept at constant volume; 3) Liquid water.
+  was: 1, 3, 2
+  now: 3, 1, 2
+
+MSEarthSpace #468
+  Q: Which of the following best describes how stalagmites in caves are formed: W) mechanical weathering X) minerals left behind by dripping water Y) melting Z) decaying
+  was: chemical weathering
+  now: minerals left behind by dripping water
+
+MSEarthSpace #488
+  Q: At which of the following locations does the number of daylight hours change the most during the year: W) the equator X) the tropics Y) the temperate middle latitudes Z) the poles
+  was: temperate, middle latitude zone
+  now: the poles
+
+MSEarthSpace #689
+  Q: Which of the following best describes what most experts believe about Homo sapiens? W) they first arose in Africa X) they arose from Neanderthals about 1 million years ago Y) they arose from apes about 20 million years ago Z) they arose from China about 2 million years ago
+  was: they arose out of Africa less than 200,000 years ago
+  now: they first arose in Africa
+
+MSEarthSpace #745
+  Q: What is the name for the highest mountain on any planet in the Solar System?
+  was: Olympus
+  now: Olympus Mons or Olympus
+
+MSEarthSpace #747
+  Q: Which of the following is NOT true about volcanoes: W) magma that flows out of a volcano is called lava X) the Ring of Fire borders the entire edge of the Pacific Ocean Basin Y) shield volcanoes are associated with hot spots Z) volcanoes are found only on land
+  was: the vast majority of volcanoes are found along the mid-oceanic ridge
+  now: volcanoes are found only on land
+
+MSEarthSpace #847
+  Q: Choosing from dawn, noon, sunset, and midnight, when will the Moon rise and set, respectively, for a star gazer in mid-northern latitudes, if the Moon's phase is a first quarter?
+  was: rise = dawn; set = sunset
+  now: rise = noon; set = midnight
+
+MSEarthSpace #875
+  Q: Thousands of rivers drain the continental United States. These rivers primarily drain into which three bodies of water?
+  was: Gulf of Mexico, Atlantic ocean
+  now: Atlantic Ocean, Pacific Ocean, and Gulf of Mexico
+
+MSEarthSpace #944
+  Q: In some regions of the U.S., sinkholes form in the bedrock when rocks are naturally dissolved by circulating ground water. Name a rock type which can dissolve, collapsing to form spaces and caverns deep underground.
+  was: Evaporite or carbonate
+  now: Limestone or dolomite or gypsum or carbonate or evaporite
+
+MSEarthSpace #963
+  Q: In kilometers and rounded to the nearest ten million, what is the average distance from the Earth to the Sun?
+  was: 150
+  now: 150 million
+
+MSEarthSpace #971
+  Q: The melting of which polar ice, which floats on the ocean, has almost no effect on sea level?
+  was: Antarctic ice sheet
+  now: Arctic sea ice or Arctic ice or Arctic
+
+MSEarthSpace #1103
+  Q: Sediment with a diameter between 2 millimeters and 4 millimeters would be classified as which of the following? W) Silt X) Granule Y) Medium sand Z) Cobble
+  was: Medium sand
+  now: Granule
+
+MSEarthSpace #1128
+  Q: Which of the following minerals is heated until it puffs up and is then used as insulation? W) Vermiculite X) Galena Y) Pyrope Z) Halite
+  was: Albite
+  now: Vermiculite
+
+MSEarthSpace #1157
+  Q: Give the name of the most frequently occurring iron-bearing oxide mineral in soil that has a characteristic yellowish brown color and often forms under cool temperatures, moist soil conditions, and in the presence of comparatively large amounts of organic matter.
+  was: Geothite
+  now: Goethite
+
+MSEarthSpace #1170
+  Q: What thin, line-shaped clouds are left behind by airplanes?
+  was: Contrails
+  now: Contrails or condensation trails
+
+MSEarthSpace #1176
+  Q: What convection-related weather phenomenon results in poleward transport of air from lower latitudes?
+  was: Polar vortex
+  now: Hadley cell
+
+MSEarthSpace #1177
+  Q: Of what mineral are the oldest crystals on Earth composed?
+  was: Zirconium silicate
+  now: Zircon or zirconium silicate
+
+MSEarthSpace #1230
+  Q: Which of the following is the approximate percentage of silica in basaltic lava? W) 50% X) 60% Y) 70% Z) 80%
+  was: 60%
+  now: 50%
+
+MSEarthSpace #1323
+  Q: Which of the following is a type of dune that forms at right angles to the wind when there is abundant sand, a lack of vegetation, and a constant wind direction? W) Barchan X) Transverse Y) Parabolic Z) Star
+  was: Barchan
+  now: Transverse
+
+MSEarthSpace #1434
+  Q: Mt Fuji is an active example of what type of volcano?
+  was: Strato
+  now: Stratovolcano or composite or strato
+
+MSEarthSpace #1449
+  Q: In the hydrologic cycle, water is lost from the Earth's surface to the atmosphere, and returned to the surface again. What are three ways water can be lost to the atmosphere?
+  was: Evaporation, sublimation, transpiration, evapotranspiration, respiration
+  now: Evaporation, transpiration, and sublimation
+
+MSEarthSpace #1455
+  Q: What are three main factors that influence wave heights?
+  was: Fetch, wind speed, wind duration, depth
+  now: Fetch, wind speed, and wind duration
+
+MSEarthSpace #1532
+  Q: Rank the following mountain chains from shortest to longest: Andes, Alps, Rocky Mountains.
+  was: Urals, Trans-Arctic, Himalayas, Andes
+  now: Alps, Rocky Mountains, Andes
+
+MSEarthSpace #1540
+  Q: What kind of tide should be expected on June 10 if the last full moon was May 21?
+  was: Spring tide
+  now: Neap tide
+
+MSEarthSpace #1655
+  Q: Which of the following is needed for sundogs to appear? W) Ice crystals in the air X) A lunar eclipse Y) A full moon Z) Aphelion
+  was: Solar eclipse
+  now: Ice crystals in the air
+
+MSEarthSpace #1740
+  Q: What interstellar clouds consist of neutral hydrogen?
+  was: Hi regions
+  now: H I regions or HI regions
+
+MSEarthSpace #1753
+  Q: What reflecting space telescope has the largest collecting area?
+  was: Hubble
+  now: James Webb Space Telescope or JWST or James Webb or Webb
+
+MSEarthSpace #1867
+  Q: What non-luminous interstellar clouds are composed of neutral atomic hydrogen?
+  was: H-one regions
+  now: H-one regions or H I regions or HI regions
+
+MSEarthSpace #1881
+  Q: Identify all of the following four rocks that would be considered well-sorted: 1) Breccia; 2) Conglomerate; 3) Shale; 4) Quartz sandstone.
+  was: 2, 3, 4
+  now: 3, 4
+
+MSEarthSpace #2076
+  Q: The Rio Tinto river in Spain is so named because of its red hue, which is derived from what abundant dissolved ion?
+  was: Iron three
+  now: Iron three or ferric iron or iron
+
+MSEarthSpace #2102
+  Q: What greenhouse gas can comprise up to 4 percent of the Earth's atmosphere?
+  was: Water
+  now: Water vapor or water
+
+MSEarthSpace #2164
+  Q: What greenhouse gas is responsible for the greatest proportion of Earth's greenhouse warming?
+  was: Water
+  now: Water vapor or water
+
+MSEarthSpace #2230
+  Q: Identify all of the following three geologic time groupings that are eras: 1) Proterozoic; 2) Oligocene; 3) Paleogene.
+  was: 1
+  now: None
+
+MSEarthSpace #2257
+  Q: Which of the following is closest to the ratio of freshwater stored as groundwater to that in glaciers and ice sheets? W) 1 to 1 X) 1 to 2 Y) 5 to 1 Z) 10 to 1
+  was: 2 to 1
+  now: 1 to 2
+
+MSEarthSpace #2290
+  Q: Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, natural gas
+  was: Coal, nuclear, hydroelectric
+  now: Natural gas, nuclear, hydroelectric
+
+MSEarthSpace #2293
+  Q: What is the name of the brightest star in the northern hemisphere of the sky?
+  was: Sirius
+  now: Arcturus
+
+MSEarthSpace #2486
+  Q: What is the term for the 3-kelvin radiation field that fills all of space?
+  was: Cmb
+  now: Cosmic microwave background or CMB
+
+MSEarthSpace #2531
+  Q: Mars's seasonal polar ice caps are primarily composed of what molecule? W) Carbon monoxide X) Carbon dioxide Y) Methane Z) Water
+  was: Carbon monoxide
+  now: Carbon dioxide
+
+MSEnergy #180
+  Q: In a typical four cycle gasoline car engine, what are the most common names for the third stage or cycle of the engine if the first cycle is the intake?
+  was: Ignition
+  now: Power or combustion or ignition
+
+MSEnergy #181
+  Q: Order the following from the least used energy source to produce electricity in the U.S.A. to the most: hydroelectricity, oil, coal, nuclear
+  was: Hydroelectricity, oil, nuclear, coal
+  now: Oil, hydroelectricity, nuclear, coal
+
+MSEnergy #208
+  Q: Contrary to popular belief, there were several inventors who contributed to the development of the light bulb. Name two.
+  was: Davy, de La rue, Edison, swan, latimer, brush, whitney, coolidge, lindsay, shepard, evans, starr, demoleyns
+  now: Edison and Swan
+
+MSEnergy #255
+  Q: Which of the following is closest to the electrical efficiency of a typical modern hydrogen fuel cell? W) 5% X) 15% Y) 55% Z) 100%
+  was: 80%
+  now: 55%
+
+MSEnergy #261
+  Q: The capacitance of a capacitor depends on all of the following EXCEPT which one? W) The area of its plates X) The distance between its plates Y) The material between its plates Z) The color of its casing
+  was: Not increase because the value of capacitance is unaffected by temperature
+  now: The color of its casing
+
+MSEnergy #280
+  Q: What is the name of the device that relies on sunshine to cook food when firewood is scarce?
+  was: Solar cooker
+  now: Solar cooker or solar oven
+
+MSEnergy #288
+  Q: What kind of energy recovery mechanism slows a hybrid vehicle by converting its kinetic energy into electric energy and storing it in a battery for later use?
+  was: Regenerative brake
+  now: Regenerative brake or regenerative braking
+
+MSEnergy #335
+  Q: A wind turbine obtains its power input by converting the force of the wind into a torque acting on the rotor blades. Name two of the three variables that affect the amount of energy transferred from the wind to the rotor.
+  was: Density of the air, rotor
+  now: Wind speed, air density, rotor area
+
+MSEnergy #358
+  Q: What is the term for a compound that is often used as an odorant to assist in the detection of natural gas?
+  was: Thiol
+  now: Thiol or mercaptan
+
+MSEnergy #377
+  Q: What is the name of the machine that turns organic waste into natural gas?
+  was: Digester
+  now: Digester or anaerobic digester or biodigester
+
+MSEnergy #486
+  Q: What is the key ingredient in corn needed to produce ethanol?
+  was: Sugar
+  now: Sugar or starch
+
+MSEnergy #565
+  Q: Other than a battery, what else will produce a direct current with no moving parts?
+  was: Thermocouples
+  now: Thermocouple or solar cell or photovoltaic cell
+
+MSEnergy #615
+  Q: Identify the maximum power point tracking algorithm that repeatedly nudges the voltage and checks whether the power rose, so it tends to oscillate around the solution point.
+  was: Perturb and observe
+  now: Perturb and observe or hill climbing
+
+MSEnergy #643
+  Q: Where does most hydropower production in the United States come from? W) Ocean waves X) Dams on large rivers Y) Small mountain streams Z) The Great Lakes
+  was: Oceanic coastal regions
+  now: Dams on large rivers
+
+MSEnergy #704
+  Q: What technology is designed to harvest energy from the thermal gradient in the oceans?
+  was: OTEC
+  now: OTEC or ocean thermal energy conversion
+
+MSEnergy #728
+  Q: What group of pollutants is formed during combustion when nitrogen and oxygen react?
+  was: NOx
+  now: NOx or nitrogen oxides
+
+MSEnergy #745
+  Q: Counting all energy use, not only electricity, which of the following alternative energy sources provides the most energy in the US? W) Wind X) Hydropower Y) Biomass Z) Solar
+  was: Hydropower
+  now: Biomass
+
+MSEnergy #788
+  Q: Rank the following heat sources in order of increasing efficiency: 1) Geothermal heat pump, 2) Electric space heater, 3) Combustion furnace.
+  was: 2, 3, 1
+  now: 3, 2, 1
+
+MSEnergy #794
+  Q: What is the term for the simultaneous production of electricity and heat, used by many industries to reduce their energy costs?
+  was: Combined heat and power
+  now: Combined heat and power or cogeneration or CHP
+
+MSEnergy #796
+  Q: What structure is formed in marine sediments when methane is under high pressure and cold temperatures?
+  was: Hydrate
+  now: Hydrate or methane hydrate or clathrate
+
+MSEnergy #809
+  Q: Identify all of the following four products that can be produced from the processing and refinement of petroleum: 1) Asphalt; 2) Paraffin; 3) Kerosene; 4) Propane.
+  was: All (1, 2, 3, 4)
+  now: All
+
+MSEnergy #818
+  Q: Which of the following areas of the United States has the most potential for geothermal energy? W) Northeast X) Southeast Y) West Z) Midwest
+  was: Northwest
+  now: West
+
+MSEnergy #839
+  Q: What are the chemical compounds used as the anode and cathode, respectively, of a standard alkaline AA battery?
+  was: Anode: zinc; cathode: manganese oxide
+  now: Zinc and manganese dioxide
+
+MSEnergy #841
+  Q: What is the name of the device that uses hydrogen as a fuel and creates an electric current with the main waste product being water?
+  was: Hydrogen fuel cell
+  now: Hydrogen fuel cell or fuel cell
+
+MSEnergy #866
+  Q: What technology incorporates both electricity production and use of waste thermal energy to provide system efficiencies above 70%?
+  was: Combined heat and power
+  now: Combined heat and power or cogeneration or CHP
+
+MSEnergy #880
+  Q: Which of the following is closest to the percentage of the Sun's power reaching Earth that is reflected back into space? W) 3 X) 30 Y) 65 Z) 90
+  was: 34
+  now: 30
+
+MSEnergy #885
+  Q: Ames Lab scientists used high-energy x-rays produced at Argonne National Lab to characterize a novel group of rare-earth solids. What user facility at Argonne National Lab was used to produce these bright x-rays?
+  was: Advanced photon source
+  now: Advanced Photon Source or APS
+
+MSEnergy #891
+  Q: Scientists across the nation use the Advanced Light Source to study the structures of various samples. At what national lab is this facility located?
+  was: Lawrence Berkeley National Lab
+  now: Lawrence Berkeley National Lab or Lawrence Berkeley or Berkeley Lab or Berkeley or LBNL
+
+MSEnergy #901
+  Q: Researchers at Brookhaven National Lab are studying quark-gluon plasma. What user facility at BNL are they using to produce this type of matter?
+  was: Relativistic heavy-ion Collider
+  now: Relativistic Heavy Ion Collider or RHIC
+
+MSEnergy #921
+  Q: The first nuclear-generated electricity in the United States was located at what DOE lab?
+  was: Argonne National Lab
+  now: Argonne National Lab or Argonne or Idaho National Lab
+
+MSEnergy #933
+  Q: Scientists at SLAC are working on improving the sensitivity of what interferometer that was responsible for the first detection of gravitational waves?
+  was: Laser interferometer gravitational-wave observatory
+  now: Laser Interferometer Gravitational-Wave Observatory or LIGO
+
+MSEnergy #957
+  Q: Researchers at Lawrence Berkley National Lab are using the Advanced Light Source to study how a group of highly porous organic materials can capture heavy metal cations and sequester them away. What is the term for this large group of compounds?
+  was: Metal-organic frameworks
+  now: Metal-organic frameworks or MOFs
+
+MSEnergy #995
+  Q: Researchers at Thomas Jefferson National Accelerator Facility have recently upgraded the Continuous Electron Beam Accelerator Facility, or CEBAF. Scientists are using CEBAF in hopes of producing new particles called hybrid mesons and studying the force that holds them together. What is the term for this force?
+  was: Strong nuclear force
+  now: Strong nuclear force or strong force or strong
+
+MSEnergy #997
+  Q: The dynamic turnover of soil microbacteria plays an important role in long-term carbon sequestration and is being studied by scientists at Argonne National Lab. Which of the following is NOT a method by which carbon is removed from the soil? W) Decomposition X) Surface erosion Y) Photosynthesis Z) Leaching into ground water
+  was: Digestion
+  now: Photosynthesis
+
+MSEnergy #1019
+  Q: Researchers at Ames Lab are using the Mossbauer effect to study metals. In this effect, a nucleus absorbs what particle without experiencing any recoil?
+  was: Photon
+  now: Photon or gamma ray
+
+MSEnergy #1029
+  Q: The Axion Dark Matter Experiment, or ADMX, has achieved a milestone: it is the first experiment to have achieved the necessary sensitivity to detect theorized dark matter particles, known as axions. What part of the galaxy is thought to be made of axions?
+  was: Galactic halo
+  now: Galactic halo or halo
+
+MSEnergy #1036
+  Q: Fermi National Lab scientists demonstrated the accuracy of a theory called quantum chromodynamics, which is primarily relevant to the interactions of what fundamental force?
+  was: Strong
+  now: Strong or strong force or strong nuclear force
+
+MSEnergy #1040
+  Q: Scientists at Pacific Northwest National Lab are studying blood samples from patients infected with what virus that causes a deadly hemorrhagic fever and is believed to naturally reside in fruit bats?
+  was: Ebola virus
+  now: Ebola virus or Ebola
+
+MSEnergy #1053
+  Q: Researchers at Ames Laboratory recently filed for two patents for a new type of refrigeration technology that could save as much as 30% in energy usage, since, rather than using a heat engine, it uses materials that cool in response to external magnetic fields. What is the term for this type of material?
+  was: Caloric
+  now: Magnetocaloric or caloric
+
+MSEnergy #1063
+  Q: Researchers at Sandia National Laboratory are enhancing artificial neural networks by taking inspiration from biology. In their new system, artificial neurons transmit a yes or no status instead of a floating-point number. This corresponds to what biological function of real neurons?
+  was: Spiking
+  now: Spiking or firing or action potential
+
+MSEnergy #1074
+  Q: Savannah River National Lab is investigating the effects of radiation on piezoelectric sensors. To do so, they are using radiation from the highest-energy part of the electromagnetic spectrum. What is the name of this type of radiation?
+  was: Gamma
+  now: Gamma or gamma ray
+
+MSEnergy #1087
+  Q: Pacific Northwest National Lab scientists are studying aerosols. Aerosols are an example of what type of mixture in which the solute and solvent are of different phases?
+  was: Suspension
+  now: Colloid or suspension
+
+MSEnergy #1118
+  Q: In order to study post-translational modifications on proteins, Pacific Northwest National Lab researchers are employing a technique that involves two steps of mass spectrometry, in which ions are fragmented between the two mass spectrometry stages. What is the general term for this type of mass spectrometry?
+  was: Ms/ms
+  now: Tandem mass spectrometry or tandem MS or MS/MS
+
+MSEnergy #1156
+  Q: Scientists at the Joint Genome Institute are studying the genomes of mosses. These plants are part of what plant division?
+  was: Bryophyta
+  now: Bryophyta or bryophytes
+
+MSEnergy #1159
+  Q: Oak Ridge National Lab scientists are studying how certain bacteria defend themselves from foreign DNA by using enzymes that cut DNA strands when they recognize a certain sequence. What is the term for these enzymes?
+  was: Restriction enzyme
+  now: Restriction enzyme or restriction endonuclease
+
+MSEnergy #1160
+  Q: Argonne National Lab researchers are observing how amino acids adhere to copper surfaces. Adhesion occurs because copper atoms bind to what negatively-charged functional group found in all amino acids?
+  was: Carboxyl
+  now: Carboxyl or carboxylate
+
+MSEnergy #1168
+  Q: Researchers at Argonne National Lab are studying the protein Nsp15, which is found in the viruses that cause SARS, MERS, and COVID-19. What subfamily are these viruses part of?
+  was: Coronavirus
+  now: Coronavirus or Orthocoronavirinae or Coronavirinae
+
+MSEnergy #1173
+  Q: Scientists at Lawrence Berkeley National Lab are studying the processes by which the brain continuously reshapes itself throughout life. What is the term for this process?
+  was: Plasticity
+  now: Plasticity or neuroplasticity
+
+MSEnergy #1189
+  Q: Researchers at Pacific Northwest National Lab are using neural networks to design energy-efficient buildings. In their neural networks, each node has a state of either 0 or 1. What biological phenomenon is the 1 state meant to represent?
+  was: Action potential
+  now: Action potential or firing
+
+MSEnergy #1192
+  Q: Scientists at Lawrence Berkeley National Lab are studying how sorghum withstands arid conditions. One adaptation is that during drought, sorghum will reduce symbiotic connections with fungi that penetrate the cortical root cells of the plant. What is the term for this structure?
+  was: Mycorrhiza
+  now: Mycorrhiza or mycorrhizae or arbuscule
+
+MSEnergy #1207
+  Q: Brookhaven National Lab scientists are using low-energy ion-scattering spectroscopy to examine the surfaces of bismuth vanadate electrodes used for the water-splitting reaction. This technique involves bombarding the analyte with atoms that consist of 2 protons, 2 neutrons, and 1 electron. What atomic species does this represent?
+  was: Helium plus
+  now: Helium ion or He+
+
+MSEnergy #1232
+  Q: Scientists supported by the Department of Energy are studying hexokinase, an enzyme that adds a phosphate group to glucose by taking it from what compound?
+  was: ATP
+  now: ATP or adenosine triphosphate
+
+MSEnergy #1238
+  Q: Scientists at Lawrence Berkeley National Lab are studying amoebas. Of what domain are amoebas a part?
+  was: Eukaryota
+  now: Eukaryota or Eukarya
+
+MSEnergy #1239
+  Q: Scientists at Pacific Northwest National Lab are studying fluorescent crystals that, when they are in close proximity to a donor chromophore, can transfer energy through dipole-dipole coupling. What is the term for this phenomenon?
+  was: Fret
+  now: FRET or Forster resonance energy transfer or fluorescence resonance energy transfer
+
+MSMath #144
+  Q: Find the length and width in meters of a rectangle with perimeter of 200 meters and maximum possible area.
+  was: Length and width = 50
+  now: Length = 50; width = 50
+
+MSMath #507
+  Q: Find the product of (x^3y) (x^2y)
+  was: x^5y
+  now: x^5y^2
+
+MSMath #636
+  Q: A farmer wants to make a square fenced-in area for his cows, with an area of 1600 square feet. He wants to have a fence post every 10 feet on the perimeter. How many fence posts will he need?
+  was: 12
+  now: 16
+
+MSMath #640
+  Q: Combine the terms in the following expression: 12xy - 4x + 6y - 20yx
+  was: -10xy - 4x + 6y
+  now: -8xy - 4x + 6y
+
+MSMath #643
+  Q: Factor the following quadratic equation: x^2 + 6x+9
+  was: (x+3)(x+3) or (x+3)^2
+  now: (x+3)^2
+
+MSMath #720
+  Q: Giving your answer in slope-intercept form, what is the equation of the line passing through the point (2, 1) that is parallel to the line with the equation 3y + 12x = 6?
+  was: y = -4x + 6
+  now: y = -4x + 9
+
+MSMath #782
+  Q: Providing your answer as a decimal to the nearest tenth, evaluate (6x + 3)/(-5x) for x = 6.
+  was: 1.3
+  now: -1.3
+
+MSMath #866
+  Q: Expressing your answer in terms of pi, simplify 4x^3 - 6(x^2 + 2) - 3 + 3x(x^2) + 6 - 8.
+  was: 7x^3 - 6x^2 - 20 + 3
+  now: 7x^3 - 6x^2 - 17
+
+MSMath #870
+  Q: Solve for a: (a - - 2)/9 = 2/3
+  was: 8
+  now: 4
+
+MSMath #911
+  Q: What is the equation of the axis of symmetry for the parabola: y = 2x^2 - 3x - 5?
+  was: x = 3/4 or x = 0.75
+  now: x = 3/4
+
+MSMath #1148
+  Q: Three fair six sided dice are rolled. Providing your answer as a fraction in lowest terms, what is the probability they will sum to 4?
+  was: 3/216
+  now: 1/72
+
+MSMath #1164
+  Q: Given a is a fixed real number that is greater than one, how many real numbers b are there such that the equation a^x + a^-x = b has a unique real solution x? W) There are no such values of b X) There is exactly one such value of b Y) There are infinitely many such values of b Z) The number of such values of b depends on the value of a
+  was: There are infinitely many such values of b
+  now: There is exactly one such value of b
+
+MSMath #1404
+  Q: Two to the 4th power divided by 2 to the 3rd power equals 2 to what power?
+  was: 1st
+  now: 1
+
+MSMath #1461
+  Q: Determine the domain of the function: g(x) = the fraction with numerator 2x - 2 and denominator 4x^2 - 36x + 81.
+  was: All real numbers except x = 9/2
+  now: All real numbers except 9/2
+
+MSMath #2035
+  Q: Simplify: (x^8x^4)/x^2 (quantity x to the 8th times x to the 4th divided by x squared) W) x^16 X) x^10 Y) x^6 Z) x^4
+  was: x^6
+  now: x^10
+
+MSMath #2057
+  Q: The ratio of boys to girls enrolled at Big High School is 2:3. There are 1500 students enrolled. How many are girls?
+  was: 1000
+  now: 900
+
+MSMath #2071
+  Q: If Mr. Malone buys 1 5/12 pounds of bananas and 11/4 pounds of apples, how many pounds of fruit does he buy?
+  was: 2 2/3
+  now: 4 1/6
+
+HSBiology #465
+  Q: What is the common name for the units in DNA to which phosphates are covalently linked?
+  was: Ribose sugars
+  now: Deoxyribose or sugars
+
+HSBiology #511
+  Q: Into what specific mitochondrial compartment are hydrogen ions pumped out during chemiosmosis?
+  was: Matrix
+  now: Intermembrane space
+
+HSBiology #527
+  Q: In a double reciprocal plot of Michaelis-Menton kinetics, what is the effect of a competitive inhibitor: W) change in the vertical axis intercept X) change in the slope and horizontal axis intercept Y) change in the horizontal axis intercept only Z) change in both vertical and horizontal axes intercepts
+  was: change in the slope only
+  now: change in the slope and horizontal axis intercept
+
+HSBiology #545
+  Q: What is the typical reported initial threshold value, in millivolts, of a human peripheral nerve axon?
+  was: -45
+  now: -55
+
+HSBiology #774
+  Q: In mammalian kidneys, reabsorption of water occurs mostly in which of the following: W) glomerulus X) descending limb of the loop of Henle Y) proximal convoluted tubule Z) Bowman's capsule
+  was: descending limb of the loop of Henle
+  now: proximal convoluted tubule
+
+HSBiology #814
+  Q: In Africa it is estimated that about 200 million people are infected with what water-borne parasitic disease known as Bilharzia?
+  was: Shistosomiasis
+  now: Schistosomiasis
+
+HSBiology #897
+  Q: Cutaneous sensation to the lateral aspect of the dorsum of the hand is primarily provided by which nerve?
+  was: Ulnar
+  now: Radial
+
+HSBiology #925
+  Q: Many mammal species produce colostrum during the late stages of pregnancy or shortly after giving birth. This "first milk" transfers antibodies from the mother to the infant. What is the isotype of these antibodies that can be transferred from the infant gut to the infant bloodstream?
+  was: IgA
+  now: IgG
+
+HSBiology #962
+  Q: By name or number, identify all of the following five choices that are considered embryophyta: 1) gymnosperms, 2) diatoms, 3) mosses, 4) dinoflagellates, 5) ferns.
+  was: Gynosperms, mosses, ferns
+  now: Gymnosperms, mosses, ferns
+
+HSBiology #1012
+  Q: What is the term for a fluid-filled cavity formed within the mesoderm in triploblastic animals?
+  was: Pseudocoelom
+  now: Coelom
+
+HSBiology #1040
+  Q: By name, identify all of the following five elements that can be defined as essential trace elements required to support human biochemical processes: 1) manganese, 2) zinc, 3) lead, 4) titanium, 5) selenium.
+  was: Manganese, magnesium, and selenium
+  now: Manganese, zinc, and selenium
+
+HSBiology #1066
+  Q: An unknown substance is tested by 2 reagents. The Lugol's test yields a black color while the Benedict's test yields a light blue color. Amylase is added and then the substance is retested. The second Lugol's test is negative, while the second Benedict's test yields a red color. What type of carbohydrate was present before the amylase was added?
+  was: Polysaccharide
+  now: Polysaccharide or starch
+
+HSBiology #1135
+  Q: During the process of protein synthesis, what is the function of the TATA box and on what type of nucleic acid is it found? W) Where DNA replication begins, found on the DNA template X) Where transcription begins, found on the DNA Y) Where translation begins, found on the mRNA Z) Where elongation begins, found on the tRNA
+  was: Where DNA replication begins, found on the DNA template
+  now: Where transcription begins, found on the DNA
+
+HSBiology #1153
+  Q: Who is credited with creating the bionomial system for naming species?
+  was: Karl von linne or carolus linneaus
+  now: Carl Linnaeus or Carolus Linnaeus or Carl von Linne or Linnaeus
+
+HSBiology #1164
+  Q: A Paramecium lives in fresh water and has a contractile vacuole that allows it to regularly expel excess water that enters its cell. Which of the following is correct? W) The inside of the cell is hypertonic compared to the outside of the cell, so water enters the cell through osmosis X) The inside of the cell is hypotonic to the outside of the cell, so water enters the cell through osmosis Y) The inside and outside of the cell are isotonic, but water enters the cell as the Paramecium swims around Z) The cellular processes of the Paramecium produce a lot of excess water, so it needs to get rid of the extra water
+  was: The inside of the cell is hypotonic to the outside of the cell, so water enters the cell through osmosis
+  now: The inside of the cell is hypertonic compared to the outside of the cell, so water enters the cell through osmosis
+
+HSBiology #1166
+  Q: While hiking in Arizona, you come over a rise, hear a rattling sound and see a western diamondback rattlesnake coiled and ready to strike. Indicate which of the following physiological responses would NOT occur in you? W) Digestion in the intestines would speed up X) Blood vessels in the gut and skin would constrict Y) Heart rate and blood pressure would increase Z) Adipose tissue would release fatty acids to the blood stream
+  was: Gluconeogenesis would occur in the liver
+  now: Digestion in the intestines would speed up
+
+HSBiology #1201
+  Q: Which of the following is NOT a characteristic of diatoms? W) They have a saccharide cell covering X) They contain carotenoids, as well as chlorophyll a and b Y) They have a frustule made up of silica Z) Some species produce toxins
+  was: They have a saccharide cell covering
+  now: They contain carotenoids, as well as chlorophyll a and b
+
+HSBiology #1213
+  Q: Brine shrimp are able to survive in wide ranges of salinity. Which of the following phrases is NOT true regarding their osmoregulation when placed in a tank of saline? W) Osmoconformation, body fluid osmolarity is equivalent to osmolarity of saline in which they are swimming X) Osmoregulation, body fluid osmolarity is kept at an osmolarity different from the osmolarity of saline in which they are swimming Y) Hyper-osmoregulation, body fluid osmolarity is kept higher than osmolarity of saline in which they are swimming Z) Hypo-osmoregulation, body fluid osmolarity is kept lower than osmolarity of saline in which they are swimming
+  was: Hyper-osmoregulation, body fluid osmolarity is kept higher than osmolarity of saline in which they are swimming
+  now: Osmoconformation, body fluid osmolarity is equivalent to osmolarity of saline in which they are swimming
+
+HSBiology #1221
+  Q: Name the two types of cell junctions that connect the cytoplasm of adjacent cells
+  was: Plasmodesmata
+  now: Gap junctions and plasmodesmata
+
+HSBiology #1285
+  Q: Name four of the five structural characteristics shared by all Chordata at some point in their life cycle?
+  was: Any 4 of dorsal hollow nerve cord
+  now: Notochord, dorsal hollow nerve cord, pharyngeal slits, post-anal tail, and endostyle
+
+HSBiology #1371
+  Q: If a cell has 8 chromosomes during mitotic prophase, how many chromosomes will it have during metaphase and anaphase? W) 16 in metaphase, 8 in anaphase X) 8 in metaphase, 16 in anaphase Y) 8 in metaphase, 4 in anaphase Z) 4 in metaphase, 8 in anaphase
+  was: 8 in metaphase, 8 in anaphase
+  now: 8 in metaphase, 16 in anaphase
+
+HSBiology #1392
+  Q: The Bowman's capsule and the glomerulus compose what part of the mammalian kidney?
+  was: Malpighian body
+  now: Malpighian body or renal corpuscle
+
+HSBiology #1478
+  Q: Bungarotoxin is a fast-acting lethal toxin that is the primary component of venom from the South Asian snake called a krait. It blocks nerve transmission at cholinergic synapses by competing with acetylcholine to bind irreversibly at the acetylcholine receptor. Which of the following would be LEAST LIKELY to also impact nerve transmission at the cholinergic synapses? W) A drug floods the synapse with a molecule that resembles acetylcholine and is able to bind at the acetylcholine receptor, but cannot be recognized by acetylcholinesterase X) A chemical covalently binds to the acetylcholine receptor and is not easily inactivated Y) A chemical covalently bonds acetylcholinesterase at the enzyme active site Z) A drug blocks the receptors for glutamate
+  was: A drug increases the level of acetylcholinesterase present at the synapse
+  now: A drug blocks the receptors for glutamate
+
+HSBiology #1501
+  Q: Which of the following correctly describes chromatin? W) DNA and associated lipids X) Just condensed DNA Y) DNA and associated carbohydrates Z) Loosely coiled DNA and associated proteins
+  was: Condensed DNA and associated proteins
+  now: Loosely coiled DNA and associated proteins
+
+HSBiology #1551
+  Q: What are the mating structures of basidiomycetes called?
+  was: Mushrooms
+  now: Basidiocarps or mushrooms or basidia
+
+HSBiology #1605
+  Q: Sepals, petals, and which of the following provide the most complete description for the floral parts that could be found in a single flower of a monoecious plant species? W) Stamens and carpels X) Filaments Y) Carpels Z) Pistils
+  was: Pistils
+  now: Stamens and carpels
+
+HSBiology #1667
+  Q: Identify all of the following three pathways during which oxidative phosphorylation occurs: 1) Photosynthesis; 2) Krebs cycle; 3) Electron transport chain.
+  was: 1, 3
+  now: 3
+
+HSBiology #1676
+  Q: What plant-signaling molecule, similar in structure to aspirin, is thought to be produced around infection sites and carried by the phloem throughout the plant?
+  was: Methylsalicylic acid
+  now: Methylsalicylic acid or methyl salicylate
+
+HSBiology #1759
+  Q: Identify all of the following three items that are considered rhizopods: 1) Kelp; 2) Amoeba; 3) Euglenid.
+  was: Just 2
+  now: 2
+
+HSBiology #1761
+  Q: Given that hemoglobin is 144 amino acids long, identify all of the following three numbers of nucleotides that can be in the primary mRNA transcript of hemoglobin at different stages of processing: 1) 144; 2) 432; 3) 1356.
+  was: Just 3
+  now: 3
+
+HSBiology #1763
+  Q: Identify all of the following three types of ion channels that are open during the falling phase of the action potential: 1) Voltage gated sodium; 2) Voltage gated potassium; 3) Ligand gated sodium.
+  was: Just 2
+  now: 2
+
+HSBiology #1783
+  Q: Identify the ploidy level for the following three plant life stages: 1) Sporophyte; 2) Gametophyte; 3) Spore.
+  was: 1, 2, 3
+  now: Diploid, haploid, haploid
+
+HSBiology #1919
+  Q: Identify all of the following three statements that are true of nitrogenous waste excretion: 1) Ammonia excretion results in more water loss than an equivalent amount of urea excretion; 2) Urea is more energetically expensive to excrete than an equivalent amount of uric acid; 3) Humans produce a small amount of uric acid.
+  was: All
+  now: 1, 3
+
+HSBiology #1942
+  Q: Which plant hormone, released as a gas, is best known for causing fruit to ripen? W) Gibberellin X) Ethylene Y) Cytokinin Z) Auxin
+  was: Gibberellins
+  now: Ethylene
+
+HSBiology #2021
+  Q: John Gurdon studied totipotency by implanting a nucleus from a fully-differentiated frog cell into enucleated egg cells. Which of the following best describes what he observed about the egg? W) It continued to divide, but stopped development prior to forming a tadpole X) It continued to divide and developed into a tadpole as normal Y) It did not begin to divide after nucleation Z) It continued to divide, but skipped the tadpole stage and formed a frog
+  was: It continued to divide, but stopped development prior to forming a tadpole
+  now: It continued to divide and developed into a tadpole as normal
+
+HSBiology #2049
+  Q: The grouping of modern humans and chimpanzees forms which of the following types of groups? W) Polyphyletic X) Monophyletic Y) Paraphyletic Z) Cladistic
+  was: Polyphyletic
+  now: Monophyletic
+
+HSBiology #2163
+  Q: Identify all of the following three plant hormones that would generally result in stem elongation when applied to a plant: 1) Ethylene; 2) Auxins; 3) Gibberellins.
+  was: All
+  now: 2, 3
+
+HSBiology #2201
+  Q: In which of the following aquatic ecosystems would you expect dissolved oxygen concentrations to be so high that they are supersaturated with respect to the atmosphere? W) A nutrient-rich, eutrophic lake X) Ocean bathypelagic zone Y) A dystrophic lake Z) An oligotrophic lake
+  was: An oligotrophic lake
+  now: A nutrient-rich, eutrophic lake
+
+HSChemistry #373
+  Q: According to standard chemical nomenclature and indicating the proper charge, what is the formula for the sulfite ion?
+  was: SO3^2
+  now: SO3^2-
+
+HSChemistry #400
+  Q: In the electrolysis of a copper chloride solution, what forms at the cathode and anode, respectively?
+  was: cathode = copper
+  now: cathode = copper; anode = chlorine
+
+HSChemistry #439
+  Q: Name the LARGEST atom or ion in EACH of the following 3 pairs: 1) an iron 3 plus ion or an iron 2 plus ion 2) an oxygen atom or an oxygen 2 minus ion 3) a gallium 3 plus ion or a gallium atom
+  was: 1, 2, 3
+  now: Iron 2 plus ion, oxygen 2 minus ion, gallium atom
+
+HSChemistry #452
+  Q: Name the elements in the following reaction that have been oxidized and reduced, respectively: Zn(solid) + CuSO4(aqueous) → ZnSO4(aqueous) + Cu(solid)
+  was: oxidized = Zn
+  now: oxidized = Zn; reduced = Cu
+
+HSChemistry #475
+  Q: For the following 3 processes, predict whether the change in enthalpy, or ΔS°, is positive or negative, respectively: 1) decomposition of ammonium nitrate 2) sublimation of dry ice 3) condensation of gaseous iodine to liquid iodine
+  was: 1, 2, 3
+  now: positive, positive, negative
+
+HSChemistry #480
+  Q: How many sigma and pi bonds, respectively, are there in a molecule with the following formula: CH3CHCHCH2CH3
+  was: sigma 14; pi = 1
+  now: sigma = 14; pi = 1
+
+HSChemistry #488
+  Q: Which of the following species would be expected to have the most covalent character? W) Beryllium fluoride X) Magnesium chloride Y) Aluminum oxide Z) Silver bromide
+  was: Beryllium fluoride
+  now: Silver bromide
+
+HSChemistry #494
+  Q: A student is titrating an unknown acid with 0.100 molar sodium hydroxide. At the end of the experiment, the student calculates the concentration of the acid to be 1.1% higher than the actual value. Which of the following sources of possible experimental error most likely contributed to this final error? W) Not zeroing the balance X) Adding 2 drops of indicator instead of the procedure-stated 3 drops Y) Not reading from the bottom of the meniscus when reading the burette Z) Leaving some water in the receiving Erlenmeyer flask before adding the acid
+  was: Leaving some water in the receiving Erlenmeyer flask before adding the acid
+  now: Not reading from the bottom of the meniscus when reading the burette
+
+HSChemistry #501
+  Q: Your teacher wants you to use the Clausius-Clapeyron equation to determine the vapor pressure at a particular temperature. Assuming you know the gas constant, one vapor pressure with its temperature, and the new temperature, what other value must you be given?
+  was: Temperature change and enthalpy of vaporization
+  now: Enthalpy of vaporization or heat of vaporization
+
+HSChemistry #519
+  Q: Giving your answers to the nearest integers, identify the pressure in atmospheres of a gas that starts at 1 atmosphere and 23° Celsius at each of the following three temperatures: 1) 52°, 2) 317°, 3) 2700°.
+  was: 1, 2, 3
+  now: 1, 2, 10
+
+HSChemistry #523
+  Q: Identify, respectively, the VSEPR theory shapes of the following four molecules: 1) sulfur dioxide, 2) phosphorous pentachloride, 3) ammonia, and 4) boron trichloride.
+  was: 1
+  now: bent, trigonal bipyramidal, trigonal pyramidal, trigonal planar
+
+HSChemistry #525
+  Q: In the following three ions, what are the highest energy sublevels, respectively, that contain electrons: 1) Fe^2+, 2) Sn^4+, 3) P^3-?
+  was: 1, 2, 3
+  now: 3d, 4d, 3p
+
+HSChemistry #539
+  Q: At 25° Celsius, the standard reduction potential of Fe^3+ to Fe^2+ is +0.77 volts. Providing your answer to two significant figures, what is the potential, in volts, of a platinum electrode dipped in a solution of 0.0005 molar Fe^3+ and 0.05 molar Fe^2+?
+  was: 0.89
+  now: 0.65
+
+HSChemistry #554
+  Q: Which of the following compounds is insoluble in water? W) Potassium acetate X) Silver chloride Y) Lithium chloride Z) Magnesium bromide
+  was: Aluminum sulfide
+  now: Silver chloride
+
+HSChemistry #569
+  Q: What are the names of the following four acids: 1) HNO2, 2) H2S, 3)HIO4, 4)H2Cr2O7?
+  was: 1, 2
+  now: nitrous acid, hydrosulfuric acid, periodic acid, dichromic acid
+
+HSChemistry #570
+  Q: Uranium-235 is at a sub-critical mass and is bombarded by a neutron. Which of the following is most likely to occur? W) Some fission may happen, but the chain reaction will die out X) An explosion Y) A self-sustaining chain reaction Z) Nuclear fusion
+  was: A controllable source of energy will be formed
+  now: Some fission may happen, but the chain reaction will die out
+
+HSChemistry #572
+  Q: How do bases interact with the π* orbital of ketones and aldehydes? W) Deprotonation at the alpha position X) 1, 2 addition Y) 1, 2 substitution Z) Deprotonation at the beta position
+  was: Deprotonation at the alpha position
+  now: 1, 2 addition
+
+HSChemistry #583
+  Q: Match the following reactions: E2, SN2, and E1 to the following three solvents in which they generally occur: 1) polar aprotic, 2) polar protic, 3) a variety of solvents.
+  was: E2 = 3
+  now: SN2 = 1; E1 = 2; E2 = 3
+
+HSChemistry #599
+  Q: According to electronic transition rules, to what sublevels can an electron move from the 3s sublevel in a single step transition?
+  was: 4P, 4d, 4f, 2p
+  now: Any p sublevel or p orbitals or p
+
+HSChemistry #607
+  Q: Identify, respectively, the types of substance generated when using the following four industrial processes: 1) Bessemer process, 2) Deville process, 3) Otswald process, 4) Mond process.
+  was: 1, 2, 3, 4
+  now: steel, aluminum, nitric acid, nickel
+
+HSChemistry #728
+  Q: Give the net ionic equation that occurs when aqueous solutions of ammonium sulfate and barium nitrate are mixed:
+  was: ba^2+ + so4^2-à→ baso4
+  now: Ba^2+ + SO4^2- → BaSO4
+
+HSChemistry #773
+  Q: What is the equation for the combustion of octane?
+  was: 2C8H18 + 25O2 18H2O + 16CO2
+  now: 2C8H18 + 25O2 → 18H2O + 16CO2
+
+HSChemistry #780
+  Q: For the complete combustion of butane, butane plus oxygen produces carbon dioxide and water vapor. What is the balanced equation for the combustion of butane?
+  was: 2C4H10 + 13O2 à→ 8CO2 + 10H2O
+  now: 2C4H10 + 13O2 → 8CO2 + 10H2O
+
+HSChemistry #796
+  Q: Which of the following compounds is insoluble in water? W) Barium acetate X) Barium sulfate Y) Lead acetate Z) Sodium acetate
+  was: Beryllium acetate
+  now: Barium sulfate
+
+HSChemistry #799
+  Q: Which of the following compounds has the lowest solubility product constant at pH 7? W) Sodium carbonate X) Iron II sulfide Y) Magnesium chloride Z) Ammonium nitrate
+  was: Iron II chloride
+  now: Iron II sulfide
+
+HSChemistry #810
+  Q: Providing your answer as an improper fraction in simplest form, what is the slope of the line tangent to the graph of ∛(x^2) at the point with coordinates of (-1/8, 1/4)?
+  was: Ammonia
+  now: -4/3
+
+HSChemistry #819
+  Q: The standard heat of formation of calcium oxide is -635.5 kilojoules per mole. What is the complete, balanced equation for the formation of calcium oxide, including the energy value?
+  was: Ca(s) + 1/2 O2(g) à→ CaO(S) + 635.5 kJ
+  now: Ca(s) + 1/2 O2(g) → CaO(S) + 635.5 kJ
+
+HSChemistry #936
+  Q: According to the Big Bang theory, stable isotopes of what three elements were produced shortly after the universe was formed?
+  was: Hydrogen, helium, lithium, boron, and beryllium
+  now: Hydrogen, helium, and lithium
+
+HSChemistry #942
+  Q: By name or number, put the following five compounds in order from lowest to highest melting point: 1) carbon tetrachloride, 2) water, 3) sodium chloride, 4) molecular oxygen, 5) chloroform.
+  was: Molecular oxygen, carbon tetrachloride, chloroform, water, sodium chloride
+  now: Molecular oxygen, chloroform, carbon tetrachloride, water, sodium chloride
+
+HSChemistry #945
+  Q: To identify the chemical compounds dissolved in a sample, a student dips a clean piece of nichrome wire into the sample and burns it in a flame. The flame burns red. What metal does the mixture probably contain?
+  was: Calcium
+  now: Calcium or strontium or lithium
+
+HSChemistry #946
+  Q: What are the decay mode and the daughter nuclide, respectively, of potassium-37?
+  was: Electron capture, argon-37
+  now: Positron emission, argon-37
+
+HSChemistry #968
+  Q: Several years ago, scientists announced that they had succeeded in getting a nucleus of calcium-48 to fuse with a nucleus of plutonium-244. The combined nucleus is a nucleus of what element?
+  was: Ununquadium
+  now: Flerovium or ununquadium
+
+HSChemistry #987
+  Q: Which of the following elements, in its gaseous state, has the greatest electron affinity? W) Fluorine X) Bromine Y) Sulfur Z) Chlorine
+  was: Fluorine
+  now: Chlorine
+
+HSChemistry #1024
+  Q: Given that the Ka of benzoic acid is 6.4 × 10^-5 and its pKa is 4.2, providing your answer to one decimal place, what is the pH of a solution of 0.1 molar benzoic acid and 0.10 molar sodium benzoate?
+  was: 3.2
+  now: 4.2
+
+HSChemistry #1040
+  Q: Determine the entropy, in calories per mole Kelvin, of a system that is at 27° Celsius and which has undergone a 1500 calorie per mole decrease in Gibbs free energy accompanied by a negligible change in enthalpy.
+  was: -5
+  now: +5
+
+HSChemistry #1064
+  Q: Put the following four compounds in order from least to most covalently bonded: 1) beryllium sulfide, 2) lithium oxide, 3) magnesium chloride, 4) calcium bromide.
+  was: 2, 3, 4, 1
+  now: 2, 4, 3, 1
+
+HSChemistry #1073
+  Q: When a peptide bond is formed between two amino acids, water is removed as a byproduct. Which group contributes the OH to form water, and which group contributes the hydrogen?
+  was: contributes OH = carboxyl group
+  now: OH = carboxyl group; H = amino group
+
+HSChemistry #1076
+  Q: Identify, respectively, the isotopes created by the emission of one beta minus particle from the following three isotopes: 1) cesium-137, 2) phosphorus-32, 3) carbon-14.
+  was: 1, 2, 3
+  now: barium-137, sulfur-32, nitrogen-14
+
+HSChemistry #1085
+  Q: According to kinetic-molecular theory, what is the mathematical relationship between molar mass and average gas phase speed?
+  was: Inverse square
+  now: Inverse square root
+
+HSChemistry #1105
+  Q: A buffer solution contains a 10 to 1 ratio of conjugate base to weak acid. The pKa of the weak acid is 5. What is the pH of the solution?
+  was: 4
+  now: 6
+
+HSChemistry #1106
+  Q: An enzyme begins oxidation of a fourteen-carbon fatty acid. This metabolic step produces a twelve-carbon fatty acid and what other product?
+  was: Acetic acid
+  now: Acetyl-CoA
+
+HSChemistry #1145
+  Q: Identify the number of pi bonds, respectively, in the following: 1) formaldehyde, 2) sulfate ion, 3) acetylene.
+  was: 1, 2, 3
+  now: 1, 2, 2
+
+HSChemistry #1171
+  Q: The molecule (2E, 4Z, 6E)-2,4,6-octatriene can isomerize to cis-5,6-dimethyl-1,3-cyclohexadiene. Identify: 1) The family of pericyclic reactions for this particular isomerization; 2) The mode of activation; and 3) The direction of stereochemical rotation.
+  was: 1, 2, 3
+  now: electrocyclic, thermal, disrotatory
+
+HSChemistry #1189
+  Q: Which principle of quantum mechanics determines the transition probability for a molecule, based on the overlap of its vibrational states?
+  was: Frank-condon
+  now: Franck-Condon
+
+HSChemistry #1208
+  Q: State the oxidation number for nitrogen in the molecule magnesium nitride.
+  was: 3
+  now: -3
+
+HSChemistry #1220
+  Q: What halogen has the greatest effect on a given molecule's lipophilicity?
+  was: Fluorine
+  now: Iodine
+
+HSChemistry #1439
+  Q: Name all of the following statements that are true for isothermal reversible expansions of ideal gases: 1) All heat flow into the system is converted into work; 2) The gas increases in pressure; 3) This process is part of Carnot's cycle.
+  was: 1, 2, 3
+  now: 1, 3
+
+HSChemistry #1606
+  Q: Which of the following statements is NOT true concerning the hydrogen atom, if only gross structure contributions are accounted for? W) 4s orbitals are at a higher energy than 4d orbitals X) 4d orbitals are at a higher energy than 3d orbitals Y) A 2p to 1s transition is more energetic than a 4p to 2s transition Z) The Balmer series includes only transitions to n=2
+  was: 4s orbitals are at a higher energy than 3d orbitals
+  now: 4s orbitals are at a higher energy than 4d orbitals
+
+HSChemistry #1616
+  Q: Identify all of the following three compounds that are a stronger base than sodium hydride: 1) T-butyl lithium; 2) Ammonia; 3) Sodium tert-butoxide.
+  was: Just 1
+  now: 1
+
+HSChemistry #1625
+  Q: Identify all of the following three statements that are TRUE concerning carbon monoxide: 1) It is a high-field ligand; 2) It often forms complexes with neutral metal atoms; 3) It is a pi donor ligand.
+  was: 1
+  now: 1, 2
+
+HSChemistry #1630
+  Q: Which of the following compounds would have the largest retention factor in a TLC experiment with a silica stationary phase and hexane mobile phase? W) Benzene X) Benzoic acid Y) Phenylacetone Z) Benzyl methyl ether
+  was: Benzoic acid
+  now: Benzene
+
+HSChemistry #1636
+  Q: An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead(II) ions and quinoline. Which of the following is the major product of this reaction? W) Alkane X) Cis-alkene Y) Trans-alkene Z) Alcohol
+  was: Cis-alkene [sis-al-KEEN
+  now: Cis-alkene
+
+HSChemistry #1642
+  Q: Acetylene has a pKa of 25, while water has a pKa of about 16. Expressed as a power of 10, what is the equilibrium constant for hydroxide removing a proton from acetylene?
+  was: 9
+  now: 10^-9
+
+HSChemistry #1652
+  Q: Which of the following is not true about early transition metals in comparison to late transition metals? W) Higher electronegativity X) More electropositive Y) Higher oxidation states Z) Larger radii
+  was: Easier to oxidize
+  now: Higher electronegativity
+
+HSChemistry #1662
+  Q: Identify all of the following three fatty acids that are unsaturated: 1) C13H27COOH; 2) C17H35COOH; 3) C16H29COOH.
+  was: Just 3
+  now: 3
+
+HSChemistry #1712
+  Q: The pKa of deprotonation for most primary amines is between 35 and 45. Which of the following is closest to the pKa of cyanamide, a primary amine in which the R group is a cyano group? W) 1 X) 10 Y) 35 Z) 45
+  was: 1
+  now: 10
+
+HSChemistry #1819
+  Q: What are the two possible molecular geometries for a five- coordinate transition metal compound?
+  was: Trigonal bipyramidal and square bipyramidal
+  now: Trigonal bipyramidal and square pyramidal
+
+HSChemistry #1887
+  Q: Identify all of the following three chemical reactions that are likely to be spontaneous at room temperature: 1) Solid sodium combines with chlorine gas to form solid sodium chloride; 2) Gaseous nitrogen combines with gaseous hydrogen to form gaseous ammonia; 3) Solid potassium iodide dissolves into potassium and iodide ions.
+  was: 1, 3
+  now: 1, 2, 3
+
+HSChemistry #1973
+  Q: If you wanted to synthesize isopropylbenzene through a Friedel-Crafts alkylation reaction, what molecule would you react with benzene and aluminum chloride? W) Isopropyl chloride X) Propane Y) Methyl bromide Z) Propionaldehyde
+  was: Iso-butyl-chloride
+  now: Isopropyl chloride
+
+HSChemistry #2031
+  Q: Which of the following pairs would have the most exothermic reaction? W) Potassium and fluorine X) Potassium and chlorine Y) Potassium and bromine Z) Rubidium and iodine
+  was: Rubidium and chlorine
+  now: Potassium and fluorine
+
+HSPhysics #395
+  Q: Consider an organ pipe open at both ends. For a standing wave in the pipe, what is the wavelength of the fundamental tone, in terms of the pipe's length?
+  was: 2
+  now: 2L
+
+HSPhysics #526
+  Q: A 5 microcoulomb charge is uniformly distributed in a 1-meter diameter sphere. Given that the coulomb constant is 9 × 10^9 newton meters squared per coulomb squared, what is the electric field in newtons per coulomb at a radius of 0.25 from the center of the sphere?
+  was: 0
+  now: 90,000
+
+HSPhysics #653
+  Q: The radar system associated with the automatic doors at a local grocery store uses 10.5 gigahertz radiation. If the door is to open for a person walking towards it at 1 meter per second, which Doppler shift must the radar system be able to detect: W) a red shift of 2 hertz X) a blue shift of 70 hertz Y) a red shift of 160 hertz Z) a blue shift of 1.8 hertz
+  was: a blue shift of 35 hertz
+  now: a blue shift of 70 hertz
+
+HSPhysics #662
+  Q: A protanomalous person has decreased sensitivity of the red cones in his or her eyes. Which of the following color pairs will this person have the most difficulty distinguishing between: W) red and green X) black and white Y) yellow and black Z) blue and white
+  was: blue and purple
+  now: red and green
+
+HSPhysics #834
+  Q: Applying Bernoulli's principle to vortices, where in a vortex should the pressure be highest?
+  was: Center
+  now: Outer edge
+
+HSPhysics #841
+  Q: A position-time graph for position x and time t is defined by the equation x = -t^2 + 4t for t ≥ 0. If positive represents forward motion and negative represents backward motion, during which time intervals in seconds would motion be forward and backward, respectively?
+  was: Forward for t < 2
+  now: Forward for t < 2, backward for t > 2
+
+HSPhysics #932
+  Q: The period of revolution of a particle traveling in uniform circular motion is a function of what two variables?
+  was: Velocity
+  now: Radius and velocity
+
+HSPhysics #947
+  Q: A falling cat reaches a first terminal speed of 100 kilometers per hour while it is tucked in and then stretches out, doubling its effective cross-sectional area without changing its drag coefficient. Providing your answer to the nearest ten, how fast is it falling in meters per second when it reaches a new terminal speed?
+  was: 70
+  now: 20
+
+HSPhysics #1028
+  Q: A potential of 10 volts is applied to a parallel plate capacitor with capacitance of 1 microfarad and a plate separation of 10 micrometers. What is the electrical force in newtons between the plates?
+  was: 10
+  now: 5
+
+HSPhysics #1030
+  Q: If a spaceship moving at relativistic speed v appears to be shortened to 4/5 its original length, what is its speed as a fraction of the speed of light, c, in lowest terms?
+  was: 3c/5 or (3/5)c
+  now: 3c/5
+
+HSPhysics #1036
+  Q: An unknown particle with rest energy of 1 mega-electron volt is traveling with a speed of (3/5)c along the x-axis in our rest frame when it decays into two photons, also travelling along the x-axis. What are the energies of the photons in mega-electron volts?
+  was: 0.25
+  now: 1.0 and 0.25
+
+HSPhysics #1077
+  Q: Properly match the type of energy transfer with the following four situations described: A) mechanical work; B) matter transfer; C) electromagnetic radiation; D) mechanical waves; with 1) pushing a box across the floor; 2) listening to music; 3) seeing a bright light bulb; 4) filling a gas tank with fuel.
+  was: A = 1
+  now: A-1, B-4, C-3, D-2
+
+HSPhysics #1207
+  Q: Indicate, by number, all of the following three particles that are considered to be force-carrying particles by the Standard Model: 1) photon; 2) gluon; 3) graviton
+  was: 1, 2, 3
+  now: 1, 2
+
+HSPhysics #1293
+  Q: An Olympic diver with mass 60 kilograms dives off of a 5 meter board and has a kinetic energy of 3,000 joules just prior to hitting the pool. What is the speed in meters per second of the diver entering the water?
+  was: 20
+  now: 10
+
+HSPhysics #1392
+  Q: Indicate what Gaussian surface would most simplify the calculation of the flux of the electric field for each of the following three configurations: 1) Point charge; 2) Infinitely long line of uniform charge; 3) Infinitely large sheet of uniform charge
+  was: 1 - Sphere, 2 - cylinder, 3 - cylinder or pillbox
+  now: 1) Sphere, 2) Cylinder, 3) Cylinder
+
+HSPhysics #1518
+  Q: A pool of water and the surrounding air are at thermal equillibrium. Identify all of the following 3 molecular-level properties that are statistically equal between the two substances: 1) Internal energy; 2) Kinetic energy; 3) Velocity.
+  was: None
+  now: 2
+
+HSPhysics #1570
+  Q: The temperature is 27 degrees Celsius outdoors and 17 degrees Celsius indoors. To the nearest whole number, what is the maximal coefficient of performance that could be attained by an ideal air conditioner?
+  was: 30
+  now: 29
+
+HSPhysics #1600
+  Q: CPT symmetry is a fundamental concept of nuclear science and theoretical physics. What do the C, P, and T stand for?
+  was: Charge conjugation
+  now: Charge conjugation, parity, time reversal
+
+HSPhysics #1601
+  Q: Identify all of the following three particles that, according to the standard model, can be affected by gravity: 1) Electron; 2) Pion; 3) Gluon.
+  was: 1, 2
+  now: 1, 2, 3
+
+HSPhysics #1703
+  Q: In volts to the nearest tenth, what is the change in potential from a distance of 3 meters to a distance of 6 meters of a 1-nanocoulomb point charge?
+  was: 1.5
+  now: -1.5
+
+HSPhysics #1711
+  Q: A cylindrical rod with radius 25 centimeters increases in length by 1 part per million after being subjected to 1000 newtons of tension. Expressed in pascals and in scientific notation to one significant figure, what is the Young's modulus of this rod?
+  was: 5 Times 10^9
+  now: 5 × 10^9
+
+HSPhysics #1827
+  Q: Planet X orbits a star at a distance of 2.5 times 10^7 meters with an orbital period of 4 years. If planet Y orbits the same star with an orbital period of 32 years, in meters and in scientific notation with 2 significant figures, how far is planet Y from the star?
+  was: 1.0 Times 10^8
+  now: 1.0 × 10^8
+
+HSPhysics #2020
+  Q: Given that the rest mass of an electron is 0.5 mega-electron-volts, what is the minimal energy in mega- electron-volts of a photon that can be converted into an electron- positron pair after colliding with another electron?
+  was: 1
+  now: 2
+
+HSMath #401
+  Q: Find the x and y intercepts of the line passing through the point (4, 8) that is perpendicular to the line 3x - 6y - 12 = 0:
+  was: x-intercept = (8, 0)
+  now: x-intercept = (8, 0); y-intercept = (0, 16)
+
+HSMath #430
+  Q: Which of the following is a quadratic equation with a root of multiplicity of 2: W) 9x^2 - 30x + 25 = 0 X) x^2 + 2x - 15 = 0 Y) 6x^2 - 11x - 2 = 0 Z) 4x^2 - 1 = 0
+  was: 9x^2 - 30x^2 + 25 = 0
+  now: 9x^2 - 30x + 25 = 0
+
+HSMath #439
+  Q: Arrange the following 4 radicals in order of increasing value: 1) sixth root of 12; 2) sixth root of 63; 3) cube root of 2; 4) fourth root of 8
+  was: √2; √12; √8; √63
+  now: 3, 1, 4, 2
+
+HSMath #496
+  Q: A regular decagon with a perimeter of 40 units has an area of 40k square units. Find its apothem.
+  was: k2
+  now: 2k
+
+HSMath #505
+  Q: Solve the following expression when x = 4: (x^3/9)^(-1/2).
+  was: x = 3/8
+  now: 3/8
+
+HSMath #649
+  Q: Given the equation 2x - y + 5 = 0, find the slope and y-intercept of the line it represents.
+  was: Slope = 2; y-intercept = 5 or (0, 5)
+  now: slope = 2; y-intercept = 5
+
+HSMath #717
+  Q: A student at your school conducts a survey about hair products. He determines the hair color of 50 of his classmates, and then randomly selects 5 redheads and 5 brunettes to participate in his survey. What type of sampling did he use? W) Simple random X) Stratified random Y) Cluster Z) Systematic
+  was: Cluster
+  now: Stratified random
+
+HSMath #779
+  Q: Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? W) row 1: 0, -1; row 2: 1, 0 X) row 1: 0, 1; row 2: -1, 0 Y) row 1: -1, 0; row 2: 0, 1 Z) row 1: 1, 0; row 2: 0, 1
+  was: -1 0 0 -1
+  now: row 1: 0, 1; row 2: -1, 0
+
+HSMath #790
+  Q: What are, respectively, the amplitude, period, horizontal shift, and vertical shift of y = -5 + 7cos [π/6(x + π/12)]?
+  was: amplitude = 7, period = 12, horizontal shift = - π/12
+  now: amplitude = 7, period = 12, horizontal shift = - π/12, vertical shift = -5
+
+HSMath #895
+  Q: Convert 420 degrees to radians as an improper fraction in terms of pi.
+  was: 7 /3
+  now: 7π/3
+
+HSMath #917
+  Q: In terms of a, b, c, and d, what is the slope of the line 3x + 2by = cd?
+  was: 3 /b2
+  now: -3/(2b)
+
+HSMath #969
+  Q: Which of the following is equivalent to (a^-1 + b^-1)^-1? W) (ab)/(a+b) X) a + b Y) a^2b^2 Z) ab
+  was: (aa)/(a+b)
+  now: (ab)/(a+b)
+
+HSMath #1157
+  Q: Where is the derivative of the function f(x) = 2x^2 + 5x - 3 equal to zero?
+  was: AT x = -5/4
+  now: x = -5/4
+
+HSMath #1335
+  Q: What are the mean and the median, respectively, of the prime numbers less than 25?
+  was: Mean 100/9
+  now: 100/9, 11
+
+HSMath #1387
+  Q: Express the base-8 number five-zero-four in base 16.
+  was: One-four-four
+  now: 144
+
+HSMath #1434
+  Q: In base 7, what is 4 + 6?
+  was: One-three
+  now: 13
+
+HSMath #1449
+  Q: How many zeros occur at the right of the number of permutations of 100 objects taken 80 at a time?
+  was: 5
+  now: 20
+
+HSMath #1450
+  Q: In base 8, what is 6 times 7?
+  was: Five-two
+  now: 52
+
+HSMath #1850
+  Q: In base 8, what is five-six times two-seven?
+  was: Two-zero-four-two
+  now: 2042
+
+HSEarthSpace #476
+  Q: Meteorologists think of wind as circulation patterns which are divided into 4 "scales of motion". A land-breeze circulation is grouped into which of the following categories: W) mesoscale X) microscale Y) medium scale Z) synoptic
+  was: microscale
+  now: mesoscale
+
+HSEarthSpace #521
+  Q: If the surface of a star is 15,000 kelvin, at what wavelength, in nanometers rounded to the nearest whole number, does it emit its maximum energy?
+  was: 200
+  now: 193
+
+HSEarthSpace #530
+  Q: What is the magnification of a telescope with an objective lens that has a focal length of 250 centimeters and an eyepiece with a focal length of 0.50 centimeters?
+  was: 500X
+  now: 500
+
+HSEarthSpace #533
+  Q: From the LEAST to the MOST, what are the 3 most abundant elements in a G-type star?
+  was: Hydrogen; helium; carbon
+  now: Oxygen; helium; hydrogen
+
+HSEarthSpace #534
+  Q: If a supernova with an apparent magnitude of -2.0 was observed for the first time in the year 2,000 at 35.00 kiloparsecs from Earth, how many years before observation, rounded to the nearest whole number, did the supernova most likely occur?
+  was: 114
+  now: 114,156
+
+HSEarthSpace #538
+  Q: Which of the following materials is most commonly associated with schistosity? W) Amphibolite X) Gneiss Y) Schist Z) Slate
+  was: Amphibolite
+  now: Schist
+
+HSEarthSpace #622
+  Q: Which of the following causes the greatest number of dark absorption lines in the spectrum of a star like the Sun? W) Hydrogen X) Metals Y) Free electrons Z) Helium
+  was: Metal lines
+  now: Metals
+
+HSEarthSpace #628
+  Q: Arrange the following four surfaces in order of highest to lowest albedo: 1) fresh snow, 2) old snow, 3) water at a small zenith angle, 4) short grass.
+  was: 1, 2, 3, 4
+  now: 1, 2, 4, 3
+
+HSEarthSpace #788
+  Q: How many degrees of arc are in 4 hours and 20 minutes of right ascension?
+  was: 65 Degrees
+  now: 65
+
+HSEarthSpace #801
+  Q: In what region of the electromagnetic spectrum is a supernova most commonly detected?
+  was: Ultraviolet
+  now: Visible light
+
+HSEarthSpace #825
+  Q: A moment magnitude 7 earthquake releases how many times more energy than a moment magnitude 6 earthquake?
+  was: 31
+  now: 32
+
+HSEarthSpace #903
+  Q: Put the following parts of an ecosystem in order from smallest to largest: biome, community, population, ecosystem, organism.
+  was: Organism, species, population, community, ecosystem, biome
+  now: Organism, population, community, ecosystem, biome
+
+HSEarthSpace #905
+  Q: What are the names of the three primary atmospheric circulation cells that circulate air between the equator and poles?
+  was: Hadley cell, Ferrel
+  now: Hadley, Ferrel, and Polar
+
+HSEarthSpace #965
+  Q: What types of clouds have smooth, lens-like shapes and can stack vertically on top of each other?
+  was: Altocumulus standing lenticularus
+  now: Lenticular
+
+HSEarthSpace #972
+  Q: Which of the following locations has the highest annual productivity driven by coastal upwelling? W) North America, along the eastern coast of Maine X) Africa, along the northern coast of Egypt Y) South America, along the southeastern coast of Brazil Z) Asia, along the western coast of India
+  was: North America, along the eastern coast of Maine
+  now: Asia, along the western coast of India
+
+HSEarthSpace #991
+  Q: Why are there so many more land fossils than marine fossils in early Mesozoic rocks? W) Less continental mass existed then X) Shorelines were inundated with terrigenous sediment from mountains Y) Shallow seas were abundant Z) Sea level was low and there were few shallow seas
+  was: Shorelines were inundated with terrigenous sediment from mountains
+  now: Sea level was low and there were few shallow seas
+
+HSEarthSpace #1008
+  Q: By name or number, identify all of the following five elements which destroy ozone: 1) hydrogen, 2) nitrogen, 3) chlorine, 4) bromine, 5) argon.
+  was: Chlorine and bromine
+  now: Hydrogen, nitrogen, chlorine, and bromine
+
+HSEarthSpace #1022
+  Q: What type of fault occurs if the hanging wall moves downward relative to the footwall?
+  was: Reverse
+  now: Normal
+
+HSEarthSpace #1027
+  Q: From 1980 to 2009, 48 weather-related disasters have caused at least 1 billion dollars in economic losses each. Of these 48 instances, the greatest losses have been attributed to which of the following weather disasters? W) Hurricanes X) Fires Y) Floods Z) Drought
+  was: Drought
+  now: Hurricanes
+
+HSEarthSpace #1085
+  Q: What are the two most abundant dissolved gases released by magma?
+  was: Water vapor
+  now: Water vapor and carbon dioxide
+
+HSEarthSpace #1188
+  Q: List the three most common gases in dry atmosphere on Earth from highest percentage to least.
+  was: Nitrogen, oxygen, and argon (answers
+  now: Nitrogen, oxygen, argon
+
+HSEarthSpace #1247
+  Q: Which of the following groups first appeared during the Triassic, in the recovery period after the Permian-Triassic extinction? W) Trilobites X) Dinosaurs Y) Sharks Z) Flowering plants
+  was: Sea urchins and sea stars
+  now: Dinosaurs
+
+HSEarthSpace #1289
+  Q: For the mass-radius relation of white dwarfs, M is proportional to R to what power? W) -3 X) 1/3 Y) 1 Z) 3
+  was: -1/3
+  now: -3
+
+HSEarthSpace #1318
+  Q: The spectral lines of stars have a finite width. What are the two phenomena responsible for this observation?
+  was: Doppler effect
+  now: Doppler effect and pressure broadening
+
+HSEarthSpace #1324
+  Q: How is the ratio of oxygen-18 to oxygen-16 useful in serving as a proxy for paleoclimatic temperatures in ice-core samples? W) Water with oxygen-18 condenses sooner, so less of it reaches polar ice in colder times X) Oxygen-16 changes into oxygen-18 at higher temperatures Y) Oxygen-18 is released from water molecules at higher temperatures Z) Water with oxygen-18 freezes at lower temperatures than water with oxygen-16
+  was: Oxygen-16 is preferentially stored in ice and only released during warmer periods
+  now: Water with oxygen-18 condenses sooner, so less of it reaches polar ice in colder times
+
+HSEarthSpace #1376
+  Q: Which of the following is NOT true about geothermal gradients? W) The gradient beneath old continents is steeper than beneath mid-ocean ridges X) They vary with tectonic environments Y) They are largely determined by the way that pressure and temperature vary in the Earth Z) The "normal" geothermal gradient in the upper part of Earth is 25°C/km
+  was: The gradient beneath continent crust is less steep than under oceanic crust
+  now: The gradient beneath old continents is steeper than beneath mid-ocean ridges
+
+HSEarthSpace #1396
+  Q: Which of the following minerals are present in pelitic rocks, resulting from the metamorphism of aluminous sedimentary rocks such as shales and mudrocks? W) Sphalerite X) Calcite Y) Quartz Z) Garnet
+  was: Sphalerite
+  now: Garnet
+
+HSEarthSpace #1398
+  Q: At a latitude of 45 degrees, which of the following is closest to the percentage of astronomical sources that are circumpolar? W) 0% X) 15% Y) 50% Z) 100%
+  was: 30%
+  now: 15%
+
+HSEarthSpace #1400
+  Q: Which of the following composes most of the insoluble residues of limestones? W) Calcite matrix X) Crystalline quartz Y) Chert nodules Z) Clay minerals
+  was: Chert nodules
+  now: Clay minerals
+
+HSEarthSpace #1408
+  Q: The most distant quasar known has a redshift of z = 6. Its emission is dominated by the Lyman alpha hydrogen line, which has a laboratory wavelength of 1216 angstroms. To two significant figures, and in angstroms, what is the wavelength of the Lyman alpha line observed in the quasar?
+  was: 7300
+  now: 8500
+
+HSEarthSpace #1718
+  Q: How many times greater, in terms of energy, is a magnitude 6 earthquake than a magnitude 4 earthquake?
+  was: 961
+  now: 1000
+
+HSEarthSpace #2021
+  Q: A molecule of carbon dioxide in the atmosphere is most likely to leave the atmosphere through which of the following processes? W) Dissolution into seawater X) Atmospheric escape Y) Photosynthesis Z) Respiration
+  was: Dissolution into seawater
+  now: Photosynthesis
+
+HSEarthSpace #2062
+  Q: Identify all of the following three Earth layers that are brittle: 1) Crust; 2) Lithosphere; 3) Asthenosphere.
+  was: All
+  now: 1, 2
+
+HSEnergy #293
+  Q: By number, rank the following four choices by their R-value from least to greatest: 1) 4-inch thick brick, 2) Half-inch thick drywall, 3) One eighth inch thick flat glass, 4) 3.5 inch thick stagnant air space.
+  was: 4, 2, 3, 1
+  now: 3, 2, 1, 4
+
+HSEnergy #304
+  Q: Besides length, what is the primary characteristic that determines line losses in electricity transmission?
+  was: Frequency
+  now: Voltage or resistance or current
+
+HSEnergy #306
+  Q: Members of which series of elements, such as plutonium, are generally used in the nuclear energy field?
+  was: K
+  now: Actinides or actinide series
+
+HSEnergy #331
+  Q: Which of the following countries supplies the most uranium to the United States? W) Canada X) Saudi Arabia Y) Brazil Z) Japan
+  was: United States
+  now: Canada
+
+HSEnergy #361
+  Q: How does the production of propane from natural gas compare to propane production from oil in the United States? W) More propane is produced from oil than from natural gas X) More propane is produced from natural gas than oil Y) Propane production from natural gas and oil is about equal Z) Propane is not produced from natural gas or oil
+  was: Propane production from natural gas and oil is about equal
+  now: More propane is produced from natural gas than oil
+
+HSEnergy #402
+  Q: Non-hydraulic elevators typically use very small motors and block and tackle pulleys. What system component helps reduce the amount of the car's weight that the motor has to lift?
+  was: Counterbalance
+  now: Counterweight or counterbalance
+
+HSEnergy #417
+  Q: Excluding the Middle East, which of the following regions has the most proven oil reserves? W) North America X) Central and South America Y) Eurasia Z) Africa
+  was: Eurasia
+  now: Central and South America
+
+HSEnergy #421
+  Q: Given the reaction C3H8(g) + 5O2(g) → 4H2O(l) + 3CO2(g) occurs at room temperature with a change in enthalpy of -290,000 joules and change in entropy of -110 joules per Kelvin, what is the delta G in joules for this reaction and is the reaction spontaneous?
+  was: -277,500; Spontaneous
+  now: -257,220; Spontaneous
+
+HSEnergy #465
+  Q: When water levels drop in a spent nuclear fuel pool, temperatures in the fuel assembly rise, accelerating the oxidation of the material that encases uranium oxide pellets. If the oxidation reactions become self-sustaining, a fire can form that proceeds as a burn front along the axis of the fuel rod toward the source of the oxidant. What is the name of the encasing material that is burning?
+  was: Zirconium cladding
+  now: Zirconium cladding or zirconium or zircaloy
+
+HSEnergy #526
+  Q: What microscopy technique uses energy transfer between two molecules to measure the distance between the molecules?
+  was: Fluorescence resonance energy transfer
+  now: Fluorescence resonance energy transfer or Forster resonance energy transfer or FRET
+
+HSEnergy #549
+  Q: A liquid metal fast reactor uses liquid metal as its primary coolant. Which of the following could NOT be that coolant? W) Heavy water X) Mercury Y) Lead Z) Sodium
+  was: Lithium
+  now: Heavy water
+
+HSEnergy #558
+  Q: The electrical resistance of a semiconducting wire is least likely to be reduced by a decrease in which two of the following four wire characteristics? (1) melting point, (2) radius, (3) length, (4) temperature
+  was: 1 and 2
+  now: 2 and 4
+
+HSEnergy #567
+  Q: Which type of metabolic pathway uses ATP to build macromolecules, such as proteins, out of smaller components?
+  was: Anabolic metabolism
+  now: Anabolic metabolism or anabolism or anabolic
+
+HSEnergy #589
+  Q: Which of the following processes is currently used commercially to enrich uranium in the United States? W) Gaseous diffusion X) Gaseous centrifugation Y) Metal plating Z) Electrolysis
+  was: Gaseous diffusion
+  now: Gaseous centrifugation
+
+HSEnergy #604
+  Q: In September 2011, an experiment at CERN appeared to show neutrinos traveling at a speed faster than light. In March of 2012, these results were disproved. However, if the experiment had been accurate, it would have violated what physical principle?
+  was: Lorentz invariance
+  now: Lorentz invariance or special relativity
+
+HSEnergy #672
+  Q: Converting a power generating plant from coal to natural gas will reduce sulfur emissions by approximately which of the following percentages? W) 20% X) 50% Y) 70% Z) 90%
+  was: 50%
+  now: 90%
+
+HSEnergy #680
+  Q: Most companies pursuing algae as a source of biofuels are pumping nutrient-laden water through plastic or borosilicate glass tubes that are exposed to sunlight. What is the name of the device being used in this algae fuel production process?
+  was: Bioreactor
+  now: Bioreactor or photobioreactor
+
+HSEnergy #690
+  Q: A 100 mile 765 kilovolt line carrying 1000 megawatts of energy can have losses ranging from 1.1% to 0.5%. Which of the following best approximates the losses as a ratio to the 4.2% of a 345 kilovolt line carrying the same load across the same distance? W) 1/10 X) 1/4 Y) 4/1 Z) 10/1
+  was: 4/1
+  now: 1/4
+
+HSEnergy #708
+  Q: Which of the following is NOT a role that large-scale batteries could play in a power generation portfolio based on renewable energy sources? W) Carbon capture X) Peak shaving Y) Load leveling Z) Voltage modulation
+  was: Frequency modulation
+  now: Carbon capture
+
+HSEnergy #713
+  Q: Identify all of the following three changes that would increase the half-life of a first order reaction: 1) increasing the starting concentration; 2) decreasing the starting concentration; 3) increasing the rate constant.
+  was: 3
+  now: None
+
+HSEnergy #804
+  Q: Identify all the following three categories of fuel cells that can be considered types of proton exchange membrane fuel cells? 1) Direct-methanol, 2) Molten carbonate, 3) Solid oxide.
+  was: 1, 3
+  now: 1
+
+HSEnergy #833
+  Q: Energy can be stored in batteries by converting electrical energy into chemical energy. In what device is electrical energy stored as separations of large amounts of static charge?
+  was: Supercapacitor
+  now: Supercapacitor or capacitor
+
+HSEnergy #856
+  Q: What environmental secondary pollutant results from sulfur dioxide that is produced during the combustion of fossil fuels?
+  was: Acid precipitation
+  now: Acid precipitation or acid rain
+
+HSEnergy #871
+  Q: What US Environmental Protection Agency regulation mandates that gasoline contain a minimal amount of ethanol or other biofuel?
+  was: Renewable fuel standard program
+  now: Renewable fuel standard program or renewable fuel standard or RFS
+
+HSEnergy #920
+  Q: What treaty, signed by the United States, banned the usage of CFCs?
+  was: Montreal treaty
+  now: Montreal treaty or Montreal Protocol
+
+HSEnergy #939
+  Q: Biodiesel produces less particulates, carbon oxides, sulfur dioxide, and unburnt carbons than fossil-based diesel. However, biodiesel does result in greater emissions of what ozone-generating pollutant?
+  was: Nitrous oxides
+  now: Nitrogen oxides or nitrous oxides or NOx
+
+HSEnergy #961
+  Q: Solid oxide fuel cells can operate at temperatures as high as 1000 degrees Celsius. This high temperature enables these fuel cells to forgo what costly component of low-temperature fuel cells?
+  was: Catalyst
+  now: Catalyst or platinum
+
+HSEnergy #974
+  Q: What particle collider, located at Brookhaven National Lab, was the first to demonstrate the creation of quark-gluon plasma?
+  was: Rhic
+  now: Relativistic Heavy Ion Collider or RHIC
+
+HSEnergy #978
+  Q: Identify all of the following three types of waves that can be modeled and predicted using the current iteration of the Community Atmosphere Model, currently being used by Lawrence Berkeley National Lab researchers: 1) Rossby waves; 2) Earthquake waves; 3) Atmospheric gravity waves.
+  was: 2, 3
+  now: 1, 3
+
+HSEnergy #1013
+  Q: In general, nickel-cadmium batteries have fallen out of use and been replaced with another type of nickel-containing battery. What general type of nickel-containing battery replaced nickel-cadmium batteries?
+  was: Nickel-metal hydride
+  now: Nickel-metal hydride or NiMH
+
+HSEnergy #1015
+  Q: Berkeley Lab researchers used broad-spectrum infrared light to determine the reactivity of a heterogeneous catalyst at different points on the surface of the catalyst. What user facility at Lawrence Berkeley National Lab did they use to generate the infrared light?
+  was: ALS
+  now: Advanced Light Source or ALS
+
+HSEnergy #1019
+  Q: Researchers at Lawrence Berkeley National Lab recently demonstrated that certain pore complexes can recognize and block aberrant strands of mRNA from entering the cytosol. In what membrane do these pore complexes reside?
+  was: Nuclear membrane
+  now: Nuclear membrane or nuclear envelope
+
+HSEnergy #1029
+  Q: Researchers at Lawrence Berkeley National Lab are studying how mechanical tension from proteins anchored at the nuclear membrane changes gene expression by imaging what collection of external fibrous glycoproteins that provide structural and biochemical support to an animal cell?
+  was: Extracellular matrix
+  now: Extracellular matrix or ECM
+
+HSEnergy #1030
+  Q: Scientists at Pacific Northwest National Lab tested theoretical predictions of the rate of crystallization of metastable liquid water at temperatures well below 0 °C. Which of the following is true of the crystallization of supercooled water in this regime? W) Water gains enthalpy and entropy, but loses Gibbs free energy X) Water gains enthalpy, but loses entropy and Gibbs free energy Y) Water loses enthalpy, entropy, and Gibbs free energy Z) Water gains entropy, loses enthalpy, and its Gibbs free energy stays constant
+  was: Water gains entropy, but loses enthalpy and Gibbs free energy
+  now: Water loses enthalpy, entropy, and Gibbs free energy
+
+HSEnergy #1034
+  Q: Researchers supported by Ames Lab have recently provided spectroscopic evidence for a type of material in which the electron and hole bands are connected at Weyl points, which are in turn connected by Fermi arcs. These materials are a specific type of what general group of materials in electronic band theory?
+  was: Semimetal
+  now: Semimetal or Weyl semimetal
+
+HSEnergy #1038
+  Q: Researchers at Oak Ridge National Lab are studying a bacterial species, present in the GI tract of more than 50% of the world's population, that is known to cause ulcers and stomach cancer. What is the full genus -species name of this bacterium?
+  was: Helicobacter pylori
+  now: Helicobacter pylori or H. pylori
+
+HSEnergy #1071
+  Q: Scientists at Oak Ridge National Lab are developing techniques to prevent the leakage of information in future quantum computers. This information leakage occurs because of what quantum mechanical phenomenon in which a particle crosses classically- forbidden energy barriers?
+  was: Quantum tunneling
+  now: Quantum tunneling or tunneling
+
+HSEnergy #1091
+  Q: Researchers at Argonne National Lab are researching spin coating as a technique to form thin films. Spin coating can be used to prepare photoresistors less than a micrometer thick, which can then be used in what technique?
+  was: Lithography
+  now: Lithography or photolithography
+
+HSEnergy #1092
+  Q: Scientists at Idaho National Lab have developed a new method to refine biodiesel. This novel process uses a carbon dioxide solvent in which the CO2 is in what specific phase?
+  was: Supercritical fluid
+  now: Supercritical fluid or supercritical
+
+HSEnergy #1095
+  Q: Scientists at Lawrence Berkeley National Lab have been studying crystallized biomolecules with electron microscopy. In one type of experiment, the samples are immersed in liquid nitrogen to form vitreous ice before imaging. What type of electron microscopy is this?
+  was: Cryoelectron microscopy
+  now: Cryoelectron microscopy or cryo-EM or cryogenic electron microscopy
+
+HSEnergy #1120
+  Q: Researchers at Fermi National Accelerator Lab were the first to observe the top quark. The top quarks were produced in pairs mainly through what fundamental force?
+  was: Strong
+  now: Strong or strong force or strong nuclear force
+
+HSEnergy #1122
+  Q: Scientists at Pacific Northwest National Lab are studying the production of lipid metabolites by fungi. These metabolites are produced by the oxidation of simpler lipids by cytochrome P450 enzymes in what network of membranes inside the cell?
+  was: Smooth endoplasmic reticulum
+  now: Smooth endoplasmic reticulum or endoplasmic reticulum or smooth ER
+
+HSEnergy #1157
+  Q: Researchers at Oak Ridge National Lab are developing methods to reduce quantum noise in physical measurements by squeezing all of the error into a conjugate variable. What principle does this strategy exploit?
+  was: Heisenberg uncertainty principle
+  now: Heisenberg uncertainty principle or uncertainty principle
+
+HSEnergy #1161
+  Q: Scientists at the Joint Genome Institute are studying switchgrass, which has four copies of each of its chromosomes. This is an example of what state that is characterized by organisms having more than two pairs of each chromosome?
+  was: Polyploidy
+  now: Polyploidy or tetraploidy
+
+HSEnergy #1165
+  Q: Researchers at Lawrence Berkeley National Lab are studying how the immune system detects viruses. Identify all of the following three conditions that can be caused by autoimmunity: 1) Transplant rejection; 2) Type I diabetes; 3) Hay fever.
+  was: All
+  now: 2
+
+HSEnergy #1181
+  Q: Scientists at SLAC National Accelerator Lab are using cryo-electron microscopy to study viral particles. Cryo EM is a variation of what type of electron microscopy in which a beam of electrons passes through a specimen to form an image?
+  was: TEM
+  now: Transmission electron microscopy or TEM
+
+HSEnergy #1193
+  Q: Brookhaven National Lab researchers are using quadrupole magnets to shape electron beams. Inside the magnet, the magnetic potential is directly proportional to distance from the center raised to what power?
+  was: Negative three
+  now: 2
+
+HSEnergy #1196
+  Q: Researchers at the Joint Genome Institute are studying plants that perform CAM photosynthesis. This pathway is characterized by the storage of carbon dioxide as what acid during the night?
+  was: Malate
+  now: Malate or malic acid
+
+HSEnergy #1197
+  Q: Scientists at the Joint Genome Institute are studying terpenes, which are plant metabolites synthesized from what monomer?
+  was: Isopentenyl pyrophosphate
+  now: Isopentenyl pyrophosphate or isopentenyl diphosphate or IPP
+
+HSEnergy #1212
+  Q: Pacific Northwest National Lab scientists are studying atmospheric aerosols. Some of the particles in these aerosols serve as substrates for cloud formation. What is the term for these particles?
+  was: Condensation nuclei
+  now: Condensation nuclei or cloud condensation nuclei
+
+HSEnergy #1219
+  Q: Scientists at the Joint Genome Institute recently reported on a bacterial enzyme that removes carbon dioxide from phenylacetate. What aromatic hydrocarbon does this produce?
+  was: Phenyl acetate
+  now: Toluene
+
+HSEnergy #1220
+  Q: In order to study the binding properties of lectins and synthetic glycoproteins, Lawrence Berkeley National Lab researchers functionalized the lectins with a green- absorbing, red-emitting fluorophore and the glycoproteins with a blue-absorbing, green-emitting fluorophore. When the lectin bound the glycoprotein, the researchers were able to shine blue light on the conjugate and see the emission of red light. What is the name for this effect?
+  was: Fret
+  now: FRET or fluorescence resonance energy transfer or Forster resonance energy transfer
+
+HSEnergy #1225
+  Q: Scientists at Jefferson Lab use machine learning techniques to analyze their data. One technique they use to reduce the dimensionality of their data sets is to transform the data into a set of values of linearly uncorrelated components such that the first few components captures most of the variance of the data set. What is the term for this technique?
+  was: Principal component analysis
+  now: Principal component analysis or PCA
+
+HSEnergy #1254
+  Q: Scientists at Pacific Northwest National Lab are studying point defects in crystal structures that resemble adamantane. What material is this crystal structure named after?
+  was: Diamond cubic
+  now: Diamond cubic or diamond
+
+HSEnergy #1273
+  Q: Scientists at Pacific Northwest National Lab are studying antibiotic resistance in the bacterial genus Mycobacterium. One strain of Mycobacterium causes a disease in humans in which it replicates within nerve cells or macrophages, eventually causing the loss of the extremities in which it replicates. What is the name of this disease?
+  was: Leprosy
+  now: Leprosy or Hansen's disease
+
+HSEnergy #1282
+  Q: Scientists at Brookhaven National Laboratory are studying the spin dynamics of electrons in thin films of iron. Which of the following is closest to the thickness of an iron film composed of ten monolayers? W) 2 angstroms X) 2 nanometers Y) 2 microns Z) 0.2 millimeters
+  was: 20 nanometers
+  now: 2 nanometers
+
+HSEnergy #1293
+  Q: Scientists at SLAC National Accelerator Laboratory are studying the gravitational lensing of active galactic nuclei. The non-stellar radiation from these nuclei originates from accretion onto a certain kind of astronomical object. What is the term for these objects?
+  was: Black hole
+  now: Black hole or supermassive black hole
+
+HSEnergy #1324
+  Q: Scientists at Pacific Northwest National Lab are studying humus. What process produces most humus? W) Decomposition by microorganisms X) Photo-oxidation Y) Respiration Z) Mechanical weathering
+  was: Fermentation
+  now: Decomposition by microorganisms
+
+HSEnergy #1335
+  Q: Scientists at Lawrence Berkeley National Lab are studying polycyclic aromatic hydrocarbons, or PAHs. Which PAH consists of 60 carbon atoms fused into a geodesic dome-like structure?
+  was: Buckminsterfullerene
+  now: Buckminsterfullerene or buckyball
+
+HSEnergy #1340
+  Q: Researchers at Ames Lab are developing algorithms to search the space of possible elemental combinations for optimal high-entropy alloys. Their method uses what type of algorithm, which is inspired by mutations and natural selection in biological systems?
+  was: Evolutionary algorithm
+  now: Evolutionary algorithm or genetic algorithm
+
+
+QUESTIONS REWORDED (229)
+
+MSBiology #515
+  was: Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; malaria; diphtheria; HIV
+  now: Name all of the following 4 diseases for which effective vaccines are currently available: chicken pox; the common cold; diphtheria; HIV
+
+MSBiology #528
+  was: Which of the following animals are believed to be the closest living relatives to the dinosaurs: W) salamanders X) snakes Y) ostriches Z) crocodiles
+  now: Which of the following animals are believed to be the closest living relatives to the dinosaurs: W) salamanders X) snakes Y) lizards Z) crocodiles
+
+MSBiology #832
+  was: In a symbiotic relationship, what is the minimum number of organisms that benefits from the relationship?
+  now: In a parasitic relationship between two organisms, how many of the organisms benefit?
+
+MSBiology #912
+  was: Kohlrabi, asparagus, cauliflower, and broccoli are all edible examples of which part of the plant?
+  now: Kohlrabi and asparagus are both edible examples of which part of the plant?
+
+MSBiology #966
+  was: Which of the following choices does NOT represent a benefit of Mycorrhiza? W) Enhanced absorption of water X) Better survival of root diseases Y) Enhanced uptake of nitrogen Z) Enhanced soil structure
+  now: Which of the following choices does NOT represent a benefit of Mycorrhiza? W) Enhanced absorption of water X) Better survival of root diseases Y) Faster photosynthesis in the roots Z) Enhanced soil structure
+
+MSBiology #982
+  was: Which of the following ocean animals' eggs hatch at low tide? W) Sea turtle X) Sea star Y) Grunion Z) Sea anemone
+  now: Which of the following ocean animals lays its eggs on sandy beaches during very high tides? W) Sea turtle X) Sea star Y) Grunion Z) Sea anemone
+
+MSBiology #1264
+  was: Which of the following can prevent cell desiccation due to the osmotic pressure? W) An extra cellular membrane X) Carrier protein Y) Sodium channel Z) Hydrogen diffusion pump
+  now: Which of the following structures keeps a plant cell from bursting when water enters it by osmosis? W) Cell wall X) Carrier protein Y) Sodium channel Z) Ribosome
+
+MSBiology #1382
+  was: Identify all of the following four parties who know which subjects are in which treatment groups in a double blind study involving human subjects: 1) the subjects, 2) the investigators who carry out the study, 3) the investigators who plan the study, 4) the statisticians who analyze the data.
+  now: Identify all of the following three parties who do NOT know which subjects are in which treatment groups in a double-blind study: 1) the subjects, 2) the investigators who give the treatments, 3) the company that prepared and coded the treatments.
+
+MSBiology #1604
+  was: Which of the following would be an example of a mycorrhizal symbiosis? W) A parasitic wasp laying eggs on a caterpillar X) The bacterium Rhizobium infecting the roots of a peanut plant Y) Ants living in Acacia thorns and protecting the host plant Z) Ants that harvest honeydew from aphids feeding on plants
+  now: Which of the following would be an example of a mycorrhizal symbiosis? W) A parasitic wasp laying eggs on a caterpillar X) A fungus growing on the roots of a pine tree and helping it take up water Y) Ants living in Acacia thorns and protecting the host plant Z) Ants that harvest honeydew from aphids feeding on plants
+
+MSBiology #1727
+  was: Healthy humans have many bacteria living on or in them. To the nearest whole numbers, what is the ratio of human to bacterial cells in most humans?
+  now: Current estimates put the ratio of bacterial cells to human cells in a typical adult closest to which of the following? W) 1 to 1 X) 10 to 1 Y) 100 to 1 Z) 1000 to 1
+
+MSBiology #1801
+  was: Human skin is mostly composed of what tissue type? W) Connective X) Nervous Y) Muscular Z) Epithelial
+  now: The epidermis, the outer layer of human skin, is mostly composed of what tissue type? W) Connective X) Nervous Y) Muscular Z) Epithelial
+
+MSBiology #1934
+  was: In the body, beta-carotene is produced from what vitamin?
+  now: In the body, beta-carotene is converted into what vitamin?
+
+MSBiology #1991
+  was: Plastids surrounded by a double membrane are evidence for what? W) Secondary endosymbiosis X) Evolution from mitochondria Y) Plastid fusion Z) Archaean origins
+  now: Plastids surrounded by four membranes are evidence for what? W) Secondary endosymbiosis X) Evolution from mitochondria Y) Plastid fusion Z) Archaean origins
+
+MSBiology #2066
+  was: How many molecules of ATP are produced during the citric acid cycle?
+  now: How many molecules of ATP, or GTP, are made directly in one turn of the citric acid cycle?
+
+MSBiology #2080
+  was: Which of the following organisms has a hydrostatic skeleton? W) Human X) Sea star Y) Fish Z) Lobster
+  now: Which of the following organisms has a hydrostatic skeleton? W) Human X) Earthworm Y) Fish Z) Lobster
+
+MSBiology #2107
+  was: In 1933, the first virus was isolated from an extract from its host. What virus was this?
+  now: What was the first virus ever discovered, found in an extract from diseased plant leaves?
+
+MSBiology #2130
+  was: What is the name of the extinct animal from which modern birds are thought to have evolved?
+  now: What is the name of the famous extinct feathered animal, often called the first bird, that had both reptile and bird features?
+
+MSBiology #2229
+  was: Identify all of the following three statements that are true of biomes: 1) Oceanic pelagic biomes are the largest biomes, by area, on the Earth; 2) In pelagic zones, there is little photosynthesis compared to deciduous forests; 3) Intertidal zones have high oxygen levels relative to other oceanic biomes.
+  now: Identify all of the following three statements that are true of biomes: 1) Oceanic pelagic biomes are the largest biomes, by area, on the Earth; 2) Pelagic zones have more plant mass per square meter than deciduous forests; 3) Intertidal zones have high oxygen levels relative to other oceanic biomes.
+
+MSBiology #2246
+  was: Which part of a dicot seed has the greatest concentration of carbohydrates? W) Cotyledon X) Seed coat Y) Endosperm Z) Epicotyl
+  now: Which part of a monocot seed, such as a corn kernel, stores the most starch? W) Cotyledon X) Seed coat Y) Endosperm Z) Epicotyl
+
+MSBiology #2349
+  was: Identify all of the following three animals that possess a placenta: 1) Kangaroo; 2) Echidna; 3) Parrot.
+  now: Identify all of the following three animals that possess a placenta: 1) Elephant; 2) Echidna; 3) Parrot.
+
+MSBiology #2395
+  was: Two species, A and B, have a predator-prey relationship. Which of following best describes the graphs of their populations vs. time? W) When the graph of species A has a positive slope, the graph of species B has a positive slope X) When the graph of species A has a positive slope, the graph of species B has a negative slope Y) When the graph of species A has a positive slope, the graph of species B is uncorrelated Z) When the graph of species A is at a maxima, the graph of species B is at a maxima
+  now: Which of the following best describes the graphs of predator and prey populations over time in the classic predator-prey model? W) Both stay as flat lines X) They rise and fall in repeating cycles, with predator peaks coming after prey peaks Y) They have no connection to each other Z) They reach their peaks at exactly the same times
+
+MSBiology #2530
+  was: Under physiological conditions, which nitrogenous base has the ability to pair with more than one other type of nitrogenous base?
+  now: Which nitrogenous base pairs with thymine in DNA and with uracil in RNA?
+
+MSBiology #2612
+  was: Kate is constructing a cladogram that includes angiosperms, conifers, ferns, and mosses. Which of the following is most likely to be an ancestral trait of this cladogram? W) Flowers X) Stems Y) Vasculature Z) Seeds
+  now: Kate is constructing a cladogram that includes angiosperms, conifers, ferns, and mosses. Which of the following was present in the common ancestor of all four groups? W) Flowers X) Embryos protected by the parent plant Y) Vasculature Z) Seeds
+
+MSPhysics #326
+  was: Rounding your answer to the first decimal place, if at its closest approach to the Earth, a satellite in a circular orbit about the Sun is 0.3 astronomical units from Earth, how many astronomical units is the satellite from the Sun?
+  now: Rounding your answer to the first decimal place, if at its closest approach to the Earth, a satellite in a circular orbit about the Sun, inside Earth's orbit, is 0.3 astronomical units from Earth, how many astronomical units is the satellite from the Sun?
+
+MSPhysics #484
+  was: Thomas Edison improved upon a 50-year-old idea of electric light, inventing an electric lighting system that contained all the elements necessary to make incandescent light practical, safe, and economical. Which of the following was NOT included in his inventions? W) Parallel circuit X) Safety fuse Y) Light socket with on and off switches Z) Electric generator
+  now: Thomas Edison improved upon a 50-year-old idea of electric light, inventing an electric lighting system that contained all the elements necessary to make incandescent light practical, safe, and economical. Which of the following was NOT included in his inventions? W) Parallel circuit X) Safety fuse Y) Light socket with on and off switches Z) Laser
+
+MSPhysics #514
+  was: The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation? W) Anodizing aluminum X) Waxing a car Y) Putting lemon juice on exposed fruit Z) Spraying paint on metal objects
+  now: The secret to the prevention of oxidation is to provide a layer of protection between the exposed material and the air. Which of the following is NOT an example of a process used to prevent oxidation? W) Leaving bare iron out in the rain X) Waxing a car Y) Putting lemon juice on exposed fruit Z) Spraying paint on metal objects
+
+MSPhysics #816
+  was: Every ocean wave is generated by an energy source. What is the most likely cause of waves that reach over 100 feet in amplitude?
+  now: What is the most common cause of a tsunami?
+
+MSPhysics #944
+  was: Which of the following standard units is defined in terms of a physical object? W) Kilogram X) Meter Y) Second Z) Liter
+  now: Until 2019, which of the following standard units was defined in terms of a physical object? W) Kilogram X) Meter Y) Second Z) Liter
+
+MSPhysics #1140
+  was: A green light looks blue when seen in the reflection from the surface of a piece of non-absorbing glass. What color does the light appear when looking through the glass?
+  now: A thin coating on non-absorbing glass reflects blue light out of a beam of white light. What color does the light passing through the glass appear?
+
+MSPhysics #1303
+  was: The man-made satellites at the lowest orbits generally orbit at a distance of 150 kilometers above Earth. Which of the following best explains why? W) At this distance, they feel minimal gravitational attraction to Earth X) At this distance, they feel minimal air resistance from Earth's atmosphere Y) It is impossible to travel fast enough to maintain an orbit below this altitude Z) This is the height at which geostationary orbits can be maintained
+  now: Satellites cannot stay in orbit for long below about 150 kilometers above Earth. Which of the following best explains why? W) Earth's gravity becomes zero below that height X) Air resistance from the atmosphere would quickly make them fall Y) Rockets cannot reach speeds high enough Z) The Moon's gravity would pull them away
+
+MSChemistry #388
+  was: Which of the following BEST describes the following reaction: 2CaO à→ 2Ca + O2 W) combustion X) decomposition Y) single replacement Z) double replacement
+  now: Which of the following BEST describes the following reaction: 2CaO → 2Ca + O2 W) combustion X) decomposition Y) single replacement Z) double replacement
+
+MSChemistry #403
+  was: Which of the following BEST describes the following reaction: 4Fe + 3O2 à→ 2Fe2O3 W) synthesis X) combustion Y) single replacement Z) double replacement
+  now: Which of the following BEST describes the following reaction: 4Fe + 3O2 → 2Fe2O3 W) synthesis X) combustion Y) single replacement Z) double replacement
+
+MSChemistry #420
+  was: When magnesium and zinc bromide are combined, zinc and magnesium bromide are formed according to the reaction, Mg + ZnBr2 à→ Zn + MgBr2. Which of the following types of reactions has occurred: W) synthesis X) combustion Y) single replacement Z) double replacement
+  now: When magnesium and zinc bromide are combined, zinc and magnesium bromide are formed according to the reaction, Mg + ZnBr2 → Zn + MgBr2. Which of the following types of reactions has occurred: W) synthesis X) combustion Y) single replacement Z) double replacement
+
+MSChemistry #461
+  was: In a closed system, exergonic reactions may NOT increase the available: W) Heat X) Pressure Y) Entropy Z) Energy
+  now: In an isolated system, no chemical reaction can increase the total amount of which of the following? W) Heat X) Pressure Y) Entropy Z) Energy
+
+MSChemistry #476
+  was: Powerful magnets are usually alloys of platinum or neodymium and what other metal?
+  now: The powerful permanent magnets made from neodymium also contain boron and what other metal?
+
+MSChemistry #535
+  was: What scientist received the Nobel Prize for perfecting a technique for refining uranium?
+  now: What scientist won two Nobel Prizes and discovered the elements polonium and radium in uranium ore?
+
+MSChemistry #552
+  was: In a given reaction, three moles of Substance A react completely with two moles of Substance B to create Substances C and D. The reaction continues to completion and feels cold to the touch, but neither Substance A nor B was cold to the touch prior to the reaction. Which of the following is TRUE regarding the reaction? W) There was a total of 5 moles of products created X) The overall reaction was exothermic Y) Substance B is the limiting reagent Z) The activation energy of the reaction is less than the activation energy of the reverse reaction
+  now: In a given reaction, three moles of Substance A react with two moles of Substance B to create Substances C and D. The reaction continues until all of Substance B is used up, with some of Substance A left over. It feels cold to the touch, but neither Substance A nor B was cold to the touch prior to the reaction. Which of the following is TRUE regarding the reaction? W) There was a total of 5 moles of products created X) The overall reaction was exothermic Y) Substance B is the limiting reagent Z) The activation energy of the reaction is less than the activation energy of the reverse reaction
+
+MSChemistry #566
+  was: By name or number, identify all of the following five substances that are non-amorphous carbon allotropes: 1) diamond, 2) vitreous carbon, 3) nanofoam, 4) coal, 5) graphite.
+  now: Name all of the following five substances that are crystalline forms of carbon: 1) diamond, 2) soot, 3) charcoal, 4) coal, 5) graphite.
+
+MSChemistry #700
+  was: Which of the following is the best example of a suspension mixture? W) A bowl of mixed fruit X) An oil and vinegar salad dressing Y) Latex paint Z) An ethanol and water mixture
+  now: Which of the following is the best example of a suspension mixture? W) A bowl of mixed fruit X) Muddy water Y) Salt water Z) An ethanol and water mixture
+
+MSChemistry #1111
+  was: Given that you have one mole of each of the following three substances at 4 degrees Celsius, rank them in terms of increasing temperature change when 100 calories of energy is transferred into them: 1) Copper; 2) Nitrogen gas kept at constant volume; 3) Borosilicate glass.
+  now: Given that you have one mole of each of the following three substances at 4 degrees Celsius, rank them in terms of increasing temperature change when 100 calories of energy is transferred into them: 1) Copper; 2) Nitrogen gas kept at constant volume; 3) Liquid water.
+
+MSEarthSpace #468
+  was: Which of the following best describes how stalagmites in caves are formed: W) mechanical weathering X) chemical weathering Y) melting Z) decaying
+  now: Which of the following best describes how stalagmites in caves are formed: W) mechanical weathering X) minerals left behind by dripping water Y) melting Z) decaying
+
+MSEarthSpace #488
+  was: The greatest annual variation in the intensity of solar radiation on Earth throughout the year is in which of the following locations: W) tropics X) north of the Arctic Circle Y) south of the Antarctic Circle Z) temperate, middle latitude zone
+  now: At which of the following locations does the number of daylight hours change the most during the year: W) the equator X) the tropics Y) the temperate middle latitudes Z) the poles
+
+MSEarthSpace #512
+  was: In which of the following climates are the WIDEST ANNUAL temperature variations or temperature ranges most likely to occur: W) continental polar X) moist tropical Y) tropical savanna Z) mid-latitude moist continental
+  now: In which of the following climates are the WIDEST ANNUAL temperature variations or temperature ranges most likely to occur: W) marine west coast X) moist tropical Y) tropical savanna Z) mid-latitude moist continental
+
+MSEarthSpace #580
+  was: Instead of lenses, what do refractor telescope use to collect light from celestial objects?
+  now: Instead of lenses, what do reflecting telescopes use to collect light from celestial objects?
+
+MSEarthSpace #689
+  was: Which of the following best describes what most experts believe about Homo sapiens? W) they arose out of Africa less than 200,000 years ago X) they arose from Neanderthals about 1 million years ago Y) they arose from apes about 20 million years ago Z) they arose from China about 2 million years ago
+  now: Which of the following best describes what most experts believe about Homo sapiens? W) they first arose in Africa X) they arose from Neanderthals about 1 million years ago Y) they arose from apes about 20 million years ago Z) they arose from China about 2 million years ago
+
+MSEarthSpace #747
+  was: Which of the following is NOT true about volcanoes: W) magma that flows out of a volcano is called lava X) the Ring of Fire borders the entire edge of the Pacific Ocean Basin Y) shield volcanoes are associated with hot spots Z) the vast majority of volcanoes are found along the mid-oceanic ridge
+  now: Which of the following is NOT true about volcanoes: W) magma that flows out of a volcano is called lava X) the Ring of Fire borders the entire edge of the Pacific Ocean Basin Y) shield volcanoes are associated with hot spots Z) volcanoes are found only on land
+
+MSEarthSpace #847
+  was: Choosing from dawn, noon, sunset, and midnight, when will the Moon rise and set, respectively, for a star gazer in mid-northern latitudes, if the Moon's phase is a waxing crescent?
+  now: Choosing from dawn, noon, sunset, and midnight, when will the Moon rise and set, respectively, for a star gazer in mid-northern latitudes, if the Moon's phase is a first quarter?
+
+MSEarthSpace #908
+  was: In what state of matter are convection currents unable to transfer heat?
+  now: In which state of matter is conduction usually the main way heat moves, because the particles are locked in place?
+
+MSEarthSpace #971
+  was: What is the only ice sheet that does not affect sea level change?
+  now: The melting of which polar ice, which floats on the ocean, has almost no effect on sea level?
+
+MSEarthSpace #1019
+  was: What is the heaviest element produced in a main sequence star?
+  now: What is the heaviest element that fusion in the core of a massive star can make while still releasing energy?
+
+MSEarthSpace #1103
+  was: Sediment with a diameter between 2 millimeters and 4 millimeters would be classified as which of the following? W) Silt X) Coarse sand Y) Medium sand Z) Cobble
+  now: Sediment with a diameter between 2 millimeters and 4 millimeters would be classified as which of the following? W) Silt X) Granule Y) Medium sand Z) Cobble
+
+MSEarthSpace #1128
+  was: Which of the following minerals might you use in insulation? W) Talc X) Albite Y) Pyrope Z) Quartz
+  now: Which of the following minerals is heated until it puffs up and is then used as insulation? W) Vermiculite X) Galena Y) Pyrope Z) Halite
+
+MSEarthSpace #1163
+  was: What rare earth element with atomic number 73 is used in GPS systems, laptop computers, cellular phones, hearing aids, and some video game systems?
+  now: What metallic element with atomic number 73 is used in GPS systems, laptop computers, cellular phones, hearing aids, and some video game systems?
+
+MSEarthSpace #1170
+  was: What product of airplane travel cools Earth's climate by reflecting incoming solar radiation?
+  now: What thin, line-shaped clouds are left behind by airplanes?
+
+MSEarthSpace #1469
+  was: With over 10,000 different species, grasses are the most widespread plant on the planet. Which of the following makes them different from, and more successful than, flowering plants? W) Continuous growth from the bottom X) Continuous growth from the apex Y) Lack of flowers Z) Flowers taking the form of leaves
+  now: With over 10,000 different species, grasses are the most widespread plant on the planet. Which of the following helps grasses survive being grazed better than most other flowering plants? W) Continuous growth from the bottom X) Continuous growth from the apex Y) Lack of flowers Z) Flowers taking the form of leaves
+
+MSEarthSpace #1532
+  was: Rank the following mountain chains from shortest to longest: Andes, Himalayas, Trans-Arctic, Urals.
+  now: Rank the following mountain chains from shortest to longest: Andes, Alps, Rocky Mountains.
+
+MSEarthSpace #1641
+  was: What type of map or chart is commonly used in navigation to eliminate distortion? W) Sextant X) Latitudinal Chart Y) North-up Map Z) Mercator Projection
+  now: What type of map or chart is commonly used in navigation because it keeps compass directions true? W) Sextant X) Latitudinal Chart Y) North-up Map Z) Mercator Projection
+
+MSEarthSpace #1655
+  was: During which of the following situations will sundogs be visible? W) Solar eclipse X) Lunar eclipse Y) Full moon Z) Aphelion
+  now: Which of the following is needed for sundogs to appear? W) Ice crystals in the air X) A lunar eclipse Y) A full moon Z) Aphelion
+
+MSEarthSpace #1881
+  was: Identify all of the following four rocks that would be considered well-sorted: 1) Breccia; 2) Arkose; 3) Shale; 4) Quartz sandstone.
+  now: Identify all of the following four rocks that would be considered well-sorted: 1) Breccia; 2) Conglomerate; 3) Shale; 4) Quartz sandstone.
+
+MSEarthSpace #2131
+  was: Identify all of the following three statements that are true of Cepheid variables: 1) Most Cepheid variables are less than ten solar masses; 2) Longer-period Cepheid stars are more luminous than shorter-period Cepheid stars; 3) The fastest known Cepheid star has a period of 3 years.
+  now: Identify all of the following three statements that are true of Cepheid variables: 1) All Cepheid variables are less massive than the Sun; 2) Longer-period Cepheid stars are more luminous than shorter-period Cepheid stars; 3) The fastest known Cepheid star has a period of 3 years.
+
+MSEarthSpace #2199
+  was: Which of the following star masses, given in solar masses, is closest to the minimum amount of mass needed to form a black hole? W) 3 X) 10 Y) 18 Z) 25
+  now: Which of the following star masses, given in solar masses, is closest to the minimum mass that a collapsed stellar core needs to become a black hole? W) 3 X) 10 Y) 18 Z) 25
+
+MSEarthSpace #2257
+  was: Which of the following is closest to the ratio of freshwater stored as groundwater to that in glaciers and ice sheets? W) 1 to 1 X) 2 to 1 Y) 5 to 1 Z) 10 to 1
+  now: Which of the following is closest to the ratio of freshwater stored as groundwater to that in glaciers and ice sheets? W) 1 to 1 X) 1 to 2 Y) 5 to 1 Z) 10 to 1
+
+MSEarthSpace #2290
+  was: Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, coal
+  now: Order the following from the most to the least as sources for electrical power produced in the United States: nuclear, hydroelectric, natural gas
+
+MSEarthSpace #2292
+  was: What is the name given to the boundary between the Earth's Troposphere and the Mesosphere?
+  now: What is the name given to the boundary between the Earth's Troposphere and the Stratosphere?
+
+MSEnergy #255
+  was: What is the current approximate maximum percent efficiency fuel cells can obtain when provided with pure hydrogen? W) 13% X) 50% Y) 64% Z) 80%
+  now: Which of the following is closest to the electrical efficiency of a typical modern hydrogen fuel cell? W) 5% X) 15% Y) 55% Z) 100%
+
+MSEnergy #261
+  was: At high temperatures, the capacitance of a capacitor will: W) Not increase, because the magnetic field is too strong X) Not increase because the value of capacitance is unaffected by temperature Y) Increase slightly Z) Increase greatly
+  now: The capacitance of a capacitor depends on all of the following EXCEPT which one? W) The area of its plates X) The distance between its plates Y) The material between its plates Z) The color of its casing
+
+MSEnergy #357
+  was: In which state is the world's largest onshore wind farm?
+  now: Which U.S. state generates the most electricity from wind?
+
+MSEnergy #408
+  was: Which of the following countries produces over 90% of its energy through geothermal resources? W) Iceland X) United States Y) China Z) Russia
+  now: Which of the following countries heats about 90% of its homes with geothermal energy? W) Iceland X) United States Y) China Z) Russia
+
+MSEnergy #581
+  was: Calculate the potential energy, in joules, of a 30 kilogram mass 15 meters above the Earth's surface.
+  now: Calculate the potential energy, in joules, of a 30 kilogram mass 15 meters above the Earth's surface. Use 10 meters per second squared for gravity.
+
+MSEnergy #593
+  was: Solar panels derive their power from sunlight. The maximum amount of solar irradiance received at any moment on the surface of the Earth is which of the following? W) Solar constant, 1,368 watts per meter squared X) Solar variable, 1,268 watts per meter squared Y) Solar declination, 1,368 watts per meter squared Z) Solar azimuth, 999 watts per meter squared
+  now: Solar panels derive their power from sunlight. Which of the following names and gives the average solar power per square meter arriving at the top of Earth's atmosphere? W) Solar constant, 1,368 watts per meter squared X) Solar variable, 1,268 watts per meter squared Y) Solar declination, 1,368 watts per meter squared Z) Solar azimuth, 999 watts per meter squared
+
+MSEnergy #615
+  was: Identify the maximum power point tracking algorithm that is easier to implement, does not require any voltage or current sensors, and tends to oscillate around the solution point once one is found.
+  now: Identify the maximum power point tracking algorithm that repeatedly nudges the voltage and checks whether the power rose, so it tends to oscillate around the solution point.
+
+MSEnergy #643
+  was: In the United States, where does most of the hydropower production originate? W) Oceanic coastal regions X) Banks of the Mississippi river Y) Bases of mountain streams Z) Coasts of the Great Lakes
+  now: Where does most hydropower production in the United States come from? W) Ocean waves X) Dams on large rivers Y) Small mountain streams Z) The Great Lakes
+
+MSEnergy #731
+  was: Order the following three energy sources from least to greatest in terms of net electricity production in the US for the last three years: 1) Coal; 2) Natural gas; 3) Uranium.
+  now: Order the following three energy sources from least to greatest in terms of net electricity production in the US for the last three years: 1) Natural gas; 2) Uranium; 3) Geothermal.
+
+MSEnergy #745
+  was: Which of the following alternative energy sources provides the most energy in the US? W) Wind X) Hydropower Y) Biomass Z) Solar
+  now: Counting all energy use, not only electricity, which of the following alternative energy sources provides the most energy in the US? W) Wind X) Hydropower Y) Biomass Z) Solar
+
+MSEnergy #818
+  was: Which of the following areas of the United States has the most potential for geothermal energy? W) Northeast X) Southeast Y) Northwest Z) Southwest
+  now: Which of the following areas of the United States has the most potential for geothermal energy? W) Northeast X) Southeast Y) West Z) Midwest
+
+MSEnergy #880
+  was: Which of the following is closest to the percentage of the total power radiated by the Sun incident on the Earth's atmosphere that is reflected or scattered before reaching the surface of the planet? W) 12 X) 23 Y) 34 Z) 45
+  now: Which of the following is closest to the percentage of the Sun's power reaching Earth that is reflected back into space? W) 3 X) 30 Y) 65 Z) 90
+
+MSEnergy #997
+  was: The dynamic turnover of soil microbacteria plays an important role in long-term carbon sequestration and is being studied by scientists at Argonne National Lab. Which of the following is NOT a method by which carbon is removed from the soil? W) Decomposition X) Surface erosion Y) Digestion Z) Leaching into ground water
+  now: The dynamic turnover of soil microbacteria plays an important role in long-term carbon sequestration and is being studied by scientists at Argonne National Lab. Which of the following is NOT a method by which carbon is removed from the soil? W) Decomposition X) Surface erosion Y) Photosynthesis Z) Leaching into ground water
+
+MSEnergy #1046
+  was: Scientists at Oak Ridge National Lab are using X-ray diffraction to understand the structure of enzymes that pump antibiotics out of bacteria. Which of the following is TRUE of these enzymes? W) They do not require ATP X) They have become more widespread in response to antibiotic therapy Y) They are fibrous proteins Z) They are made of RNA
+  now: Scientists at Oak Ridge National Lab are using X-ray diffraction to understand the structure of enzymes that pump antibiotics out of bacteria. Which of the following is TRUE of these enzymes? W) They are found only in human cells X) They have become more widespread in response to antibiotic therapy Y) They are fibrous proteins Z) They are made of RNA
+
+MSEnergy #1233
+  was: Scientists at Princeton Plasma Physics Lab are studying magnetic reconnection events. Identify all of the following three processes that are caused by magnetic reconnection: 1) Solar flare; 2) Coronal mass ejection; 3) Aurora borealis.
+  now: Scientists at Princeton Plasma Physics Lab are studying magnetic reconnection events. Identify all of the following three processes that are caused by magnetic reconnection: 1) Solar flare; 2) Coronal mass ejection; 3) Ocean tides.
+
+MSMath #686
+  was: Which of the following is NOT true about polygons: W) the sum of the exterior angles of any polygon equals 720° X) a regular polygon is always equilateral Y) a square is not a regular polygon Z) a regular pentagon is a polygon with 5 congruent angles and 5 congruent sides
+  now: Which of the following is NOT true about polygons: W) the sum of the exterior angles of a convex polygon equals 360° X) a regular polygon is always equilateral Y) a square is not a regular polygon Z) a regular pentagon is a polygon with 5 congruent angles and 5 congruent sides
+
+MSMath #816
+  was: Which of the following correctly describes the number? W) Integer X) Rational Y) Irrational Z) Whole
+  now: Which of the following correctly describes the number 0.75? W) Integer X) Rational Y) Irrational Z) Whole
+
+MSMath #856
+  was: Point D with coordinates (-1, -3) is reflected over the y-axis. The result is then reflected through the line y = x. What are the coordinates of the first image of the point D?
+  now: Point D with coordinates (-1, -3) is reflected over the y-axis. The result is then reflected through the line y = x. What are the coordinates of the final image of the point D?
+
+MSMath #1173
+  was: In the following proportion, solve for x over the real numbers: (x-8^1) = (x+^61).
+  now: In the following proportion, solve for x over the real numbers: (x - 1)/8 = 6/(x + 1).
+
+HSBiology #481
+  was: Name all of the following 4 cells that are leukocytes: neutrophil; basophil; melanocyte; macrophage
+  now: Name all of the following 4 cells that are leukocytes: neutrophil; basophil; melanocyte; erythrocyte
+
+HSBiology #496
+  was: Which of the following is NOT true of the most common form of DNA: W) it is a right-handed helix X) it has 3.4 nanometers between each successive nucleotide base of the same strand Y) the strands are considered anti-parallel Z) each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends
+  now: Which of the following is NOT true of the most common form of DNA: W) it is a right-handed helix X) it has 0.34 nanometers between each successive nucleotide base of the same strand Y) the strands are considered anti-parallel Z) each strand has a 3-prime phosphate and a 5-prime hydroxyl at opposite ends
+
+HSBiology #527
+  was: In a double reciprocal plot of Michaelis-Menton kinetics, what is the effect of a competitive inhibitor: W) change in the vertical axis intercept X) change in the slope only Y) change in the horizontal axis intercept only Z) change in both vertical and horizontal axes intercepts
+  now: In a double reciprocal plot of Michaelis-Menton kinetics, what is the effect of a competitive inhibitor: W) change in the vertical axis intercept X) change in the slope and horizontal axis intercept Y) change in the horizontal axis intercept only Z) change in both vertical and horizontal axes intercepts
+
+HSBiology #593
+  was: A new species of fruit fly has been discovered that has wings of two colors, brown or white. Brown-winged females are allowed to mate with white-winged males. In the F1 generation, half of the females are brown and half of the males are brown. Which of the following is the best explanation for these results? W) White wing color is a recessive X-linked trait X) Brown wing color is a recessive X-linked trait Y) White wing color is a recessive autosomal trait Z) White wing color is a lethal mutation
+  now: A new species of fruit fly has been discovered that has wings of two colors, brown or white. Brown-winged females are allowed to mate with white-winged males. In the F1 generation, half of the females are brown and half of the males are brown. Which of the following is the best explanation for these results? W) White wing color is a recessive X-linked trait X) Brown wing color is a recessive X-linked trait Y) White wing color is a dominant X-linked trait Z) White wing color is a lethal mutation
+
+HSBiology #615
+  was: Identify all of the following four parts of the human body in which you would find simple cuboidal epithelium: 1) thyroid gland, 2) bronchioles, 3) kidney, 4) lining of arteries.
+  now: Identify all of the following four parts of the human body in which you would find simple cuboidal epithelium: 1) thyroid gland, 2) the alveoli of the lungs, 3) kidney, 4) lining of arteries.
+
+HSBiology #1040
+  was: By name or number, identify all of the following five elements that can be defined as essential trace elements required to support human biochemical processes: 1) manganese, 2) magnesium, 3) bromine, 4) titanium, 5) selenium.
+  now: By name, identify all of the following five elements that can be defined as essential trace elements required to support human biochemical processes: 1) manganese, 2) zinc, 3) lead, 4) titanium, 5) selenium.
+
+HSBiology #1066
+  was: An unknown substance is tested by 2 reagents. The Lugol's test yields a black color while the Benedict's test yields a light blue color. Amylase is added and then the substance is retested. The second Lugol's test is negative, while the second Benedict's test yields a red color. What substances were present before and after, respectively, the amylase was added?
+  now: An unknown substance is tested by 2 reagents. The Lugol's test yields a black color while the Benedict's test yields a light blue color. Amylase is added and then the substance is retested. The second Lugol's test is negative, while the second Benedict's test yields a red color. What type of carbohydrate was present before the amylase was added?
+
+HSBiology #1166
+  was: While hiking in Arizona, you come over a rise, hear a rattling sound and see a western diamondback rattlesnake coiled and ready to strike. Indicate which of the following physiological responses would NOT occur in you? W) Gluconeogenesis would occur in the liver X) Blood vessels in the gut and skin would constrict Y) Heart rate and blood pressure would increase Z) Adipose tissue would release fatty acids to the blood stream
+  now: While hiking in Arizona, you come over a rise, hear a rattling sound and see a western diamondback rattlesnake coiled and ready to strike. Indicate which of the following physiological responses would NOT occur in you? W) Digestion in the intestines would speed up X) Blood vessels in the gut and skin would constrict Y) Heart rate and blood pressure would increase Z) Adipose tissue would release fatty acids to the blood stream
+
+HSBiology #1254
+  was: Which of the following marine microbe groups has a cell membrane mainly comprised of lipids? W) Foraminiferans X) Radiolarians Y) Ciliates Z) Tritaxis
+  now: Which of the following marine microbe groups moves using many tiny hair-like cilia? W) Foraminiferans X) Radiolarians Y) Ciliates Z) Tritaxis
+
+HSBiology #1298
+  was: Which of the following marine fish groups reproduces ovoviviparously? W) Coelocanth X) Ratfish Y) Ray Z) Lamprey
+  now: Which of the following marine fish groups reproduces ovoviviparously? W) Coelocanth X) Ratfish Y) Skate Z) Lamprey
+
+HSBiology #1371
+  was: If a cell has 8 chromosomes during mitotic prophase, how many chromosomes will it have during metaphase and anaphase? W) 16 in metaphase, 8 in anaphase X) 8 in metaphase, 8 in anaphase Y) 8 in metaphase, 4 in anaphase Z) 4 in metaphase, 8 in anaphase
+  now: If a cell has 8 chromosomes during mitotic prophase, how many chromosomes will it have during metaphase and anaphase? W) 16 in metaphase, 8 in anaphase X) 8 in metaphase, 16 in anaphase Y) 8 in metaphase, 4 in anaphase Z) 4 in metaphase, 8 in anaphase
+
+HSBiology #1417
+  was: Which of the following drugs is mismatched to its action on neurotransmission? W) Benzodiazepines: Increases inhibitory neurotransmission X) Cocaine: inhibits release of dopamine and norepinephrine Y) LSD: Binds to serotonin receptors Z) Nicotine: decreases brain dopamine levels
+  now: Which of the following drugs is mismatched to its action on neurotransmission? W) Benzodiazepines: Increases inhibitory neurotransmission X) Cocaine: blocks the reuptake of dopamine and norepinephrine Y) LSD: Binds to serotonin receptors Z) Nicotine: decreases brain dopamine levels
+
+HSBiology #1478
+  was: Bungarotoxin is a fast-acting lethal toxin that is the primary component of venom from the South Asian snake called a krait. It blocks nerve transmission at cholinergic synapses by competing with acetylcholine to bind irreversibly at the acetylcholine receptor. Which of the following would be LEAST LIKELY to also impact nerve transmission at the cholinergic synapses? W) A drug floods the synapse with a molecule that resembles acetylcholine and is able to bind at the acetylcholine receptor, but cannot be recognized by acetylcholinesterase X) A chemical covalently binds to the acetylcholine receptor and is not easily inactivated Y) A chemical covalently bonds acetylcholinesterase at the enzyme active site Z) A drug increases the level of acetylcholinesterase present at the synapse
+  now: Bungarotoxin is a fast-acting lethal toxin that is the primary component of venom from the South Asian snake called a krait. It blocks nerve transmission at cholinergic synapses by competing with acetylcholine to bind irreversibly at the acetylcholine receptor. Which of the following would be LEAST LIKELY to also impact nerve transmission at the cholinergic synapses? W) A drug floods the synapse with a molecule that resembles acetylcholine and is able to bind at the acetylcholine receptor, but cannot be recognized by acetylcholinesterase X) A chemical covalently binds to the acetylcholine receptor and is not easily inactivated Y) A chemical covalently bonds acetylcholinesterase at the enzyme active site Z) A drug blocks the receptors for glutamate
+
+HSBiology #1501
+  was: Which of the following correctly describes chromatin? W) Condensed DNA and associated proteins X) Just condensed DNA Y) DNA and associated carbohydrates Z) Loosely coiled DNA and associated proteins
+  now: Which of the following correctly describes chromatin? W) DNA and associated lipids X) Just condensed DNA Y) DNA and associated carbohydrates Z) Loosely coiled DNA and associated proteins
+
+HSBiology #1525
+  was: Identify all of the following three compounds that one would find in an animal cell: 1) D-glucose; 2) L-alanine; 3) L-trehalose.
+  now: Identify all of the following three compounds that one would find in an animal cell: 1) D-glucose; 2) L-alanine; 3) L-glucose.
+
+HSBiology #1557
+  was: Testosterone and other androgens are produced by what specialized cells that populate the seminiferous tubules?
+  now: What specialized cells, found between the seminiferous tubules, produce testosterone and other androgens?
+
+HSBiology #1599
+  was: Which of the following is NOT true about plant physiology? W) Meristematic [meh-rih-stuh-MAT-ic} tissue located at the tips of stems and roots forms the apical meristems X) Some plants, like shrubs, have lateral meristems Y) Vascular and cork cambium are produced by apical meristems Z) Intercalary meristems allow grass to grow even after it has been mowed
+  now: Which of the following is NOT true about plant physiology? W) Meristematic tissue located at the tips of stems and roots forms the apical meristems X) Some plants, like shrubs, have lateral meristems Y) Vascular and cork cambium are produced by apical meristems Z) Intercalary meristems allow grass to grow even after it has been mowed
+
+HSBiology #1657
+  was: The products of the reaction catalyzed by pancreatic lipase are fatty acids and what other molecule?
+  now: When a triglyceride is completely broken down by lipases, the products are fatty acids and what other molecule?
+
+HSBiology #1791
+  was: A disease-linked, spontaneous, congenital germ line mutation creates a restriction site for HaeIII. A diagnostic test for this mutation involves restriction digestion with endonuclease HaeIII. If the DNA of a patient with this mutation is tested and imaged using an agarose gel, which of the following is expected? W) No diagnostic point mutation exists on either maternal or paternal chromosomes X) Both maternal and paternal chromosomes have the diagnostic point mutation Y) Either the maternal or the paternal chromosome has the point mutation, but not both Z) The test was inconclusive
+  now: A disease-linked, spontaneous, congenital germ line mutation creates a restriction site for HaeIII. A diagnostic test for this mutation involves restriction digestion with endonuclease HaeIII. A patient's DNA is tested and the agarose gel shows both the uncut fragment and the two smaller cut pieces. Which of the following does this show? W) No diagnostic point mutation exists on either maternal or paternal chromosomes X) Both maternal and paternal chromosomes have the diagnostic point mutation Y) Either the maternal or the paternal chromosome has the point mutation, but not both Z) The test was inconclusive
+
+HSBiology #1942
+  was: Which of the following plant hormones play a role in fruit ripening? W) Gibberellins X) Abscisic acid Y) Cytokinins Z) Brassinosteroids
+  now: Which plant hormone, released as a gas, is best known for causing fruit to ripen? W) Gibberellin X) Ethylene Y) Cytokinin Z) Auxin
+
+HSBiology #1955
+  was: Identify all of the following three classes of chordates that possess vertebrae: 1) Myxini; 2) Reptilia; 3) Cephalochordata.
+  now: Identify all of the following three classes of chordates that possess vertebrae: 1) Chondrichthyes; 2) Reptilia; 3) Cephalochordata.
+
+HSBiology #2205
+  was: Which of the following groups of viruses needs to be in the nucleus of a eukaryotic host to replicate, as opposed to the cytoplasm? W) Coronavirus X) Orthomyxovirus Y) Pico-RNA-virus Z) Herpesvirus
+  now: Which of the following groups of viruses needs to be in the nucleus of a eukaryotic host to replicate, as opposed to the cytoplasm? W) Coronavirus X) Poxvirus Y) Pico-RNA-virus Z) Herpesvirus
+
+HSChemistry #428
+  was: A 4.0 gram sample of calcium chloride contains 6.0 × 10^22 cations. Giving your answer in scientific notation to the nearest whole number, determine the number of anions in 2 grams of CaCl2. Assume the atomic mass of calcium is 40 and chloride is 35.
+  now: An 11.0 gram sample of calcium chloride contains 6.0 × 10^22 cations. Giving your answer in scientific notation to the nearest whole number, determine the number of anions in 5.5 grams of CaCl2. Assume the atomic mass of calcium is 40 and chloride is 35.
+
+HSChemistry #501
+  was: Your teacher wants you to use the Clausius-Clapeyron equation to determine the vapor pressure at a particular temperature. Assuming you know the value for the gas constant, what other two values must you be given?
+  now: Your teacher wants you to use the Clausius-Clapeyron equation to determine the vapor pressure at a particular temperature. Assuming you know the gas constant, one vapor pressure with its temperature, and the new temperature, what other value must you be given?
+
+HSChemistry #554
+  was: Which of the following compounds is insoluble in water? W) Potassium acetate X) Aluminum sulfide Y) Lithium carbonate Z) Magnesium bromide
+  now: Which of the following compounds is insoluble in water? W) Potassium acetate X) Silver chloride Y) Lithium chloride Z) Magnesium bromide
+
+HSChemistry #570
+  was: Uranium-235 can be used in nuclear power plants. If this isotope is at sub-critical mass and is bombarded by a neutron, which of the following is most likely to occur? W) The result depends on the amount of uranium and temperature X) An explosion Y) A controllable source of energy will be formed Z) No reaction
+  now: Uranium-235 is at a sub-critical mass and is bombarded by a neutron. Which of the following is most likely to occur? W) Some fission may happen, but the chain reaction will die out X) An explosion Y) A self-sustaining chain reaction Z) Nuclear fusion
+
+HSChemistry #588
+  was: In an endothermic reaction, dinitrogen tetroxide decomposes to form nitric oxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitric oxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system.
+  now: In an endothermic reaction, dinitrogen tetroxide decomposes to form nitrogen dioxide. If the two substances were in equilibrium in a piston, identify all of the following three conditions that would lead to the generation of more nitrogen dioxide: 1) pressure is removed from the system; 2) the temperature of the reaction is increased; 3) more dinitrogen tetroxide is added to the system.
+
+HSChemistry #646
+  was: How many nodes are in an 's' orbital?
+  now: How many angular nodes are in an 's' orbital?
+
+HSChemistry #663
+  was: The reaction Ca(OH)2 + 2HCl à→ 2H2O + CaCl2, is an example of what class of chemical reaction: W) synthesis X) single replacement Y) double replacement Z) decomposition
+  now: The reaction Ca(OH)2 + 2HCl → 2H2O + CaCl2, is an example of what class of chemical reaction: W) synthesis X) single replacement Y) double replacement Z) decomposition
+
+HSChemistry #711
+  was: Which of the following is a mint-flavoring used in chewing gum, toothpaste, and mouthwashes produced naturally in fruits and vegetables: W) wintergreen X) xylitol Y) winterol Z) arabinose
+  now: Which of the following is a sugar alcohol sweetener, found naturally in fruits and vegetables, that gives chewing gum and toothpaste a cool taste: W) wintergreen X) xylitol Y) winterol Z) arabinose
+
+HSChemistry #745
+  was: Identify, by chemical formula, the oxidizing agent and the reducing agent, respectively, for the following reaction: SiCl4 + 2Mg à→ 2MgCl2 + Si
+  now: Identify, by chemical formula, the oxidizing agent and the reducing agent, respectively, for the following reaction: SiCl4 + 2Mg → 2MgCl2 + Si
+
+HSChemistry #796
+  was: Which of the following compounds is insoluble in water? W) Barium acetate X) Beryllium acetate Y) Lead acetate Z) Silver acetate
+  now: Which of the following compounds is insoluble in water? W) Barium acetate X) Barium sulfate Y) Lead acetate Z) Sodium acetate
+
+HSChemistry #799
+  was: Which of the following compounds has the lowest solubility product constant at pH 7? W) Sodium carbonate X) Iron II chloride Y) Magnesium chloride Z) Ammonium nitrate
+  now: Which of the following compounds has the lowest solubility product constant at pH 7? W) Sodium carbonate X) Iron II sulfide Y) Magnesium chloride Z) Ammonium nitrate
+
+HSChemistry #807
+  was: What is the characteristic shape of tourmaline crystals?
+  now: What is the characteristic shape of beryl crystals?
+
+HSChemistry #808
+  was: The enthalpy in the reaction 3Q + 2R + 300 kilojoules à→ 6Y + Z is +150 kilojoules per mole of: W) Q X) R Y) Y Z) Z
+  now: The enthalpy in the reaction 3Q + 2R + 300 kilojoules → 6Y + Z is +150 kilojoules per mole of: W) Q X) R Y) Y Z) Z
+
+HSChemistry #809
+  was: Which of the following changes will increase the reaction rate of the reaction between solid magnesium and gaseous oxygen: 2 Mg(s) + O2(g) à→ 2 MgO(s) + heat? W) Increasing the concentration of oxygen X) Removing the magnesium oxide as soon as it is formed Y) Reducing the temperature Z) Decreasing the concentration of oxygen
+  now: Which of the following changes will increase the reaction rate of the reaction between solid magnesium and gaseous oxygen: 2 Mg(s) + O2(g) → 2 MgO(s) + heat? W) Increasing the concentration of oxygen X) Removing the magnesium oxide as soon as it is formed Y) Reducing the temperature Z) Decreasing the concentration of oxygen
+
+HSChemistry #810
+  was: Providing your answer as an improper fraction in simplest form, what is the slope of the line tangent to the graph of ∛(x^2) at the point with coordinates of (-1/8, 1/4)? W) Ammonia X) Hydrochloric Acid Y) Sodium Hydroxide Z) Acetic Acid
+  now: Providing your answer as an improper fraction in simplest form, what is the slope of the line tangent to the graph of ∛(x^2) at the point with coordinates of (-1/8, 1/4)?
+
+HSChemistry #820
+  was: The following reaction between hydrogen and oxygen takes place in a closed container and at a temperature that maintains the water vapor in the gas phase: 2 H2O(g) 2 H2(g) + O2(g). In one experiment, the equilibrium concentrations of the gases are as follows: [H2] = 2.0M, [O2] = 3.0M and [H2O] = 4.0M. Calculate the value of Keq for this reaction.
+  now: The following reaction between hydrogen and oxygen takes place in a closed container and at a temperature that maintains the water vapor in the gas phase: 2 H2O(g) ⇌ 2 H2(g) + O2(g). In one experiment, the equilibrium concentrations of the gases are as follows: [H2] = 2.0M, [O2] = 3.0M and [H2O] = 4.0M. Calculate the value of Keq for this reaction.
+
+HSChemistry #936
+  was: According to the Big Bang theory, stable isotopes of what five elements were produced shortly after the universe was formed?
+  now: According to the Big Bang theory, stable isotopes of what three elements were produced shortly after the universe was formed?
+
+HSChemistry #1185
+  was: In which of the following scattering angles is Rayleigh scattering from unpolarized light the most intense? W) 0° X) 45° Y) 90° Z) 180°
+  now: In which of the following scattering angles is Rayleigh scattering from unpolarized light the LEAST intense? W) 0° X) 45° Y) 90° Z) 180°
+
+HSChemistry #1228
+  was: You take an IR spectrum that has a long, broad peak just below 3000 inverse centimeters. Which of the following is the likely identification of the molecule? W) Nonane X) Methylcyclopentane Y) Hexene Z) Pentanol
+  now: You take an IR spectrum that has a long, broad peak near 3300 inverse centimeters. Which of the following is the likely identification of the molecule? W) Nonane X) Methylcyclopentane Y) Hexene Z) Pentanol
+
+HSChemistry #1256
+  was: The most accurate Lewis structure of phosphoric acid had one hydrogen atom bonded directly to the central phosphorous atom and two bonded to oxygen atoms. Given this information, which of the following terms best describes how phosphoric acid actually behaves in water? W) Monoprotic X) Diprotic Y) Triprotic Z) Amphiprotic
+  now: The most accurate Lewis structure of phosphorous acid, H3PO3, had one hydrogen atom bonded directly to the central phosphorous atom and two bonded to oxygen atoms. Given this information, which of the following terms best describes how phosphorous acid actually behaves in water? W) Monoprotic X) Diprotic Y) Triprotic Z) Amphiprotic
+
+HSChemistry #1507
+  was: What class of molecules is characterized by the functional group containing atoms C-O-O-H?
+  now: What class of organic molecules has the -COOH functional group, in which a carbon is double bonded to one oxygen and also bonded to an OH group?
+
+HSChemistry #1547
+  was: Identify all of the following three organic acids that would be more acidic in water than in acetic acid: 1) Chloroacetic acid; 2) Formic acid; 3) Propanoic acid.
+  now: Identify all of the following three organic acids that are stronger acids in water than acetic acid is: 1) Chloroacetic acid; 2) Formic acid; 3) Propanoic acid.
+
+HSChemistry #1606
+  was: Which of the following statements is NOT true concerning the hydrogen atom, if only gross structure contributions are accounted for? W) 4s orbitals are at a higher energy than 3d orbitals X) 4d orbitals are at a higher energy than 3d orbitals Y) A 2p to 1s transition is more energetic than a 4p to 2s transition Z) The Balmer series includes only transitions to n=2
+  now: Which of the following statements is NOT true concerning the hydrogen atom, if only gross structure contributions are accounted for? W) 4s orbitals are at a higher energy than 4d orbitals X) 4d orbitals are at a higher energy than 3d orbitals Y) A 2p to 1s transition is more energetic than a 4p to 2s transition Z) The Balmer series includes only transitions to n=2
+
+HSChemistry #1636
+  was: An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead(II) ions and quinoline. Which of the following is the major product of this reaction? W) Alkane X) Cis-alkene [sis-al-KEEN Y) Trans-alkene Z) Alcohol
+  now: An alkyne is added to a reaction vessel containing pressurized hydrogen gas and a catalyst consisting of palladium poisoned by traces of lead(II) ions and quinoline. Which of the following is the major product of this reaction? W) Alkane X) Cis-alkene Y) Trans-alkene Z) Alcohol
+
+HSChemistry #1642
+  was: Acetylene has a pKa of 25, while hydroxide ions have a pKa of about 16. Expressing your answer to the nearest power of 10, if they were mixed in equimolar amounts, one in how many molecules of acetylene would be deprotonated?
+  now: Acetylene has a pKa of 25, while water has a pKa of about 16. Expressed as a power of 10, what is the equilibrium constant for hydroxide removing a proton from acetylene?
+
+HSChemistry #1652
+  was: Which of the following is not true about early transition metals in comparison to late transition metals? W) Easier to oxidize X) More electropositive Y) Higher oxidation states Z) Larger radii
+  now: Which of the following is not true about early transition metals in comparison to late transition metals? W) Higher electronegativity X) More electropositive Y) Higher oxidation states Z) Larger radii
+
+HSChemistry #1712
+  was: The pKa of deprotonation for most primary amines is between 35 and 45. Which of the following is closest to the pKa of cyanamide, a primary amine in which the R group is a cyano group? W) 1 X) 15 Y) 35 Z) 45
+  now: The pKa of deprotonation for most primary amines is between 35 and 45. Which of the following is closest to the pKa of cyanamide, a primary amine in which the R group is a cyano group? W) 1 X) 10 Y) 35 Z) 45
+
+HSChemistry #1816
+  was: N2O is in equilibrium with N2O4 in a transparent cylinder fitted with a piston. Identify all of the following three changes that would increase the number of N2O molecules in the cylinder: 1) Depressing the piston; 2) Increasing the temperature; 3) Adding nitrogen gas.
+  now: NO2 is in equilibrium with N2O4 in a transparent cylinder fitted with a piston. Identify all of the following three changes that would increase the number of NO2 molecules in the cylinder: 1) Depressing the piston; 2) Increasing the temperature; 3) Adding a catalyst.
+
+HSChemistry #1951
+  was: Consider the water-gas shift reaction, in which three molecules of hydrogen can be exothermically combined with carbon monoxide to yield methane and gaseous water. Identify all of the following three changes that would shift the reaction equilibrium towards the reactants: 1) Adding methane to the reaction vessel; 2) Reducing the volume of the system; 3) Increasing the temperature of the reaction.
+  now: Consider the methanation reaction, in which three molecules of hydrogen can be exothermically combined with carbon monoxide to yield methane and gaseous water. Identify all of the following three changes that would shift the reaction equilibrium towards the reactants: 1) Adding methane to the reaction vessel; 2) Reducing the volume of the system; 3) Increasing the temperature of the reaction.
+
+HSChemistry #1973
+  was: If you wanted to synthesize iso-butyl-benzene through a Friedel-Crafts alkylation reaction, what molecule would you react with benzene and aluminum chloride? W) Iso-butyl-chloride X) Iso-butane Y) Butyl bromide Z) Iso-butyl-aldehyde
+  now: If you wanted to synthesize isopropylbenzene through a Friedel-Crafts alkylation reaction, what molecule would you react with benzene and aluminum chloride? W) Isopropyl chloride X) Propane Y) Methyl bromide Z) Propionaldehyde
+
+HSChemistry #2031
+  was: Which of the following pairs would have the most exothermic reaction? W) Rubidium and chlorine X) Potassium and chlorine Y) Potassium and bromine Z) Rubidium and iodine
+  now: Which of the following pairs would have the most exothermic reaction? W) Potassium and fluorine X) Potassium and chlorine Y) Potassium and bromine Z) Rubidium and iodine
+
+HSPhysics #450
+  was: If you were using a 50-millimeter camera lens and changed the lens aperture from 8.0 to 5.6, about how much LESS light would the lens be allowing to pass through it: W) 60% less X) 50% less Y) 35% less Z) 22% less
+  now: If you were using a 50-millimeter camera lens and changed the lens aperture from 5.6 to 8.0, about how much LESS light would the lens be allowing to pass through it: W) 60% less X) 50% less Y) 35% less Z) 22% less
+
+HSPhysics #653
+  was: The radar system associated with the automatic doors at a local grocery store uses 10.5 gigahertz radiation. If the door is to open for a person walking towards it at 1 meter per second, which Doppler shift must the radar system be able to detect: W) a red shift of 2 hertz X) a blue shift of 35 hertz Y) a red shift of 160 hertz Z) a blue shift of 1.8 hertz
+  now: The radar system associated with the automatic doors at a local grocery store uses 10.5 gigahertz radiation. If the door is to open for a person walking towards it at 1 meter per second, which Doppler shift must the radar system be able to detect: W) a red shift of 2 hertz X) a blue shift of 70 hertz Y) a red shift of 160 hertz Z) a blue shift of 1.8 hertz
+
+HSPhysics #662
+  was: A protanomalous person has decreased sensitivity of the red cones in his or her eyes. Which of the following color pairs will this person have difficulty distinguishing between: W) red and green X) blue and purple Y) yellow and turquoise Z) dark navy blue and black
+  now: A protanomalous person has decreased sensitivity of the red cones in his or her eyes. Which of the following color pairs will this person have the most difficulty distinguishing between: W) red and green X) black and white Y) yellow and black Z) blue and white
+
+HSPhysics #942
+  was: Which of the following best represents a closed system? W) A 2-liter bottle filled with aquatic plants, a fish, water, and a bit of air, sealed with a tight lid and placed in a window X) A terrarium with a closed lid, some plants, and a live boa constrictor Y) The Earth Z) The universe
+  now: Which of the following best represents an isolated system? W) A 2-liter bottle filled with aquatic plants, a fish, water, and a bit of air, sealed with a tight lid and placed in a window X) A terrarium with a closed lid, some plants, and a live boa constrictor Y) The Earth Z) The universe
+
+HSPhysics #1029
+  was: Work W is done to extend a spring beyond its natural length by a small distance x. Assuming a spring constant of 1, which of the following is the magnitude of the maximum force done by the person stretching the spring? W) x X) x/2W Y) 2W/x Z) 2W/x^2
+  now: Work W is done to extend a spring beyond its natural length by a small distance x. Assuming a spring constant of 1, which of the following is the magnitude of the maximum force done by the person stretching the spring? W) W/x X) x/2W Y) 2W/x Z) 2W/x^2
+
+HSPhysics #1035
+  was: A source travelling towards us at (3/5)c emits photons in a direction perpendicular to its velocity. If the source emits photons with energy of 0.5 electron volts in its own rest frame, which of the following energies, in electron volts, do the photons have in our rest frame? W) 0.3 X) 0.4 Y) 0.5 Z) 0.6
+  now: A source travelling towards us at (3/5)c emits photons that, as measured in our frame, travel perpendicular to its velocity. If the source emits photons with energy of 0.5 electron volts in its own rest frame, which of the following energies, in electron volts, do the photons have in our rest frame? W) 0.3 X) 0.4 Y) 0.5 Z) 0.6
+
+HSPhysics #1080
+  was: A wireless router transmits an 802.11a Wi-Fi radio signal at 5 megahertz with a speed up to 54 megabits of data per second. What is the wavelength of the router's signal in meters? W) 10 X) 15 Y) 60 Z) 150
+  now: A radio station transmits a signal at 5 megahertz. What is the wavelength of this signal in meters? W) 10 X) 15 Y) 60 Z) 150
+
+HSPhysics #1293
+  was: An Olympic diver with mass 60 kilograms dives off of a 5 meter board and has a kinetic energy of 12,000 joules just prior to hitting the pool. What is the speed in meters per second of the diver entering the water?
+  now: An Olympic diver with mass 60 kilograms dives off of a 5 meter board and has a kinetic energy of 3,000 joules just prior to hitting the pool. What is the speed in meters per second of the diver entering the water?
+
+HSPhysics #1365
+  was: The Heisenberg Uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be less than one half of the reduced form of what constant?
+  now: The Heisenberg Uncertainty principle states that the product of the standard deviation of position and the standard deviation of momentum must be at least one half of the reduced form of what constant?
+
+HSPhysics #1701
+  was: A solid uniform cylindrical rod has moment of inertia I when rotating about its center like a propeller. In terms of I, what is the moment of inertia of a second rod of the same density but twice the length, when rotated about its symmetry axis?
+  now: A solid uniform cylindrical rod has moment of inertia I when rotating about its center like a propeller. In terms of I, what is the moment of inertia of a second rod of the same density but twice the length, when rotated about its center like a propeller?
+
+HSPhysics #1972
+  was: Linda has a container of gas at 400 kelvins, which has 20 kilo-joules of thermal energy. If she has access to a reservoir that is maintained at 100 kelvins, then in kilo-joules, what is the maximum amount of work she can extract from the gas?
+  now: Linda has a hot reservoir at 400 kelvins and a cold reservoir at 100 kelvins. If 20 kilo-joules of heat flows out of the hot reservoir into an engine, then in kilo-joules, what is the maximum work the engine can do?
+
+HSMath #358
+  was: Divide the following and give your answer in scientific notation: (8 × 10^7)/(4 1/2) (4×10)
+  now: Divide the following and give your answer in scientific notation: (8 × 10^7)/(2 × 10^2)
+
+HSMath #378
+  was: Assuming that the natural log of 5 = 1.6, find, to the first decimal place, 1 the natural log of 5^3:
+  now: Assuming that the natural log of 5 = 1.6, find, to the first decimal place, the natural log of the cube root of 5:
+
+HSMath #430
+  was: Which of the following is a quadratic equation with a root of multiplicity of 2: W) 9x^2 - 30x^2 + 25 = 0 X) x^2 + 2x - 15 = 0 Y) 6x^2 - 11x - 2 = 0 Z) 4x^2 - 1 = 0
+  now: Which of the following is a quadratic equation with a root of multiplicity of 2: W) 9x^2 - 30x + 25 = 0 X) x^2 + 2x - 15 = 0 Y) 6x^2 - 11x - 2 = 0 Z) 4x^2 - 1 = 0
+
+HSMath #439
+  was: Arrange the following 4 radicals in order of increasing value: 6 6 3 4√12; √63; √2; √8 3 6 4 6
+  now: Arrange the following 4 radicals in order of increasing value: 1) sixth root of 12; 2) sixth root of 63; 3) cube root of 2; 4) fourth root of 8
+
+HSMath #472
+  was: If the position of a moving object in meters is given by s(t) =t 4^3 -6Itn, what is its velocity in meters per second at t = 3 seconds?
+  now: If the position of a moving object in meters is given by s(t) = 4t^3 - 6 ln t, what is its velocity in meters per second at t = 3 seconds?
+
+HSMath #500
+  was: Which of the following represents a simplified form of: sin x + (ccc^2x)/(ssss)? W) csc x X) sec x Y) cos^2x Z) 1
+  now: Which of the following represents a simplified form of: sin x + (cos^2 x)/(sin x)? W) csc x X) sec x Y) cos^2x Z) 1
+
+HSMath #504
+  was: If 8^x^+y = 16, determine the slope-intercept form of the equation satisfied by points with coordinates (x, y).
+  now: If 8^(x + y) = 16, determine the slope-intercept form of the equation satisfied by points with coordinates (x, y).
+
+HSMath #508
+  was: If the recursive sequencet n is defined b ty1 = 3 andt n = -5 +t 3n-1, what is the value of t6?
+  now: If the recursive sequence t_n is defined by t_1 = 3 and t_n = -5 + 3t_(n-1), what is the value of t_6?
+
+HSMath #536
+  was: Find (dd)/dd at the point with coordinates (1, 2) if y is implicitly defined by the equation x^3y + xy^2 = 6.
+  now: Find dy/dx at the point with coordinates (1, 2) if y is implicitly defined by the equation x^3y + xy^2 = 6.
+
+HSMath #537
+  was: Find the exact value of the expression: (sin (^5π))/(cos ((5^4π)/4)).
+  now: Find the exact value of the expression: (sin (5π/4))/(cos (5π/4)).
+
+HSMath #542
+  was: Providing your answer in simplest form, what is the volume generated by rotating the region bounded by =y x^2 and y = x about the line x = 2?
+  now: Providing your answer in simplest form, what is the volume generated by rotating the region bounded by y = x^2 and y = x about the line x = 2?
+
+HSMath #571
+  was: Solve the following radical equation for x, when x is a real number: 5√(x+1) = 2
+  now: Solve the following radical equation for x, when x is a real number: ⁵√(x + 1) = 2
+
+HSMath #574
+  was: Reduce the following radical expression to its simplest radical form: 2√(√(3 225)) 3
+  now: Reduce the following radical expression to its simplest radical form: √(√225)
+
+HSMath #615
+  was: Simplify the following radical expression, giving your answer in standard bi form: (√(-144))/49
+  now: Simplify the following radical expression, giving your answer in standard bi form: (√(-144))/(√49)
+
+HSMath #728
+  was: If x is negative, simplify 7√(5x) × √(180x^5)
+  now: If x is negative, simplify 7√(-5x) × √(-180x^5)
+
+HSMath #779
+  was: Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? 0 -1 W) 1 0 0 1 X) -1 0 0 -1 Y) -1 0 0 1 Z) 1 0 0 1
+  now: Which of the following 2 by 2 matrices is equivalent to a clockwise rotation of 90 degrees? W) row 1: 0, -1; row 2: 1, 0 X) row 1: 0, 1; row 2: -1, 0 Y) row 1: -1, 0; row 2: 0, 1 Z) row 1: 1, 0; row 2: 0, 1
+
+HSMath #798
+  was: Let f(x) be a function with antiderivative g(x) satisfying g(1) = 2 and g(3) = 4. Calculate 1^32f x dx - 1^35f x dx.
+  now: Let f(x) be a function with antiderivative g(x) satisfying g(1) = 2 and g(3) = 4. Calculate the integral from 1 to 3 of 2f(x) dx minus the integral from 1 to 3 of 5f(x) dx.
+
+HSMath #818
+  was: What is the name of the planar curve with polar equation r =!?
+  now: What is the name of the planar curve with polar equation r = θ?
+
+HSMath #831
+  was: Providing your answer as an improper fraction in simplest form, what is the slope of the line tangent to the graph of^3 √(x^2) at the point with coordinates of (-1/8, 1/4)?
+  now: Providing your answer as an improper fraction in simplest form, what is the slope of the line tangent to the graph of y = ∛(x^2) at the point with coordinates of (-1/8, 1/4)?
+
+HSMath #872
+  was: Which of the following points is on the graph of the inverse of the functio nf(x) = 10^(x + 2)? W) (100, 0) X) (0, 100) Y) (10, 0) Z) (0, 10)
+  now: Which of the following points is on the graph of the inverse of the function f(x) = 10^(x + 2)? W) (100, 0) X) (0, 100) Y) (10, 0) Z) (0, 10)
+
+HSMath #906
+  was: Factor completely the expression: 5 rs + 25 -r 3 -s 15.
+  now: Factor completely the expression: 5rs + 25r - 3s - 15.
+
+HSMath #916
+  was: What is the multiplicity of the zero 1 in the polynomial p(x) = x^4 + x^3 9x^2 + 11x 4?
+  now: What is the multiplicity of the zero 1 in the polynomial p(x) = x^4 + x^3 - 9x^2 + 11x - 4?
+
+HSMath #917
+  was: In terms of a, b, c, and d, what is the slope of the line 3 x + 2by = cd?
+  now: In terms of a, b, c, and d, what is the slope of the line 3x + 2by = cd?
+
+HSMath #925
+  was: Find the remainder when f(x) = x^6 + 5x-^5 x^3 + x - 6 is divided b y (x + 1).
+  now: Find the remainder when f(x) = x^6 + 5x^5 - x^3 + x - 6 is divided by (x + 1).
+
+HSMath #943
+  was: The volume of an open-ended circular cylinder is 32π cubic centimeters, and its base has a radius of 4 meters. What is the surface area of the cylinder, in terms of π and in square meters?
+  now: The volume of an open-ended circular cylinder is 32π cubic meters, and its base has a radius of 4 meters. What is the surface area of the cylinder, in terms of π and in square meters?
+
+HSMath #969
+  was: Which of the following is equivalent to (a^-1 + b^-1)^-1? W) (aa)/(a+b) X) a + b Y) a^2b^2 Z) ab
+  now: Which of the following is equivalent to (a^-1 + b^-1)^-1? W) (ab)/(a+b) X) a + b Y) a^2b^2 Z) ab
+
+HSMath #975
+  was: If lll100^2x = 2, what is the value of x?
+  now: If log(100^(2x)) = 2, what is the value of x?
+
+HSMath #991
+  was: A line in parametric mode is given by the equations: x =t 1/2 + 2 and y =t 2. What is the slope of this line?
+  now: A line in parametric mode is given by the equations: x = (1/2)t + 2 and y = 2t. What is the slope of this line?
+
+HSMath #998
+  was: Given that f(x) = 2x/(x-1) is a one-to-one function, find x so that^-f^1(x) = 5.
+  now: Given that f(x) = 2x/(x-1) is a one-to-one function, find x so that f^-1(x) = 5.
+
+HSMath #1008
+  was: If f(x) = 3^x, find the value of f(log37).
+  now: If f(x) = 3^x, find the value of f(log_3(7)).
+
+HSMath #1013
+  was: What is the area of a square inscribed in a circle of radiuks?
+  now: What is the area of a square inscribed in a circle of radius k?
+
+HSMath #1036
+  was: The graph of the following equation is an example of what conic 2 2 section: 2x = 2y + 13?
+  now: The graph of the following equation is an example of what conic section: 2x^2 = 2y^2 + 13?
+
+HSMath #1046
+  was: Given f(x) = ll√(e^x), find its first derivative with respect to x.
+  now: Given f(x) = ln √(e^x), find its first derivative with respect to x.
+
+HSMath #1047
+  was: Providing your answer in slope intercept form, what is the equation of the line tangent to the graph of y =^ex^22^x where x = 1?
+  now: Providing your answer in slope intercept form, what is the equation of the line tangent to the graph of y = e^(2x)/x^2 where x = 1?
+
+HSMath #1048
+  was: Given g(x) = 5 +x^2/(sin (x^2)), find lim x→0 g(x).
+  now: Given g(x) = 5 + x^2/(sin (x^2)), find lim x→0 g(x).
+
+HSMath #1050
+  was: What is the principal value in radians for ccc^-1(-√3/2)? W) -^π X) -(π6)/3 Y) 5π/6 Z) 11π/6
+  now: What is the principal value in radians for cos^-1(-√3/2)? W) -π/3 X) -π/6 Y) 5π/6 Z) 11π/6
+
+HSMath #1055
+  was: What are the equations of all asymptotes -- vertical, horizontal, or oblique -- for the graph of the function f(x) =^xx^2--^31^x?
+  now: What are the equations of all asymptotes -- vertical, horizontal, or oblique -- for the graph of the function f(x) = (x^2 - 3x)/(x - 1)?
+
+HSMath #1063
+  was: Find an antiderivative for y = xx^-x.
+  now: Find an antiderivative for y = xe^(-x).
+
+HSMath #1065
+  was: For the implicit function x^2y + x^3y = 2, what is the slope of its tangent line at the point (1, 1)?
+  now: For the implicit function xy^2 + x^3y = 2, what is the slope of its tangent line at the point (1, 1)?
+
+HSMath #1067
+  was: The line determined by points (0, 2b) and (2, a 0) intersects the line determined by points (0, b) and (a, b). What represents the x-value of the point where the two lines intersect? W) a X) 2a Y) a + b Z) b/a
+  now: The line determined by points (0, 2b) and (2a, 0) intersects the line determined by points (0, b) and (a, b). What represents the x-value of the point where the two lines intersect? W) a X) 2a Y) a + b Z) b/a
+
+HSMath #1099
+  was: Which of the following best describes the system of linear equations: y - 2x = - 2, y + x = 4? W) Consistent, Dependent X) Consistent, Independent Y) Inconsistent, Dependent Z) Inconsistent, Independent
+  now: Which of the following best describes the system of linear equations: y - 2x = -2, y + x = 4? W) Consistent, Dependent X) Consistent, Independent Y) Inconsistent, Dependent Z) Inconsistent, Independent
+
+HSMath #1241
+  was: What is the value of (log24)(log46)(log68)(log816)?
+  now: What is the value of (log_2(4))(log_4(6))(log_6(8))(log_8(16))?
+
+HSEarthSpace #347
+  was: Which of the following is NOT true of what occurs during an equinox: W) equal length of day and night except at the poles X) the Earth is not tilted with respect to the ecliptic Y) the Sun is directly overhead at the equator Z) the Moon is directly overhead at the poles
+  now: Which of the following is NOT true of what occurs during an equinox: W) equal length of day and night except at the poles X) neither hemisphere is tilted toward the Sun Y) the Sun is directly overhead at the equator Z) the Moon is directly overhead at the poles
+
+HSEarthSpace #415
+  was: Which of the following is the most common type of ocean tide throughout the world and is the type found along the U.S. Pacific coast: W) diurnal X) semidiurnal Y) mixed Z) zonal
+  now: Which of the following is the type of ocean tide found along the U.S. Pacific coast: W) diurnal X) semidiurnal Y) mixed Z) zonal
+
+HSEarthSpace #485
+  was: Find dy/dx at the point with coordinates (1, 2) if y is implicitly defined by the equation x^3y + xy^2 = 6. W) P-waves travel through the mantle X) S-waves travel through the mantle Y) P-waves travel through the outer core Z) S-waves travel through the outer core
+  now: Which of the following is NOT true of seismic waves: W) P-waves travel through the mantle X) S-waves travel through the mantle Y) P-waves travel through the outer core Z) S-waves travel through the outer core
+
+HSEarthSpace #505
+  was: In astronomical units to the first decimal place, what is the Chandrasekhar Limit?
+  now: In solar masses to the first decimal place, what is the Chandrasekhar Limit?
+
+HSEarthSpace #622
+  was: Which of the following most directly contributes to the opacity of a star's atmosphere? W) Hydrogen X) Metal lines Y) Free electrons Z) Helium
+  now: Which of the following causes the greatest number of dark absorption lines in the spectrum of a star like the Sun? W) Hydrogen X) Metals Y) Free electrons Z) Helium
+
+HSEarthSpace #903
+  was: Put the following parts of an ecosystem in order from smallest to largest: biome, community, population, ecosystem, organism, species.
+  now: Put the following parts of an ecosystem in order from smallest to largest: biome, community, population, ecosystem, organism.
+
+HSEarthSpace #936
+  was: Flood basalts, such as the Cretaceous Deccan Traps in Siberia, may have had a major impact on which of the following past events? W) Climate change X) Formation of island arcs Y) Human development Z) Interruption in stratospheric circulation
+  now: Flood basalts, such as the Cretaceous Deccan Traps in India, may have had a major impact on which of the following past events? W) Climate change X) Formation of island arcs Y) Human development Z) Interruption in stratospheric circulation
+
+HSEarthSpace #939
+  was: If where you live, the sun rises at 75° northeast on the horizon, in May, and the solar altitude is less than 90° at the equinox, in which hemisphere do you live?
+  now: If the noon Sun is always in the southern part of your sky and is highest in June, in which hemisphere do you live?
+
+HSEarthSpace #991
+  was: Why are there so many more land fossils than marine fossils in early Mesozoic rocks? W) Less continental mass existed then X) Shorelines were inundated with terrigenous sediment from mountains Y) Shallow seas were abundant Z) More continental mass existed then
+  now: Why are there so many more land fossils than marine fossils in early Mesozoic rocks? W) Less continental mass existed then X) Shorelines were inundated with terrigenous sediment from mountains Y) Shallow seas were abundant Z) Sea level was low and there were few shallow seas
+
+HSEarthSpace #1160
+  was: An igneous rock which has crystallized deep below the Earth's surface has the following approximate composition: 70% pyroxene, 15% plagioclase, and 15% olivine. What is the name of this igneous rock?
+  now: An igneous rock which has crystallized deep below the Earth's surface has the following approximate composition: 35% pyroxene, 55% plagioclase, and 10% olivine. What is the name of this igneous rock?
+
+HSEarthSpace #1247
+  was: Which of the following two organisms that still exist today first appeared in the recovery period directly after the Permian-Triassic extinction? W) Marsupial wombats and wallabies X) Sea urchins and sea stars Y) Sharks and rays Z) Magnolias and grasses
+  now: Which of the following groups first appeared during the Triassic, in the recovery period after the Permian-Triassic extinction? W) Trilobites X) Dinosaurs Y) Sharks Z) Flowering plants
+
+HSEarthSpace #1289
+  was: For the mass-radius relation of white dwarfs, M is proportional to R to what power? W) -1/3 X) 1/3 Y) 1 Z) 3
+  now: For the mass-radius relation of white dwarfs, M is proportional to R to what power? W) -3 X) 1/3 Y) 1 Z) 3
+
+HSEarthSpace #1324
+  was: How is the ratio of oxygen-18 to oxygen-16 useful in serving as a proxy for paleoclimatic temperatures in ice-core samples? W) Oxygen-16 is preferentially stored in ice and only released during warmer periods X) Oxygen-16 changes into oxygen-18 at higher temperatures Y) Oxygen-18 is released from water molecules at higher temperatures Z) Water with oxygen-18 freezes at lower temperatures than water with oxygen-16
+  now: How is the ratio of oxygen-18 to oxygen-16 useful in serving as a proxy for paleoclimatic temperatures in ice-core samples? W) Water with oxygen-18 condenses sooner, so less of it reaches polar ice in colder times X) Oxygen-16 changes into oxygen-18 at higher temperatures Y) Oxygen-18 is released from water molecules at higher temperatures Z) Water with oxygen-18 freezes at lower temperatures than water with oxygen-16
+
+HSEarthSpace #1376
+  was: Which of the following is NOT true about geothermal gradients? W) The gradient beneath continent crust is less steep than under oceanic crust X) They vary with tectonic environments Y) They are largely determined by the way that pressure and temperature vary in the Earth Z) The "normal" geothermal gradient in the upper part of Earth is 25°C/km
+  now: Which of the following is NOT true about geothermal gradients? W) The gradient beneath old continents is steeper than beneath mid-ocean ridges X) They vary with tectonic environments Y) They are largely determined by the way that pressure and temperature vary in the Earth Z) The "normal" geothermal gradient in the upper part of Earth is 25°C/km
+
+HSEarthSpace #1398
+  was: At a latitude of 45 degrees, which of the following is closest to the percentage of astronomical sources that are circumpolar? W) 0% X) 30% Y) 50% Z) 100%
+  now: At a latitude of 45 degrees, which of the following is closest to the percentage of astronomical sources that are circumpolar? W) 0% X) 15% Y) 50% Z) 100%
+
+HSEarthSpace #1405
+  was: Telescope A has an aperture with diameter 1 meter and telescope B has an aperture with diameter 2 meters. Both take diffraction-limited images to the same depth. What is the relationship between the smallest resolved angle and integration time of the two telescopes? W) Smallest resolved angle of A is twice that of B and integration time is four times that of B X) Smallest resolved angle of A is half that of B and integration time is four times that of B Y) Smallest resolved angle of A is half that of B and integration time is twice that of B Z) Smallest resolved angle of A is twice that of B and integration time is half that of B
+  now: Telescope A has an aperture with diameter 1 meter and telescope B has an aperture with diameter 2 meters. Both work at the diffraction limit and collect the same number of photons from the same star. What is the relationship between the smallest resolved angle and integration time of the two telescopes? W) Smallest resolved angle of A is twice that of B and integration time is four times that of B X) Smallest resolved angle of A is half that of B and integration time is four times that of B Y) Smallest resolved angle of A is half that of B and integration time is twice that of B Z) Smallest resolved angle of A is twice that of B and integration time is half that of B
+
+HSEarthSpace #1655
+  was: Identify all of the following three quantities that have increased globally due to human activities: 1) Flux of sediment into the oceans from streams; 2) Area of rainforest in the tropics; 3) Total volume of groundwater in aquifers.
+  now: Identify all of the following three quantities that have increased globally due to human activities: 1) Amount of carbon dioxide in the atmosphere; 2) Area of rainforest in the tropics; 3) Total volume of groundwater in aquifers.
+
+HSEarthSpace #1828
+  was: Identify all of the following three statements that are true of binary star systems: 1) It is impossible to tell if a given star is actually an astrometric binary; 2) For a visual binary, the masses of both stars can be determined; 3) For a spectroscopic binary, the semimajor axis can be determined.
+  now: Identify all of the following three statements that are true of binary star systems: 1) It is impossible to tell if a given star is actually an astrometric binary; 2) For a visual binary, the masses of both stars can be determined; 3) For a binary that both eclipses and shows both stars' spectral lines, the separation can be determined.
+
+HSEarthSpace #2062
+  was: Identify all of the following three Earth layers that are brittle: 1) Crust; 2) Lithosphere; 3) Upper mantle.
+  now: Identify all of the following three Earth layers that are brittle: 1) Crust; 2) Lithosphere; 3) Asthenosphere.
+
+HSEarthSpace #2081
+  was: The highest-albedo asteroids primarily belong to what asteroid class? W) S X) X Y) M Z) C
+  now: Which of the following asteroid classes typically has the highest albedo? W) S X) D Y) P Z) C
+
+HSEarthSpace #2119
+  was: Identify all of the following three changes that occur as a result of El Niño: 1) Trade winds slacken; 2) Western Pacific upwelling declines; 3) The tropical Pacific Ocean cools.
+  now: Identify all of the following three changes that occur as a result of El Niño: 1) Trade winds slacken; 2) Eastern Pacific upwelling declines; 3) The tropical Pacific Ocean cools.
+
+HSEarthSpace #2128
+  was: Identify all of the following three statements that are true of lahars: 1) Lahars are typically generated by composite cone volcanoes; 2) The eruption of Mount Vesuvius in CE 79 created lahars; 3) Lahars can occur without a volcanic eruption.
+  now: Identify all of the following three statements that are true of lahars: 1) Lahars are typically generated by composite cone volcanoes; 2) Lahars are made of pure molten rock; 3) Lahars can occur without a volcanic eruption.
+
+HSEarthSpace #2136
+  was: Identify all of the following three statements about the fossil record that are true: 1) The earliest evidence of multi-cellular life is in the Paleozoic; 2) Shelly fossils first appeared in the Mesozoic; 3) Most trilobites went extinct near the end of the Cambrian.
+  now: Identify all of the following three statements about the fossil record that are true: 1) The earliest evidence of multi-cellular life is in the Paleozoic; 2) Shelly fossils first appeared in the Mesozoic; 3) Trilobites were all extinct by the end of the Permian.
+
+HSEnergy #306
+  was: Members of which of the following series, such as plutonium, are generally used in the nuclear energy field? W) C X) F Y) J Z) K
+  now: Members of which series of elements, such as plutonium, are generally used in the nuclear energy field?
+
+HSEnergy #331
+  was: Where is most of the uranium used in the United States mined? W) United States X) Middle East Y) Africa Z) South America
+  now: Which of the following countries supplies the most uranium to the United States? W) Canada X) Saudi Arabia Y) Brazil Z) Japan
+
+HSEnergy #404
+  was: By name or number, order the following four fuels from least to greatest amount of carbon dioxide produced annually from stationary combustion in the United States: 1) wood, 2) coal, 3) natural gas, 4) kerosene.
+  now: By name or number, order the following four fuels from least to greatest amount of carbon dioxide released per unit of energy when burned: 1) wood, 2) coal, 3) natural gas, 4) kerosene.
+
+HSEnergy #549
+  was: A liquid metal fast reactor (LMFR) is an advanced type of nuclear reactor that uses liquid metal as a primary coolant. Of the following metals, which one is NOT most commonly used as a primary coolant in LMFRs? W) Lithium X) Mercury Y) Lead Z) Sodium
+  now: A liquid metal fast reactor uses liquid metal as its primary coolant. Which of the following could NOT be that coolant? W) Heavy water X) Mercury Y) Lead Z) Sodium
+
+HSEnergy #690
+  was: A 100 mile 765 kilovolt line carrying 1000 megawatts of energy can have losses ranging from 1.1% to 0.5%. Which of the following best approximates the losses as a ratio to the 1.0% of a 345 kilovolt line carrying the same load across the same distance? W) 1/10 X) 1/4 Y) 4/1 Z) 10/1
+  now: A 100 mile 765 kilovolt line carrying 1000 megawatts of energy can have losses ranging from 1.1% to 0.5%. Which of the following best approximates the losses as a ratio to the 4.2% of a 345 kilovolt line carrying the same load across the same distance? W) 1/10 X) 1/4 Y) 4/1 Z) 10/1
+
+HSEnergy #708
+  was: Which of the following is NOT a role that large-scale batteries could play in a power generation portfolio based on renewable energy sources? W) Frequency modulation X) Peak shaving Y) Load leveling Z) Voltage modulation
+  now: Which of the following is NOT a role that large-scale batteries could play in a power generation portfolio based on renewable energy sources? W) Carbon capture X) Peak shaving Y) Load leveling Z) Voltage modulation
+
+HSEnergy #757
+  was: Which of the following is not true of the Advanced Light Source at Lawrence Berkeley National Lab? W) It uses accelerated protons to produce light X) It primarily produces x-rays Y) It is a cyclotron Z) Photons from it can be used to solve protein crystal structures
+  now: Which of the following is not true of the Advanced Light Source at Lawrence Berkeley National Lab? W) It uses accelerated protons to produce light X) It primarily produces x-rays Y) It is a synchrotron Z) Photons from it can be used to solve protein crystal structures
+
+HSEnergy #804
+  was: Identify all the following three categories of fuel cells that can be considered types of proton exchange membrane fuel cells? 1) Direct-methanol, 2) Molten carbonate, 3) Phosphoric acid.
+  now: Identify all the following three categories of fuel cells that can be considered types of proton exchange membrane fuel cells? 1) Direct-methanol, 2) Molten carbonate, 3) Solid oxide.
+
+HSEnergy #978
+  was: Identify all of the following three types of waves that can be modeled and predicted using the current iteration of the Community Atmosphere Model, currently being used by Lawrence Berkeley National Lab researchers: 1) Tsunamis; 2) Tidal bores; 3) Wind wave.
+  now: Identify all of the following three types of waves that can be modeled and predicted using the current iteration of the Community Atmosphere Model, currently being used by Lawrence Berkeley National Lab researchers: 1) Rossby waves; 2) Earthquake waves; 3) Atmospheric gravity waves.
+
+HSEnergy #1030
+  was: Scientists at Pacific Northwest National Lab tested theoretical predictions of the rate of crystallization of metastable liquid water at temperatures well below 0 °C. Which of the following is true of the crystallization of supercooled water in this regime? W) Water gains enthalpy and entropy, but loses Gibbs free energy X) Water gains enthalpy, but loses entropy and Gibbs free energy Y) Water gains entropy, but loses enthalpy and Gibbs free energy Z) Water gains entropy, loses enthalpy, and its Gibbs free energy stays constant
+  now: Scientists at Pacific Northwest National Lab tested theoretical predictions of the rate of crystallization of metastable liquid water at temperatures well below 0 °C. Which of the following is true of the crystallization of supercooled water in this regime? W) Water gains enthalpy and entropy, but loses Gibbs free energy X) Water gains enthalpy, but loses entropy and Gibbs free energy Y) Water loses enthalpy, entropy, and Gibbs free energy Z) Water gains entropy, loses enthalpy, and its Gibbs free energy stays constant
+
+HSEnergy #1120
+  was: Researchers at Fermi National Accelerator Lab were the first to observe the production of the top quark. In the decay pathway that produced the first-observed top quark, the decay was mediated by what fundamental force?
+  now: Researchers at Fermi National Accelerator Lab were the first to observe the top quark. The top quarks were produced in pairs mainly through what fundamental force?
+
+HSEnergy #1122
+  was: Scientists at Pacific Northwest National Lab are studying the production of lipid metabolites by fungi. These metabolites are produced by the oxidation of simpler lipids by cytochrome P450 enzymes in what double-membrane- bound organelle?
+  now: Scientists at Pacific Northwest National Lab are studying the production of lipid metabolites by fungi. These metabolites are produced by the oxidation of simpler lipids by cytochrome P450 enzymes in what network of membranes inside the cell?
+
+HSEnergy #1193
+  was: Brookhaven National Lab researchers are using quadrupole magnets to shape electron beams. The field potential due to this magnet is directly proportional to distance raised to what power?
+  now: Brookhaven National Lab researchers are using quadrupole magnets to shape electron beams. Inside the magnet, the magnetic potential is directly proportional to distance from the center raised to what power?
+
+HSEnergy #1219
+  was: Scientists at the Joint Genome Institute recently reported on a toluene -synthesizing enzyme that decarboxylates what ester of phenol and acetyl chloride?
+  now: Scientists at the Joint Genome Institute recently reported on a bacterial enzyme that removes carbon dioxide from phenylacetate. What aromatic hydrocarbon does this produce?
+
+HSEnergy #1257
+  was: Scientists at SLAC National Accelerator Lab are studying how the size of metal nanoparticles in catalytic converters affects the rate of decomposition of nitrogen oxides. For the reaction that these nanoparticles are catalyzing, what are the signs of delta G and delta S, respectively?
+  now: Scientists at SLAC National Accelerator Lab are studying how the size of metal nanoparticles in catalytic converters affects the rate at which nitrogen dioxide breaks down into nitrogen and oxygen. For the reaction that these nanoparticles are catalyzing, what are the signs of delta G and delta S, respectively?
+
+HSEnergy #1282
+  was: Scientists at Brookhaven National Laboratory are studying the spin dynamics of electrons in thin films of iron. Which of the following is closest to the thickness of an iron film composed of ten monolayers? W) 2 angstroms X) 20 nanometers Y) 2 microns Z) 0.2 millimeters
+  now: Scientists at Brookhaven National Laboratory are studying the spin dynamics of electrons in thin films of iron. Which of the following is closest to the thickness of an iron film composed of ten monolayers? W) 2 angstroms X) 2 nanometers Y) 2 microns Z) 0.2 millimeters
+
+HSEnergy #1324
+  was: Scientists at Pacific Northwest National Lab are studying humus. What process produces most humus? W) Fermentation X) Photo-oxidation Y) Respiration Z) Mechanical weathering
+  now: Scientists at Pacific Northwest National Lab are studying humus. What process produces most humus? W) Decomposition by microorganisms X) Photo-oxidation Y) Respiration Z) Mechanical weathering

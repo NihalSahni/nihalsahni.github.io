@@ -1,4 +1,4 @@
-// Builds /explanations/<level>-<subject>.json, which the "WHY?" box reads.
+// Builds /explanations/<level>-<subject>/<0-7>.json, which the "WHY?" box reads.
 //
 //   node tools/build-explanations.js          build the files
 //   node tools/build-explanations.js --flags  also list questions worth a second look
@@ -13,7 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
-const { hash } = require('../explain.js');
+const { hash, partOf, PARTS } = require('../explain.js');
 const { PAGES, SUBJECTS } = require('./build-question-pages.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -125,9 +125,22 @@ if (problems.length) {
 }
 fs.mkdirSync(path.join(ROOT, 'explanations'), { recursive: true });
 for (const name of Object.keys(out)) {
-  fs.writeFileSync(path.join(ROOT, 'explanations', name + '.json'), JSON.stringify(out[name]));
+  const dir = path.join(ROOT, 'explanations', name);
+  fs.mkdirSync(dir, { recursive: true });
+  // Each part carries only the study topics its own questions point to.
+  const parts = Array.from({ length: PARTS }, () => ({ topics: [], questions: {} }));
+  for (const [id, [text, ...topics]] of Object.entries(out[name].questions)) {
+    const part = parts[partOf(id)];
+    part.questions[id] = [text, ...topics.map(i => {
+      const topic = out[name].topics[i];
+      let at = part.topics.findIndex(t => t.join('|') === topic.join('|'));
+      if (at < 0) at = part.topics.push(topic) - 1;
+      return at;
+    })];
+  }
+  parts.forEach((part, i) => fs.writeFileSync(path.join(dir, i + '.json'), JSON.stringify(part)));
 }
-console.log(`built ${total} explanations in ${Object.keys(out).length} files (${noTopic} without a study topic, ${flags.length} flagged, ${unexplained} questions have none yet)`);
+console.log(`built ${total} explanations in ${Object.keys(out).length * PARTS} files (${noTopic} without a study topic, ${flags.length} flagged, ${unexplained} questions have none yet)`);
 if (process.argv.includes('--flags')) {
   for (const f of flags) console.log(`\n${f.set} ${f.i}${f.overridden ? ' [uses build-question-pages text]' : ''}\n  Q: ${f.question}\n  A: ${f.answer}\n  ${f.note}`);
 }

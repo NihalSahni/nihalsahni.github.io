@@ -163,3 +163,1078 @@
 162|Stratocumulus are low, lumpy cloud layers that cover huge areas of cool ocean and reflect sunlight.|Humidity & Clouds
 163|Noble gases have full outer shells, so their electrons are the hardest to remove. Ionization energy rises across a row and falls down a column.|Periodic Trends
 164|Most U.S. ethanol is made by fermenting the starch in corn kernels.|Biomass Energy (Basic)
+165|Stars shine by nuclear fusion.|Nuclear Fusion
+166|Coal makes the most electricity worldwide.|Electricity Generation Mix
+167|Four hydrogen nuclei end up as one helium.|Nuclear Fusion
+168|Platinum speeds the reactions that clean exhaust.|Acid Rain & Air Pollution
+169|Reactors split uranium.|Nuclear Power (Basic)
+170|Higher pressure raises the boiling point, so food cooks hotter.|Heat & Temperature (Basic)
+171|Cars and trucks give off the most carbon monoxide.|Acid Rain & Air Pollution
+172|Tides and Earth's heat do not run out. Coal does.|Renewable vs Non-Renewable (Basic)
+173|Methane trapped in ice can burn.|Oil & Natural Gas (Basic)
+174|Biodiesel comes from oil-rich crops. Switchgrass has little oil.|Biomass & Biofuels
+175|Suck, squeeze, bang, blow.|Energy Transformations
+176|Ordinary water is the most used moderator.|Nuclear Power (Basic)
+177|Slow neutrons split uranium more easily.|Nuclear Power (Basic)
+178|Iron cannot release energy by fusing.|Nuclear Fusion
+179|Carver is famous for his work with peanuts.|Natural vs Synthetic Materials
+180|The third stroke is when the fuel burns and pushes the piston.|Energy Transformations
+181|Oil makes the least electricity and coal the most of these.|Electricity Generation Mix
+182|High up there is far less air to block cosmic radiation.|Radioactive Decay
+183|Food energy is measured in Calories.|Energy Units & Measurement (Basic)
+184|Burning fossil fuels gives off carbon dioxide.|Greenhouse Effect & Climate
+185|Natural gas is a fossil fuel.|Renewable vs Non-Renewable (Basic)
+186|Wind spins its blades to turn a shaft.|Wind Energy (Basic)
+187|LEDs waste much less energy as heat.|Light Bulbs & Lighting Efficiency
+188|Most sulfuric acid goes into making fertilizer.|Environmental Pollution
+189|Anthracite is nearly all carbon.|Coal Formation & Uses
+190|Oil shale is plentiful but costly to use.|Oil & Natural Gas (Basic)
+191|A fuel cell makes electricity directly from a reaction.|Hydrogen Fuel Cells
+192|Burning fossil fuels releases the gases that make acid rain.|Acid Rain & Air Pollution
+193|Yeast ferments plant sugar into ethanol.|Biomass & Biofuels
+194|Biodiesel is made from oils and fats.|Biomass & Biofuels
+195|A heat blocker is an insulator.|Heat Transfer (Basic)
+196|Metal passes its heat to the water faster.|Heat Transfer (Basic)
+197|Uranium is a mined element, not ancient life.|Fossil Fuels (Basic)
+198|Uranium can run out.|Renewable vs Non-Renewable (Basic)
+199|The brain uses roughly 20 watts, closest to 10.|Energy Units & Conversions
+200|A resting person gives off about 100 watts.|Energy Units & Conversions
+201|Buried sea life slowly turned into oil.|Oil & Natural Gas (Basic)
+202|China uses the most, then India, with Brazil and France lower.|Energy & Transportation
+203|These signals are electromagnetic waves.|Electromagnetic Spectrum
+204|They differ in wavelength and frequency.|Electromagnetic Spectrum
+205|Small ocean temperature differences give only about 3 percent.|Energy Transformations
+206|Higher up means more potential energy.|Energy Transformations
+207|Heat moves by conduction, convection and radiation.|Heat Transfer (Basic)
+208|Edison and Swan each built working bulbs. Davy and Latimer also helped.|Light Bulbs & Lighting Efficiency
+209|Your electric bill counts kilowatt hours.|Energy Units & Measurement (Basic)
+210|Energy stored in fuel is chemical energy.|Energy Transformations
+211|The expected figure is about 15 terawatts.|Energy Units & Conversions
+212|Demand is projected to roughly double to about 30.|Energy Units & Conversions
+213|A change of 1 kelvin equals a change of 1 degree Celsius.|Zeroth Law & Temperature Scales
+214|A dishwasher uses the least of these.|Energy Conservation at Home
+215|Red has the lowest frequency we can see.|Light & Photons
+216|Approaching sound waves bunch up and sound higher.|Energy Transformations
+217|Copper conducts very well.|Insulators & Conductors (Energy)
+218|Salt ions carry current.|Insulators & Conductors (Energy)
+219|A swing trades height for speed and back.|Energy Transformations
+220|Losing height means losing gravitational potential energy.|Energy Transformations
+221|Gravitational potential energy drops as it falls.|Energy Transformations
+222|Warm light is not a fluorescent advantage.|Light Bulbs & Lighting Efficiency
+223|Friction resists motion and makes heat.|Work & Power (Basic)
+224|Friction from a fluid is drag.|Work & Power (Basic)
+225|Science tests ideas and does not try only to prove them.|Sampling & Statistics
+226|Net metering credits you for power you feed back.|Smart Grid & Demand Response
+227|A perfect engine turns it all into work.|Work & Power (Basic)
+228|Making new aluminum takes a great deal of energy.|Carbon Footprint & Life Cycle
+229|0.12 kW for 3 hours is 0.36 kWh, costing 3.6 cents.|Energy Units & Conversions
+230|Decomposers return nutrients to the soil.|Energy in Living Systems
+231|The top of a four level chain is the fourth level.|Energy in Living Systems
+232|Sound is carried by vibrations.|Energy Transformations
+233|Ultrasound has nothing to do with music quality.|Energy Transformations
+234|Air of different temperatures bends light differently.|Light & Photons
+235|This is a mirage.|Light & Photons
+236|Still air carries little heat.|Heat Transfer (Basic)
+237|It is not made entirely from recycled material.|Energy Conservation at Home
+238|Uranium was made in ancient stars, not powered by our Sun.|Renewable vs Non-Renewable (Basic)
+239|Multiply: 0.9 x 0.8 = 0.72.|Percent Applications
+240|The bullets carry momentum forward, so the plane loses some.|Work & Power (Basic)
+241|Producers at the bottom have the most energy to pass on.|Energy in Living Systems
+242|Equal and opposite momenta cancel.|Work & Power (Basic)
+243|Action and reaction give equal changes in momentum.|Work & Power (Basic)
+244|A machine cannot reduce the total energy needed.|Work & Power (Basic)
+245|The same work in less time is more power.|Work & Power (Basic)
+246|No voltage difference means no current flows through the bird.|Electricity (Basic)
+247|Touching wire and ground completes a path.|Electricity (Basic)
+248|Wrong voltage is a power quality problem.|Electricity Generation
+249|30 percent of 120 is 36, and 120 plus 36 is 156.|Percent Applications
+250|Transportation uses most liquid fuel.|Energy & Transportation
+251|Hawaii is about 148 dollars and Tennessee about 112.|Percent Applications
+252|A battery bank stores energy.|Batteries (Basic)
+253|It controls how much charge goes into the battery.|Solar Energy (Detailed Basic)
+254|Fuel cells run on electrochemical reactions.|Hydrogen Fuel Cells
+255|Typical fuel cells turn about 40 to 60 percent of the fuel energy into electricity.|Hydrogen Fuel Cells
+256|Earth's mass gives it the gravity.|Solar System Objects
+257|A brief drop in voltage is a sag.|Electricity Generation
+258|Energy sloshing back and forth makes an oscillator.|Electricity (Basic)
+259|Fewer turns out means lower voltage.|Transformers & Power Transmission (Basic)
+260|Most resistors gain resistance when warmer.|Electricity (Basic)
+261|Color has no effect on how much charge it can store.|Electricity (Basic)
+262|Op-amps can do math on signals.|Electricity (Basic)
+263|Coils and capacitors tune radio signals.|Electricity (Basic)
+264|Power times time is work, and work over distance is force.|Work & Power (Basic)
+265|One horsepower is 746 watts.|Energy Units & Conversions
+266|1 percent times 10 percent times 10 percent is 0.01 percent.|Energy in Living Systems
+267|Chemo means chemicals and litho means rock.|Energy in Living Systems
+268|An inductor stores energy magnetically.|Electricity (Basic)
+269|Half of 10 x 2 x 2 is 20 joules.|Energy Units & Conversions
+270|More mass needs more force to stop.|Work & Power (Basic)
+271|Batteries skip the wasteful heat step.|Batteries (Basic)
+272|This is a heat engine.|Energy Transformations
+273|A refrigerator uses work to move heat.|Energy Transformations
+274|The power stroke turns fuel energy into motion.|Energy Transformations
+275|It draws heat away into a fluid.|Heating & Cooling Systems
+276|Burning is combustion.|Fossil Fuels (Basic)
+277|Magnetic force bends the path into a circle.|Particle Physics
+278|Harm from added salinity has not been proven.|Separation Techniques
+279|This is Compton scattering.|Particle Physics
+280|It uses sunlight as its heat source.|Solar & Wind Energy (Basic)
+281|Oregon was chosen for the first wave farm.|Electricity Generation
+282|Heat rises close to the surface at plate boundaries.|Geothermal Energy (Basic)
+283|10,000,000 watt hours divided by 4 volts is 2,500,000.|Energy Units & Conversions
+284|Younger coal has changed less, so it is still lignite.|Coal Formation & Uses
+285|These systems use gas such as hydrogen or helium, not mercury or copper.|Solar Energy (Detailed Basic)
+286|Windows pass heat easily.|Energy Conservation at Home
+287|Bee flight muscles work quite differently from fruit fly muscles.|Work & Power (Basic)
+288|The motor runs backward as a generator while slowing the car.|Energy & Transportation
+289|Paper was the largest share.|Environmental Pollution
+290|Wood was the largest biomass source.|Biomass Energy (Basic)
+291|Texas uses the most because of its industry.|Energy & Transportation
+292|The number of customers went up, not down.|Fossil Fuels (Basic)
+293|About 30 percent came from the Gulf.|Oil & Natural Gas (Basic)
+294|Stopping a car means removing all its kinetic energy.|Work & Power (Basic)
+295|Shallow ground stays about 10 degrees.|Geothermal Energy (Basic)
+296|Gas turbines start up quickly.|Electricity Generation
+297|This is the membrane potential.|Cell Membrane
+298|One horsepower is about 746 watts.|Energy Units & Conversions
+299|Most are plugged in with a cord, not charged by induction.|Energy & Transportation
+300|Homes with or without basements can have high radon.|Radioactive Decay
+301|Illinois made the most nuclear power.|Electricity Generation Mix
+302|A well kept modern cooler does not smell of algae.|Heating & Cooling Systems
+303|It catches moving water without a dam.|Hydroelectric Power (Basic)
+304|Treated sewage solids are biosolids.|Biomass & Biofuels
+305|Germs floating in the air are a hazard, not a benefit.|Environmental Pollution
+306|A warm-blooded marmot burns energy to stay warm.|Energy in Living Systems
+307|Both are common fission products.|Radioactive Decay
+308|Light from a reaction without much heat is chemiluminescence.|Energy Transformations
+309|It heated molten salt, which then made steam.|Solar Energy (Detailed Basic)
+310|The panel is made of many separate cells on a metal backing.|Solar Energy (Detailed Basic)
+311|Their slow decay keeps heating the inside of Earth.|Radioactive Decay
+312|Direct use means using the heat itself, not making electricity.|Geothermal Energy (Basic)
+313|Ammonium nitrate exploded on a ship.|Types of Chemical Reactions
+314|This is the critical mass.|Nuclear Power (Basic)
+315|Two joined metals make a voltage that changes with temperature.|Heat & Temperature (Basic)
+316|Denmark gets the largest share from wind.|Electricity Generation Mix
+317|Gasoline is by far the biggest, then diesel, jet fuel and heating oil.|Oil & Natural Gas (Basic)
+318|Wyoming mines the most coal.|Coal Formation & Uses
+319|Crude oil costs the most, then taxes, refining and distribution.|Oil & Natural Gas (Basic)
+320|Power is voltage squared over resistance, so it halves.|Electricity (Basic)
+321|Coal gains carbon as it goes from lignite to anthracite.|Coal Formation & Uses
+322|Faraday's law describes induction.|Transformers & Power Transmission (Basic)
+323|Half of 200 x 3 squared is 900.|Energy Units & Conversions
+324|Sulfur dioxide and limestone end up as gypsum.|Carbon Capture & Sequestration
+325|The open plains are windiest and Florida is calmest.|Wind Energy (Basic)
+326|Gravity is by far the weakest.|Particle Physics
+327|Sunlight is strongest in the dry Southwest.|Solar Energy (Detailed Basic)
+328|Mass does not change with gravity. Weight does.|Work & Power (Basic)
+329|Cattle digestion gives off the most and wastewater the least.|Greenhouse Effect & Climate
+330|Stirring turned motion into heat.|Energy Transformations
+331|This is peat.|Coal Formation & Uses
+332|Liquid biofuels were projected to grow fastest.|Biomass & Biofuels
+333|The United Kingdom had the largest.|Wind Energy (Basic)
+334|A sphere has the least surface for its volume.|Geometry: Volume & Surface Area
+335|Faster wind, denser air and a bigger rotor all give more energy.|Wind Energy (Basic)
+336|There is no permanent site, so fuel stays at the plants.|Nuclear Power (Basic)
+337|Spring energy of 250 J equals half of 5 times speed squared.|Energy Transformations
+338|Cattle give off about 5.5 million metric tons.|Greenhouse Effect & Climate
+339|A large herd can make millions of kilowatt hours.|Biomass Energy (Basic)
+340|Facing the rays squarely soaks up the most heat.|Heat Transfer (Basic)
+341|This is hydraulic fracturing, or fracking.|Oil & Natural Gas (Basic)
+342|It needs very warm surface water above cold deep water.|Energy Transformations
+343|Quasars are extremely bright galaxy centers.|Galaxies & Cosmology
+344|Fission neutrons move at about 20 million meters per second.|Nuclear Power (Basic)
+345|Cosmic ray collisions make muons.|Particle Physics
+346|Carbon was made later inside stars.|Nuclear Fusion
+347|8.6 billion calories divided by 500,000 per sandwich is about 17,000.|Energy Units & Conversions
+348|By Lenz's law the current opposes the magnet, which here is counterclockwise.|Electricity (Basic)
+349|The reaction absorbs so much heat that water freezes.|Heat Transfer (Basic)
+350|Use per person peaked in the late 1970s.|Energy Units & Measurement (Basic)
+351|This is piezoelectric.|Energy Transformations
+352|Potassium iodide fills the thyroid with safe iodine.|Radioactive Decay
+353|A power plant adds the least and radon the most.|Radioactive Decay
+354|About three quarters fuels transportation.|Energy & Transportation
+355|Solar was smallest and hydropower largest.|Electricity Generation Mix
+356|Several layers catch more colors of light.|Solar Energy (Detailed Basic)
+357|Texas has far more wind turbines than any other state.|Wind Energy (Basic)
+358|Smelly sulfur compounds are added so leaks are noticed.|Oil & Natural Gas (Basic)
+359|All of these live around cold seeps.|Energy in Living Systems
+360|Cadmium absorbs neutrons.|Nuclear Power (Basic)
+361|This upward reaching channel is a streamer.|Electricity & Static Charge
+362|Gadolinium-152 slowly decays.|Radioactive Decay
+363|Reactors make both of these.|Nuclear Power (Basic)
+364|The two forces are equal and opposite.|Electricity & Static Charge
+365|All but the nuclear plant are part of it.|Smart Grid & Demand Response
+366|Herschel found heat beyond red light.|Electromagnetic Spectrum
+367|These two led in 2009.|Oil & Natural Gas (Basic)
+368|The Sun is mostly in the southern sky here.|Solar Energy (Detailed Basic)
+369|BTUs let you compare different fuels.|Energy Units & Measurement (Basic)
+370|Heated liquid expands up the tube.|Heat & Temperature (Basic)
+371|Deep geologic storage is the leading plan.|Nuclear Power (Basic)
+372|Much of the energy becomes heat.|Light Bulbs & Lighting Efficiency
+373|His stack of discs was the voltaic pile.|Batteries (Basic)
+374|They push the hot air outside.|Heating & Cooling Systems
+375|About 20 to 25 years is typical.|Wind Energy (Basic)
+376|About half were recycled.|Carbon Footprint & Life Cycle
+377|Microbes in a digester make gas from waste.|Biomass & Biofuels
+378|Power starts at a generating station.|Electricity Generation
+379|They turn chemical energy straight into electricity.|Hydrogen Fuel Cells
+380|Three phase power needs at least three wires.|Electricity (Basic)
+381|The expected figure is 20 to 30 percent less.|Energy Conservation at Home
+382|It is the greenhouse gas tied to a person or product.|Carbon Footprint & Life Cycle
+383|Ultracapacitors store charge for later.|Batteries (Basic)
+384|Composting returns nutrients to the soil.|Carbon Footprint & Life Cycle
+385|Dairy rots badly and attracts pests.|Environmental Pollution
+386|Burning shrinks the volume of trash.|Biomass Energy (Basic)
+387|Making less waste in the first place is source reduction.|Carbon Footprint & Life Cycle
+388|One can takes about 1 kilowatt hour, which is 10 hours at 100 watts.|Energy Units & Conversions
+389|About 3 hours of TV.|Carbon Footprint & Life Cycle
+390|They must follow the Sun both sideways and up and down.|Solar Energy (Detailed Basic)
+391|Horizontal axis turbines are the most efficient.|Wind Energy (Basic)
+392|285.8 x 0.15 is about 42.9.|Energy Units & Conversions
+393|Three distance circles meet at one point.|Earthquakes & Seismic Waves
+394|At steady speed, air resistance turns the energy into heat.|Energy Transformations
+395|A buildup of protons stores energy that can make ATP.|Energy in Living Systems
+396|All energy is measured in joules.|Energy Units & Measurement (Basic)
+397|Sandstone has many connected pores to hold oil.|Oil & Natural Gas (Basic)
+398|Friction on a sliding object is kinetic friction.|Work & Power (Basic)
+399|50 newtons x 10 meters is 500 joules.|Work & Power (Basic)
+400|The ground stays steadier in temperature than the air in a building.|Geothermal Energy (Basic)
+401|Reactive power makes extra current that does no useful work.|Electricity (Basic)
+402|The expected figure is about 8 percent.|Electricity Generation Mix
+403|Water can heat past boiling and then burst when disturbed.|Heat & Temperature (Basic)
+404|Dams flood habitats and block fish.|Hydroelectric Power (Basic)
+405|This is carbon sequestration.|Carbon Capture & Sequestration
+406|Most washer energy goes into heating water.|Energy Conservation at Home
+407|The oil that can be recovered is called reserves.|Oil & Natural Gas (Basic)
+408|Iceland sits on very active volcanic ground.|Geothermal Energy (Basic)
+409|Less sunlight means less power.|Solar Energy (Detailed Basic)
+410|Free charged particles let plasma conduct.|States of Matter
+411|Speed is squared, so the very fast bullet wins.|Work & Power (Basic)
+412|The engine ran on peanut oil.|Biomass & Biofuels
+413|0.19 divided by 0.076 is 2.5.|Energy Units & Conversions
+414|Electric eels are not considered endangered.|Energy in Living Systems
+415|Solid-state lighting uses much less power.|Light Bulbs & Lighting Efficiency
+416|Dry steam goes straight to the turbine.|Geothermal Energy (Basic)
+417|The spread out region is a rarefaction.|Energy Transformations
+418|2.6 newtons x 3.5 meters is 9.1 joules.|Work & Power (Basic)
+419|A motor spins up a wheel to store energy.|Energy Storage: Pumped Hydro & Flywheels
+420|Photon energy rises from microwave to infrared, ultraviolet and X-ray.|Electromagnetic Spectrum
+421|Most U.S. coal comes from surface mines.|Coal Formation & Uses
+422|Oil shale can burn, so it is called the rock that burns.|Oil & Natural Gas (Basic)
+423|White LEDs give the most light per watt.|Light Bulbs & Lighting Efficiency
+424|Horizontal turbines capture about twice as much of the wind's power.|Wind Energy (Basic)
+425|Cooling natural gas this far turns it into liquid.|Oil & Natural Gas (Basic)
+426|Rotting trash gives off carbon dioxide and methane.|Biomass Energy (Basic)
+427|Fossil fuels supplied about 85 percent.|Fossil Fuels (Basic)
+428|They show your energy use and savings as they happen.|Smart Grid & Demand Response
+429|Short-term slowing of the body is torpor.|Energy in Living Systems
+430|A hummingbird could starve within hours, not days.|Energy in Living Systems
+431|This charcoal is biochar.|Biomass & Biofuels
+432|Buried carbon is cut off from oxygen.|Carbon Cycle & Energy
+433|S stands for secondary or shear.|Earthquakes & Seismic Waves
+434|Natural gas has the most hydrogen per carbon.|Carbon Cycle & Energy
+435|Heliostats are mirrors that aim sunlight at one spot.|Solar Energy (Detailed Basic)
+436|Chernobyl's reactor used graphite.|Nuclear Power (Basic)
+437|The EPA started Energy Star.|Energy Conservation at Home
+438|Voltage rises and drops around a loop cancel.|Electricity (Basic)
+439|One cell gives about 0.7 volts in use.|Hydrogen Fuel Cells
+440|Smaller ions give stronger lattices.|Chemical Bonding (Basic)
+441|Rock bends, then snaps back.|Earthquakes & Seismic Waves
+442|A rockfall is rock breaking off and tumbling down.|Weathering & Erosion
+443|They are fed by alternating current, not direct current.|Transformers & Power Transmission (Basic)
+444|Touching is conduction, microwaves are radiation and moving air is convection.|Heat Transfer (Basic)
+445|About 90 percent or a bit more.|Electricity (Basic)
+446|Curvature radiation could not explain such high energies.|Galaxies & Cosmology
+447|The heat makes steam to turn turbines.|Nuclear Power (Basic)
+448|At the cutoff point the power drops to half.|Electricity (Basic)
+449|Reliability is not the selling point of high voltage DC.|Transformers & Power Transmission (Basic)
+450|Making new glucose is gluconeogenesis.|Energy in Living Systems
+451|A sine wave keeps its shape through capacitors and inductors.|Electricity (Basic)
+452|Magnesium and oxide carry double charges, so they hold on tightly.|Chemical Bonding (Basic)
+453|Small local sources are distributed generation.|Smart Grid & Demand Response
+454|Air flow must be continuous through the rotor.|Wind Energy (Basic)
+455|Fast reactors must not slow their neutrons.|Nuclear Power (Basic)
+456|Camelina is an oilseed plant used for jet fuel.|Biomass & Biofuels
+457|Water carries no usable energy for living things.|Energy in Living Systems
+458|1.23 minus 0 is 1.23 volts.|Hydrogen Fuel Cells
+459|Stars run on nuclear fusion.|Nuclear Fusion
+460|They carry Earth's heat.|Geothermal Energy (Basic)
+461|Price does not change how a panel works.|Solar Energy (Detailed Basic)
+462|The system gives away 2 x 3 = 6 joules.|Work & Power (Basic)
+463|Light always has the same speed in a vacuum.|Light & Photons
+464|Hydrogen fuses into helium.|Nuclear Fusion
+465|10,000 divided by 1,000 is 10.|Heating & Cooling Systems
+466|Iron joins with oxygen.|Types of Chemical Reactions
+467|LED means light-emitting diode.|Light Bulbs & Lighting Efficiency
+468|About 19 percent is nuclear.|Electricity Generation Mix
+469|Brazil grows lots of sugar cane.|Biomass & Biofuels
+470|1.5 volts x 1 ampere is 1.5 watts.|Electricity (Basic)
+471|Parallel wiring gives each appliance full voltage.|Electricity (Basic)
+472|Copper lets current flow easily.|Insulators & Conductors (Energy)
+473|Current is measured in amperes.|Electricity (Basic)
+474|Energy from living matter is biomass.|Biomass Energy (Basic)
+475|Both just collect natural heat to warm things.|Geothermal Energy (Basic)
+476|The 85 stands for the percent of ethanol.|Biomass & Biofuels
+477|They combine to make water and electricity.|Hydrogen Fuel Cells
+478|Texas leads in crude oil.|Oil & Natural Gas (Basic)
+479|Fuel cells run on hydrogen.|Hydrogen Fuel Cells
+480|Most solar cells are silicon.|Solar Energy (Detailed Basic)
+481|Heat loss depends on how much hotter the collector is than the air.|Solar Energy (Detailed Basic)
+482|A transformer lowers voltage.|Transformers & Power Transmission (Basic)
+483|Radioactive elements give off heat as they decay.|Radioactive Decay
+484|Iron filings line up along the field.|Electric Motors & Generators
+485|No power plants run on fusion yet.|Nuclear Fusion
+486|Corn starch is broken into sugar, which yeast ferments.|Biomass & Biofuels
+487|Ethanol holds about two thirds the energy of gasoline.|Biomass & Biofuels
+488|4 x 1.5 volts is 6 volts.|Batteries (Basic)
+489|Oxidation means losing electrons.|Hydrogen Fuel Cells
+490|It is moving fastest just before it lands.|Energy Transformations
+491|While ice and water are mixed, it stays at 32 degrees.|Heat & Temperature (Basic)
+492|2.00 x 85 divided by 97 is about 1.75.|Percent Applications
+493|It depends on where the Sun is and which way the panel faces.|Solar Energy (Detailed Basic)
+494|The bulbs use 200 and 40 kilowatt hours, a 16 dollar difference.|Percent Applications
+495|Turning into gas spreads molecules out more.|States of Matter
+496|R is resistor, L is inductor and C is capacitor.|Electricity (Basic)
+497|Real panels are well under 40 percent.|Solar Energy (Detailed Basic)
+498|Water is pumped to an upper reservoir and released later.|Energy Storage: Pumped Hydro & Flywheels
+499|Bernoulli studied energy in flowing fluids.|Energy Transformations
+500|Heat pumps are not part of that project.|Energy & the Environment
+501|China produces the most hydropower.|Hydroelectric Power (Basic)
+502|High voltage means low current and less wasted heat.|Transformers & Power Transmission (Basic)
+503|It is a gravity dam, not an arch dam.|Hydroelectric Power (Basic)
+504|An inverter changes DC into AC.|Solar Energy (Detailed Basic)
+505|Tesla developed AC power.|Electricity Generation
+506|Petrochemicals are smallest and natural gas systems largest.|Greenhouse Effect & Climate
+507|Some organisms change what they eat as they grow.|Energy in Living Systems
+508|A dam failure can be a disaster.|Hydroelectric Power (Basic)
+509|The other pillar is energy efficiency.|Energy & the Environment
+510|Power lines failed, but the dam itself was not damaged.|Hydroelectric Power (Basic)
+511|The Gulf Stream flows north.|Electricity Generation
+512|A good ground source system is around 17.|Heating & Cooling Systems
+513|Stored electrical energy is released.|Electricity & Static Charge
+514|1 x 9.8 x 2 is 19.6 joules.|Energy Transformations
+515|The classic textbook maximum is 38.|Energy in Living Systems
+516|Cooling speed depends on how much hotter the object is than its surroundings.|Heat Transfer (Basic)
+517|The angle changes how much of the direct beam is caught.|Solar Energy (Detailed Basic)
+518|Warm water rises on its own and pulls cooler water in.|Heat Transfer (Basic)
+519|Resistance is 0.002 seconds divided by 0.001 farads, or 2 ohms.|Electricity (Basic)
+520|Syngas is mainly carbon monoxide and hydrogen.|Biomass & Biofuels
+521|Iodine is a halogen.|Light Bulbs & Lighting Efficiency
+522|A free body diagram shows forces acting on one object.|Work & Power (Basic)
+523|This swaps the two storms. Sandy had the broad wind field.|Weather Systems
+524|Inga Falls is on the Congo River.|Hydroelectric Power (Basic)
+525|Hoover and Pensacola use arches. Grand Coulee relies on its weight.|Hydroelectric Power (Basic)
+526|Its renewable share was well under 10 percent.|Electricity Generation Mix
+527|A tidal project in Maine delivered the first power.|Hydroelectric Power (Basic)
+528|Big loads like dryers would use it.|Electricity (Basic)
+529|Better conductors heat the egg sooner. Glass is slowest.|Heat Transfer (Basic)
+530|Arrhenius published it in 1896.|Greenhouse Effect & Climate
+531|A row of gates across water is a barrage.|Hydroelectric Power (Basic)
+532|Its power is cheap, so statement 2 is wrong.|Hydroelectric Power (Basic)
+533|Drying food with sunlight helps store it.|Solar Energy (Detailed Basic)
+534|The winter Sun is low, so tilt the panel more steeply.|Solar Energy (Detailed Basic)
+535|It stops current flowing back into the panel at night.|Solar Energy (Detailed Basic)
+536|A tuning fork rings a long time, with Q around 1,000.|Energy Transformations
+537|Nuclear was third.|Electricity Generation Mix
+538|Steam spins the turbines.|Geothermal Energy (Basic)
+539|In steady operation an inductor's average voltage is zero.|Electricity (Basic)
+540|This is called dark energy.|Galaxies & Cosmology
+541|Ozone is three oxygen atoms.|Ozone & Atmosphere Protection
+542|This has the biggest gap between peak and off-peak prices.|Smart Grid & Demand Response
+543|Power is measured in watts.|Energy Units & Measurement (Basic)
+544|The sweet spot shakes the bat the least.|Energy Transformations
+545|Height adds potential energy.|Energy Transformations
+546|Hydropower was the biggest renewable.|Electricity Generation Mix
+547|Taking in heat is endothermic.|Energy in Chemical Reactions
+548|Radon gas in homes is the common source.|Radioactive Decay
+549|A heat engine runs on the temperature difference.|Energy Transformations
+550|Speed is squared, so half the speed gives a quarter of the energy.|Work & Power (Basic)
+551|Fracking does not overheat the land.|Oil & Natural Gas (Basic)
+552|Add them: 1.5 + 1.5 + 3.5 + 1.7 = 8.2.|Batteries (Basic)
+553|These sizes share the same voltage and differ in capacity.|Batteries (Basic)
+554|Wisconsin has many dairy farms.|Biomass Energy (Basic)
+555|Gas gives off roughly half as much as coal.|Carbon Cycle & Energy
+556|Most clear-sky sunlight arrives straight from the Sun.|Solar Energy (Detailed Basic)
+557|A turbine turns a generator.|Electricity Generation
+558|Canada is the top supplier.|Oil & Natural Gas (Basic)
+559|The bulb uses 1 kilowatt hour, about 10 cents.|Energy Units & Conversions
+560|Cobalt-60 gives off strong gamma rays.|Radioactive Decay
+561|Friction and air drag turn it into heat.|Energy Transformations
+562|Wax stores chemical energy.|Energy Transformations
+563|Each bulb draws 14 divided by 6 amps, and three make 7.|Electricity (Basic)
+564|Extra oxygen is not a nutrient that feeds algae.|Environmental Pollution
+565|Thermocouples and solar cells make DC with nothing moving.|Electricity (Basic)
+566|The Sun is to the south in northern places.|Solar Energy (Detailed Basic)
+567|Trackers follow the Sun's compass direction.|Solar Energy (Detailed Basic)
+568|Turning iron oxide into iron takes in energy, so none is released.|Energy in Chemical Reactions
+569|The Sun turns hydrogen into helium.|Nuclear Fusion
+570|Aluminum oxide is dissolved in molten cryolite.|Types of Chemical Reactions (Basic)
+571|1.23 volts is the ideal limit.|Hydrogen Fuel Cells
+572|The series part is 8 ohms. 8 in parallel with 3 is 24/11.|Electricity (Basic)
+573|14 volts divided by 28 ohms is half an amp.|Electricity (Basic)
+574|Cellular respiration releases energy from food.|Energy in Living Systems
+575|Nickel cadmium can be recharged.|Batteries (Basic)
+576|This hidden standby use is phantom load.|Energy Conservation at Home
+577|Electric cars use lithium-ion batteries.|Batteries (Basic)
+578|Current squared times resistance is 9 x 10 = 90.|Electricity (Basic)
+579|Intake, compression, power and exhaust.|Energy Transformations
+580|Worn car batteries can still store energy for buildings.|Batteries (Basic)
+581|30 x 10 x 15 is 4,500 joules.|Energy Transformations
+582|UV mostly harms the skin and eyes.|Electromagnetic Spectrum
+583|A higher barrier means a slower reaction.|Reaction Rates (Basic)
+584|Mass times specific heat is heat capacity.|Specific Heat & Calorimetry (Basic)
+585|A lower U-factor means better insulation.|Energy Conservation at Home
+586|Glycolysis splits glucose into pyruvate.|Energy in Living Systems
+587|LEDs use about 17 watts each, saving about 83 per bulb.|Light Bulbs & Lighting Efficiency
+588|The pulses switch the transistors on and off.|Electricity (Basic)
+589|Head-on sunlight gives the most power.|Solar Energy (Detailed Basic)
+590|0.1 kilowatts x 24 hours is 2.4.|Energy Units & Conversions
+591|Harmonics bend the wave shape.|Electricity Generation
+592|The temperature difference is small, so efficiency is very low.|Energy Transformations
+593|About 1,368 watts per square meter arrives above the atmosphere.|Solar Energy (Detailed Basic)
+594|1 minus 373 over 673 is about 45 percent.|Energy Transformations
+595|Syngas has hydrogen and carbon monoxide, often with carbon dioxide.|Biomass & Biofuels
+596|Harmonics add extra voltage that delivers more power.|Electricity (Basic)
+597|These are chlorofluorocarbons, or CFCs.|Ozone & Atmosphere Protection
+598|The magnetic field turns most charged particles away.|Stars & the Sun (Basic)
+599|Ion thrusters use very little fuel.|Space Exploration
+600|Mass times gravity times height gives about 6,900, 5,900 and 500.|Energy Transformations
+601|Hot gas rises and sinks in that layer.|Stars & the Sun (Basic)
+602|At 2 atmospheres water boils near 250 degrees Fahrenheit.|Heat & Temperature (Basic)
+603|Dense lead stops gamma rays best.|Radioactive Decay
+604|Kinetic energy depends on mass and speed, not gravity.|Work & Power (Basic)
+605|A shrinking protostar releases gravitational energy.|Stellar Evolution
+606|It reaches boiling at 212 and stays there while boiling.|Specific Heat & Calorimetry (Basic)
+607|Radiation kills germs.|Radioactive Decay
+608|The Marcellus Shale holds huge amounts of gas.|Oil & Natural Gas (Basic)
+609|Reactors burn uranium-235.|Nuclear Power (Basic)
+610|Pumping CO2 underground pushes out more oil.|Carbon Capture & Sequestration
+611|Hotter water cooks much faster, roughly halving the time.|Heat & Temperature (Basic)
+612|Zero degrees from straight on gives the most power.|Solar Energy (Detailed Basic)
+613|GPP is gross primary production.|Energy in Living Systems
+614|Hot molten carbonate is corrosive.|Hydrogen Fuel Cells
+615|It nudges the voltage and watches the power.|Solar Energy (Detailed Basic)
+616|Condensing water releases heat that powers the storm.|Severe Weather
+617|Electrolysis splits the water back into fuel.|Hydrogen Fuel Cells
+618|Butanol works much like gasoline in existing cars.|Biomass & Biofuels
+619|Stars more massive than the Sun mainly use the CNO cycle.|Nuclear Fusion
+620|Aluminum is made by electrolysis.|Oxidation & Reduction (Basic)
+621|This is the critical mass.|Nuclear Power (Basic)
+622|Volta made the first battery.|Batteries (Basic)
+623|Burning fuel with oxygen is combustion.|Combustion (Basic)
+624|About 20 percent is nuclear.|Electricity Generation Mix
+625|Gasoline is a mix of hydrocarbons.|Oil & Natural Gas (Basic)
+626|This process makes biodiesel.|Biomass & Biofuels
+627|Warming shrinks glaciers.|Greenhouse Effect & Climate
+628|Corn is the main source.|Biomass & Biofuels
+629|About 10 percent was renewable.|Electricity Generation Mix
+630|Einstein explained the photoelectric effect.|Solar Energy (Detailed Basic)
+631|Batteries turn chemical energy into electricity.|Batteries (Basic)
+632|Coasts have steady, strong wind.|Wind Energy (Basic)
+633|Fracking releases natural gas.|Oil & Natural Gas (Basic)
+634|A heat pump moves heat from cold to hot.|Heating & Cooling Systems
+635|5 watts x 240 seconds is 1,200 joules.|Energy Units & Conversions
+636|About 16 percent was renewable.|Renewable vs Non-Renewable (Basic)
+637|Methane is one carbon with four hydrogens.|Greenhouse Effect & Climate
+638|The turbine turns the generator.|Electricity Generation
+639|The Moon's gravity drives the tides.|Tides
+640|Clean coal work does not focus on purer ore.|Carbon Capture & Sequestration
+641|Fuel cells are still expensive.|Hydrogen Fuel Cells
+642|Earth's inner heat is geothermal.|Geothermal Energy (Basic)
+643|Big river dams, especially in the Northwest, make most of it.|Hydroelectric Power (Basic)
+644|Heating takes the most.|Energy Conservation at Home
+645|The NRC licenses nuclear plants.|Nuclear Power (Basic)
+646|Water flows through the gates as tides rise and fall.|Hydroelectric Power (Basic)
+647|Petroleum is smallest, then nuclear, then natural gas.|Electricity Generation Mix
+648|Heating, then appliances, then electronics.|Energy Conservation at Home
+649|Volcanic heat is good for geothermal power.|Geothermal Energy (Basic)
+650|The Sun is in the southern sky.|Solar Energy (Detailed Basic)
+651|Heavy water has deuterium, hydrogen with a neutron.|Atoms & Elements
+652|Natural gas seeping up can burn for a long time.|Oil & Natural Gas (Basic)
+653|This is capacity.|Electricity Generation
+654|This is enhanced oil recovery.|Oil & Natural Gas (Basic)
+655|The Haber process makes ammonia.|Nitrogen Cycle
+656|Wyoming leads in coal.|Coal Formation & Uses
+657|Actinides such as uranium fuel nuclear power.|Nuclear Power (Basic)
+658|This turns coal into gas.|Coal Formation & Uses
+659|Carbon dioxide pushes out methane and oil, not drinking water.|Carbon Capture & Sequestration
+660|China emits the most.|Greenhouse Effect & Climate
+661|The Sun supplies most of Earth's energy.|Solar & Wind Energy (Basic)
+662|It also produces X-rays.|Electromagnetic Spectrum
+663|Current is measured in amperes.|Electricity (Basic)
+664|The U.S. is lowest, then Brazil, then Iceland.|Electricity Generation Mix
+665|The boundary is the p-n junction.|Solar Energy (Detailed Basic)
+666|Transportation, then homes, then chemical and industrial.|Oil & Natural Gas (Basic)
+667|California leads in solar.|Solar Energy (Detailed Basic)
+668|Phosphorus adds extra electrons, which are negative.|Solar Energy (Detailed Basic)
+669|Steam spins the turbines.|Geothermal Energy (Basic)
+670|It is the Calvin-Benson cycle.|Energy in Living Systems
+671|A breeder makes more fuel than it uses.|Nuclear Power (Basic)
+672|Ethanol and water cannot be fully separated by simple distillation.|Separation Techniques
+673|Anthracite has the most energy and lignite the least.|Coal Formation & Uses
+674|0.1 kilowatts x 9 hours is 0.9.|Energy Units & Conversions
+675|Vehicles use the most oil.|Energy & Transportation
+676|Nuclear supplies this share.|Nuclear Power (Basic)
+677|The Calvin cycle uses it to capture CO2.|Energy in Living Systems
+678|Electrolysis costs a lot of electricity.|Hydrogen Fuel Cells
+679|The phaseout began in the 1970s.|Energy & Transportation
+680|This is the octane scale.|Oil & Natural Gas (Basic)
+681|The expected answer is naphthenes.|Oil & Natural Gas (Basic)
+682|Coal powered industry.|Coal Formation & Uses
+683|Uranium can run out.|Renewable vs Non-Renewable (Basic)
+684|Coal supplied about a third.|Electricity Generation Mix
+685|These are the lanthanides.|Periodic Trends
+686|Uranium-235 splits easily.|Nuclear Power (Basic)
+687|Gasoline engines use the Otto cycle.|Energy Transformations
+688|The converter cleans up all three.|Acid Rain & Air Pollution
+689|Steam splits natural gas to give hydrogen.|Hydrogen Fuel Cells
+690|Derricks hold the drill for oil wells.|Oil & Natural Gas (Basic)
+691|Palladium is a catalyst.|Acid Rain & Air Pollution
+692|The carburetor mixes air and fuel.|Energy Transformations
+693|Gas processing does not extract oxygen.|Oil & Natural Gas (Basic)
+694|The smell warns of leaks.|Oil & Natural Gas (Basic)
+695|Heating is smallest, then industry, then electricity.|Coal Formation & Uses
+696|Mixed oxide fuel is used in reactors.|Nuclear Power (Basic)
+697|An autoclave uses pressurized steam.|Heat & Temperature (Basic)
+698|Propane is about 5 percent.|Oil & Natural Gas (Basic)
+699|Nitrogen oxides are reduced.|Acid Rain & Air Pollution
+700|Incandescent, then compact fluorescent, then LED.|Light Bulbs & Lighting Efficiency
+701|Statements 1 and 3 are true.|Oil & Natural Gas (Basic)
+702|Propane is above 100.|Oil & Natural Gas (Basic)
+703|Diesel is rated by cetane number.|Oil & Natural Gas (Basic)
+704|OTEC uses warm and cold seawater.|Energy Transformations
+705|A box cooker cannot make pure ethanol.|Solar & Wind Energy (Basic)
+706|Parts boil off at different temperatures.|Separation Techniques
+707|Fluorescent bulbs contain a little mercury.|Light Bulbs & Lighting Efficiency
+708|Breaking large molecules is cracking.|Oil & Natural Gas (Basic)
+709|It builds hydrocarbon fuels.|Types of Chemical Reactions (Basic)
+710|Power travels on transmission lines.|Transformers & Power Transmission (Basic)
+711|California mines almost none and West Virginia the most.|Coal Formation & Uses
+712|They are in the West.|Geothermal Energy (Basic)
+713|Lead was added to stop knocking.|Energy & Transportation
+714|Homes burn it mainly for heat.|Oil & Natural Gas (Basic)
+715|It is energy per area per day.|Solar Energy (Detailed Basic)
+716|Class 4 is the most dangerous.|Light & Photons
+717|Fermentation makes ethanol.|Biomass & Biofuels
+718|About half the states mined coal.|Coal Formation & Uses
+719|Texas leads in wind.|Wind Energy (Basic)
+720|The pledge was 26 to 28 percent.|Greenhouse Effect & Climate
+721|Bills count kilowatt hours.|Energy Units & Measurement (Basic)
+722|Uranium-235 is the fuel.|Nuclear Power (Basic)
+723|Coke is made from coal.|Coal Formation & Uses
+724|This is the Kyoto Protocol.|Greenhouse Effect & Climate
+725|These are flexible fuel vehicles.|Energy & Transportation
+726|That is in the Corn Belt.|Biomass Energy (Basic)
+727|Temperature is not part of the power formula.|Hydroelectric Power (Basic)
+728|These are nitrogen oxides.|Acid Rain & Air Pollution
+729|The anode is one terminal.|Batteries (Basic)
+730|A quake and tsunami knocked out cooling.|Nuclear Power (Basic)
+731|Geothermal is tiny, nuclear is about a fifth, and natural gas is the largest.|Electricity Generation Mix
+732|Texas produces the most natural gas.|Oil & Natural Gas (Basic)
+733|About 90 percent becomes heat.|Light Bulbs & Lighting Efficiency
+734|Sunlight stops at night.|Solar & Wind Energy (Basic)
+735|Corn ethanol is blended into gasoline.|Biomass & Biofuels
+736|All three can give bioenergy.|Biomass Energy (Basic)
+737|Washington has big Columbia River dams.|Hydroelectric Power (Basic)
+738|Coal bed gas is mostly methane.|Oil & Natural Gas (Basic)
+739|Fossil fuels do not have low emissions.|Renewable vs Non-Renewable (Basic)
+740|West facing panels make more in late afternoon, when demand is high.|Solar Energy (Detailed Basic)
+741|Industry uses the most.|Energy Units & Measurement (Basic)
+742|Water is heated to drive the turbine.|Nuclear Power (Basic)
+743|Geothermal is under 1 percent.|Geothermal Energy (Basic)
+744|Brazil uses sugarcane.|Biomass & Biofuels
+745|Wood, ethanol and other biomass add up to more than wind, water or sun.|Electricity Generation Mix
+746|China mines the most.|Coal Formation & Uses
+747|A programmable thermostat cuts heating and cooling use.|Energy Conservation at Home
+748|Ozone has three oxygen atoms.|Acid Rain & Air Pollution
+749|The uranium went to the Manhattan Project.|Nuclear Fission
+750|They use slowed, or thermal, neutrons.|Nuclear Power (Basic)
+751|Phones and laptops use lithium-ion.|Batteries (Basic)
+752|Water makes the blend separate.|Biomass & Biofuels
+753|Cheap natural gas replaced much coal.|Electricity Generation Mix
+754|Coke reduces metal ores.|Coal Formation & Uses
+755|A neutron hits uranium and splits it.|Nuclear Fission
+756|Cellulose must first be broken into sugar, which takes extra steps.|Biomass & Biofuels
+757|Floats bob on waves to make power.|Hydroelectric Power (Basic)
+758|Algae fuel is aimed mainly at transport fuels.|Biomass & Biofuels
+759|Sweden got about 40 percent from nuclear.|Electricity Generation Mix
+760|Hydrogen helps the gas burn cleaner.|Hydrogen Fuel Cells
+761|The U.S. had about 100 reactors.|Nuclear Power (Basic)
+762|South Carolina gets over half its power from nuclear.|Electricity Generation Mix
+763|Reactors run a long time on one load of fuel.|Nuclear Power (Basic)
+764|Lignite is the lowest grade.|Coal Formation & Uses
+765|These small engines are usually two-stroke.|Energy Transformations
+766|The coating cuts heat radiated through the glass.|Energy Conservation at Home
+767|China invested the most.|Solar & Wind Energy (Basic)
+768|The Appalachian region holds huge shale gas.|Oil & Natural Gas (Basic)
+769|Gas plants can start quickly.|Electricity Generation
+770|The anode is usually graphite, a form of carbon.|Batteries (Basic)
+771|They contain mercury.|Light Bulbs & Lighting Efficiency
+772|Most of the uranium is still unused.|Nuclear Power (Basic)
+773|Coal ash carries small amounts of radioactive material.|Coal Formation & Uses
+774|The Ohio River has many dams without generators.|Hydroelectric Power (Basic)
+775|Ivanpah is in the Mojave.|Solar Energy (Detailed Basic)
+776|Fast particles in water give off blue Cherenkov light.|Nuclear Power (Basic)
+777|Running the reaction backward recharges it.|Batteries (Basic)
+778|High voltage lines run at 110,000 volts or more.|Transformers & Power Transmission (Basic)
+779|Oil fuels about 92 percent of transportation.|Energy & Transportation
+780|The expected figure is 13 percent.|Carbon Footprint & Life Cycle
+781|Thorium is more plentiful than uranium.|Nuclear Power (Basic)
+782|Incandescent and halogen bulbs glow from a hot filament.|Light Bulbs & Lighting Efficiency
+783|Biomass is the largest.|Renewable vs Non-Renewable (Basic)
+784|Cheap natural gas took over.|Solar Energy (Detailed Basic)
+785|Hydrogen goes to the anode and oxygen to the cathode.|Hydrogen Fuel Cells
+786|At half flow they reach about 50 to 70 percent.|Hydroelectric Power (Basic)
+787|With no national repository, it stays at the plants.|Nuclear Power (Basic)
+788|A furnace loses heat, an electric heater loses almost none, and a heat pump moves more heat than it uses.|Heating & Cooling Systems
+789|Dry milling is used to make ethanol.|Hydrogen Fuel Cells
+790|This is steam reforming.|Hydrogen Fuel Cells
+791|Iceland heats most homes with geothermal water.|Geothermal Energy (Basic)
+792|China's Three Gorges Dam is the largest.|Hydroelectric Power (Basic)
+793|Water slows neutrons.|Nuclear Power (Basic)
+794|Using the waste heat too is cogeneration.|Energy & the Environment
+795|Nitrogen capture is not part of clean coal.|Carbon Capture & Sequestration
+796|Water ice cages trap the methane as a hydrate.|Oil & Natural Gas (Basic)
+797|Fermilab's Tevatron closed in 2011.|Particle Physics
+798|All three are true.|Biomass & Biofuels
+799|Uranium fuels fission.|Nuclear Power (Basic)
+800|Typical steam turbines are about 35 percent efficient.|Energy Transformations
+801|Potential is measured in volts.|Electricity (Basic)
+802|Most solar cells are silicon.|Solar Energy (Detailed Basic)
+803|Agencies give money help, not installation.|Energy Conservation at Home
+804|Nuclear plants run steadily.|Electricity Generation
+805|Adding heat raises temperature.|Heat & Temperature (Basic)
+806|Nevada has no working coal mines.|Coal Formation & Uses
+807|Steelmaking uses much coal.|Coal Formation & Uses
+808|Petroleum is a fuel that stores energy, not a form of energy.|Energy Transformations
+809|All four come from refining petroleum.|Oil & Natural Gas (Basic)
+810|Electricity must be made from another source.|Electricity Generation
+811|Fossil fuels mainly release carbon dioxide.|Greenhouse Effect & Climate
+812|Wheat is used little for fuel here.|Biomass & Biofuels
+813|Falling water drives its turbines.|Hydroelectric Power (Basic)
+814|It speeds up, gaining kinetic energy.|Energy Transformations
+815|Coal releases the most mercury.|Environmental Pollution
+816|Sodium bicarbonate is baking soda.|Carbon Capture & Sequestration
+817|South faces the Sun.|Solar Energy (Detailed Basic)
+818|The West has hot rock close to the surface.|Geothermal Energy (Basic)
+819|A parabola focuses sunlight on a line.|Solar Energy (Detailed Basic)
+820|20 divided by 4 is 5.|Nuclear Power (Basic)
+821|His pile used zinc and silver or copper.|Batteries (Basic)
+822|Corn is the main source.|Biomass & Biofuels
+823|Anthracite is rare.|Coal Formation & Uses
+824|China mines about half.|Coal Formation & Uses
+825|They store electric charge.|Batteries (Basic)
+826|Taking in energy is endothermic.|Energy in Chemical Reactions
+827|Power x time is energy.|Energy Units & Measurement (Basic)
+828|Locking away carbon dioxide is sequestration.|Carbon Capture & Sequestration
+829|Incandescent, then fluorescent, then LED.|Light Bulbs & Lighting Efficiency
+830|Induction needs magnetic metal such as iron.|Electricity (Basic)
+831|About 12 cents.|Energy Units & Measurement (Basic)
+832|Rivers and lakes supply the most.|Environmental Pollution
+833|Magnets bend the paths of charged particles.|Particle Physics
+834|Wood supplied about 90 percent.|Biomass Energy (Basic)
+835|Control rods soak up neutrons.|Nuclear Power (Basic)
+836|The U.S. has the most.|Coal Formation & Uses
+837|Hydrogen can be burned or used in fuel cells.|Coal Formation & Uses
+838|Fusion gives the most energy per gram.|Nuclear Fusion
+839|Zinc is the anode and manganese dioxide the cathode.|Batteries (Basic)
+840|Radiant heating is not a heat pump.|Heating & Cooling Systems
+841|A fuel cell makes water as it makes current.|Hydrogen Fuel Cells
+842|Wood is the largest.|Biomass Energy (Basic)
+843|About 1,000 watts, mostly for heating.|Energy Units & Conversions
+844|Uranium can run out.|Renewable vs Non-Renewable (Basic)
+845|About 10 percent.|Wind Energy (Basic)
+846|Coke is made by heating coal without air.|Coal Formation & Uses
+847|Most gasoline energy is lost as heat.|Energy & Transportation
+848|Wind is not steady.|Electricity Generation
+849|Carbon dioxide pushes out methane.|Carbon Capture & Sequestration
+850|Fracking targets shale.|Oil & Natural Gas (Basic)
+851|Gasoline has about 4 to 12 carbons.|Oil & Natural Gas (Basic)
+852|West facing panels help in late afternoon.|Solar Energy (Detailed Basic)
+853|They shrink what goes to landfills.|Biomass Energy (Basic)
+854|Power plant cooling takes the most.|Electricity Generation
+855|Anthracite has the most.|Coal Formation & Uses
+856|Air conditioning is the smallest of these.|Energy Conservation at Home
+857|It stays at the reactor sites.|Nuclear Power (Basic)
+858|These are photonic crystals.|Light & Photons
+859|Heating takes the most.|Energy Conservation at Home
+860|Sulfur and nitrogen oxides make acid rain.|Acid Rain & Air Pollution
+861|Carbon can end up as carbonate rock such as limestone.|Carbon Capture & Sequestration
+862|Refining is the expected answer.|Energy Units & Measurement (Basic)
+863|Commercial, residential, transportation, then industrial.|Energy Units & Measurement (Basic)
+864|Oil fell from about 25 percent to 5.|Electricity Generation Mix
+865|Oxygen is the oxidizer, not the fuel.|Hydrogen Fuel Cells
+866|Using both power and waste heat raises efficiency.|Energy & the Environment
+867|Element 116 is livermorium.|Atoms & Elements
+868|South Korea led.|Hydroelectric Power (Basic)
+869|A warmer evaporator condenses less water.|Heating & Cooling Systems
+870|Beryllium is light and stiff.|Atoms & Elements
+871|It provides many neutrons.|Nuclear Power (Basic)
+872|Flash steam plants are most common.|Geothermal Energy (Basic)
+873|Solar works about 20 percent of full time output.|Solar Energy (Detailed Basic)
+874|Carbon monoxide and water make hydrogen and carbon dioxide.|Hydrogen Fuel Cells
+875|Plutonium-238 gives off steady heat as it decays.|Radioactive Decay
+876|Natural gas is mostly methane.|Oil & Natural Gas (Basic)
+877|2 kilowatts x 2 hours is 4 kilowatt hours, or 40 cents.|Energy Units & Conversions
+878|Heptane sets the zero point of the scale.|Oil & Natural Gas (Basic)
+879|Power goes with wind speed cubed, so half speed gives one eighth.|Wind Energy (Basic)
+880|About 30 percent bounces off clouds, air and the ground.|Solar Energy (Detailed Basic)
+881|Diesel, hybrid, plug-in hybrid, then all-electric.|Energy & Transportation
+882|Warm soil microbes work faster.|Carbon Cycle & Energy
+883|Lignin stiffens wood.|Biomass & Biofuels
+884|Hydrogen and oxygen make water.|Hydrogen Fuel Cells
+885|The Advanced Photon Source makes the X-rays.|Electromagnetic Spectrum
+886|Spread out but not dissolved describes a colloid.|Separation Techniques
+887|Below that temperature it stops conducting.|Insulators & Conductors (Energy)
+888|Removing salt is desalination.|Separation Techniques
+889|The cytoskeleton gives the cell its shape.|Cell Structure
+890|Joining light nuclei is fusion.|Nuclear Fusion
+891|It is at Berkeley Lab.|Electromagnetic Spectrum
+892|78 minus 28 is 50.|Atoms & Elements
+893|Water and oxygen supply what is needed for hydrogen peroxide.|Types of Chemical Reactions (Basic)
+894|Fracturing rock is how shale gas is produced.|Oil & Natural Gas (Basic)
+895|Lithium can grow needle-like dendrites.|Batteries (Basic)
+896|More surface means more places for reactions.|Hydrogen Fuel Cells
+897|Heating without oxygen is pyrolysis.|Biomass & Biofuels
+898|Neutrinos are light neutral leptons.|Particle Physics
+899|Most U.S. reactors are cooled with water.|Nuclear Power (Basic)
+900|Nitrogen dioxide is brownish.|Acid Rain & Air Pollution
+901|RHIC smashes heavy ions together.|Particle Physics
+902|Homes use alternating current.|Electricity (Basic)
+903|Cellulose is a chain of glucose.|Biomass & Biofuels
+904|Green rust is an iron compound.|Corrosion & Rusting
+905|Cancer spreading is metastasis.|Cell Cycle & Cancer
+906|Wind burns no fuel.|Solar & Wind Energy (Basic)
+907|A kinase adds phosphate groups.|Energy in Living Systems
+908|Graphene is a one atom thick conductor.|Insulators & Conductors (Energy)
+909|A femtosecond is 10 to the -15 seconds.|Scientific Notation (Detail)
+910|Neutrinos carry away that energy.|Particle Physics
+911|A one atom thick carbon sheet is graphene.|Atoms & Elements
+912|Gas still releases harmful byproducts.|Oil & Natural Gas (Basic)
+913|Gluons of the strong force make the pair.|Particle Physics
+914|Gag and Pol are HIV proteins.|Viruses
+915|The usual model bacterium is Escherichia coli.|Bacteria
+916|All three are true.|Batteries (Basic)
+917|Ordinary alkaline cells are not made to recharge.|Batteries (Basic)
+918|Spintronics uses electron spin.|Particle Physics
+919|Manganese dioxide reacts there.|Batteries (Basic)
+920|A synchrotron gives off X-ray photons.|Electromagnetic Spectrum
+921|Argonne ran the first reactor to make electricity, in Idaho.|Nuclear Power (Basic)
+922|Graphite is the usual electrode material.|Batteries (Basic)
+923|The sieves trap water.|Separation Techniques
+924|Fuel that burns incompletely makes soot.|Combustion (Basic)
+925|Fuel pellets are uranium dioxide.|Nuclear Power (Basic)
+926|Diesel is rated by cetane number.|Oil & Natural Gas (Basic)
+927|Each carbon has two hydrogens.|Chemical Formulas & Equations
+928|Annotation labels what the sequences do.|DNA Structure
+929|Technetium-99m is used in medical scans.|Radioactive Decay
+930|Material spiraling in forms an accretion disk.|Galaxies & Cosmology
+931|Bacteria and archaea are enormously diverse.|Classification of Organisms
+932|Methyl tags on DNA are a main epigenetic mark.|DNA Structure
+933|This is LIGO.|Galaxies & Cosmology
+934|Burning a sample turns its carbon into carbon dioxide.|Radioactive Decay
+935|Scattering blue light leaves starlight redder.|Galaxies & Cosmology
+936|A bond in the middle of breaking is a transition state.|Energy in Chemical Reactions
+937|Particles with whole number spin can form this condensate.|States of Matter
+938|Microbes in flooded soil make methane.|Greenhouse Effect & Climate
+939|X-rays can show very small structures.|Electromagnetic Spectrum
+940|Glucagon controls blood sugar.|Endocrine System
+941|p53 is named for its size of about 53 kilodaltons.|Cell Cycle & Cancer
+942|Small side reactions use up material over time.|Batteries (Basic)
+943|Iridium is rare on Earth's surface but common in meteorites.|Atoms & Elements
+944|Carbon dioxide makes the liquid more acidic, so pH can be switched.|Acids & Bases
+945|Adipic acid is used to make nylon.|Polymers (Basic)
+946|The oxygen leaves as oxygen gas.|Energy in Living Systems
+947|The top quark is the heaviest.|Particle Physics
+948|Fertilizer supplies nitrogen.|Nitrogen Cycle
+949|Seawater holds far more uranium than land ores.|Nuclear Power (Basic)
+950|Removing one oxygen from CO2 gives carbon monoxide.|Carbon Capture & Sequestration
+951|Free radicals have unpaired electrons.|Atoms & Elements
+952|Oxygen from the air accepts the electrons.|Batteries (Basic)
+953|X-ray wavelengths are small enough for tiny crystals.|Electromagnetic Spectrum
+954|Lysozyme breaks down bacterial walls.|Bacteria
+955|Lots of surface in little space helps a catalyst.|Reaction Rates (Basic)
+956|Carbonate forms from carbon dioxide.|Carbon Capture & Sequestration
+957|These are metal-organic frameworks.|Polymers (Basic)
+958|A high energy barrier makes the change very slow.|Reaction Rates (Basic)
+959|DNA bases are similar molecules where proton shifts matter.|DNA Structure
+960|Moving onshore does not add power. Winds are stronger offshore.|Wind Energy (Basic)
+961|It is a dry cell that is not rechargeable.|Batteries (Basic)
+962|Yeast, a fungus, does the fermenting.|Biomass & Biofuels
+963|Crystallography needs crystals, and some proteins will not form them.|Protein Structure
+964|A molecule that takes the substrate's site is competitive.|Enzymes (Basic)
+965|Building 3D images from slices is tomography.|Electromagnetic Spectrum
+966|The expected answer is the cathode.|Batteries (Basic)
+967|Vanadium pentoxide is the catalyst in making sulfuric acid.|Types of Chemical Reactions (Basic)
+968|Carbon capture traps carbon dioxide.|Carbon Capture & Sequestration
+969|Measuring atom vibrations gives temperature.|Heat & Temperature (Basic)
+970|A water-bearing layer is an aquifer.|Water Cycle
+971|An alpha particle is a helium nucleus.|Atoms & Elements
+972|Two lithium ions balance one oxide ion.|Chemical Formulas & Equations
+973|This is annihilation.|Particle Physics
+974|A deuteron is one proton and one neutron.|Atoms & Elements
+975|The Tyndall effect points to a colloid.|Separation Techniques
+976|Joining two hydrogen isotopes is fusion.|Nuclear Fusion
+977|Reconnection happens in plasma.|States of Matter
+978|Charged gas is plasma.|States of Matter
+979|The top of the saturated zone is the water table.|Water Cycle
+980|X-ray crystallography reveals protein structures.|Protein Structure
+981|The replisome copies DNA.|DNA Structure
+982|Octu means eight.|Particle Physics
+983|Carbon in carbon dioxide is plus 4.|Separation Techniques
+984|Proteins are built from amino acids.|Protein Structure
+985|Glaucoma is an eye disease.|Sensory Systems
+986|Fuel cells usually use platinum.|Hydrogen Fuel Cells
+987|A mixture of metals is an alloy.|Atoms & Elements
+988|No oxygen is released.|Energy in Living Systems
+989|Iron, cobalt and nickel are ferromagnetic, and iron is lightest.|Atoms & Elements
+990|Corn and sugar cane are used for ethanol.|Biomass & Biofuels
+991|A capsid is a virus's protein coat.|Viruses
+992|The collider recreates conditions just after the Big Bang.|Galaxies & Cosmology
+993|Deep water is cold and full of nutrients.|Energy in Living Systems
+994|Heat is seen as infrared.|Electromagnetic Spectrum
+995|The strong force holds quarks together.|Particle Physics
+996|Cancer cells copy DNA often, so blocking it helps.|Cell Cycle & Cancer
+997|Photosynthesis takes carbon from the air rather than removing it from soil.|Carbon Cycle & Energy
+998|It speeds the reaction without being used up.|Reaction Rates (Basic)
+999|Earthquakes can cause both.|Earthquakes & Seismic Waves
+1000|Invisible filaments are thought to be dark matter.|Galaxies & Cosmology
+1001|Femto means 10 to the -15, so 75 of them is 7.5 x 10^-14 seconds.|Scientific Notation (Detail)
+1002|Closed stomata lose less water.|Energy in Living Systems
+1003|Electric cars use lithium-ion batteries.|Batteries (Basic)
+1004|These bacteria hold tiny magnets of magnetite.|Minerals
+1005|Rounded, soluble proteins are globular.|Protein Structure
+1006|Ultraviolet comes as A, B and C.|Electromagnetic Spectrum
+1007|Cirrhosis is scarring of the liver.|Digestive System
+1008|Reducing nitrogen gives ammonia.|Nitrogen Cycle
+1009|Biodiesel is made from oils.|Biomass & Biofuels
+1010|Cooper pairs are pairs of electrons.|Particle Physics
+1011|136 minus 273 is -137.|Zeroth Law & Temperature Scales
+1012|Wind changes unpredictably.|Electricity Generation
+1013|These pumps spend energy to push things out.|Cell Membrane
+1014|It is a bacterium.|Bacteria
+1015|The hot salt makes steam to drive turbines.|Solar Energy (Detailed Basic)
+1016|A thick wall keeps the purple stain.|Bacteria
+1017|Using electricity to refine metal is electrolysis.|Types of Chemical Reactions (Basic)
+1018|Tritium has one proton and two neutrons.|Atoms & Elements
+1019|The nucleus absorbs a gamma ray photon.|Particle Physics
+1020|Temperature tracks the atoms' average kinetic energy.|Heat & Temperature (Basic)
+1021|The Sun sends a huge number of neutrinos.|Particle Physics
+1022|Chaotic flow is turbulence.|Wind Energy (Basic)
+1023|It gives away hydride, so it is a reducing agent.|Oxidation & Reduction (Basic)
+1024|Blue-green algae are cyanobacteria.|Bacteria
+1025|Two oxygens at -2 each mean uranium is +4.|Chemical Formulas & Equations
+1026|Most come from the Sun.|Stars & the Sun (Basic)
+1027|The magnetic field forms the magnetosphere.|Earth's Magnetic Field
+1028|Adding one oxygen to methane makes methanol.|Chemical Formulas & Equations
+1029|Dark matter is thought to form a halo around the galaxy.|Galaxies & Cosmology
+1030|Niobium superconducts near 4 kelvins.|Insulators & Conductors (Energy)
+1031|N stands for neuraminidase and H for hemagglutinin.|Viruses
+1032|Giga-electron-volts measure the electrons' energy of motion.|Particle Physics
+1033|Sodium and potassium are alkali metals.|Atoms & Elements
+1034|Biological catalysts are enzymes.|Enzymes (Basic)
+1035|Ethane has single bonds and ethylene a double bond.|Chemical Formulas & Equations
+1036|Quantum chromodynamics describes the strong force.|Particle Physics
+1037|Hurricanes use the Saffir-Simpson scale.|Severe Weather
+1038|The prefrontal cortex handles working memory.|Human Nervous System
+1039|Each of two carbons gains electrons, 12 in all.|Oxidation & Reduction (Basic)
+1040|Fruit bats are thought to carry Ebola.|Viruses
+1041|Liquid argon detectors catch neutrinos.|Particle Physics
+1042|Sulfur is an element that is not itself a common body ion.|Ion Formation
+1043|A muon is like a heavier electron.|Particle Physics
+1044|Water ice cages trap methane.|Oil & Natural Gas (Basic)
+1045|Top quarks are made with anti-top partners.|Particle Physics
+1046|Bacteria with these pumps survive antibiotics and spread.|Enzymes (Basic)
+1047|Glass has no repeating crystal pattern.|States of Matter
+1048|Catalysts lower the energy of the transition state.|Reaction Rates (Basic)
+1049|These bursts are linked to hypernovae.|Stellar Evolution
+1050|The sugars are added to finished proteins.|Protein Structure
+1051|Cladding should let neutrons pass.|Nuclear Power (Basic)
+1052|100 attoseconds is 10 to the -16 seconds.|Scientific Notation (Detail)
+1053|Materials that change temperature in a magnetic field are magnetocaloric.|Heating & Cooling Systems
+1054|Neodymium is used in phone magnets.|Atoms & Elements
+1055|The optic nerve carries sight to the brain.|Sensory Systems
+1056|A turbine spins when water hits it.|Hydroelectric Power (Basic)
+1057|Nuclear reactions release far more energy.|Nuclear Fission
+1058|Copper conducts better than aluminum.|Insulators & Conductors (Energy)
+1059|Unlike molecules sticking together is adhesion.|States of Matter
+1060|Sarin blocks the enzyme that breaks down acetylcholine.|Human Nervous System
+1061|One boron and one arsenic make BAs.|Chemical Formulas & Equations
+1062|Cuprates are built from copper and oxygen.|Chemical Formulas & Equations
+1063|Real neurons either fire a spike or do not.|Human Nervous System
+1064|PET is positron emission tomography.|Particle Physics
+1065|Radio waves are long, so meters fits.|Electromagnetic Spectrum
+1066|Histones wrap DNA in the nucleus.|DNA Structure
+1067|Chloroplasts use light to move electrons.|Cell Structure
+1068|Hydrofluoric acid can badly injure or kill.|Acids & Bases
+1069|A handwritten 5 looks much like an S.|Sampling & Statistics
+1070|Lanthanum, barium and copper are metals. Oxygen is not.|Atoms & Elements
+1071|X-rays are about 10 nanometers or shorter.|Electromagnetic Spectrum
+1072|Neurons meet at synapses.|Human Nervous System
+1073|Glycoproteins carry sugars.|Protein Structure
+1074|Gamma rays have the most energy.|Electromagnetic Spectrum
+1075|Antarctica holds the largest glaciers.|Glaciers & Ice Ages
+1076|The strong force confines quarks.|Particle Physics
+1077|Protons are made of quarks.|Particle Physics
+1078|The dye glows, which fluorescence microscopes detect.|Cell Structure
+1079|Two protons and two neutrons make an alpha particle.|Radioactive Decay
+1080|Methane with some ethane is natural gas.|Oil & Natural Gas (Basic)
+1081|The light source makes X-rays.|Electromagnetic Spectrum
+1082|A solid without long range order is amorphous.|States of Matter
+1083|A quark plus an antiquark is a meson.|Particle Physics
+1084|Theobromine has carbon and nitrogen but no bromine.|Chemical Formulas & Equations
+1085|Silicon comes from sand.|Solar Energy (Detailed Basic)
+1086|A mayfly is a small animal without a backbone.|Classification of Organisms
+1087|Fine particles spread in a gas form a colloid, a kind of suspension.|Separation Techniques
+1088|Humans choosing the traits is artificial selection.|Genetics Basics
+1089|DNA is concentrated in the nucleus.|DNA Structure
+1090|Losing 4 in mass and 2 in atomic number is alpha decay.|Radioactive Decay
+1091|A protein coat around genes is a virus.|Viruses
+1092|It is an isomer of glucose, so it has the same formula.|Chemical Formulas & Equations
+1093|A quadrupole has four poles.|Particle Physics
+1094|Glyc refers to sugar.|Endocrine System
+1095|Lanthanides fill f orbitals.|Atoms & Elements
+1096|Cobaltite is a cobalt oxide.|Chemical Formulas & Equations
+1097|Only one and zero gives zero.|Sampling & Statistics
+1098|A quantum bit is a qubit.|Particle Physics
+1099|Peta is 10 to the 15, so 200 of them is 2 times 10 to the 17.|Scientific Notation (Detail)
+1100|Electron microscopes show very tiny structures.|Cell Structure
+1101|C pairs with G.|DNA Structure
+1102|One aluminum ion with three hydroxides.|Chemical Formulas & Equations
+1103|Complete combustion gives CO2 and water.|Combustion (Basic)
+1104|Tokamaks hold hot plasma for fusion.|Nuclear Fusion
+1105|Nitrogen usually gains three electrons.|Ion Formation
+1106|Hydrogen bonds hold water molecules together.|Chemical Bonding (Basic)
+1107|Alkenes have a carbon double bond.|Chemical Bonding (Basic)
+1108|Macrolides such as erythromycin are antibiotics.|Bacteria
+1109|Matter has clumped far more since early times.|Galaxies & Cosmology
+1110|Neon has 10 electrons.|Atoms & Elements
+1111|Sister chromatids join at the centromere.|Mitosis (Basic)
+1112|The one carbon fuel is methane.|Nitrogen Cycle
+1113|CRISPR edits genes.|DNA Structure
+1114|Methylbenzene is toluene.|Chemical Formulas & Equations
+1115|It is a long carbon chain plastic.|Polymers (Basic)
+1116|Glucosamine has an amino group, and the acetyl joins its nitrogen.|Chemical Formulas & Equations
+1117|Each carbon bonds to three others in a flat sheet.|Chemical Bonding (Basic)
+1118|Two rounds of mass spectrometry is tandem MS.|Separation Techniques
+1119|Nitrogen gains three electrons.|Ion Formation
+1120|Overlapping p orbitals let electrons move along carbon chains.|Atoms & Elements
+1121|Rust holds iron in the +3 state.|Corrosion & Rusting
+1122|An identity matrix has ones on the diagonal and zeros elsewhere.|Sampling & Statistics
+1123|Pigments hold metal ions, which last.|Fossils & Paleontology
+1124|Magnetite is an iron oxide.|Minerals
+1125|Neutrinos are neutral.|Particle Physics
+1126|A CCD records images.|Light & Photons
+1127|Orbitals hold electrons.|Atoms & Elements
+1128|A bottom quark and an anti-charm add to -1.|Particle Physics
+1129|Dry rot is caused by a fungus.|Classification of Organisms
+1130|1 terahertz has a wavelength of about 0.3 millimeters.|Electromagnetic Spectrum
+1131|The change works against its own cause.|Carbon Cycle & Energy
+1132|Deep learning is a kind of machine learning.|Sampling & Statistics
+1133|Each level holds two electrons with opposite spins.|Atoms & Elements
+1134|Beta minus decay turns chlorine-36 into argon-36.|Radioactive Decay
+1135|Neutrinos pass straight through rock.|Particle Physics
+1136|Higher energy light excites the dots, which emit visible light.|Electromagnetic Spectrum
+1137|Cesium is not a d-block metal.|Periodic Trends
+1138|The light lifts the electron to a 3p level.|Light & Photons
+1139|Peppers are nightshades that make capsaicin.|Classification of Organisms
+1140|All three are true.|Classification of Organisms
+1141|An alternating current's changing field can scramble the magnet.|Electric Motors & Generators
+1142|Proteins are joined by amide bonds.|Polymers (Basic)
+1143|Root nodule bacteria fix nitrogen.|Nitrogen Cycle
+1144|Gluons carry the strong force.|Particle Physics
+1145|These are catalysts.|Reaction Rates (Basic)
+1146|Both are places where carbon is fixed.|Cell Structure
+1147|This is X-ray light from accelerated particles.|Electromagnetic Spectrum
+1148|Alpha decay lowers 238 to 234 and plutonium to uranium.|Radioactive Decay
+1149|Au is gold.|Atoms & Elements
+1150|A qubit can be a mix of 0 and 1.|Particle Physics
+1151|Size changing with temperature is thermal expansion.|Heat & Temperature (Basic)
+1152|A chromophore absorbs colored light, like a dye.|Light & Photons
+1153|Mycobacterium causes tuberculosis.|Bacteria
+1154|These methods model electrons.|Atoms & Elements
+1155|Neurospora is a mold.|Classification of Organisms
+1156|Mosses are bryophytes.|Classification of Organisms
+1157|A sharp change in behavior is a phase transition.|States of Matter
+1158|Tritium is a form of hydrogen.|Atoms & Elements
+1159|Restriction enzymes cut at set sequences.|Enzymes (Basic)
+1160|The carboxyl group carries a negative charge.|Chemical Formulas & Equations
+1161|They link the cell's skeleton, giving support.|Cell Structure
+1162|A fungus living with algae makes a lichen.|Symbiosis
+1163|The brain uses a large share of oxygen.|Human Nervous System
+1164|Carbon-13 is stable and can be traced.|Atoms & Elements
+1165|Rare earths are metals. Most are not actinides or rarer than gold.|Atoms & Elements
+1166|Carbon dioxide is turned into these.|Carbon Capture & Sequestration
+1167|Graphene is pure carbon and conducts heat and electricity well.|Insulators & Conductors (Energy)
+1168|They are coronaviruses.|Viruses
+1169|BCC has 8 eighth corners plus 1 center.|Atoms & Elements
+1170|A vaccine trains the body's immunity.|Bacteria
+1171|Opal's tiny regular spheres make its colors.|Light & Photons
+1172|These are quantum dots.|Light & Photons
+1173|This is brain plasticity.|Human Nervous System
+1174|Fats are broken down in mitochondria.|Cell Structure
+1175|Small molecules count. Myosin is a large protein.|Chemical Formulas & Equations
+1176|Liquid helium becomes a superfluid.|States of Matter
+1177|8 eighth corners plus 6 half faces make 4.|Atoms & Elements
+1178|Sodium is cheap and beats lead-acid, but is not much more efficient than lithium.|Batteries (Basic)
+1179|Fusion fuel is a plasma.|Nuclear Fusion
+1180|Infrared light excites vibrations.|Electromagnetic Spectrum
+1181|Many ceramics are piezoelectric.|Energy Transformations
+1182|Force carriers are bosons.|Particle Physics
+1183|These are sterile neutrinos.|Particle Physics
+1184|Vitamin B12 contains cobalt.|Batteries (Basic)
+1185|Stishovite needs the sudden huge pressure of an impact.|Minerals
+1186|Electrons barely move in an insulator.|Insulators & Conductors (Energy)
+1187|Coronaviruses carry single-stranded RNA.|Viruses
+1188|Antibodies are Y-shaped.|Viruses
+1189|A neuron firing is the on state.|Human Nervous System
+1190|Moving electrons along a molecule makes it a tiny wire.|Insulators & Conductors (Energy)
+1191|A photon carries a force and has whole number spin.|Particle Physics
+1192|Fungi living in roots form mycorrhizae.|Symbiosis
+1193|All three have it.|Cell Membrane
+1194|The model learns from labeled examples.|Sampling & Statistics
+1195|It is a chain joined by ester links.|Polymers (Basic)
+1196|Opposite neighboring spins are antiferromagnetism.|Atoms & Elements
+1197|Magnetars are neutron stars that turn every few seconds, much faster than the Sun, so statement 3 is false.|Stellar Evolution
+1198|Wood is rich in lignin.|Biomass & Biofuels
+1199|3.3 standard deviations has about a 0.1 percent two-sided chance, closest to 0.05.|Sampling & Statistics
+1200|Jupiter has the Great Red Spot.|Solar System Objects
+1201|Lithium is light and used in batteries.|Batteries (Basic)
+1202|This is herd immunity.|Viruses
+1203|An electron's spin is plus or minus one half.|Particle Physics
+1204|Spirals and ellipticals are galaxies.|Galaxies & Cosmology
+1205|An organic acid is weak, so the pH is above 1 but below 7.|Acids & Bases
+1206|A charged particle is an ion.|Ion Formation
+1207|A helium atom missing one electron is He+.|Atoms & Elements
+1208|Water condenses onto these nuclei.|Cloud Formation & Precipitation
+1209|The Tibetan Plateau has much permafrost.|Carbon Cycle & Energy
+1210|The purines are adenine and guanine.|DNA Structure
+1211|Ceres is the leftover protoplanet.|Solar System Objects
+1212|Both partners benefit, which is mutualism.|Symbiosis
+1213|Spin can carry a signal without moving charge.|Particle Physics
+1214|This is the second law.|Energy Transformations
+1215|Three irons and four oxygens make Fe3O4.|Chemical Formulas & Equations
+1216|Tendons join muscle to bone.|Human Body Systems
+1217|This is a neural network.|Sampling & Statistics
+1218|The upper band is the conduction band.|Insulators & Conductors (Energy)
+1219|A photon can make a particle and its antiparticle.|Particle Physics
+1220|Neutral means no charge.|Particle Physics
+1221|Platinum sits in the nickel group and reacts very little.|Periodic Trends
+1222|Most solar cells are silicon.|Solar Energy (Detailed Basic)
+1223|Pions are made of up and down quarks and antiquarks.|Particle Physics
+1224|Changing type requires mass.|Particle Physics
+1225|Cast iron melts lowest, then steel, then alumina.|States of Matter
+1226|Two oxygens at -2 make vanadium +4.|Chemical Formulas & Equations
+1227|Tendons join muscle to bone.|Human Body Systems
+1228|Refractory means it withstands heat.|States of Matter
+1229|Dopamine is a main one.|Human Nervous System
+1230|Gluons hold the quarks in a proton.|Particle Physics
+1231|Hall-Heroult makes aluminum.|Oxidation & Reduction (Basic)
+1232|ATP donates the phosphate.|Energy in Living Systems
+1233|Tides come from gravity, not from magnetism.|Stars & the Sun (Basic)
+1234|Particles suspended in air are an aerosol.|Separation Techniques
+1235|No crystal structure means amorphous.|States of Matter
+1236|Higher luminosity means more collisions.|Particle Physics
+1237|Graphite carbon is sp2.|Chemical Bonding (Basic)
+1238|Amoebas have nuclei, so they are eukaryotes.|Classification of Organisms
+1239|This is FRET.|Light & Photons

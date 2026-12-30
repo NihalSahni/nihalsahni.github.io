@@ -66,6 +66,54 @@ RIGHT.forEach(([g, a]) => expect(true, 'OE', g, a));
 WRONG.forEach(([g, a]) => expect(false, 'OE', g, a));
 expect(true, 'OE', '3, 1', '1, 3', 'Identify all of the following: 1) a; 2) b; 3) c');
 expect(false, 'OE', '3, 1', '1, 3', 'Arrange all of the following in increasing order');
+const two = 'Name two of the three pyrimidine nucleotides.';
+const gas = 'Name two of the three major components of syngas.';
+const machines = 'Name four of the six kinds of simple machines.';
+const tools = 'Lever, wedge, pulley, wheel and axle, inclined plane, screw';
+const factor = 'Name one of the linear factors of x^2 + 14x - 72.';
+const acids = 'Any two of the following: ATLAS, CMS, LHCb';
+[['thymine, uracil', 'Thymine, uracil, cytosine', two], ['cytosine and thymine', 'Thymine, uracil, cytosine', two],
+ ['carbon monoxide and hydrogen', 'Hydrogen, carbon monoxide, carbon dioxide', gas],
+ ['screw, wheel and axle, lever, wedge', tools, machines], ['lever and wedge and pulley and screw', tools, machines],
+ ['x - 4', 'x - 4 or x + 18', factor], ['x+18', 'x - 4 or x + 18', factor], ['(x + 18)', 'x - 4 or x + 18', factor],
+ ['cms, atlas', acids, 'List two of the experiments.'],
+].forEach(([g, a, q]) => expect(true, 'OE', g, a, q));
+[['thymine', 'Thymine, uracil, cytosine', two], ['thymine, thymine', 'Thymine, uracil, cytosine', two],
+ ['thymine, adenine', 'Thymine, uracil, cytosine', two], ['lever, wedge, pulley', tools, machines],
+ ['x - 18', 'x - 4 or x + 18', factor], ['atlas', acids, 'List two of the experiments.'],
+ // Both solutions are still needed when the question doesn't ask for one.
+ ['5', '-1/3 or 5', 'Solve the following equation for x: (3x - 7)^2 = 64'],
+ ['1', '1, 3', 'Identify all of the following: 1) one of a; 2) b; 3) c'],
+].forEach(([g, a, q]) => expect(false, 'OE', g, a, q));
+const solve = 'Solve the following equation for x over the real numbers: |x - 3| = 5.';
+const gly = 'Identify all of the following three molecules that are produced by glycolysis: 1) Pyruvate; 2) ATP; 3) NADH.';
+const some = 'Identify all of the following three animals that lay eggs: 1) Parrot; 2) Elephant; 3) Echidna.';
+const trig = 'Find the sine and tangent, respectively, of the angle.';
+[['8, -2', '-2 and 8', solve], ['1, 2, 3', 'All', gly], ['all three', 'All', gly], ['pyruvate, ATP and NADH', 'All', gly],
+ ['3 1', '1, 3', some], ['echidna and parrot', '1, 3', some], ['parrot, echidna', '1, 3', some], ['none of them', 'None', gly],
+ ['-15/17, -15/8', 'sine = -15/17, tangent = -15/8', trig], ['tangent = -15/8, sine = -15/17', 'sine = -15/17, tangent = -15/8', trig],
+ ['5, (-4, 3)', 'Radius 5; center (-4, 3)', 'What are the radius and center?'],
+ ['(8, 0); (0, 16)', 'x-intercept = (8, 0); y-intercept = (0, 16)', 'Find the x and y intercepts.'],
+ ['(5, 45) and (-7/2, 28)', '(-7/2, 28) and (5, 45)', 'What are the points of intersection?'],
+ ['cations, anions', 'positive = cations; negative = anions', 'What are the names for positive and negative ions, respectively?'],
+ ['newton', 'Newton(s)', ''], ['carbon dioxide', 'Carbon dioxide (CO2)', ''], ['co2', 'Carbon dioxide (CO2)', ''],
+ ['0', 'None', 'How many angular nodes are in an s orbital?'],
+ ['weak, electromagnetic, strong', 'Strong, weak and electromagnetic', 'Supersymmetry seeks to unify which three fundamental interactions?'],
+ ['nervous, muscle, connective, epithelium', 'Epithelium, connective, muscle and nervous', 'What are the four main classifications of tissue?'],
+].forEach(([g, a, q]) => expect(true, 'OE', g, a, q));
+[['8, 2', '-2 and 8', solve], ['-2, -2', '-2 and 8', solve], ['1, 2', 'All', gly], ['1, 2, 2', 'All', gly], ['pyruvate, ATP', 'All', gly],
+ ['1, 2', '1, 3', some], ['-15/8, -15/17', 'sine = -15/17, tangent = -15/8', trig],
+ ['sine = -15/8, tangent = -15/17', 'sine = -15/17, tangent = -15/8', trig],
+ ['(3, -4), 5', 'Radius 5; center (-4, 3)', 'What are the radius and center?'],
+ ['28, 5/2', 'Slope = 5/2 and y-intercept = 28', 'What are the slope and y-intercept of the line?'],
+ ['1, 2', '2, 1', 'Solve the following system of equations for x and y.'],
+ ['3, 2, 1', '1, 2, 3', 'Rank the following three in order: 1) a; 2) b; 3) c'],
+ ['potassium tetracyanocuprate', 'Potassium tetracyanocuprate (II)', ''],
+ ['endoderm, mesoderm, ectoderm', 'Ectoderm, mesoderm, endoderm', 'From the OUTSIDE to the INSIDE, name the 3 germ layers.'],
+ ['0, 0, 1', '1, 0, 0', 'What are the values, from left to right, of the row?'],
+ ['Mars, Earth, Venus, Mercury', 'Mercury; Venus; Earth; Mars', 'Name all the terrestrial planets from the one that is CLOSEST to the Sun to the FARTHEST.'],
+ ['7, 3', '3 and 7', 'What are the smallest and largest integers that satisfy the inequality?'],
+].forEach(([g, a, q]) => expect(false, 'OE', g, a, q));
 expect(false, 'MC', '2', '-2');
 expect(false, 'MC', '', 'Increase');
 

@@ -217,3 +217,1130 @@
 216|"But-" means four carbons and "-ane" means only single bonds: butane, C₄H₁₀.|Organic Chemistry
 217|M-type asteroids look rich in metal, and 16 Psyche is the largest. NASA launched a spacecraft to it in 2023.|Solar System
 218|The masses are about 2 MeV for up, 95 MeV for strange and 4,200 MeV for bottom.|Particle Physics
+219|Mercury is toxic, so these were phased out.|Energy Storage & Batteries
+220|Steam spins a turbine.|Geothermal Energy
+221|Science reasons from examples and from general rules.|
+222|Sunlight turns these into ground level ozone.|Greenhouse Effect
+223|Sulfate particles scatter light into haze.|Fossil Fuels
+224|This is canola oil.|Biomass & Biofuels
+225|Ground temperature a few meters down stays steady.|Geothermal Energy; Heat Transfer
+226|Smoke detectors use americium-241.|Radioactive Decay
+227|Its total is the smallest of these four.|Fossil Fuels
+228|It leaks its charge quickly.|Energy Storage & Batteries
+229|Biodiesel holds more energy per gallon than ethanol.|Biomass & Biofuels
+230|20 gallons x 900 Btu.|Energy Units & Conversions
+231|A strong burst is about one horsepower.|Energy Units & Conversions
+232|Light knocks an electron off chlorophyll.|Biomass & Biofuels
+233|About 876 kWh a year.|Energy Units & Conversions; Fossil Fuels
+234|Methane traps far more heat per molecule.|Greenhouse Effect
+235|12 pounds of carbon makes 44 of CO2.|Fossil Fuels; Carbon Footprint & Life Cycle
+236|Hydrogen has the most energy per pound.|Hydrogen Fuel Cells
+237|5 x 120 x 0.5 is 300 watts, and CFLs use far less.|Energy Efficiency
+238|20 cubic feet in half an hour is 40 an hour.|Energy Units & Conversions
+239|Insulation is rated by its R value.|Heat Transfer; Energy Efficiency
+240|The open northern plains are very windy.|Wind Energy
+241|0.01 / 1 kW is 0.01 hour.|Energy Units & Conversions
+242|At average output it powers a few hundred homes.|Wind Energy
+243|2 gallons an hour x 125,000.|Energy Units & Conversions
+244|About a fifth of the sunlight becomes power.|Photovoltaic Technology
+245|0.8 x 0.8 keeps 64 percent.|Energy Storage & Batteries; Energy Efficiency
+246|100 / 4.|Energy Efficiency; Heat Transfer
+247|Natural gas has the most per pound.|Fossil Fuels
+248|The Green River Formation spans these three.|Fossil Fuels
+249|1 watt x 16 h x 365 x 1 million.|Energy Units & Conversions
+250|Watt defined it to market his engines.|Energy Units & Conversions
+251|Six half lives leave 1/64.|Radioactive Decay
+252|Large efficient motors run in the mid 90s.|Energy Efficiency
+253|Half of 1 x 100 is 50 joules, the most.|Conservation of Energy
+254|Coal contains traces of uranium and thorium.|Fossil Fuels; Nuclear Waste
+255|About 1.1 kW saved over 175,000 hours.|Energy Efficiency
+256|High pressure raises the boiling point.|Geothermal Energy
+257|About 270 foot pounds a second.|Energy Units & Conversions
+258|Plankton fix a very large share.|Biomass & Biofuels
+259|Lignite, sub-bituminous, bituminous, then anthracite.|Fossil Fuels
+260|Buildings use more than any of the others.|Energy Efficiency
+261|They are already partly oxidized.|Biomass & Biofuels
+262|Lighting is the largest of these.|Energy Efficiency
+263|It normally throws the energy away as heat.|Energy Storage & Batteries
+264|A large coal plant burns millions of tons a year.|Fossil Fuels
+265|CO2, methane, nitrous oxide, then CFC-12 per molecule.|Greenhouse Effect
+266|Mirrors heat a fluid to make steam.|Renewable vs Non-Renewable; Heat Transfer
+267|Gas is cheapest to build and nuclear costliest.|Levelized Cost of Energy (LCOE)
+268|Compressing air makes heat.|Thermodynamic Efficiency
+269|Free fuel sources pull the average price down.|Levelized Cost of Energy (LCOE); Smart Grid & Demand Response
+270|The Sun heats the surface unevenly.|Wind Energy
+271|Dense sea level air carries more energy.|Wind Energy
+272|Stars fuse hydrogen.|Nuclear Fusion
+273|It is very fast but short lived.|Energy Storage & Batteries
+274|One therm is 100,000 Btu.|Energy Units & Conversions
+275|6.62 / (h x f).|Energy Units & Conversions
+276|About a quarter of food energy becomes work.|Thermodynamic Efficiency
+277|500 gallons saved x $3.50.|Energy Efficiency
+278|3 pounds x 70 degrees.|Energy Units & Conversions; Heat Transfer
+279|900 x 75 / 95.|Energy Efficiency
+280|About a 100 mile square.|Photovoltaic Technology
+281|120 V over 35 plus 2.86 ohms.|Power Transmission & Grid
+282|Carbon burning gives much of a fuel's heat.|Fossil Fuels
+283|Proton pumps and oxygen at the end are correct.|Biomass & Biofuels
+284|The design uses sunlight without machines.|Energy Efficiency; Heat Transfer
+285|0.6 x 5,000 kg/s x 9.8 x 50 m.|Hydropower
+286|Lighting is used when people need it and is hard to shift.|Smart Grid & Demand Response
+287|Coal becomes a fuel gas.|Fossil Fuels
+288|Evaporating water carries heat away.|Heat Transfer
+289|40 dB more is 100 times the pressure swing.|Energy Units & Conversions
+290|Small boosted engines do more with less fuel.|Internal Combustion Engine
+291|Drier air evaporates more water.|Heat Transfer
+292|It helps keep impurities out of the plasma.|Nuclear Fusion
+293|Glass, drywall, brick, then trapped air.|Heat Transfer
+294|This is the ramp rate.|Power Transmission & Grid
+295|Statements 2 and 3 are right, and the test is oxygen use.|Energy Storage & Batteries
+296|About half a barrel becomes gasoline.|Fossil Fuels
+297|The Carnot limit depends on the temperatures.|Thermodynamic Efficiency
+298|3 squared x 15.|Energy Units & Conversions; Power Transmission & Grid
+299|SF6 lasts thousands of years.|Greenhouse Effect
+300|Russia holds the most.|Fossil Fuels
+301|Alumina dissolves in molten cryolite.|Energy Units & Conversions
+302|Lithium is very light.|Energy Storage & Batteries
+303|Hydro is cheapest to run and gas costliest.|Levelized Cost of Energy (LCOE)
+304|Higher voltage means less current, and resistance turns current into heat.|Power Transmission & Grid
+305|25 watts x 8,760 hours.|Energy Efficiency; Energy Units & Conversions
+306|Uranium and plutonium are actinides.|Nuclear Fission
+307|17,000 / (5 x 8,760).|Wind Energy
+308|Coal smoke releases mercury.|Fossil Fuels
+309|Latex first came from plant sap.|Fossil Fuels
+310|Oil is the largest source.|Fossil Fuels
+311|19.7 million barrels x 42 over about 290 million people.|Energy Units & Conversions
+312|Free radicals matter a lot in living things.|
+313|Nickel oxide turns into the nickel catalyst.|Fuel Cell Types
+314|The MINOS experiment did this.|
+315|Sulfur needs a separate treatment to remove.|Fossil Fuels
+316|Bacteria cause citrus canker.|
+317|Producers catch the energy first.|Second Law of Thermodynamics
+318|Only about a tenth passes up.|Second Law of Thermodynamics
+319|250 x $50.|Wind Energy
+320|Moving air turns the blades.|Wind Energy
+321|Power times time is energy.|Energy Units & Conversions
+322|Elements in their standard state are zero.|First Law of Thermodynamics
+323|This was the Manhattan Project.|Nuclear Fission
+324|Any two of these help hold back a meltdown or leak.|Nuclear Reactor Design
+325|All four affect prices.|Fossil Fuels
+326|Real engines are only about 20 to 30 percent efficient.|Internal Combustion Engine
+327|Car parts are mostly metal and plastic.|Biomass & Biofuels
+328|Corn is fermented into ethanol.|Biomass & Biofuels
+329|Corn syrup waste water is not a route to bioplastics.|Biomass & Biofuels
+330|Pollution when burned is not the usual limit named.|Biomass & Biofuels; Carbon Footprint & Life Cycle
+331|Canada is one of the top suppliers, and none of the others is.|Nuclear Fission
+332|This powder is yellowcake.|Nuclear Fission
+333|Radiation can cross empty space.|Heat Transfer
+334|These have enough energy to knock out electrons.|Radioactive Decay
+335|Coal is the biggest reserve.|Fossil Fuels
+336|OPEC pumps roughly 40 percent.|Fossil Fuels
+337|Glycolysis ends with pyruvate.|Biomass & Biofuels
+338|Muscles short of oxygen make lactic acid.|Biomass & Biofuels
+339|It runs on warm surface and cold deep water.|Ocean Thermal Energy Conversion
+340|About 20 degrees is needed.|Ocean Thermal Energy Conversion
+341|About a quarter of the fuel energy moves the car.|Internal Combustion Engine
+342|A generator turns motion into electricity.|Wind Energy
+343|Bituminous ranks highest of these.|Fossil Fuels
+344|Burning wood makes mainly carbon dioxide and water.|Biomass & Biofuels
+345|Friction turns motion into heat.|Conservation of Energy
+346|They run on the battery first, then on gas.|Electric Vehicles & Energy
+347|Coal led when this was written.|Fossil Fuels
+348|Large scale extraction has not been shown.|Fossil Fuels
+349|Buried organisms turn into oil over millions of years.|Fossil Fuels
+350|Refining and delivery use a modest share.|Fossil Fuels; Energy Efficiency
+351|Heating buildings is the main direct use.|Geothermal Energy
+352|Year round same size harvests are not a listed reason.|Geothermal Energy
+353|In an electrolytic cell the anode is positive.|Energy Storage & Batteries
+354|Electrolysis is what the cell does, not a product or use.|Energy Storage & Batteries
+355|Most neurons last a lifetime.|
+356|They read signals but do not repair cells.|
+357|Hydrogen and oxygen make electricity and water.|Hydrogen Fuel Cells
+358|Spacecraft have used alkaline cells.|Fuel Cell Types
+359|Natural gas liquefies near -260 F.|Fossil Fuels
+360|The liquid takes about 600 times less room.|Fossil Fuels
+361|Most U.S. propane now comes from processing natural gas.|Fossil Fuels
+362|Cost is the main hurdle.|Hydrogen Fuel Cells
+363|The Calvin cycle builds sugar.|Biomass & Biofuels
+364|Magnesium sits at the center.|Biomass & Biofuels
+365|This is the second law.|Second Law of Thermodynamics
+366|Water has the highest specific heat.|Heat Transfer
+367|Good steady wind sites are limited.|Wind Energy
+368|Air is densest at sea level.|Wind Energy
+369|Deep wells bring up steam and hot water.|Geothermal Energy
+370|Treated wastewater is pumped in.|Geothermal Energy
+371|This is embodied energy.|Carbon Footprint & Life Cycle
+372|20 MW is 15 percent of about 133.|Wind Energy
+373|Protons flow through ATP synthase.|Biomass & Biofuels
+374|Glucose releases about 2,900 kJ per mole.|Biomass & Biofuels; First Law of Thermodynamics
+375|100 / 1,000.|Thermodynamic Efficiency
+376|120 x 750 W x 10 h.|Energy Units & Conversions
+377|It pulls electrons strongly.|Energy Storage & Batteries
+378|NADH yields more ATP than FADH2.|Biomass & Biofuels
+379|10 kg x 10 degrees.|Heat Transfer; Energy Units & Conversions
+380|Braking energy is stored and reused.|Electric Vehicles & Energy
+381|10 joules in 1 second.|Energy Units & Conversions
+382|10 x 9.8 x 10.|Conservation of Energy
+383|100 squared / 20.|Conservation of Energy
+384|A bike does not lift your body with each step.|Energy Efficiency
+385|It ends at the same height.|Conservation of Energy
+386|Speed is squared, so it counts more.|Conservation of Energy
+387|50 squared / 20.|Conservation of Energy
+388|Friction of 10 N x 10 m.|Conservation of Energy
+389|Light sweet crude is easiest to refine.|Fossil Fuels
+390|This is hydrogen sulfide.|Fossil Fuels
+391|Cattle make methane in their guts.|Greenhouse Effect
+392|Potassium and thorium add much of the heat.|Radioactive Decay; Geothermal Energy
+393|A resting body gives off about 100 watts.|Heat Transfer; Energy Units & Conversions
+394|Tension is 2 x kinetic energy / radius.|Conservation of Energy
+395|Lower voltage needs more current and wastes more.|Power Transmission & Grid
+396|Current squared x resistance x time.|Power Transmission & Grid
+397|This is tritium.|Radioactive Decay
+398|Sludges are intermediate level waste.|Nuclear Waste
+399|The bullets are ring shaped.|Nuclear Fusion
+400|Those particles escape through the loss cone.|Nuclear Fusion
+401|Height energy turns to heat through drag.|Conservation of Energy
+402|A weight balances much of the car.|Energy Efficiency
+403|Heat drives it instead of a compressor.|Thermodynamic Efficiency; Heat Transfer
+404|Gas, then kerosene, wood and coal.|Fossil Fuels; Carbon Footprint & Life Cycle
+405|It makes liquid fuels from coal.|Fossil Fuels
+406|Ethanol holds less energy per gallon.|Biomass & Biofuels
+407|This is peak oil.|Fossil Fuels
+408|R, L and C need no diode.|Power Transmission & Grid
+409|Power depends on water flow and drop.|Hydropower
+410|It is mostly large central plants.|Power Transmission & Grid
+411|800 calories to melt and 200 to warm.|Heat Transfer
+412|Higher rank coal is richer in carbon.|Fossil Fuels
+413|A pound of fat holds about 14 million joules.|Energy Units & Conversions
+414|They give strong turning force at high speed.|Electric Vehicles & Energy
+415|500 x 9.8 x 30.|Conservation of Energy
+416|There is very little free hydrogen on Earth.|Hydrogen Fuel Cells
+417|Venezuela's huge reserves put it ahead.|Fossil Fuels
+418|It measures departure from a pure sine wave.|Power Transmission & Grid
+419|They digest outside and then absorb.|Biomass & Biofuels
+420|Propane holds less energy, so mileage is lower.|Fossil Fuels
+421|-290,000 - 298 x (-110).|First Law of Thermodynamics
+422|The Betz limit is about 59 percent.|Wind Energy
+423|Vertical axis turbines are usually less efficient.|Wind Energy
+424|Warm air rises, so most heat leaves through the attic.|Heat Transfer; Energy Efficiency
+425|1,400 mAh / 150 mA.|Energy Storage & Batteries; Energy Units & Conversions
+426|The chain ends at stable lead.|Radioactive Decay
+427|Small turbocharged direct injection engines save the most.|Internal Combustion Engine
+428|The stack is where the electricity is made.|Hydrogen Fuel Cells
+429|This is the answer the experiment gives for a clamped stick.|
+430|Alcohols burn with very little soot.|Biomass & Biofuels
+431|This is methane clathrate.|Fossil Fuels
+432|Organic farms do not allow biosolids.|Biomass & Biofuels
+433|Square root of 2 x 10 x 5.|Conservation of Energy
+434|It draws a lot but only for minutes.|Energy Efficiency
+435|Kinetic energy goes with speed squared.|Conservation of Energy
+436|LNG does not corrode.|Fossil Fuels
+437|Half of 500 x 3 squared.|Conservation of Energy
+438|Biodiesel holds a bit less energy.|Biomass & Biofuels
+439|4 volts x 3 amp hours.|Energy Storage & Batteries
+440|250 joules = 250 x compression squared.|Conservation of Energy
+441|Heat pumps heat buildings but do not manage the grid.|Smart Grid & Demand Response
+442|Three Gorges in China is the largest.|Hydropower
+443|3,500 / (95 x 9.8).|Conservation of Energy
+444|Twice the force gives twice the energy, so speed rises by root 2.|Conservation of Energy
+445|Square root of 2 x 10 x 500.|Conservation of Energy
+446|Changing magnetism heats the core.|Power Transmission & Grid
+447|72 watts / 24 volts.|Power Transmission & Grid
+448|Microbes without oxygen make methane.|Biomass & Biofuels
+449|500,000,000 Wh / 3.6 V.|Energy Storage & Batteries
+450|Switchgrass is not part of the plan.|Renewable vs Non-Renewable
+451|These are ionization edges.|
+452|CERN trapped antihydrogen.|
+453|$36 is 360 kWh over 720 hours.|Energy Units & Conversions
+454|A purely reactive load uses no net power.|Power Transmission & Grid
+455|Reversing the core's magnetism costs energy.|Power Transmission & Grid
+456|Cogeneration uses the heat too.|Thermodynamic Efficiency
+457|Each arrangement pairs the faces equally well.|
+458|This is warm dense matter.|
+459|These three proteins keep time on their own.|
+460|Electrons give energy to mercury atoms in collisions.|Energy Efficiency
+461|Square root of 10 x 6,100 is about 250 m/s.|Energy Units & Conversions
+462|Mass times c squared, times 3,600.|Nuclear Fusion
+463|Every enzyme is busy.|Biomass & Biofuels
+464|This is a bioreactor landfill.|Biomass & Biofuels
+465|Fuel rods are clad in zirconium alloy.|Nuclear Waste; Nuclear Reactor Design
+466|The solar constant is about 1,360.|Photovoltaic Effect
+467|Nitrous oxide counts about 300 times as much.|Greenhouse Effect; Carbon Footprint & Life Cycle
+468|Ceria splits water and CO2 quickly.|
+469|About 174 MW into 50,000 kg of water a second.|Heat Transfer
+470|Particles close to that distance interact strongly.|Nuclear Fusion
+471|Fluorocarbons, nitrous oxide, methane, then CO2.|Greenhouse Effect
+472|Radio frequency machines still need storage rings.|
+473|Compress, heat, expand, then reject heat.|Internal Combustion Engine; Thermodynamic Efficiency
+474|It has the most mass.|Radioactive Decay; Nuclear Fission
+475|Dolomite is a carbonate mineral.|Fossil Fuels
+476|Water held behind a dam is stored energy.|Energy Storage: Pumped Hydro & Flywheels; Hydropower
+477|Mirrors reflect radiation.|Heat Transfer
+478|Quick profit is not a listed benefit.|Photovoltaic Technology
+479|The thyroid takes up iodine.|Radioactive Decay
+480|An engine burns fuel rather than making biogas.|Biomass & Biofuels
+481|A seal must stop the oil rising.|Fossil Fuels
+482|High voltage cuts losses.|Power Transmission & Grid
+483|The p-n junction separates charges.|Photovoltaic Effect
+484|They soak up neutrons.|Nuclear Reactor Design
+485|Thorium is several times more common than uranium.|Nuclear Fission
+486|The battery runs the starter motor.|Internal Combustion Engine
+487|Coal is sedimentary rock.|Fossil Fuels
+488|Drake's well struck oil.|Fossil Fuels
+489|This is a voltaic cell.|Energy Storage & Batteries
+490|Both boil water for turbines.|Nuclear Reactor Design; Fossil Fuels
+491|Hydrogen and oxygen make water.|Hydrogen Fuel Cells
+492|R-value measures resistance to heat flow.|Heat Transfer
+493|Fuel cells skip burning and waste less.|Hydrogen Fuel Cells; Thermodynamic Efficiency
+494|Making biodiesel leaves glycerin.|Biomass & Biofuels
+495|Much United States coal is bituminous.|Fossil Fuels
+496|Water boils right in the reactor.|Nuclear Reactor Design
+497|Electricity is made from other sources.|Renewable vs Non-Renewable
+498|32 kWh x 10 cents.|Energy Units & Conversions
+499|LEED rates green buildings.|Energy Efficiency
+500|This is effluent.|
+501|A BTU is about 0.25 kilocalories.|Energy Units & Conversions
+502|This is standby power.|Energy Efficiency
+503|Movement does not power them.|
+504|Modern engines adjust for a clogged filter.|Internal Combustion Engine
+505|This is the photovoltaic effect.|Photovoltaic Effect
+506|This is a biorefinery.|Biomass & Biofuels
+507|Algae do not make ordinary gasoline, only biogasoline.|Biomass & Biofuels
+508|Adiabatic means no heat flows.|First Law of Thermodynamics
+509|Combining systems usually lowers cost.|Carbon Capture & Sequestration
+510|This is titanium.|
+511|Glycerin is left over.|Biomass & Biofuels
+512|The electrolyte passes ions, not electrons.|Fuel Cell Types; Hydrogen Fuel Cells
+513|Octane number is the percent of iso-octane.|Internal Combustion Engine
+514|Vegetation must pile up without much sediment.|Fossil Fuels
+515|Less current means less heat lost.|Power Transmission & Grid
+516|The method reads scattering to find structure.|
+517|Deep salty rock layers can hold CO2.|Carbon Capture & Sequestration
+518|Dry steam goes straight to the turbine.|Geothermal Energy
+519|Twice the distance gives a quarter the power.|Energy Units & Conversions
+520|Self cleaning uses a lot of energy.|Energy Efficiency
+521|Drake drilled the well at Titusville.|Fossil Fuels
+522|The product is called yellowcake.|Nuclear Fission
+523|PEP releases about 62 kJ per mole.|Biomass & Biofuels
+524|Removing sulfur lowered mileage a little if anything.|Internal Combustion Engine; Fossil Fuels
+525|Without control the plasma cools and fusion stops.|Nuclear Fusion
+526|Energy transfer depends strongly on distance.|
+527|The chain grows by repeating the same steps.|Biomass & Biofuels
+528|These are prompt neutrons.|Nuclear Fission
+529|200 pounds x 80 degrees.|Energy Units & Conversions; Heat Transfer
+530|Weaker wind cannot start it.|Wind Energy
+531|Slow thermal neutrons split them.|Nuclear Fission
+532|Lead raised octane and stopped knocking.|Internal Combustion Engine
+533|2,000 x 10 x 100.|Hydropower
+534|It uses warm surface and cold deep water.|Ocean Thermal Energy Conversion
+535|Pumping water underground is not used.|Energy Storage & Batteries
+536|This is cracking.|Fossil Fuels
+537|This is the ultraviolet catastrophe.|
+538|The lost mass becomes energy.|Nuclear Fission
+539|It lights by itself at a lower temperature.|Internal Combustion Engine
+540|U-238 needs fast neutrons.|Nuclear Fission
+541|Collapsing bubbles flash with light.|Nuclear Fusion
+542|Fresh spent fuel is very hot and cools in a pool.|Nuclear Waste
+543|Raising the pressure clears the bubbles.|
+544|Temperature does not change decay rates.|Radioactive Decay
+545|Burning in oxygen and CO2 leaves CO2 easy to capture.|Carbon Capture & Sequestration
+546|Heating raises both.|First Law of Thermodynamics; Entropy
+547|Spinning separates the lighter isotope.|Nuclear Fission
+548|The plan was to use natural gas.|Fossil Fuels
+549|Heavy water is not a metal.|Nuclear Reactor Design
+550|Mining breaks forests apart instead.|Fossil Fuels
+551|Speakers need far more current.|Energy Storage & Batteries
+552|A year of natural radiation is the most.|Radioactive Decay
+553|Methanol holds carbon, so it makes CO2 too.|Fuel Cell Types
+554|Parts boil off at different temperatures.|Fossil Fuels
+555|Longer chains boil higher.|Fossil Fuels
+556|400 Btu / 0.8.|Energy Units & Conversions; Energy Efficiency
+557|Caterpillars do most of the feeding.|
+558|Thinner wire and colder semiconductors resist more.|Power Transmission & Grid
+559|A superconductor should have no resistance.|Power Transmission & Grid
+560|They can start and ramp quickly.|Smart Grid & Demand Response
+561|This is chemolithotrophy.|Biomass & Biofuels
+562|They form nitric and sulfuric acid.|Fossil Fuels
+563|Whales cannot supply oil on a large scale.|Fossil Fuels
+564|Ash cannot go into a liquid fuel usefully.|Fossil Fuels
+565|1,600 / 4 bonds.|Energy Units & Conversions
+566|Both foods are plants, so the level is the same.|Second Law of Thermodynamics
+567|Building up molecules is anabolism.|Biomass & Biofuels
+568|The end Permian extinction hit plants hard.|Fossil Fuels
+569|Power lost per distance.|Power Transmission & Grid
+570|Almost none was mined there then.|
+571|This is demand response.|Smart Grid & Demand Response
+572|100 V over about 50 ohms.|Power Transmission & Grid
+573|Power plants take the most water for cooling.|
+574|The metal changes length as the field changes.|
+575|This is a refrigerant.|Heat Transfer
+576|Many materials are anisotropic in other ways.|
+577|This is time of use pricing.|Smart Grid & Demand Response
+578|The estimate was about 40 times.|Geothermal Energy
+579|This is pumped storage.|Energy Storage: Pumped Hydro & Flywheels; Hydropower
+580|Gas, coal, oil, then solar.|Fossil Fuels; Renewable vs Non-Renewable
+581|China mined about 95 percent then.|
+582|The local grid is still needed.|Smart Grid & Demand Response
+583|From about 4,000 to over 40,000 MW.|Wind Energy
+584|Diesel for roads is much lower in sulfur.|Fossil Fuels
+585|800 x 70 / 95.|Energy Efficiency
+586|This is grid parity.|Levelized Cost of Energy (LCOE); Photovoltaic Technology
+587|Distilling splits oil by boiling point.|Fossil Fuels
+588|Water molecules cling by hydrogen bonds.|
+589|Centrifuges replaced the old diffusion plants.|Nuclear Fission
+590|Cold and high pressure push more gas into the liquid.|Carbon Capture & Sequestration
+591|They need much less propellant mass.|
+592|Deep water keeps the carbon away from the air longer.|Carbon Capture & Sequestration
+593|Methane has the most hydrogen per carbon.|Fossil Fuels
+594|Biomass, ethanol, gas, then coal for net carbon.|Carbon Footprint & Life Cycle
+595|Protons move from anode to cathode.|Fuel Cell Types; Hydrogen Fuel Cells
+596|Farther away means less exposure.|Radioactive Decay
+597|Hydroxide is a base and not a plant emission.|Fossil Fuels
+598|Corona loss depends on voltage and air conditions.|Power Transmission & Grid
+599|This is levelized cost.|Levelized Cost of Energy (LCOE)
+600|Geothermal is a very large resource.|Geothermal Energy
+601|Biodiesel makes glycerin as a byproduct.|Biomass & Biofuels
+602|Solar cost much more per unit of steady output.|Levelized Cost of Energy (LCOE)
+603|Platinum speeds the reactions.|Fuel Cell Types; Hydrogen Fuel Cells
+604|Nothing with mass can outrun light.|
+605|The Marcellus lies under Pennsylvania.|Fossil Fuels
+606|It turns heat differences into electricity.|Thermoelectric Generators
+607|This is dark energy.|
+608|20 squared x 60 ohms.|Power Transmission & Grid
+609|Compressing air wastes much of the energy.|Energy Efficiency
+610|Using blue light's extra energy raises efficiency.|Photovoltaic Technology
+611|Smoky stoves give off soot.|Greenhouse Effect
+612|It is used for drywall, fill and cement, not plywood.|Fossil Fuels
+613|About 70 percent is dark energy.|
+614|Pyruvate is moved into the mitochondria, not out.|Biomass & Biofuels
+615|That is 300 Btu, far more than the others.|Energy Units & Conversions
+616|Decaying isotopes keep the inside hot.|Geothermal Energy; Radioactive Decay
+617|Much heat escapes through the roof.|Heat Transfer; Energy Efficiency
+618|A string has motion and tension.|
+619|Ions slip in between the layers.|Energy Storage & Batteries
+620|AC just pushes your own electrons back and forth.|Power Transmission & Grid
+621|This is the Nernst equation.|Energy Storage & Batteries
+622|Fats, ethanol, proteins, then organic acids.|Biomass & Biofuels
+623|Heat lets cheaper materials and fuels react.|Fuel Cell Types
+624|Graphene is a honeycomb of six-sided rings.|Energy Storage & Batteries
+625|About 80 meters is typical.|Wind Energy
+626|Spray foam, board, batts, then glass.|Heat Transfer
+627|On discharge both travel to the cathode by different paths.|Energy Storage & Batteries
+628|50 MW average / 0.5.|Energy Units & Conversions
+629|Induction needs a magnetic metal.|Energy Efficiency
+630|Charged plates catch the dust.|Fossil Fuels
+631|Porous carbon holds many ions.|Energy Storage & Batteries
+632|30,000,000,000 cm a second / 10 cm.|Energy Units & Conversions
+633|The qubits were made of aluminum.|
+634|Two electrons only get oxygen as far as peroxide.|Fuel Cell Types
+635|Solar panels need no water to make power.|Photovoltaic Technology
+636|100 / (5 x 4).|Heat Transfer
+637|This is the Btu.|Energy Units & Conversions
+638|Chemicals give energy and CO2 gives carbon.|Biomass & Biofuels
+639|The bulb uses mercury vapor.|Energy Efficiency
+640|The alternator charges the battery.|Internal Combustion Engine
+641|Lithium's second electron comes from a full inner shell.|
+642|CO2 dissolves to make acid.|Greenhouse Effect
+643|The high summer Sun is strongest from other sides.|Energy Efficiency; Heat Transfer
+644|It chills the room it takes heat from.|Heat Transfer; Energy Efficiency
+645|This is the Nernst equation.|Energy Storage & Batteries
+646|Plants are cheap to build but fuel costs money.|Levelized Cost of Energy (LCOE)
+647|Ethanol holds about two thirds as much.|Biomass & Biofuels
+648|110 x 50 / 100.|Power Transmission & Grid
+649|This is the answer the source expects for a fading battery.|Energy Storage & Batteries
+650|The Calvin cycle makes sugar.|Biomass & Biofuels
+651|This is demand response.|Smart Grid & Demand Response
+652|Shiny aluminum reflects radiant heat.|Heat Transfer
+653|Capacitance is in farads.|Energy Units & Conversions; Energy Storage & Batteries
+654|Butter is mostly fat.|Biomass & Biofuels
+655|36 x 1.5 ohms.|Power Transmission & Grid
+656|Adiabatic means no heat moves.|First Law of Thermodynamics
+657|Long curved mirrors along a pipe are troughs.|Renewable vs Non-Renewable
+658|It is actual output over maximum output.|Energy Units & Conversions
+659|It is a ratio of densities.|
+660|The hot and cold temperatures set the limit.|Thermodynamic Efficiency
+661|This is biogas.|Biomass & Biofuels
+662|About 3,500 Calories at 500 a day.|Energy Units & Conversions
+663|It tells how easily a material magnetizes.|
+664|Add motion energy and spin energy.|Conservation of Energy
+665|This is a breeder reactor.|Nuclear Reactor Design
+666|Thorium cycles make less weapons material.|Nuclear Fission
+667|1 - 200/500.|Thermodynamic Efficiency
+668|Rate allocation is not a payment deal for solar.|Smart Grid & Demand Response
+669|This is piezoelectricity.|Piezoelectric & Magnetohydrodynamic Energy
+670|They can get hot enough to clean water.|Heat Transfer
+671|Rare earth, hard steel, then soft iron.|
+672|Natural gas has almost no sulfur.|Fossil Fuels
+673|Humans cannot digest cellobiose.|Biomass & Biofuels
+674|A higher discount rate shrinks future money.|Levelized Cost of Energy (LCOE)
+675|This is uranium hexafluoride.|Nuclear Fission
+676|The deuterium in that much water is worth about 2 tons of coal.|Nuclear Fusion
+677|This is phosphorescence.|
+678|Use per person was expected to slowly fall.|Energy Efficiency
+679|This is methane hydrate.|Fossil Fuels
+680|This is a photobioreactor.|Biomass & Biofuels
+681|A catalyst gives a new route with a different transition state.|
+682|Forces and torques must both balance.|
+683|Fusion up to iron releases energy.|Nuclear Fusion
+684|Soybeans give oil for biodiesel.|Biomass & Biofuels
+685|LED, CFL, halogen, then incandescent.|Energy Efficiency
+686|Carbon monoxide sticks to the platinum.|Fuel Cell Types; Hydrogen Fuel Cells
+687|Phosphorus adds extra electrons, making n-type.|Photovoltaic Effect
+688|Fracking is mainly done in shale.|Fossil Fuels
+689|The main engines burned liquid hydrogen.|Hydrogen Fuel Cells
+690|Losses near 1 percent against 4.2 percent.|Power Transmission & Grid
+691|50 amps x 10 ohms.|Power Transmission & Grid
+692|This is the Stefan-Boltzmann law.|Heat Transfer
+693|Neodymium magnets are very strong.|Wind Energy
+694|These are oil sands.|Fossil Fuels
+695|The study found about 1.3 units out per unit in.|Biomass & Biofuels
+696|Fuel rods are made of zirconium alloy.|Nuclear Reactor Design
+697|80 percent petroleum would be called B20.|Biomass & Biofuels
+698|PEM cells start fast and run cool.|Fuel Cell Types
+699|Light from a chemical reaction.|
+700|Syngas is made from coal, gas or biomass.|Fossil Fuels
+701|0.4 A x 8 h.|Energy Storage & Batteries
+702|This is a bomb calorimeter.|First Law of Thermodynamics
+703|It is about 300 times CO2.|Greenhouse Effect
+704|This smelly sulfur compound warns of leaks.|Fossil Fuels
+705|600 cubic feet an hour in a 2,000 cubic foot space.|Energy Efficiency
+706|Graphite is made of flat sheets.|
+707|This is the Franck-Condon principle.|
+708|Batteries store and release electricity; they do not capture carbon.|Energy Storage & Batteries
+709|These depend only on the state, not the path.|First Law of Thermodynamics
+710|Lye speeds transesterification.|Biomass & Biofuels
+711|This is Born-Oppenheimer.|
+712|Lifetime cost per unit of power is levelized cost.|Levelized Cost of Energy (LCOE)
+713|First order half life is 0.693 / k, so none of these raise it.|Radioactive Decay
+714|80 / 50 is 1.6.|Hydropower
+715|Moderators slow neutrons.|Nuclear Reactor Design
+716|Its name comes from its 680 nm peak.|Biomass & Biofuels
+717|Speed is frequency times wavelength.|Energy Units & Conversions
+718|Rubisco grabbing oxygen is photorespiration.|Biomass & Biofuels
+719|This is Hess's law.|First Law of Thermodynamics
+720|This is the ultraviolet catastrophe.|
+721|The Krebs cycle makes NADH.|Biomass & Biofuels
+722|These are counted as variable here.|Levelized Cost of Energy (LCOE)
+723|This is fermentation.|Biomass & Biofuels
+724|Elastic means no kinetic energy is lost.|Conservation of Energy
+725|U-235 splits with slow neutrons.|Nuclear Fission
+726|Voltage drops along the line.|Power Transmission & Grid
+727|About 1,000 hours against 10,000.|Energy Efficiency
+728|This is chemiosmosis.|Biomass & Biofuels
+729|The Krebs cycle runs in the matrix.|Biomass & Biofuels
+730|The hydrogen electrode is the zero point.|Energy Storage & Batteries
+731|Lignite, bituminous, then anthracite.|Fossil Fuels
+732|1.7 x 10 to the 16 per second x 10 to the minus 13 J.|Energy Units & Conversions
+733|This is the Boltzmann constant.|Zeroth Law & Temperature Scales
+734|Energy per time is power.|Conservation of Energy
+735|Freezing and separating make things more ordered.|Entropy
+736|Car batteries are lead acid.|Energy Storage & Batteries
+737|480 MWh out of 1,200 possible.|Photovoltaic Technology
+738|Losing more heat opposes the warming.|Greenhouse Effect
+739|Denmark gets a very large share from wind.|Wind Energy
+740|Graphite slows neutrons.|Nuclear Reactor Design
+741|More room means fewer wall collisions.|
+742|500 J in - 300 J of work.|First Law of Thermodynamics
+743|This is Brownian motion.|Heat Transfer
+744|Heat affects LED output.|Energy Efficiency
+745|Round trips cost no net work.|Conservation of Energy
+746|0.5 x 8.314 x 100.|First Law of Thermodynamics
+747|The liver stores glycogen.|Biomass & Biofuels
+748|Betz limits wind turbines.|Wind Energy
+749|Gas spreading into a vacuum gains entropy.|Entropy
+750|3 to the fourth power.|Heat Transfer
+751|Cheap leftovers can be used.|Biomass & Biofuels
+752|Current follows voltage when resistance is equal.|Power Transmission & Grid
+753|Warm air rises and cool air sinks.|Heat Transfer
+754|This is infrared.|
+755|Both terms then push free energy down.|Second Law of Thermodynamics; Entropy
+756|Three Mile Island used pressurized water reactors.|Nuclear Reactor Design
+757|It accelerates electrons, not protons.|
+758|4,000 - 2,000.|First Law of Thermodynamics
+759|These are electrofuels.|Biomass & Biofuels
+760|Brown fat makes heat.|Heat Transfer
+761|The United States makes the most.|Biomass & Biofuels
+762|Diesels ignite fuel by compression.|Internal Combustion Engine
+763|They can live with or without oxygen.|Biomass & Biofuels
+764|This is the band gap.|Photovoltaic Effect
+765|No heat leaves, so it is adiabatic.|First Law of Thermodynamics
+766|Phosphorylase releases glucose-1-phosphate.|Biomass & Biofuels
+767|One turn makes 3 NADH, not 4.|Biomass & Biofuels
+768|This is methane clathrate.|Fossil Fuels
+769|Mercury vapor gives ultraviolet light.|Energy Efficiency
+770|Carbon monoxide sticks to platinum.|Fuel Cell Types
+771|Gas releases less CO2 than coal.|Fossil Fuels
+772|Shale gas was set to grow the most.|Fossil Fuels
+773|Sun-like stars use the proton-proton chain.|Nuclear Fusion
+774|It is a solar cell semiconductor.|Photovoltaic Technology
+775|Zinc is oxidized and copper is reduced.|Energy Storage & Batteries
+776|OLED pixels make their own light.|Energy Efficiency
+777|Products hold more energy because heat was taken in.|First Law of Thermodynamics; Heat Transfer
+778|Cellulosic ethanol has lower emissions.|Biomass & Biofuels
+779|A nucleus weighs less than its separate parts.|Nuclear Fission; Nuclear Fusion
+780|This is the photoelectric effect.|Photovoltaic Effect
+781|The lightest moves fastest.|
+782|Three helium nuclei make carbon.|Nuclear Fusion
+783|N-octane, heptene, then iso-octane.|Internal Combustion Engine
+784|All three are true.|Biomass & Biofuels
+785|Work goes into the gas as energy.|First Law of Thermodynamics
+786|Diesel lights by compression.|Internal Combustion Engine
+787|Natural gas heats a large share of homes.|Fossil Fuels
+788|This is a coffee cup calorimeter.|First Law of Thermodynamics
+789|Making panels has not been the cheap part.|Photovoltaic Technology
+790|Some gasoline is needed for cold starts.|Biomass & Biofuels
+791|This is emissivity.|Heat Transfer
+792|This is lithium.|Energy Storage & Batteries
+793|It should draw no current.|Power Transmission & Grid
+794|These are gamma ray bursts.|
+795|This is a Zener diode.|
+796|Cadmium is toxic.|Photovoltaic Technology
+797|Jellyfish glow protein is GFP.|
+798|Sunlight heating drives wind.|Wind Energy; Renewable vs Non-Renewable
+799|Triglycerides react with alcohol.|Biomass & Biofuels
+800|Fuel pellets are uranium dioxide.|Nuclear Fission
+801|Pumped water is by far the largest.|Energy Storage: Pumped Hydro & Flywheels
+802|It is often burned to make power.|Fossil Fuels
+803|The Claus process recovers sulfur.|Fossil Fuels
+804|Of these, only direct methanol cells use a proton exchange membrane.|Fuel Cell Types
+805|Iso-octane is rated 100.|Internal Combustion Engine
+806|Incandescent, CFL, then LED.|Energy Efficiency
+807|Natural gas replaced it.|Fossil Fuels
+808|Better waterproofing is not a benefit they provide.|Energy Efficiency
+809|The coating must let neutrons pass.|Nuclear Reactor Design
+810|The deposit is in Alberta.|Fossil Fuels
+811|Syngas is mostly CO and hydrogen.|Fossil Fuels
+812|This is biodiesel.|Biomass & Biofuels
+813|2 x 3 plus 4 x 0.2.|Heat Transfer
+814|A short draws a huge current.|Energy Storage & Batteries
+815|Loss goes with current squared, and current falls as voltage rises.|Power Transmission & Grid
+816|About 19 or 20 gallons.|Fossil Fuels
+817|These are actinides.|Nuclear Waste; Nuclear Fission
+818|This is Energy Star.|Energy Efficiency
+819|About 1,000 watts / 60.|Energy Units & Conversions
+820|Drillers push things in rather than pull a vacuum.|Fossil Fuels
+821|Lead acid starts cars.|Energy Storage & Batteries
+822|About 11,000 kWh a year.|Energy Units & Conversions
+823|Water is boiled to steam.|Thermodynamic Efficiency
+824|This is LEED.|Energy Efficiency
+825|This is spent fuel.|Nuclear Waste
+826|Tides come from the Sun and Moon's pull.|Tidal Energy
+827|Cadmium is toxic.|Energy Storage & Batteries
+828|Gas plants often set the price.|Smart Grid & Demand Response; Fossil Fuels
+829|This is combined heat and power.|Thermodynamic Efficiency
+830|Essential oils are too scarce and costly.|Biomass & Biofuels
+831|China had the most.|Wind Energy
+832|This is the moderator.|Nuclear Reactor Design
+833|A supercapacitor holds separated charge.|Energy Storage & Batteries
+834|Steam heats the oil so it flows.|Fossil Fuels
+835|They supply about one floor's needs.|Wind Energy
+836|Only about a tenth becomes light.|Energy Efficiency
+837|Current comes later from the generator.|Nuclear Fission
+838|Washington has large dams.|Hydropower
+839|Imports were several million barrels a day.|Fossil Fuels
+840|This is a generator.|Hydropower
+841|This is hydrogen sulfide.|Geothermal Energy
+842|100 - 28.|Photovoltaic Technology
+843|Energy per volume is energy density.|Energy Storage & Batteries
+844|About a tenth.|Wind Energy
+845|Voltage drops, current rises and power stays the same.|Power Transmission & Grid
+846|The agency wants them phased out.|
+847|A cord holds about 20 million Btu.|Energy Units & Conversions
+848|This is decay heat.|Radioactive Decay; Nuclear Waste
+849|Too little oxygen gives carbon monoxide.|Fossil Fuels
+850|The aluminum ion battery charges very fast.|Energy Storage & Batteries
+851|HFCs spare ozone but trap heat.|Greenhouse Effect
+852|It was 3D printed.|Electric Vehicles & Energy
+853|CO2 pushes more oil out.|Carbon Capture & Sequestration
+854|Dams depend on water and change habitats, but burn nothing.|Hydropower
+855|These set renewable targets by date.|Renewable vs Non-Renewable
+856|This is acid rain.|Fossil Fuels
+857|U-238 becomes plutonium.|Nuclear Fission
+858|About a fifth.|Renewable vs Non-Renewable
+859|Ease of shipping does not set the blend.|Fossil Fuels
+860|Heating is the largest use.|Energy Efficiency
+861|This is fertile material.|Nuclear Fission
+862|This is net metering.|Smart Grid & Demand Response
+863|Argentina banned them.|Energy Efficiency
+864|Oil makes very little electricity.|Fossil Fuels
+865|United States outlets give 120 volts at 60 hertz.|Power Transmission & Grid
+866|ITER is a tokamak with magnets.|Nuclear Fusion
+867|This is glycerin.|Biomass & Biofuels
+868|Biogas is mostly methane and CO2.|Biomass & Biofuels
+869|The Betz limit is 16/27.|Wind Energy
+870|Sodium carries heat well.|Nuclear Reactor Design
+871|This is the Renewable Fuel Standard.|Biomass & Biofuels
+872|Using U-238 stretches fuel enormously.|Nuclear Fission
+873|All three help soil keep carbon.|Carbon Capture & Sequestration
+874|Connected controls can be attacked.|Smart Grid & Demand Response
+875|Helium does not react.|Nuclear Reactor Design
+876|Solar heating is already well established.|Renewable vs Non-Renewable
+877|Only the first is true, since biodiesel comes from transesterification.|Biomass & Biofuels
+878|The turbine is the generator, not a supporting part.|Wind Energy
+879|This is tetraethyl lead.|Internal Combustion Engine
+880|It forms the cathode.|Energy Storage & Batteries
+881|Costa Rica did, mostly with hydropower.|Renewable vs Non-Renewable; Hydropower
+882|This is iron fertilization.|Carbon Capture & Sequestration
+883|This is copper.|
+884|Microbes make methane.|Biomass & Biofuels
+885|The Advanced Photon Source makes intense x-rays.|
+886|They are studied for superconducting.|
+887|Ebola is the hemorrhagic fever here.|
+888|All three are being studied.|
+889|Beta minus decay gives off an antineutrino.|Radioactive Decay
+890|This is black phosphorus.|
+891|Deuterium scatters neutrons differently.|
+892|Fission burns no carbon.|Carbon Footprint & Life Cycle
+893|It is held as high pressure gas.|Hydrogen Fuel Cells
+894|It is very strong but cracks fairly easily.|
+895|Jet fuel is mostly kerosene.|Fossil Fuels
+896|This is E10.|Biomass & Biofuels
+897|E85 is the limit.|Biomass & Biofuels
+898|They are renewed naturally.|Renewable vs Non-Renewable
+899|Russia came after China, the United States and India.|Carbon Footprint & Life Cycle
+900|Solid metal based catalysts stay apart from the reactants.|
+901|p53 also guards DNA against damage.|
+902|The vapor is mercury.|Energy Efficiency
+903|Heavy water does both jobs.|Nuclear Reactor Design
+904|Solar has few moving parts.|Levelized Cost of Energy (LCOE)
+905|Mirrors boil water to drive turbines.|Renewable vs Non-Renewable
+906|Water cools and shields them.|Nuclear Waste
+907|The membrane carries protons.|Fuel Cell Types
+908|They take energy from neutrons to slow them.|Nuclear Reactor Design
+909|Disorder stabilizes these oxides.|Entropy
+910|Ethanol raises octane now.|Internal Combustion Engine; Biomass & Biofuels
+911|These machines draw several megawatts.|Energy Units & Conversions
+912|It is the best sun of these choices.|
+913|Natural gas is the largest.|Fossil Fuels
+914|The ribbons are graphene.|
+915|Nuclear runs around the clock without burning carbon.|Nuclear Fission
+916|Microbes make these two.|Biomass & Biofuels
+917|TV, curling iron, toaster oven, then hair dryer.|Energy Units & Conversions
+918|Turbines can adjust output to steady the grid.|Wind Energy; Power Transmission & Grid
+919|Syngas is CO and hydrogen.|Fossil Fuels
+920|This is the Montreal Protocol.|Greenhouse Effect
+921|Coal led the fossil fuels.|Fossil Fuels
+922|Texas makes the most.|Power Transmission & Grid
+923|These recover oil sands.|Fossil Fuels
+924|This is pyrolysis.|Biomass & Biofuels
+925|These are quantum dots.|Photovoltaic Technology
+926|Beta plus decay gives positrons.|Radioactive Decay
+927|All three go down.|Biomass & Biofuels
+928|The same gas that pollutes low down protects high up.|
+929|This is a sterile neutrino.|
+930|This is transesterification.|Biomass & Biofuels
+931|The microbes make methane.|Fossil Fuels
+932|Protons are made of quarks.|
+933|Carbon conducts and resists acid.|Energy Storage & Batteries
+934|Chicago Pile-1 ran there in 1942.|Nuclear Fission
+935|The strong force treats matter and antimatter alike.|
+936|Longer and hotter wires resist more.|Power Transmission & Grid
+937|Protons cross the membrane.|Hydrogen Fuel Cells
+938|Vanadium is dissolved in sulfuric acid.|Energy Storage & Batteries
+939|Biodiesel can give off more nitrogen oxides.|Biomass & Biofuels
+940|Gallium arsenide cells are the most efficient here.|Photovoltaic Technology
+941|Palladium acts much like platinum.|Fuel Cell Types
+942|TNT, coal, then gasoline.|Energy Units & Conversions
+943|Their huge pores hold gas.|Carbon Capture & Sequestration
+944|SNAREs help vesicles dock and fuse.|
+945|Less lignin makes sugars easier to reach.|Biomass & Biofuels
+946|About a quarter.|Internal Combustion Engine
+947|Tilted panels facing south get the most sun.|Photovoltaic Technology
+948|The upfront cost is the hurdle.|Photovoltaic Technology
+949|It builds very tiny structures.|
+950|Peptides are usually very specific.|
+951|Planets form from melted and solid rock under pressure.|
+952|Absorbed x-rays identify elements.|Energy Storage & Batteries
+953|Gut fungi break down tough plants.|Biomass & Biofuels
+954|Limestone captures sulfur.|Fossil Fuels
+955|This is CMOS.|
+956|Cooper pairs cause superconductivity.|
+957|Holes give cracks a place to start.|
+958|Gas plants grew the most.|Fossil Fuels
+959|It is burned in power plants.|Fossil Fuels
+960|Rotation symmetry gives angular momentum.|Conservation of Energy
+961|Heat does the job of costly catalysts.|Fuel Cell Types
+962|This is density functional theory.|
+963|Sodium from the glass changes the graphene.|
+964|People use less when prices jump.|Energy Efficiency
+965|Canada sends the most.|Fossil Fuels
+966|A small base current controls the rest.|
+967|Torbanite forms in lakes.|Fossil Fuels
+968|Spiky lithium growths are the problem.|Energy Storage & Batteries
+969|Lasers squeeze a fuel pellet.|Nuclear Fusion
+970|This is tunneling.|
+971|A single layer of this carbon is graphene.|
+972|He built the first fuel cell.|Hydrogen Fuel Cells
+973|They looked for signs of inflation.|
+974|This is RHIC.|
+975|The plates turn into lead sulfate.|Energy Storage & Batteries
+976|MRI reads hydrogen nuclei.|
+977|All three can serve as fuel.|Fuel Cell Types
+978|An atmosphere model handles waves in the air, not in rock.|
+979|Argon chambers detect neutrinos.|
+980|Neutron star collisions make heavy elements.|
+981|Sulfuric acid carries the charge.|Energy Storage & Batteries
+982|Carbon-12 has no spin and fluorine-19 does.|
+983|This is the Curie temperature.|
+984|Cesium is the sixth row choice here.|
+985|Spindle fibers attach at the kinetochore.|
+986|The strange quark is the third lightest.|
+987|The bricks are yellowcake.|Nuclear Fission
+988|It is a camera, not part of an interferometer.|
+989|This is uranium hexafluoride.|Nuclear Fission
+990|It has the same formula as quartz.|
+991|The system captures CO2.|Carbon Capture & Sequestration
+992|The membrane pulls out CO2.|Carbon Capture & Sequestration
+993|Messenger RNA leaves through the pore.|
+994|Cascade works with CRISPR.|
+995|More oil and material helps make fuel.|Biomass & Biofuels
+996|It is graphite.|Energy Storage & Batteries
+997|Earth's heat is primary and renewable.|Renewable vs Non-Renewable; Geothermal Energy
+998|The muon would turn into just an electron.|
+999|It watches the shower of particles.|
+1000|These are cytochrome P450s.|
+1001|The sea holds far more in total.|Nuclear Fission
+1002|These are tumor suppressors.|
+1003|Sunlight splits water into hydrogen and oxygen.|Hydrogen Fuel Cells
+1004|Secondary cells are reversible.|Energy Storage & Batteries
+1005|Fusion makes helium that collects in the metal.|Nuclear Fusion
+1006|Its voltage falls steadily with use.|Energy Storage & Batteries
+1007|Gluons carry the strong force.|
+1008|It is trillions of degrees.|
+1009|These are the three flavors.|
+1010|This is ferroelectricity.|Piezoelectric & Magnetohydrodynamic Energy
+1011|Copper oxides can superconduct.|Power Transmission & Grid
+1012|They pass straight through rock.|
+1013|This is nickel-metal hydride.|Energy Storage & Batteries
+1014|10 billion x 1.6 x 10 to the minus 19.|Energy Units & Conversions
+1015|The Advanced Light Source makes it.|
+1016|These are metal-organic frameworks.|
+1017|Its alternating bonds let charge move.|
+1018|BaBar studied B mesons.|
+1019|Nuclear pores sit in the nuclear envelope.|
+1020|Muons pass through rock.|
+1021|Phonons carry vibration energy.|
+1022|These are enhancers.|
+1023|Dwarf galaxies are far smaller than 100 billion stars.|
+1024|A temperature difference makes a voltage.|Thermoelectric Generators
+1025|Primary cells use a lithium anode and cannot recharge.|Energy Storage & Batteries
+1026|This is dark matter.|
+1027|Counting RNA shows which genes are active.|
+1028|Fuel cells and batteries use these materials.|Fuel Cell Types; Energy Storage & Batteries
+1029|This is the extracellular matrix.|
+1030|Freezing releases heat, adds order and happens on its own below zero.|Entropy
+1031|It uses xenon-136.|Radioactive Decay
+1032|It does not act as strongly magic.|
+1033|About 100 AU to the power 1.5 is near 1,000 years.|
+1034|These are Weyl semimetals.|
+1035|It helps dissolve the biomass.|Biomass & Biofuels
+1036|Thorium-232 lasts billions of years.|Nuclear Fission; Radioactive Decay
+1037|These are metal-organic frameworks.|
+1038|This germ causes ulcers.|
+1039|Tungsten melts above 3,400 C.|Nuclear Fusion
+1040|It helps study proteins and uses electrons, not a crystal.|
+1041|Full shells bind the nucleus more tightly.|Nuclear Fission
+1042|A changing magnetic field organizes nickel.|
+1043|Bismuth sits next to lead.|Photovoltaic Technology
+1044|It recovers uranium and plutonium from used fuel.|Nuclear Waste
+1045|Fermi sees gamma rays.|
+1046|It measures how far a magnetic field reaches in.|
+1047|Selenium behaves much like sulfur.|
+1048|Iodine-129 lasts millions of years.|Radioactive Decay; Nuclear Waste
+1049|The rake helps mix polymer blends.|Photovoltaic Technology
+1050|Zirconium rarely absorbs neutrons.|Nuclear Reactor Design
+1051|Gravity bent its light into four images.|
+1052|Hotter coolant gives better efficiency.|Nuclear Reactor Design; Thermodynamic Efficiency
+1053|It wears away slowly and carries heat off.|Heat Transfer
+1054|A lower work function frees electrons more easily.|
+1055|The discharged materials are safe to handle in air.|Energy Storage & Batteries
+1056|All three were found.|
+1057|Plants split water in photosynthesis.|Biomass & Biofuels
+1058|Propane has three carbons.|Biomass & Biofuels
+1059|This is iridium.|Hydrogen Fuel Cells
+1060|A different phase makes it heterogeneous.|
+1061|Each has a quarter of the energy needed.|Photovoltaic Effect
+1062|They conduct very well.|
+1063|CCDs are made of silicon.|
+1064|Alumina is aluminum oxide.|
+1065|DNA wraps around histones.|
+1066|Only cerium is a rare earth.|
+1067|They study neutrino masses.|
+1068|Seeds store oil.|Biomass & Biofuels
+1069|This is a solenoid.|
+1070|These are catalysts.|
+1071|This is tunneling.|
+1072|B12 contains cobalt.|
+1073|X-rays are turned into visible light.|
+1074|Cost and cooler exhaust drove it.|Internal Combustion Engine
+1075|Fiber carries light particles.|
+1076|Squeezing heats the air enough.|Internal Combustion Engine
+1077|The carbon dioxide is reduced on a solid catalyst, with extra products.|Carbon Capture & Sequestration
+1078|Light limits how small a spot can be.|
+1079|This is dark energy.|
+1080|Trees starve and lose their water supply.|
+1081|It explains why quarks are never alone.|
+1082|Three molecules rarely hit at once.|
+1083|Matching arrival means almost no mass, like light.|
+1084|Fast protons knock neutrons loose.|
+1085|This is perovskite.|Photovoltaic Technology
+1086|This is the Antarctic Circumpolar Current.|
+1087|A neutrino turns a neutron into a proton.|
+1088|It sits between microwaves and infrared.|
+1089|They are paired electrons.|
+1090|Only bacteria have flagellin.|
+1091|Coated resist is patterned with light.|
+1092|It is above its critical point.|Biomass & Biofuels
+1093|Light can scatter off light.|
+1094|A beta step and an alpha step.|Radioactive Decay
+1095|Cryo means very cold.|
+1096|This is the Seebeck effect.|Thermoelectric Generators
+1097|CUORE studies neutrinos.|
+1098|It must not soak up neutrons.|Nuclear Reactor Design
+1099|This is carbonic anhydrase.|
+1100|Light knocks electrons out.|Photovoltaic Effect
+1101|The pumps push antibiotics out.|
+1102|This is the epicenter.|
+1103|Diamond anvils squeeze.|
+1104|Stomata control water loss.|
+1105|Nitrogen vacancy centers are used.|
+1106|Both measure charge.|Energy Storage & Batteries; Energy Units & Conversions
+1107|Rare earths fill f shells.|
+1108|Splitting water gives protons and oxygen here.|Hydrogen Fuel Cells
+1109|Inorganic carbon sits in carbonates.|Carbon Capture & Sequestration
+1110|Neutrinos change flavor.|
+1111|A process that happens on its own raises total entropy.|Second Law of Thermodynamics; Entropy
+1112|The Sun mainly fuses by this chain.|Nuclear Fusion
+1113|Niobium superconducts when very cold.|Power Transmission & Grid
+1114|Neutrons see light atoms well.|
+1115|Earth above blocks cosmic rays.|
+1116|These are excitons.|Photovoltaic Effect
+1117|Rhyolite magma is cooler and stickier.|
+1118|Outer electrons are probed.|
+1119|This is nitrogenase.|
+1120|Top quark pairs are made by the strong force.|Nuclear Fission
+1121|Penicillin stops wall building.|
+1122|These enzymes sit in the smooth ER.|
+1123|Electrons circle and give off light.|
+1124|Both are coronaviruses.|
+1125|Three flat bonds mean sp2.|
+1126|Only quarks feel the strong force here.|
+1127|Alcohols trap the pieces.|Biomass & Biofuels
+1128|These are perovskites.|Photovoltaic Technology
+1129|These are enhancers.|
+1130|The nanotubes are carbon.|
+1131|The hydrate releases methane.|Fossil Fuels
+1132|It builds images from scattered x-rays.|
+1133|Protons live long enough to be caught.|
+1134|NMR shows which atoms are bonded.|
+1135|WIMPs feel gravity and the weak force.|
+1136|The rhizosphere surrounds roots.|
+1137|Positrons are stable on their own.|
+1138|Parrotfish have fin rays.|
+1139|Tau tangles mark Alzheimer's.|
+1140|Cytokines are secreted signals, not transcription factors.|
+1141|Gluons hold quarks.|
+1142|Two bright stars and Proxima.|
+1143|This is melatonin.|
+1144|Down, down, up is a neutron.|
+1145|Light reflects completely inside.|
+1146|13 looks like B and the zeros like O.|
+1147|This is adsorption.|Carbon Capture & Sequestration
+1148|It is a fairly strong weak base.|
+1149|Protons and neutrons use up and down.|
+1150|A 5 has a flat line, a down line and a curve.|
+1151|It is a radio array.|
+1152|It is an infection, not an inherited gene fault.|
+1153|Both are basidiomycetes.|
+1154|It is false only when both inputs are one.|
+1155|Ricin binds sugars.|
+1156|SARS is a coronavirus.|
+1157|Less noise in one means more in the other.|
+1158|rRNA builds ribosomes.|
+1159|Coupling is carried by bonding electrons.|
+1160|Protactinium is an actinide.|
+1161|Extra chromosome sets are polyploidy.|
+1162|N, P and K.|
+1163|Pions carry the force between nucleons.|
+1164|Spinning matter keeps its angular momentum.|Conservation of Energy
+1165|Only type 1 diabetes is an attack on the self.|
+1166|Spintronics uses electron spin.|
+1167|These are T Tauri stars.|
+1168|Orbitals hold electrons.|
+1169|Bacteria use it widely.|
+1170|It superconducts when cold.|Power Transmission & Grid
+1171|273 / 0.050.|Energy Units & Conversions; Zeroth Law & Temperature Scales
+1172|Lepidoptera are butterflies and moths.|
+1173|This is ductility.|
+1174|Impedance resists AC current.|Power Transmission & Grid
+1175|Kidneys filter small things out.|
+1176|Citrate signals plenty and slows glycolysis.|Biomass & Biofuels
+1177|All three are true.|
+1178|Chlorophyll has magnesium.|Biomass & Biofuels
+1179|Nerve agents let acetylcholine build up.|
+1180|A nucleus is about 10 microns.|
+1181|This is transmission electron microscopy.|
+1182|Removing plaques has not clearly fixed symptoms.|
+1183|Beta decay gives off an antineutrino.|Radioactive Decay
+1184|Ice flowing without springing back is plastic flow.|
+1185|Peppers are nightshades.|
+1186|Particles faster than light in water make a blue glow.|Nuclear Reactor Design; Radioactive Decay
+1187|4 from zinc plus antimony balances 9 from nitrogen.|
+1188|These are metastable.|
+1189|A control of 0 leaves the target alone.|
+1190|It is about 2.5 million.|
+1191|Only the high melting point is listed here as a reason.|Nuclear Reactor Design
+1192|These are quantum dots.|Photovoltaic Technology
+1193|The field grows evenly from the center, so the potential grows as distance squared.|
+1194|Both barely interact.|
+1195|Charges bent in a circle give off x-rays.|
+1196|CAM plants store it as malate.|
+1197|Terpenes are built from five carbon units.|
+1198|It joins two pieces into a ring in one step.|
+1199|Age is not one of the listed controls.|
+1200|It sits between microwaves and infrared.|
+1201|These are polyketides.|
+1202|Catalysts lower activation energy.|
+1203|Radium goes to bone.|Radioactive Decay
+1204|Photons are bosons.|
+1205|Parity is mirror symmetry.|
+1206|Water is split.|
+1207|An electron volt is energy.|Energy Units & Conversions
+1208|Top, bottom, then charm.|
+1209|Networks can learn all three ways.|
+1210|It carries signals between neurons.|
+1211|Graphene carbon is sp2.|
+1212|These are condensation nuclei.|
+1213|The Higgs field gives mass.|
+1214|Stacked bases pass electrons.|
+1215|Vibration packets are phonons.|Heat Transfer
+1216|Electron waves are much shorter.|
+1217|This is the Hamiltonian.|
+1218|RuBisCO fixes carbon.|Biomass & Biofuels
+1219|Phenylacetate minus CO2 is toluene.|
+1220|Energy passes between nearby dyes.|
+1221|They are multiples of alpha particles.|
+1222|This is the cosmological constant.|
+1223|Adamantane has ten.|
+1224|It sorts ions by flight time.|
+1225|This is principal component analysis.|
+1226|Helper and cytotoxic cells are T cells.|
+1227|Boron soaks up neutrons strongly.|Nuclear Reactor Design
+1228|These are Monte Carlo methods.|
+1229|It lacks ribosomes but makes these.|
+1230|El Nino raises western pressure and warms Peru's sea.|
+1231|Each copper is 1 plus.|
+1232|All three are true.|
+1233|Alkyl chains stick by dispersion forces.|
+1234|All three can be advantages.|Energy Storage & Batteries
+1235|Beta cells make insulin.|
+1236|Charges in a uniform spread is the plum pudding idea.|
+1237|The core is iron and nickel.|
+1238|A broken symmetry lets the masses differ.|
+1239|The light reactions make NADPH.|Biomass & Biofuels
+1240|30 / (50 - 30).|Thermodynamic Efficiency; Heat Transfer
+1241|Thiols contain sulfur.|
+1242|Grid methods blow up as dimensions grow.|
+1243|This is lignin.|Biomass & Biofuels
+1244|These are moderators.|Nuclear Reactor Design
+1245|It is spin along the direction of motion.|
+1246|Classes are given in one and found in the other.|
+1247|X-rays for crystals are about an angstrom.|
+1248|Stacked graphene layers are twisted.|
+1249|These are sac fungi.|
+1250|A muon has half spin and charge minus one.|
+1251|Two D2 molecules leave one double bond.|
+1252|They cross link cell walls.|
+1253|Cadmium is the usual metal.|Photovoltaic Technology
+1254|Diamond has this cage pattern.|
+1255|Small drops give Rayleigh scattering.|
+1256|Anthrax is a Bacillus.|
+1257|It happens on its own and makes more gas molecules.|
+1258|It is a G protein coupled receptor, not a channel.|
+1259|Fast electrons give off light in step.|
+1260|They ask if the neutrino is its own antiparticle.|
+1261|Every third residue is glycine.|
+1262|Tokamaks study fusion.|Nuclear Fusion
+1263|Kaons and protons are made of quarks.|
+1264|It pairs with the Shine-Dalgarno site.|
+1265|Heavy elements are built by adding neutrons.|Nuclear Reactor Design; Radioactive Decay
+1266|This is deep learning.|
+1267|Graphene carbon is sp2.|
+1268|They do the first step of fat breakdown.|
+1269|Ultrafast pulses catch reactions as they happen.|
+1270|All three are true.|
+1271|This is the spike protein.|
+1272|IgM is a cluster of five.|
+1273|This is leprosy.|
+1274|Sodium ions do not fit well in graphite.|Energy Storage & Batteries
+1275|Methanol has one carbon.|
+1276|The virus is about 100 nm wide.|
+1277|Platinum is costly.|Fuel Cell Types; Hydrogen Fuel Cells
+1278|R stands for rock.|
+1279|Hydrogen and oxygen make water.|Hydrogen Fuel Cells
+1280|Paper mills leave lignin behind.|Biomass & Biofuels
+1281|Liquid water below freezing is supercooled.|
+1282|Each layer is about 0.2 nanometers thick.|
+1283|Protein catalysts are enzymes.|Biomass & Biofuels
+1284|Alphas stop within a few cells.|Radioactive Decay
+1285|Flavins come from riboflavin, vitamin B2.|
+1286|CO plus water gives CO2 and H2.|Hydrogen Fuel Cells
+1287|The flavin absorbs blue light.|
+1288|Strontium with a 2 plus charge leaves holes.|
+1289|Geiger and Marsden fired alphas at gold.|
+1290|Electrons are stable.|Radioactive Decay
+1291|Two aluminum for three oxygen.|
+1292|Cortisol is a steroid.|
+1293|Matter falling into a black hole shines.|
+1294|Pion decay is well described by it.|
+1295|Deuterium has one neutron and tritium two.|Nuclear Fusion
+1296|Boron soaks up neutrons.|Nuclear Reactor Design
+1297|Plant oils are triglycerides.|Biomass & Biofuels
+1298|Ceramic, alnico, then neodymium.|
+1299|Amoebas use pseudopods.|
+1300|592,000 g / 20 g per mole.|Energy Units & Conversions
+1301|Baryons have three quarks.|
+1302|1 atmosphere is about 100,000 pascals.|Energy Units & Conversions
+1303|A pairs with T by two bonds.|
+1304|Moving conducting fluid makes the field.|
+1305|This is perovskite.|
+1306|Their efficiency has risen very high.|Photovoltaic Technology
+1307|Smectic phases have layers.|
+1308|Many green algae have flagella.|Biomass & Biofuels
+1309|This is dielectric breakdown.|Power Transmission & Grid
+1310|Arsenic is in the group before them.|
+1311|Cesium gives up electrons more readily than magnesium.|Energy Storage & Batteries
+1312|It pairs each fermion with a boson.|
+1313|Speed over distance leaves 1 over time.|
+1314|Antimony has an extra electron.|Photovoltaic Effect
+1315|A step is either off or on.|
+1316|This is a magnon.|
+1317|ANOVA compares group means.|
+1318|This is the cosmological constant.|
+1319|It is switched on at a steady level.|
+1320|Pions carry the force between nucleons.|
+1321|These are square planar.|
+1322|One mRNA with several genes.|
+1323|Magnons have spin 1.|
+1324|Microbes break down dead matter into humus.|Biomass & Biofuels
+1325|The light comes out with extra energy taken from the matter.|
+1326|This is the Meissner effect.|Power Transmission & Grid
+1327|Rhizobia live in legume root nodules.|
+1328|Only qubits can be entangled.|
+1329|The mineral is an iron mineral.|
+1330|This is a phonon.|
+1331|The bands barely overlap.|Photovoltaic Effect
+1332|Gallium arsenide is a semiconductor.|Photovoltaic Technology
+1333|The Higgs field gives them mass.|
+1334|Past it two phases cannot be told apart.|
+1335|This is C60.|
+1336|Hexokinase starts glycolysis.|Biomass & Biofuels
+1337|FDG is a sugar with fluorine-18.|Radioactive Decay
+1338|Argon-39 has a 269 year half life.|Radioactive Decay
+1339|An electron and a hole cancel.|Photovoltaic Effect
+1340|It mimics mutation and selection.|
+1341|About one femtometer.|
+1342|A methyl group and three nitro groups.|
+1343|These are hidden layers.|
+1344|Up and down form an isospin pair.|
+1345|Short lived virtual particles shift its magnetism.|

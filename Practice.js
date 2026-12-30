@@ -259,7 +259,7 @@ function loadQuestion() {
   }
 
   // Fetch this subject's explanations now, so "WHY?" is ready when it's needed.
-  if (!hideAnswersMode) window.SBExplain?.load(levelOf(currentQuestion, currentSubjectName), currentSubjectName);
+  if (!hideAnswersMode) window.SBExplain?.load(levelOf(currentQuestion, currentSubjectName), currentSubjectName, currentQuestion);
 
   const container = document.getElementById("QuestionContainer");
   container.innerHTML = "";

@@ -355,3 +355,1560 @@
 354|0.31818… = 3/10 + 18/990 = 297/990 + 18/990 = 315/990 = 7/22.|
 355|The digits are 2, 2, 0, 0, and the number can't start with 0. That leaves 2002, 2020 and 2200.|Combinatorics (Advanced)
 356|All the same color: 2 × C(8, 5) ÷ C(16, 5) = 112/4,368 = 1/39. So not all the same is 38/39.|Probability & Combinations
+357|Complementary angles add to 90.|Trigonometry
+358|8 / 2 is 4 and 7 - 2 is 5.|Polynomial Division
+359|Keep three decimal places.|Number Theory
+360|Add the exponents.|Polynomial Division
+361|10 / root 2.|Trigonometry
+362|Half of 18 pi.|Trigonometry
+363|Half of 12 x 20.|Trigonometry
+364|A line graph charts variables.|Functions & Transformations
+365|Cube root the top and bottom.|Number Theory
+366|The hypotenuse is double and the long leg is times root 3.|Trigonometry
+367|Shorter sides sit across from smaller angles.|Trigonometry
+368|1/2 + 2/5.|Polynomial Division
+369|The line's slope is 5/6, so flip and negate.|Functions & Transformations
+370|256 + 576 is not 900.|Number Theory
+371|2 x (1 - 3 + 20).|Polynomial Division
+372|Cancel 2 and y to the fifth.|Rational Functions
+373|1/12 - 1/20 = 1/30.|Rational Functions
+374|The arc is half of 12 pi.|Trigonometry
+375|The other diagonal is 8, so 6 x 8 / 2.|Trigonometry
+376|12 of every 25 are blue.|Number Theory
+377|-7 to 7 holds 3 - 2x.|Absolute Value & Inequalities
+378|1.6 / 3.|Logarithms
+379|Take out 25, then use difference of squares.|Polynomial Division
+380|-x = 3/4.|Functions & Transformations
+381|Top and bottom share no factor.|Rational Functions
+382|4 x -4 - 2 x -3.|Matrices
+383|3 + x/2 is 5 or -5.|Absolute Value & Inequalities
+384|The y squared term is negative.|Conic Sections
+385|10,000 x 1.05 squared.|Sequences & Series
+386|Sine positive and cosine negative.|Trigonometry
+387|x squared - 2x - 8 = 0.|Quadratic Equations
+388|It passes through every vertex.|Trigonometry
+389|98 x 180.|Trigonometry
+390|3, 6, 12, 24 doubles each time.|Sequences & Series
+391|The fourth root of 2 to the 20th.|Statistics
+392|45 years over 9 gaps.|Sequences & Series
+393|x + 3 is 4 or -4.|Quadratic Equations
+394|The radius is 3.|Conic Sections
+395|(80 - 34) / 2.|Trigonometry
+396|x = 5 x (0.7 + 2.7).|Logarithms
+397|280 = half of 16 x perimeter.|Trigonometry
+398|8 pi is a quarter of 32 pi.|Trigonometry
+399|5 x (7 + 43 - 7).|Sequences & Series
+400|A function crosses any vertical line only once.|Functions & Transformations
+401|The line is y = -2x + 16.|Functions & Transformations
+402|At 90 degrees cosine is 0 and sine is 1.|Trigonometry
+403|Its distance is root 8, the smallest.|Vectors
+404|The highest power is x to the fifth.|Polynomial Division
+405|r = 13, with x = -5 and y = 12.|Trigonometry
+406|The squared terms have opposite signs.|Conic Sections
+407|Perimeter 60 x height 12.|Trigonometry
+408|It is the bottom half of a circle.|Conic Sections; Functions & Transformations
+409|y = 0.6xz.|Functions & Transformations
+410|500 - 360 = 140 degrees.|Trigonometry
+411|Multiply by the conjugate, root 3 + root 5.|Number Theory
+412|Both squared terms match.|Conic Sections
+413|The side is 8 root 3.|Trigonometry
+414|x squared + 5 = 21.|Logarithms; Quadratic Equations
+415|7 x 14.|Number Theory
+416|24 + 18i - 3.|Complex Numbers
+417|A matrix with no inverse is called singular.|Matrices
+418|2y/3 - 2 = y - 3 gives y = 3.|Matrices
+419|An F of 0 is never surprising.|Statistics
+420|The discriminant is negative.|Quadratic Equations
+421|Use difference of squares twice.|Polynomial Division
+422|600 x pi / 180.|Trigonometry
+423|36 pi base plus 60 pi side.|Trigonometry
+424|Complete both squares.|Conic Sections
+425|x = -8/8.|Quadratic Equations
+426|The derivative is -1 over x squared.|Derivatives
+427|176 x 2 - 16 x 4.|Quadratic Equations
+428|Two triangles of 6 plus sides of 12 x 2.|Trigonometry
+429|They are 500, 1,000 and 3,000.|Number Bases & Modular Arithmetic
+430|It is (3x - 5) squared.|Quadratic Equations
+431|(x + 1) squared + 2(x + 1) + 3.|Functions & Transformations
+432|Irrational outputs are fine.|Functions & Transformations
+433|The top becomes 5x squared + 2x.|Rational Functions
+434|Variance grows by 2 squared.|Statistics
+435|18 + 18/60 + 36/3600.|Trigonometry
+436|r cos theta = 3 is x = 3.|Polar Coordinates
+437|Use the right hand rule.|Vectors
+438|The hands are at 315 and 180 degrees.|Trigonometry
+439|About 1.26, 1.51, 1.68 and 1.99.|Number Theory
+440|Angle pi points left.|Polar Coordinates
+441|This cardioid opens to the left.|Polar Coordinates
+442|The slope is positive and 6x is negative.|Derivatives
+443|(3, 10), then swap.|Functions & Transformations
+444|Corners, breaks and jumps stop a derivative.|Derivatives; Limits & Continuity
+445|The squared terms need the same sign.|Conic Sections
+446|Neighbors share no factor above 1.|Sequences & Series; Number Theory
+447|The determinant is -41.|Matrices
+448|The slope at 1 is 4.|Derivatives
+449|It simplifies to 2x + 4.|Rational Functions
+450|4x goes around 4 times with 2 solutions each.|Trigonometry
+451|9 neighbor pairs out of 45.|Probability & Combinations
+452|1 plus 1 is the least.|Functions & Transformations
+453|Put y = 5x - 7 into the first.|Linear Programming
+454|3 x 2 + 1.|Limits & Continuity
+455|3x - 3y = 2x + 2y.|Number Theory
+456|Each cut takes 4 minutes.|Number Theory
+457|r squared = 4 + 16.|Trigonometry
+458|It is half the arc.|Trigonometry
+459|The two legs meet at a right angle.|Trigonometry; Vectors
+460|4x = 22y.|Number Theory
+461|They are 3, 13, 23 and 43.|Number Theory
+462|Each goose lays 11 eggs in 6,666 days.|Number Theory
+463|0.6 cubed leaves about 22 percent.|Functions & Transformations
+464|d - 5 = (3d - 5)/4.|Functions & Transformations
+465|It splits the 40 in the ratio 4 to 1.|Number Theory
+466|Divide, or check by multiplying back.|Polynomial Division
+467|96 x pi / 180.|Trigonometry
+468|3 - 6x is between -5 and 5.|Absolute Value & Inequalities
+469|25 to that power is 8 squared.|Logarithms
+470|1.25 / (2.5 x 1.2).|Number Theory
+471|Two doublings before full.|Logarithms; Sequences & Series
+472|12t squared - 6/t.|Derivatives
+473|The two halves of an odd function cancel.|Integrals
+474|6 x pi/12.|Trigonometry
+475|5! over 2 for the two Ps.|Probability & Combinations
+476|(2x - 3) over 2 root of the inside.|Derivatives
+477|Equal height and shadow.|Trigonometry
+478|The exponential part is always positive.|Functions & Transformations
+479|Root of 144 + 25.|Trigonometry
+480|Derivatives repeat every 4.|Derivatives
+481|Square the binomial.|Polynomial Division
+482|The terms repeat every 6.|Recurrence Relations
+483|3 x 25.|Binomial Theorem
+484|It is the slope of the cube root at 1.|Limits & Continuity; Derivatives
+485|The derivative is -2x.|Derivatives
+486|3 x 465 + 60.|Sequences & Series
+487|Every number works.|Absolute Value & Inequalities
+488|3(x + 3)(x - 1) = 0.|Derivatives
+489|180 minus the angle less 90 minus it.|Trigonometry
+490|a1 = 25 and d = 10.|Sequences & Series
+491|4 choose 2.|Probability & Combinations
+492|Square both sides.|Trigonometry
+493|It is 2 over root 3.|Trigonometry
+494|36 sides, so 34 x 180.|Trigonometry
+495|Flip and square.|Polynomial Division
+496|20 x apothem = 40k.|Trigonometry
+497|It is in the second quadrant.|Trigonometry
+498|sin x = 1/2.|Trigonometry
+499|The root of 10 cubed.|Logarithms
+500|Combine over sin x to get 1/sin x.|Trigonometry
+501|Take out 2x and factor x to the fourth - 16.|Polynomial Division
+502|The terms are -2, 1, 4, 67.|Recurrence Relations
+503|cos x is plus or minus 1/2.|Trigonometry
+504|3x + 3y = 4.|Logarithms
+505|64/9 to the -1/2.|Number Theory
+506|The pieces are 5i, 6, 7 and 3i.|Complex Numbers
+507|13 hearts plus 3 more kings.|Probability & Combinations
+508|The terms are 3, 4, 7, 16, 43, 124.|Recurrence Relations
+509|x - 9 is plus or minus 64.|Polynomial Division
+510|r = 6 in the third quadrant.|Polar Coordinates
+511|443 leaves 3 when divided by 4.|Complex Numbers
+512|Substitute x = 1 - y.|Quadratic Equations
+513|x squared is at least 16 and x is not -9.|Functions & Transformations
+514|A right triangle, so the radius is 13.|Trigonometry
+515|x + 3 = plus or minus 4i.|Complex Numbers; Quadratic Equations
+516|3 x 153 - 85.|Sequences & Series
+517|It is 5 times the slope of e^x at 0.|Limits & Continuity
+518|(x - 3) squared + 4.|Quadratic Equations; Complex Numbers
+519|Center at the origin with radius 13.|Conic Sections
+520|x^4/4 + x from -1 to 2.|Integrals
+521|They define the counting numbers.|Set Theory; Proof Techniques
+522|cos of 45 + 30.|Trigonometry
+523|25 by 50.|Quadratic Equations; Derivatives
+524|5 - 4 x 97.|Sequences & Series
+525|2x - 15 = x.|Quadratic Equations
+526|2 / root x = 2/3.|Derivatives
+527|Complete both squares.|Conic Sections
+528|The tangent slope is 1.|Derivatives
+529|The factor x - 1 cancels and leaves a hole.|Rational Functions
+530|0.2 - 0.21.|Derivatives
+531|Exponentials beat powers.|Limits & Continuity
+532|6x + 24 is negative.|Derivatives
+533|Multiply by 2 pi.|Trigonometry
+534|a + b = 4 and 4a + b = -2.|Limits & Continuity
+535|A 3, 4, 5 triangle.|Trigonometry
+536|Differentiate both sides.|Derivatives
+537|It is tan of 5 pi/4.|Trigonometry
+538|Set 2 - 2t equal to plus or minus (4t - 3).|Derivatives
+539|The derivative is -e to the -x.|Derivatives
+540|4 pi x 36 x 2.|Derivatives
+541|1/8 is 2 to the -3.|Logarithms
+542|Use shells with radius 2 - x.|Integrals
+543|The limit is the 3.|Limits & Continuity; Trigonometry
+544|None of them always holds.|Statistics
+545|6 north and 6 east.|Vectors
+546|With u = 1/x it is (e^u - 1)/u.|Limits & Continuity
+547|6 turns of 8 pi.|Trigonometry
+548|Divide by 4 each time: 64, 16, 4, 1, 1/4.|Sequences & Series
+549|100 x root 2.|Trigonometry
+550|The absolute value of x is 5.|Absolute Value & Inequalities
+551|5/6 of it is missing 68, so 1/6 is 68.|Number Theory
+552|2 x 25.|Polynomial Division
+553|1/4 + 1/6 = 5/12.|Rational Functions
+554|10 cm cubed.|Number Theory
+555|An absolute value is always above -7.|Absolute Value & Inequalities
+556|6,000 plus 600, over 12.|Sequences & Series
+557|16 x 10 to the -24.|Number Theory
+558|2 + 4 + 8 + 16 + 32.|Sequences & Series
+559|Root 75 is 5 root 3.|Number Theory
+560|Root of 1 x 10,000.|Sequences & Series
+561|Its last two digits, 36, divide by 4.|Number Theory
+562|Root 104.|Trigonometry
+563|Trailing zeros after a decimal point count.|Number Theory
+564|M, DCC, LXX, VI.|Number Theory
+565|True or false.|Boolean Algebra & Logic Gates
+566|The LCM of 5, 6 and 12.|Number Theory
+567|6/9 reduces to 2/3.|Polynomial Division
+568|Square each and add twice the product.|Binomial Theorem
+569|Double the short leg, and short leg x root 3.|Trigonometry
+570|The radius is 10/pi.|Trigonometry
+571|x + 1 = 2 to the fifth.|Polynomial Division
+572|Both are 21 times something.|Number Theory
+573|Half of 2/5, squared.|Quadratic Equations
+574|The inner root is 15.|Number Theory
+575|The pole's shadow is 5 times longer.|Trigonometry
+576|18x + 162 = 20x + 200.|Rational Functions
+577|About 156 millimeters.|Number Theory
+578|Anything to the 0 is 1, then flip the powers.|Polynomial Division
+579|Use slope 2/3 through the point.|Functions & Transformations
+580|The fifth root is -2x, then square and flip.|Polynomial Division
+581|Its discriminant, 24, is not a square.|Quadratic Equations
+582|A 3, 4, 5 triangle in quadrant 2 or 4.|Trigonometry
+583|Difference of cubes.|Polynomial Division
+584|A hexadecagon is a flat polygon.|Trigonometry
+585|(x + 4)(x + 1) is not negative.|Quadratic Equations; Absolute Value & Inequalities
+586|4 to the fourth.|Logarithms
+587|3 x 2 to the eighth.|Sequences & Series
+588|Domain is the inputs and range the outputs.|Functions & Transformations; Set Theory
+589|A quarter of 24 pi plus two radii.|Trigonometry
+590|Add 2 + 4 + 3.|Polynomial Division
+591|Each exterior angle is 4 degrees.|Trigonometry
+592|Multiply by the conjugate.|Rational Functions
+593|x - 5 = plus or minus 3i.|Complex Numbers; Quadratic Equations
+594|Square each and add twice the product.|Binomial Theorem
+595|400 - 100 pi.|Trigonometry
+596|Difference of squares.|Polynomial Division
+597|1,000 x 1.03 squared.|Sequences & Series
+598|It adds 7 rather than multiplying.|Sequences & Series
+599|Multiply each pair of terms.|Polynomial Division
+600|2 pi out of 16 pi.|Trigonometry
+601|Cube root of 300/pi.|Trigonometry
+602|64 + 16 + 4.|Number Bases & Modular Arithmetic
+603|Symmetry puts both in the middle.|Statistics
+604|4 x (4x) x y cubed.|Binomial Theorem
+605|The x squared term is negative.|Quadratic Equations; Conic Sections
+606|5 + 100 x 6.|Sequences & Series
+607|1 - 25/36.|Probability & Combinations
+608|12 x 180.|Trigonometry
+609|They differ by 360.|Trigonometry
+610|x squared is 8 or 1.|Quadratic Equations
+611|Swap x and y and solve.|Functions & Transformations
+612|Eliminate one variable.|Linear Programming
+613|sin x = 1/2.|Trigonometry
+614|2x - 1 = x squared - 4.|Logarithms
+615|12i over 7.|Complex Numbers
+616|6 - 2i root 2 + 3i root 2 + 2.|Complex Numbers
+617|650 - 360.|Trigonometry
+618|36 - k = 31.|Functions & Transformations
+619|sin 135 is root 2 over 2.|Trigonometry
+620|The discriminant 100 - 100k is zero.|Quadratic Equations
+621|Sine and cosine are both negative.|Trigonometry
+622|This is the basic log derivative.|Derivatives
+623|tan is sin over cos.|Trigonometry
+624|8! / (4! 2! 2!).|Probability & Combinations
+625|sin x = 1, since -2 is impossible.|Trigonometry
+626|Subtract the center and square the radius.|Conic Sections
+627|k squared = 576.|Quadratic Equations
+628|Between 0 and 1 is an ellipse.|Conic Sections
+629|Complete both squares.|Conic Sections
+630|Use the chain rule.|Derivatives
+631|Heron's formula gives root 3,200.|Trigonometry
+632|A function is undefined at a vertical asymptote.|Rational Functions; Limits & Continuity
+633|The difference is 152/19 = 8.|Sequences & Series
+634|x gets smaller as y moves away.|Conic Sections
+635|Integrate each term.|Integrals
+636|It ends on an axis.|Trigonometry
+637|Integrate by parts.|Integration Techniques
+638|Chain rule with root x.|Derivatives
+639|Half of 6 x 8 x sin 45.|Trigonometry
+640|Go 4 sideways and 3 up and down from the center.|Conic Sections
+641|Use the quotient rule.|Derivatives
+642|10 to the power of a googol.|Number Theory
+643|Take the smallest power of each.|Number Theory; Polynomial Division
+644|2x - 6 = 0.|Quadratic Equations; Derivatives
+645|Nothing times 0 gives 1.|Number Theory
+646|x(4 - x) = 0.|Quadratic Equations
+647|2 of 6.|Probability & Combinations
+648|6 x 6.|Probability & Combinations
+649|y = 2x + 5.|Functions & Transformations
+650|Positive x and negative y is quadrant 4.|Conic Sections
+651|Positive skew has a long right tail.|Statistics
+652|The middle values are 7 and 8.|Statistics
+653|About 1 m gained over 14.5 years.|Functions & Transformations
+654|(3x - 4)(x + 2) = 0.|Quadratic Equations
+655|7 appears most.|Statistics
+656|6 x 91 - 5 x 90.|Statistics
+657|Multiply 3 by 4 and add the exponents.|Polynomial Division
+658|3(x + 3)(x - 1) = 0.|Quadratic Equations
+659|300 - 50, then halve.|Number Theory
+660|2500 / 1.51, rounded down.|Number Theory
+661|Cosecant is 1 over sine.|Trigonometry
+662|No angle of a triangle can pass 180.|Trigonometry
+663|A convex polygon has no angle over 180.|Trigonometry
+664|1 to 2 percent of 16 million.|Statistics
+665|2.24 x 17.|Number Theory
+666|15 is greater than 3g.|Absolute Value & Inequalities
+667|Doubling stretches only the height.|Functions & Transformations; Probability Distributions
+668|2 to the fifth.|Logarithms
+669|The discriminant is negative.|Quadratic Equations; Complex Numbers
+670|14 is 2 x 7.|Number Theory
+671|-2x + 3 = 3x - 7.|Linear Programming
+672|It has no factor of 3 or 5.|Number Theory
+673|4, 4, 9 would not close.|Trigonometry
+674|Side 4, with 6 faces of 16.|Trigonometry
+675|A box plot shows the quartiles.|Statistics
+676|The peak is at x = 2.|Quadratic Equations
+677|The slopes match but not the intercepts.|Linear Programming
+678|Both have y = 0 at x = 4.|Linear Programming
+679|18 x 5/3.|Trigonometry
+680|3060 / 180 = 17, then add 2.|Trigonometry
+681|4 - 2y is 0.|Rational Functions
+682|Its bottom is not zero at -1.|Limits & Continuity; Rational Functions
+683|Side 6 times root 2.|Trigonometry
+684|Each side is 6, 8, 10.|Trigonometry
+685|Radius 2 times pi.|Trigonometry
+686|It runs midway between them.|Conic Sections
+687|This is the definition of a parabola.|Conic Sections
+688|1/6 x 1/6.|Probability & Combinations
+689|Radius pi, two radii plus the arc.|Trigonometry
+690|9 times it is 1.|Number Theory
+691|3w - 5 = 19.|Functions & Transformations
+692|Half of 6 times root 3.|Trigonometry
+693|80 - 54.|Statistics
+694|Only infinite sets match a proper part of themselves.|Set Theory
+695|The side opposite C is half the longest side.|Trigonometry
+696|Their difference is at most a quadratic.|Quadratic Equations
+697|Use the product rule.|Derivatives
+698|1, 3, 6, 10, 15, 21.|Sequences & Series
+699|8 / tan 30.|Trigonometry
+700|(x - 4)(x + 2) = 0.|Quadratic Equations
+701|Use the quadratic formula.|Quadratic Equations
+702|Difference of cubes.|Polynomial Division
+703|Sum of fifth powers.|Polynomial Division
+704|A cone is a third of the cylinder.|Trigonometry
+705|The short side can meet the third side twice.|Trigonometry
+706|x + 2 = plus or minus i.|Complex Numbers
+707|The average speed is 25.|Statistics
+708|The rest cancels.|Probability & Combinations
+709|g(-2) must be 4.|Functions & Transformations
+710|The side is 7.|Trigonometry
+711|It flips the sign of y.|Matrices
+712|9 - 3.|Statistics
+713|-7 + 5 x 310.|Sequences & Series
+714|Use (x + 2) and add 3.|Conic Sections; Functions & Transformations
+715|x = -b / 2a.|Quadratic Equations
+716|Between the difference and the sum.|Trigonometry
+717|He picks at random from each hair color group.|Statistics
+718|Each term is x to the n over n factorial.|Taylor & Maclaurin Series
+719|i to the fourth is 1.|Complex Numbers
+720|The product is 12 - 81i.|Complex Numbers
+721|Tangent of -45.|Vectors
+722|Root x = 5.|Quadratic Equations
+723|The roots are 0 and 3.|Quadratic Equations; Absolute Value & Inequalities
+724|26 terms averaging 30.|Sequences & Series
+725|11 x 13.|Number Theory
+726|Every integer from 7 to 19.|Probability Distributions
+727|No root in the bottom and no square factor inside.|Number Theory
+728|The root of 900x^6 is -30x^3 when x is negative.|Polynomial Division
+729|(x - 6)(x - 9) = 0.|Quadratic Equations
+730|Its discriminant is -3.|Quadratic Equations
+731|210 uses 2, 3, 5 and 7.|Number Theory
+732|61 is not one less than a power of 2.|Number Theory
+733|A 2 x 2 determinant scales by 4.|Matrices
+734|Its determinant is -1 and the given one is 1.|Matrices
+735|The period is 2 pi over 3/2.|Trigonometry
+736|1 - 0.09.|Trigonometry
+737|cos 0 = 1.|Derivatives; Trigonometry
+738|cos(pi/2 + w) is -sin w.|Derivatives; Trigonometry
+739|Same length and same direction.|Vectors
+740|360 = 8 x 9 x 5, so 4 x 3 x 2.|Number Theory
+741|Triangles, squares and hexagons.|Trigonometry
+742|It is half of x squared - 2x + 4.|Limits & Continuity
+743|A sum of logs is the log of a product.|Logarithms
+744|6! / 2 for the two Es.|Probability & Combinations
+745|x cubed always rises.|Functions & Transformations
+746|Heron's formula with s = 10.|Trigonometry
+747|Use the power rule.|Derivatives
+748|12 x 5 + 6.|Derivatives
+749|Flip and negate both.|Boolean Algebra & Logic Gates; Proof Techniques
+750|1 - 2/3 x 3/7.|Probability & Combinations
+751|8 + 12 x 0.25.|Statistics
+752|Dropping one n leaves 1.|Number Bases & Modular Arithmetic
+753|pi = 4 pi x 9 x the rate.|Derivatives
+754|240 / 5 + 1.|Sequences & Series
+755|3 x (1 + 0 + 1 + 4 + 9 + 16).|Sequences & Series
+756|Its amplitude is 9.|Trigonometry
+757|It is about 3.6 x 10 to the 16.|Logarithms
+758|A false alarm.|Statistics
+759|x + 2 - 4.|Logarithms
+760|Multiply by the conjugate root's factor.|Complex Numbers; Quadratic Equations
+761|The leading coefficients decide.|Limits & Continuity
+762|Slope 4 through (1, 5).|Derivatives
+763|It decays to nothing.|Limits & Continuity
+764|12t at 5, and 12.|Derivatives
+765|This is the fourth quadrant.|Trigonometry
+766|10! / (4! 5! 1!).|Probability & Combinations
+767|B starts at (0, -3).|Vectors; Functions & Transformations
+768|cos of 45 - 30.|Trigonometry
+769|10 x 9 x 8 x 7.|Probability & Combinations
+770|It has 20 triangle faces.|Trigonometry
+771|3x - pi = 0 at pi/3.|Trigonometry; Functions & Transformations
+772|At 10 feet up, a third of the base remains.|Trigonometry
+773|g(16) is 2.|Functions & Transformations
+774|The signs change three times.|Polynomial Division
+775|108 degrees.|Trigonometry
+776|0.15 / 0.39.|Probability & Combinations
+777|The middle value must be 10.|Statistics
+778|(1/3) / (2/3).|Sequences & Series
+779|It sends (0, 1) to (1, 0).|Matrices
+780|Odd powers with alternating signs.|Taylor & Maclaurin Series
+781|It is 0 at x = -1.|Functions & Transformations
+782|(1/t) over e to the t.|Parametric Equations; Derivatives
+783|11 x 12 then 25.|Number Theory
+784|10 x 4.|Binomial Theorem
+785|Some only converge in a small range or at one point.|Taylor & Maclaurin Series
+786|(56 - 5) / 3.|Functions & Transformations
+787|Order effects can still confuse the results.|Statistics
+788|The slope is 7/3.|Functions & Transformations
+789|One SD below the new mean.|Statistics
+790|Period is 2 pi over pi/6.|Trigonometry
+791|2 + 4.|Number Theory
+792|8 x 15 / 17.|Trigonometry
+793|A triangle of 3 by 3.|Integrals
+794|(2i) to the sixth.|Complex Numbers
+795|Spread shrinks with root n.|Statistics; Probability Distributions
+796|Length 4 in the third quadrant.|Complex Numbers; Polar Coordinates
+797|Parallel lines can cut a segment in thirds.|Proof Techniques
+798|-3 x (4 - 2).|Integrals
+799|It falls and then rises.|Absolute Value & Inequalities
+800|1 over f'(-1).|Derivatives
+801|A normal curve covers all real numbers.|Probability Distributions
+802|6 + 2(2x - 1) - (2x - 1) squared.|Functions & Transformations
+803|10 x 9 x 8.|Probability & Combinations
+804|3 log 2 + 2 log 3.|Logarithms
+805|5 ways out of 32.|Probability & Combinations; Probability Distributions
+806|Multiply by 1 + 2i.|Complex Numbers
+807|The mean value theorem gives 4/4.|Derivatives
+808|Product rule: u + xu'.|Derivatives
+809|Adding shifts only the mean.|Statistics
+810|Its cross sections are ellipses and parabolas.|Multivariable Calculus; Conic Sections
+811|0.25 + 0.5 - 0.55.|Probability & Combinations
+812|Sine is odd.|Functions & Transformations; Trigonometry
+813|49 plus 4 triangles.|Trigonometry
+814|The function always rises.|Numerical Methods; Derivatives
+815|About 1.04 SD below 16.|Probability Distributions; Statistics
+816|More confidence needs more room.|Statistics
+817|Heron's formula with s = 20.|Trigonometry
+818|The radius grows with the angle.|Polar Coordinates
+819|The terms cancel in pairs except 180.|Trigonometry; Sequences & Series
+820|x squared/16 + y squared/4 = 1.|Parametric Equations; Conic Sections
+821|64 - 64.|Logarithms
+822|Both equal 2 when x = y = 1.|Functions & Transformations
+823|It is the series for e to the -1.|Taylor & Maclaurin Series
+824|2n petals for even n.|Polar Coordinates
+825|0.3 + 0.3 - 0.5, and 1 - 0.5.|Probability & Combinations
+826|0.1 pi x r x 0.5.|Derivatives
+827|518 = 7 x 74.|Number Theory
+828|Side over 2 root 3.|Trigonometry
+829|6x - 2 = 0.|Derivatives
+830|Cosine must not be negative.|Functions & Transformations
+831|(2/3) x to the -1/3.|Derivatives
+832|Treat x as a constant.|Multivariable Calculus
+833|2 x (2 + 10 + 26 + 50).|Integrals; Numerical Methods
+834|The leading coefficients decide.|Limits & Continuity
+835|f is sin x.|Derivatives; Trigonometry
+836|5 x 4 x 3.|Probability & Combinations
+837|About 3x squared over x squared/2.|Limits & Continuity; Trigonometry
+838|Five rectangles and two pentagons.|Trigonometry
+839|Half the chord is 15.|Trigonometry
+840|It grows without bound near 0.|Rational Functions; Limits & Continuity
+841|Length 4 root 2 in quadrant 4.|Polar Coordinates
+842|The two rules agree only at 0.|Limits & Continuity
+843|Shifting all data leaves the spread.|Statistics
+844|The minimum is at x = 1/e.|Derivatives
+845|1 + sin 2x.|Trigonometry
+846|(x + 4)(x - 2) is negative.|Quadratic Equations; Absolute Value & Inequalities
+847|Error shrinks with root n.|Statistics
+848|A larger SD makes it lower and wider.|Probability Distributions
+849|(36 - 40) / 8.|Statistics
+850|2^6 x 3^3 x 5 gives 7 x 4 x 2.|Number Theory
+851|3 along each edge.|Trigonometry
+852|Every normal curve has the same share.|Probability Distributions
+853|Use the product rule twice.|Derivatives
+854|2x + 2y y' = 0.|Derivatives
+855|Width is 200/h.|Derivatives
+856|Exponentials grow faster than n.|Improper Integrals & Convergence; Sequences & Series
+857|x ln x goes to 0.|Limits & Continuity
+858|r runs from -1 to 1.|Statistics
+859|This is the Basel problem.|Sequences & Series
+860|Root of 36 + 100 + 144.|Vectors; Trigonometry
+861|This is the incenter.|Trigonometry
+862|Use x = y + 6 and solve.|Linear Programming
+863|You compare the share of each group in trouble.|Statistics
+864|10 over the base area 25 pi.|Derivatives
+865|A square root is never negative.|Absolute Value & Inequalities
+866|x = -8/4.|Quadratic Equations
+867|An absolute value cannot equal -2.|Absolute Value & Inequalities
+868|Tangent is odd.|Trigonometry
+869|Swapping x and y moves quadrant 4 to 2.|Functions & Transformations
+870|2 pi over pi/6.|Trigonometry
+871|Multiply by 3 - i.|Complex Numbers
+872|f(0) = 100.|Logarithms; Functions & Transformations
+873|The ratio stays constant.|Functions & Transformations
+874|Length times width times height.|Polynomial Division; Functions & Transformations
+875|63 / 6.|Probability & Combinations
+876|y is below 2x - 4.|Linear Programming; Absolute Value & Inequalities
+877|Each face is side 4, so the diagonal is 4 root 2.|Trigonometry
+878|x - 1 cannot be negative and the bottom cannot be 0.|Functions & Transformations
+879|1/2 x 1/2.|Probability & Combinations
+880|260 miles in 5 hours.|Number Theory
+881|900 years is 3 half lives.|Logarithms; Functions & Transformations
+882|It is 5 times the first plus the second.|Linear Programming
+883|Square the ratio.|Trigonometry
+884|He needs 22 hits out of 70.|Statistics
+885|8 north and 6 east.|Vectors
+886|26 black plus 18 red low cards.|Probability & Combinations
+887|The slope a - 5 must be 1/2.|Functions & Transformations
+888|The theorem needs continuity.|Limits & Continuity
+889|Add the powers 3 and 4.|Polynomial Division
+890|Secant is negative in the third quadrant.|Trigonometry
+891|Sine is odd.|Trigonometry; Functions & Transformations
+892|Match the real and imaginary parts.|Complex Numbers
+893|(x - 2)(x - 3) = 0.|Quadratic Equations
+894|Replace x with -x, then with x + 3.|Functions & Transformations
+895|420 x pi / 180.|Trigonometry
+896|Double the midpoint and subtract A.|Vectors
+897|The right side is -4x + 1.|Functions & Transformations
+898|Two x values can give the same output.|Functions & Transformations; Quadratic Equations
+899|A square can only be 0 or more.|Absolute Value & Inequalities
+900|It simplifies to 4x/(x + 3).|Rational Functions
+901|The slopes are 2 and -1/2.|Functions & Transformations
+902|(3x - 2)(4x + 1) = 0.|Quadratic Equations
+903|i squared is -1.|Complex Numbers
+904|The positive y term opens it up and down.|Conic Sections
+905|The fundamental theorem gives the inside.|Integrals
+906|Factor by grouping.|Polynomial Division
+907|One more than the power.|Binomial Theorem
+908|The top is one degree higher.|Rational Functions
+909|Put 3x in for x.|Functions & Transformations
+910|Use the power rule.|Derivatives
+911|This is the double angle formula.|Trigonometry
+912|15r + 8(17 - r) = 192.|Linear Programming
+913|Row 2, column 3.|Matrices
+914|The side squared is 81.|Trigonometry
+915|Its slope is -7/3.|Functions & Transformations
+916|It factors as (x - 1) cubed times (x + 4).|Polynomial Division
+917|Solve for y.|Functions & Transformations
+918|It satisfies both.|Linear Programming; Absolute Value & Inequalities
+919|The inside equals 1.|Integrals
+920|sin of pi is 0.|Trigonometry
+921|2r is between 3/4 and 23/4.|Absolute Value & Inequalities
+922|The limit is a/2.|Limits & Continuity
+923|Use the chain rule.|Derivatives
+924|It doubles each day from 100.|Functions & Transformations; Sequences & Series
+925|Put in x = -1.|Polynomial Division
+926|The third equation contradicts the first.|Linear Programming; Matrices
+927|Put in x = -3.|Polynomial Division
+928|This is the sine of a sum.|Trigonometry
+929|x = -5 does not check.|Quadratic Equations
+930|Base angles are 39 each.|Trigonometry
+931|f' = -2 - e to the x.|Derivatives
+932|4 ways out of 16.|Probability & Combinations
+933|The radius is 10.|Derivatives; Trigonometry
+934|3 root 3 x root 3.|Trigonometry
+935|Complete both squares.|Conic Sections
+936|(1/3) / (2/3).|Sequences & Series
+937|Only x squared + 1 = 1 works.|Quadratic Equations
+938|1.1 x 1.1 = 1.21.|Number Theory
+939|Multiply by 4 + 5i.|Complex Numbers
+940|The vertex (2, -3) moves.|Conic Sections; Functions & Transformations
+941|Divide 5 by 3 - 2i.|Complex Numbers
+942|It opens upward, so it has only a minimum.|Quadratic Equations
+943|The height is 2, so 2 pi x 4 x 2.|Trigonometry
+944|5 to the fourth.|Logarithms
+945|Use the law of cosines.|Trigonometry
+946|The sides give -1 and 1.|Limits & Continuity
+947|32 pi - 16 pi.|Trigonometry
+948|It is a right triangle.|Trigonometry
+949|3 - 2x = 22 or -22.|Absolute Value & Inequalities
+950|The curves cross once on each side.|Functions & Transformations
+951|Root of 9 x 16.|Vectors
+952|-8 - 24.|Matrices
+953|120 / 1024.|Probability & Combinations; Probability Distributions
+954|Complete both squares.|Conic Sections
+955|An even multiplicity bounces off.|Quadratic Equations
+956|It simplifies to x squared + 2x + 4.|Derivatives
+957|h = 2r.|Trigonometry
+958|It makes a sphere of radius 4.|Integrals
+959|Use the product rule.|Derivatives
+960|100 + 1.2 x 15.|Statistics
+961|r = 5 and tan = 4/3.|Polar Coordinates
+962|Complete both squares.|Conic Sections
+963|4x = 3(3x - 4).|Logarithms
+964|12 divides by 4 but neither part does.|Proof Techniques; Number Theory
+965|Two thirds of x to the 3/2.|Integrals
+966|The input 2 has two outputs.|Functions & Transformations; Set Theory
+967|4 factorial.|Probability & Combinations
+968|The powers repeat every 4.|Complex Numbers
+969|Add the fractions and flip.|Rational Functions
+970|It is always 1.|Derivatives; Trigonometry
+971|The side is 3.|Trigonometry
+972|3 to the x is 3.|Logarithms
+973|The difference is a = -1.|Sequences & Series
+974|A flat line looks the same flipped.|Functions & Transformations
+975|4x = 2.|Logarithms
+976|x^(1/2) x 2x^(1/2).|Polynomial Division
+977|It gives b = a + 2.|Linear Programming
+978|Multiply by 2 - i.|Complex Numbers
+979|Add 2m - 1, 2m + 1, 2m + 3 and 2m + 5.|Sequences & Series
+980|2700 = 2^2 x 3^3 x 5^2.|Number Theory
+981|The radii are 3 to 4, then square.|Trigonometry
+982|Only all right or all left returns.|Probability & Combinations
+983|2 x 3 x 15.|Probability & Combinations
+984|m = 3n gives a 3, 4, 5 triangle.|Trigonometry
+985|(x - 1) squared - 1.|Functions & Transformations
+986|4, 6 and 8 give 2 cubed.|Set Theory
+987|0.8 - 0.1.|Derivatives
+988|Add 14.|Sequences & Series
+989|4 jacks of 12 face cards.|Probability & Combinations
+990|Flip both signs.|Functions & Transformations
+991|y changes 2 while x changes 1/2.|Parametric Equations
+992|1 over 1/t.|Functions & Transformations
+993|2x squared - 3x - 35 = 0.|Quadratic Equations
+994|4 x 4.|Integrals
+995|All three total 17.6, less the heaviest pair.|Linear Programming
+996|Four colors, so one more.|Probability & Combinations
+997|0.2 x 0.3.|Probability & Combinations
+998|x = f(5).|Functions & Transformations
+999|The tangent slope is 5.|Derivatives
+1000|128, 256 and 512 out of 900.|Probability & Combinations; Logarithms
+1001|12x x' = 6y y'.|Derivatives
+1002|f' is -1.|Derivatives; Functions & Transformations
+1003|It reduces to 1/sin x.|Trigonometry
+1004|Do the inside first, then the root.|Functions & Transformations
+1005|The shares add to 5/4 of it less 9,000.|Linear Programming
+1006|Neither can reach beyond both bounds.|Set Theory
+1007|Exterior angles are 12, so 30 sides.|Trigonometry
+1008|3 and log base 3 undo each other.|Logarithms
+1009|2 - 3i - 1.|Complex Numbers
+1010|The other 6 can sit any way.|Probability & Combinations
+1011|4 x 5 x 5.|Probability & Combinations
+1012|3 x 4.|Binomial Theorem
+1013|The diagonal is 2k.|Trigonometry
+1014|2 pi over pi/6.|Trigonometry
+1015|-root 3 + root 3.|Trigonometry
+1016|4 over 2.|Quadratic Equations; Complex Numbers
+1017|80 over 32.|Limits & Continuity
+1018|(4, -2), then (-4, 2), then up 2.|Functions & Transformations
+1019|25 times -i.|Complex Numbers
+1020|-cos x from 0 to pi.|Integrals
+1021|4 - x squared must be positive.|Functions & Transformations
+1022|The fundamental theorem gives the inside.|Integrals; Derivatives
+1023|The bottom is 0 at -3 and 5.|Rational Functions
+1024|(1/4) / (3/4).|Sequences & Series
+1025|This alternating series converges.|Sequences & Series
+1026|6 x 8 / 2.|Trigonometry
+1027|3x squared + 6y y' = 0.|Derivatives
+1028|2,400 degrees a minute over 360.|Trigonometry
+1029|2x x' + 2y y' = 0.|Derivatives
+1030|Its squares add to 31, which is inside.|Vectors; Conic Sections
+1031|sin of 45 - 30.|Trigonometry
+1032|9 ending in 6 plus 10 starting with 6, less 66.|Probability & Combinations
+1033|(x + 4)(x - 1) = 0.|Logarithms
+1034|6 on each end and 6 between.|Trigonometry
+1035|The inner square has 16/25 of the area.|Trigonometry
+1036|The squared terms have opposite signs.|Conic Sections
+1037|1000 - 500 - 200 + 100.|Number Theory; Set Theory
+1038|4 ways out of 16.|Probability & Combinations
+1039|It equals 93/110.|Number Theory
+1040|Use the chain rule.|Derivatives
+1041|8! / (3! 2!).|Probability & Combinations
+1042|x + 1 = e.|Logarithms
+1043|Differentiate both sides.|Derivatives
+1044|1 - cos x is about x squared/2.|Limits & Continuity
+1045|Profit peaks at a raise of 5/6.|Quadratic Equations; Derivatives
+1046|It equals x/2.|Derivatives; Logarithms
+1047|The slope is 0 at x = 1.|Derivatives
+1048|The fraction goes to 1.|Limits & Continuity
+1049|2x + 2y y' = 0.|Derivatives
+1050|Cosine is negative in the second quadrant.|Trigonometry
+1051|Use a triangle with sides 2x and 1.|Trigonometry
+1052|3 - x = 25.|Quadratic Equations
+1053|The radius slope is root 3.|Derivatives; Conic Sections
+1054|2 - 6 + 4.|Vectors
+1055|It equals x - 2 - 2/(x - 1).|Rational Functions
+1056|Perpendicular to the radius.|Conic Sections
+1057|2/(n + 6) shrinks and n/(n + 5) grows.|Sequences & Series
+1058|Multiply by i.|Complex Numbers
+1059|(x - 2) log 2 = x log pi.|Logarithms
+1060|4 of each color, then one more.|Probability & Combinations
+1061|This is exponential growth.|Differential Equations
+1062|1 - (1/2 x 3/5).|Probability & Combinations
+1063|Integrate by parts.|Integration Techniques
+1064|A tight fit with a falling line.|Statistics
+1065|4 + 3y' = 0.|Derivatives
+1066|It is -sin u over u.|Limits & Continuity
+1067|The second line is y = b.|Functions & Transformations
+1068|The function is just -x squared.|Integrals; Logarithms
+1069|sec squared over -sin.|Parametric Equations; Derivatives
+1070|x squared must be above 9.|Logarithms; Functions & Transformations
+1071|sin x is 1 or -1/2.|Trigonometry
+1072|It factors into y = x and y = -x.|Conic Sections
+1073|The sign follows (x + 5)(x - 3).|Derivatives
+1074|The angle is -30 degrees.|Trigonometry
+1075|Substitute u = x cubed + 3.|Improper Integrals & Convergence
+1076|The y squared makes it non-linear.|Differential Equations
+1077|Heron's formula with s = 18.|Trigonometry
+1078|13/52 x 12/51.|Probability & Combinations
+1079|Square twice: 7, then 47.|Polynomial Division
+1080|Volume goes with radius squared.|Trigonometry
+1081|(8x + 2) / 4.|Polynomial Division
+1082|11 x 11 - 11 = 110.|Quadratic Equations
+1083|8 times the volume.|Trigonometry
+1084|4 factorial for the students.|Probability & Combinations
+1085|111 = 3 x 37.|Number Theory
+1086|8 triangles and 6 squares.|Trigonometry
+1087|(300 + 330) / 35.|Statistics
+1088|13 over 99.|Number Theory; Sequences & Series
+1089|Multiply by x cubed.|Polynomial Division
+1090|4 - 1.|Number Theory
+1091|14 x 13 x 12.|Probability & Combinations
+1092|10 x 8.|Binomial Theorem
+1093|This is the fundamental theorem of algebra.|Complex Numbers
+1094|Only 2 of 16 alternate.|Probability & Combinations
+1095|33/7 x 3 x 1.|Statistics
+1096|It is (a - b) squared and a - b is odd.|Number Theory
+1097|The square has side 12, so the big circle has radius 6 root 2.|Trigonometry
+1098|180 miles in 2 hours.|Number Theory
+1099|The slopes differ, so there is one solution.|Linear Programming
+1100|12:59 gives 1 + 2 + 5 + 9 is 17, but 9:59 gives 23.|Number Theory
+1101|Swap x and y, then solve.|Functions & Transformations; Rational Functions
+1102|The lines are parallel.|Linear Programming
+1103|The rest, 30%, got 95.|Statistics
+1104|4! arrangements less the 6 that start with 0.|Probability & Combinations
+1105|7 x 16 + 8.|Number Bases & Modular Arithmetic
+1106|A hanging rope makes a catenary.|Hyperbolic Functions
+1107|x = -2, so -2a = 8.|Functions & Transformations
+1108|3(6 - x) = 2(x - 1).|Logarithms
+1109|13 - 5.|Statistics
+1110|50 red, 40 blue and 80 green.|Number Theory
+1111|With n - 2, n, n + 2 it is always 8.|Polynomial Division
+1112|4K squared = 36.|Quadratic Equations
+1113|144 in base x is (x + 2) squared, and it needs x above 4.|Number Bases & Modular Arithmetic
+1114|4 x 16 pairs out of 1,326.|Probability & Combinations
+1115|4 + 6 + 8 + 12 + 20.|Number Theory
+1116|18 plus 12.|Number Theory
+1117|Only 3, 5 and 7 work: (3/10) squared.|Probability & Combinations
+1118|4 + 9 = 13 is the biggest.|Number Theory
+1119|Choose which one is tails.|Probability & Combinations
+1120|9, 10, 11 multiply to 990.|Number Theory
+1121|AB = 6 has 8 integer pairs.|Matrices; Linear Algebra (Eigenvalues)
+1122|The angles add to 45 degrees.|Trigonometry
+1123|Each even number is 1 more than its odd partner.|Sequences & Series
+1124|Separate: y squared - x squared = 16 - 9.|Differential Equations
+1125|Big families are more likely to be sampled.|Statistics
+1126|Place 99 is the second digit of 54.|Number Theory
+1127|The weekday moves 1 a year and 2 in leap years.|Number Bases & Modular Arithmetic
+1128|The numbers are 4, 7 and 9.|Linear Programming
+1129|51 squared is 2601.|Number Theory
+1130|8 x 3 + 28d = 360.|Sequences & Series
+1131|$20 and $10.|Number Theory
+1132|The least common multiple 420, plus 3.|Number Bases & Modular Arithmetic; Number Theory
+1133|301 is 1 more than 300 and 7 x 43.|Number Bases & Modular Arithmetic
+1134|2 on each side.|Conic Sections
+1135|n must be a multiple of 30.|Number Theory
+1136|2 to the 10th - 1.|Number Bases & Modular Arithmetic
+1137|12 + 8 - 15.|Set Theory
+1138|4 * 4 = 2, then 4 * 2 = 8/6.|Functions & Transformations
+1139|11 x 12 + 10.|Number Bases & Modular Arithmetic
+1140|Add the squares from 1 to 10.|Probability & Combinations; Sequences & Series
+1141|It counts random events per day.|Probability Distributions
+1142|The line meets the axes at 2 and 2e.|Derivatives
+1143|9 - 8c must not be a perfect square.|Quadratic Equations
+1144|Pi x 5 x slant height 13.|Trigonometry
+1145|The pieces match the sides, 1 to 2.|Trigonometry
+1146|22 women, 20 of them in college.|Set Theory
+1147|Take only one from each pair adding to 149.|Set Theory
+1148|Chi square compares observed and expected counts.|Statistics
+1149|It reaches 370, which maps to itself.|Sequences & Series; Recurrence Relations
+1150|f(-x) = f(x) mirrors across the y-axis.|Functions & Transformations
+1151|Point plus t times the vector.|Vectors; Parametric Equations
+1152|2 divided by 4 is not even.|Set Theory; Number Theory
+1153|12(t - 1) squared + 12.|Derivatives
+1154|2 root (2 x 8).|Conic Sections
+1155|x + y = 9, so 81 - 12.|Polynomial Division
+1156|They form lines parallel to where the planes meet.|Vectors
+1157|4x + 5 = 0.|Derivatives
+1158|The slope is 5 over 2.5.|Derivatives
+1159|6(t - 1)(t - 4) = 0.|Derivatives
+1160|It has a negative slope and intercept.|Functions & Transformations
+1161|It factors as 2(3x - 1)(x + 1) over 4x(3x - 1).|Rational Functions
+1162|Cube 6 and subtract 8.|Functions & Transformations
+1163|2 + 3 + 5 + 7 + 11 + 13.|Number Theory
+1164|The legs are both 10 root 2.|Trigonometry
+1165|4 star 5 is -9, then 9 - 81.|Functions & Transformations
+1166|No four coins add to 15.|Number Theory
+1167|14 x 13 x 12.|Probability & Combinations
+1168|Swapping a and b changes nothing.|Set Theory; Functions & Transformations
+1169|C is false, so A and B are not both true.|Boolean Algebra & Logic Gates
+1170|i to the 25th is i.|Complex Numbers
+1171|The side is 6.|Trigonometry
+1172|13 over 99.|Number Theory; Sequences & Series
+1173|Black has 265 of the 529 squares.|Number Theory
+1174|0, 1, 16 and 81.|Number Theory
+1175|y = 8.|Quadratic Equations
+1176|The largest is at x = -3.|Derivatives
+1177|10 starting with 5 plus 9 ending in 5, less 55.|Probability & Combinations
+1178|8 + 6 - 2.|Probability & Combinations; Set Theory
+1179|6432 = 12 x 536.|Number Theory
+1180|The null hypothesis says there is no link.|Statistics
+1181|The log of a/c is not the same as log c.|Logarithms
+1182|12 painter-hours per house.|Number Theory
+1183|8 x 4.|Integrals
+1184|It falls by more than 3 on the next step.|Derivatives
+1185|log of 100 is 2.|Logarithms
+1186|1 x 2 x 1 = 2.|Number Theory
+1187|An icosahedron has 20 faces.|Graph Theory
+1188|The median stays the same.|Statistics
+1189|The squared terms have opposite signs.|Conic Sections
+1190|A falling function ends at its lowest value.|Derivatives; Functions & Transformations
+1191|6 x 2 root 3 over root 48.|Trigonometry
+1192|At most 4 sizes and 4 colors.|Probability & Combinations
+1193|3x squared - 12 = 0.|Derivatives
+1194|511 players lose 3 times and the winner up to 2.|Probability & Combinations
+1195|10 x BE / 2 = 40.|Trigonometry
+1196|x = 2 gives 0 = 2, which fails.|Rational Functions
+1197|July starts early, so August has five Thursdays.|Number Bases & Modular Arithmetic
+1198|A polynomial eventually differentiates to 0.|Derivatives
+1199|Put x = -(y + 3)/2 in.|Quadratic Equations
+1200|Exponentials beat powers.|Limits & Continuity; Sequences & Series
+1201|It is 12345678987654321.|Number Theory
+1202|-6 / 4.|Statistics; Probability Distributions
+1203|5 x (6 + 18).|Sequences & Series
+1204|Each step keeps 2/3.|Sequences & Series
+1205|13, 31, 67.|Recurrence Relations; Sequences & Series
+1206|She must get back the color she got, 2 ways of 6.|Probability & Combinations
+1207|It is half of sine squared, from 0 to 1.|Integrals
+1208|The two sides go to opposite infinities.|Limits & Continuity
+1209|Each exterior angle is 8 degrees.|Trigonometry
+1210|243 to the -k is 3 to the -5k.|Logarithms
+1211|The inverse is 0 only where x = f(0) = 1.|Functions & Transformations
+1212|AB = 6 has 8 integer pairs.|Matrices
+1213|The discriminant 40 is not a perfect square.|Quadratic Equations
+1214|The slope of cos(x/2) at -pi is 1/2.|Limits & Continuity
+1215|Volume goes with radius squared.|Trigonometry
+1216|Substitute u = e^(2x).|Integration Techniques
+1217|Diophantine equations ask for whole number answers.|Number Theory
+1218|cos squared works out to 1/2.|Trigonometry
+1219|x - 2 cancels, leaving 1 over x + 2.|Rational Functions
+1220|A quarter of a circle of radius 3.|Integrals
+1221|One must be 2, so they are 2 and 13.|Number Theory
+1222|It is 4^2013 x 21.|Number Theory
+1223|Supplementary angles add to 180.|Trigonometry
+1224|The vertex moves from x = -1 to x = 1.|Functions & Transformations
+1225|The irrationals cannot be counted off.|Set Theory
+1226|Keeping a true null hypothesis is correct.|Statistics
+1227|Scaling and shifting do not change r.|Statistics
+1228|The sine terms cancel.|Trigonometry
+1229|-3 times 2.|Derivatives
+1230|This is one of the forms of e.|Limits & Continuity
+1231|28 x 1/6.|Probability Distributions
+1232|2b + 4c = (-2, -2, 12).|Vectors
+1233|Both points have y = 7.|Vectors
+1234|Those C that are A are also B.|Boolean Algebra & Logic Gates; Set Theory
+1235|x squared - 9 = 36.|Quadratic Equations
+1236|The square is 1 + 120/169.|Trigonometry
+1237|A cylinder holds 3 times a cone.|Trigonometry
+1238|(1, 2, -3), then (1, -2, 3), then add 5 to y.|Vectors
+1239|-8 + 9 x 16.|Sequences & Series
+1240|The gap between a and b is at least the difference of their sizes.|Absolute Value & Inequalities
+1241|The chain becomes log base 2 of 16.|Logarithms
+1242|The middle number squared is 25.|Polynomial Division
+1243|Use the chain rule.|Derivatives
+1244|Divide the slopes: ln 2 over 1.|Limits & Continuity
+1245|The sides are 3, 4, 5.|Trigonometry
+1246|15625 is 5 to the sixth, so a is 5, 25, 125 or 15625.|Logarithms
+1247|3^6 = 729 and 3^7 = 2187.|Logarithms
+1248|1 x 216 + 2 x 36 + 3.|Number Bases & Modular Arithmetic
+1249|The cosine is -7/14.|Vectors
+1250|One die is 1 and the other is 2, 3 or 5.|Probability & Combinations
+1251|Only 6! to 9! affect it.|Number Theory; Number Bases & Modular Arithmetic
+1252|Drop a perpendicular to the line.|Functions & Transformations
+1253|Add both cases: 4/27 + 6/27.|Probability & Combinations
+1254|It factors into y = x and y = -x.|Conic Sections
+1255|(1 - 2 sin squared theta) / 4.|Trigonometry
+1256|1 all heads plus 26 with one tail.|Probability & Combinations
+1257|16 years later the day moves back one.|Number Bases & Modular Arithmetic
+1258|It is about 8 billion.|Logarithms
+1259|20 sets out of 216.|Probability & Combinations
+1260|Euler solved it.|Graph Theory
+1261|Root of 16 + 36.|Parametric Equations; Vectors
+1262|The first has 5 columns and the second 6 rows.|Matrices
+1263|-1 + -1.|Trigonometry
+1264|21 split into 7 gaps.|Sequences & Series
+1265|Chords use half the sum.|Trigonometry
+1266|9t squared - 1 = 0.|Derivatives
+1267|0.64 of the jar is 32.|Functions & Transformations
+1268|Two diagonals and two midlines.|Functions & Transformations
+1269|x = -2.|Quadratic Equations
+1270|The second derivative is 12x.|Derivatives
+1271|Only even powers make negatives positive.|Functions & Transformations
+1272|It satisfies both.|Linear Programming; Absolute Value & Inequalities
+1273|The right-hand rule sets z.|Vectors
+1274|-4 over -3.|Rational Functions
+1275|One is never positive and the other always is.|Functions & Transformations
+1276|The radius is 17.|Trigonometry
+1277|Average each coordinate.|Vectors
+1278|The line just touches the circle.|Conic Sections; Quadratic Equations
+1279|The axes are not included.|Trigonometry
+1280|It equals 16.|Number Bases & Modular Arithmetic
+1281|It reduces to 1 over x + 3.|Limits & Continuity
+1282|600 / 35 is just over 17.|Number Theory
+1283|3 x 4x - 5.|Functions & Transformations
+1284|The numbers are 4, 6, 8 and 9.|Number Theory
+1285|9 parts make 180.|Trigonometry
+1286|Descartes' rule counts sign changes.|Polynomial Division
+1287|Differentiate -3x squared.|Derivatives; Integrals
+1288|Read them from the standard form.|Conic Sections
+1289|105 = 3 x 5 x 7.|Number Theory
+1290|g cannot be 0.|Functions & Transformations
+1291|Two at each corner.|Trigonometry
+1292|2 x 30.|Sequences & Series
+1293|8 + 1.|Number Bases & Modular Arithmetic
+1294|Subtract each part.|Complex Numbers
+1295|Flat and curving up.|Derivatives
+1296|The radius is 1 over pi.|Trigonometry
+1297|The point is straight down.|Trigonometry
+1298|x = 8 cos 60 and y = 8 sin 60.|Polar Coordinates
+1299|The radius is 5.|Conic Sections
+1300|4 is 2 squared, so it is 5 squared.|Logarithms
+1301|5 is in both sets.|Set Theory
+1302|Put m - 7 in and expand.|Quadratic Equations; Functions & Transformations
+1303|Add each part.|Vectors
+1304|The sides differ by 4 and add to 24.|Quadratic Equations
+1305|Root of 4 + 4.|Vectors
+1306|Each group of 4 adds to 0, leaving 1.|Sequences & Series; Trigonometry
+1307|The terms are 1, 1/2, 1/4, 1/8.|Sequences & Series
+1308|121 + 441 + 961.|Number Theory
+1309|6 x 12.|Integrals
+1310|Double the center and subtract.|Vectors
+1311|One more than the power.|Binomial Theorem
+1312|Root of 46 squared - 44 squared.|Trigonometry
+1313|From (2, -3), go right 3 and up 6.|Functions & Transformations
+1314|All 4 red and 6 white, then 2 blue.|Probability & Combinations
+1315|y = (-5/3)x + 8/3.|Functions & Transformations
+1316|Use the law of cosines.|Trigonometry
+1317|8 + 24.|Matrices
+1318|4/52 x 4/51.|Probability & Combinations
+1319|Flip the sign of the i part.|Complex Numbers
+1320|(x + 4) squared + (y - 3) squared = 25.|Conic Sections
+1321|-5 x -6 = 30.|Derivatives
+1322|It factors into (a - 4)(2b + 3).|Polynomial Division
+1323|The sums are 44 and 42.|Number Theory
+1324|(9 - 1) / 1.|Trigonometry
+1325|The point must lie between 3 and 6.|Derivatives
+1326|n cubed - n is 5 less than n cubed, so n = 5.|Polynomial Division
+1327|2^20 is 1,048,576.|Number Theory
+1328|Cosecant has the same sign as sine.|Trigonometry
+1329|x becomes y + 1 and y becomes x - 1.|Functions & Transformations
+1330|One through each corner.|Trigonometry
+1331|6x = 4x - 2.|Logarithms
+1332|It is (x + 5) squared + y squared = 9.|Conic Sections
+1333|Integrate 4t three times.|Integrals
+1334|This is cos of 56 + 23.|Trigonometry
+1335|9 primes add to 100, and the middle one is 11.|Statistics
+1336|Each base angle is 48.|Trigonometry
+1337|Only factors of 2 can be roots.|Polynomial Division
+1338|400 x 0.3 cubed.|Sequences & Series
+1339|47 + 97.|Number Theory
+1340|6 / 0.5.|Trigonometry
+1341|It is 180 - 37 degrees.|Polar Coordinates
+1342|The side is 10 root 3.|Trigonometry
+1343|6 + 11i - 3.|Complex Numbers
+1344|Put in x = -4.|Polynomial Division
+1345|1/3 x 1/3 x 2/3.|Probability & Combinations
+1346|The integral 16/3 over the width 4.|Integrals
+1347|Non-real roots come in pairs.|Complex Numbers
+1348|cos(x squared) does not always equal sin(x squared).|Trigonometry; Logarithms
+1349|100 - 13.|Statistics
+1350|Neither can be bigger than the union.|Set Theory
+1351|Integrate x + 3 - x cubed.|Integrals
+1352|3 to the sixth is 729.|Logarithms
+1353|10 entree pairs x 2 x 2 x 3.|Probability & Combinations
+1354|Swap and negate both.|Boolean Algebra & Logic Gates
+1355|Heron's formula with s = 12.|Trigonometry
+1356|The sides are 5, 12, 13 and sine is negative.|Trigonometry
+1357|Multiply by 1 - 4i over 17.|Complex Numbers
+1358|y = 0.6 xz.|Functions & Transformations
+1359|The squared gaps average 33.|Statistics
+1360|-12 - 6.|Vectors
+1361|Use shells: 2 pi times the integral of x times y.|Integrals; Integration Techniques
+1362|(1/4) / (3/4).|Sequences & Series
+1363|Each side spans 36 degrees: 2 x 8 sin 18.|Trigonometry
+1364|9 choose 4 equals 9 choose 5.|Probability & Combinations
+1365|Multiply two at a time.|Complex Numbers
+1366|Pi x 5 x slant height 13.|Trigonometry
+1367|Expand, then use the power rule.|Derivatives
+1368|f + g is just -f.|Functions & Transformations
+1369|Use the cross product formula.|Vectors
+1370|1 to any power is 1.|Functions & Transformations
+1371|3 x (4^6 - 1) / 3.|Sequences & Series
+1372|(-3, -7), then left 2.|Functions & Transformations
+1373|Law of cosines: 16 + 36 - 24.|Polar Coordinates
+1374|The middle number.|Statistics
+1375|dV/dt = 4 pi r squared dr/dt.|Derivatives
+1376|i to the 22nd is i squared.|Complex Numbers
+1377|Sector minus triangle.|Trigonometry
+1378|Divide by -3 twice from 1.|Sequences & Series
+1379|cot is 3/4 and csc is 5/4.|Trigonometry
+1380|99 = 98 + 1.|Number Bases & Modular Arithmetic
+1381|It simplifies to (x - 2)/(x + 3) near x = 3.|Limits & Continuity; Rational Functions
+1382|The slopes are -5/7 and 7/5.|Functions & Transformations
+1383|Six triangles with side 8.|Trigonometry
+1384|25 - 16.|Statistics
+1385|240 hours halved 8 times is under 1 hour.|Logarithms
+1386|98 pi + 126 pi.|Trigonometry
+1387|It is 324, which is 144 in base 16.|Number Bases & Modular Arithmetic
+1388|ln 10 is not a fraction.|Logarithms
+1389|Root of 218 or root of 120.|Trigonometry
+1390|-4 / 12.|Quadratic Equations
+1391|687 / 14.6 is about 47.|Statistics
+1392|145 x 145.|Number Theory
+1393|x - 5 cancels, leaving 3x - 1 on the bottom.|Rational Functions
+1394|One-third percent is 1/300.|Number Theory
+1395|4 star 5 is 3.5.|Functions & Transformations
+1396|A false premise makes an implication true.|Boolean Algebra & Logic Gates
+1397|Swap x and y, then solve.|Functions & Transformations
+1398|Swapping (-, +) gives (+, -).|Functions & Transformations
+1399|The slope is -8 over 5.5.|Derivatives
+1400|4/9 x 15/8.|Number Theory
+1401|(x - 7) squared + (y + 4) squared = 24.|Conic Sections
+1402|-4 and 18 multiply to -72 and add to 14.|Quadratic Equations
+1403|348 = 4 x 3 x 29.|Number Theory
+1404|It has two pairs of equal adjacent sides.|Conic Sections
+1405|6(t - 2)(t - 5) = 0.|Derivatives
+1406|It is a pentagonal prism.|Graph Theory
+1407|12 / (3/4).|Sequences & Series
+1408|3 to the fifth is 243.|Logarithms
+1409|Root of 480 is about 21.9.|Statistics
+1410|y = (3/8)x + 3.|Functions & Transformations
+1411|16 x 15 x 14.|Probability & Combinations
+1412|A rising function starts at its lowest value.|Derivatives; Functions & Transformations
+1413|7 first digits x 8 second digits.|Probability & Combinations
+1414|2 pi / 7.|Trigonometry
+1415|Integrate 4x - x cubed from 0 to 2.|Integrals
+1416|It rises and starts below 0.|Functions & Transformations
+1417|16 x 9 x 7.|Number Theory
+1418|36 - 64.|Number Theory
+1419|It factors into (x + 5)(x - 2)(x + 2).|Polynomial Division
+1420|14 / 4.|Integrals
+1421|Each exterior angle is 3 degrees.|Trigonometry
+1422|It must be under 38 + 54 = 92.|Absolute Value & Inequalities
+1423|The remainders are 31, 11, 9.|Number Theory
+1424|The cube root -3 to the fourth is 81, then flip.|Logarithms
+1425|It acts like 1 over x to the fourth.|Limits & Continuity
+1426|The base has 7 sides.|Graph Theory
+1427|380 miles an hour for 12 seconds.|Vectors
+1428|12 is -4 times -3.|Vectors
+1429|Each six is 2/15, then square it.|Probability & Combinations
+1430|Cube 5 and add 6.|Functions & Transformations
+1431|It combines into root 2 sin x.|Trigonometry
+1432|Treat x as a constant.|Multivariable Calculus
+1433|The last digits cycle 8, 4, 2, 6.|Number Bases & Modular Arithmetic
+1434|10 is one 7 and 3 ones.|Number Bases & Modular Arithmetic
+1435|A quarter of a circle of radius 8.|Integrals
+1436|5 x 8 / 2.|Trigonometry
+1437|The terms are 3, 5, 9, 17, 33.|Recurrence Relations; Sequences & Series
+1438|-2 is between -5 and -1.|Limits & Continuity
+1439|936 = 2^3 x 3^2 x 13.|Number Theory
+1440|12 + 0 - 1.|Vectors
+1441|Each leg must be more than 7.|Trigonometry
+1442|One must be 2, so they are 2 and 29.|Number Theory
+1443|16c + 10(8 - c) = 113.|Linear Programming
+1444|The bottom number must divide 6.|Polynomial Division
+1445|Use the law of cosines.|Trigonometry
+1446|Arc AC is 30, so the rest is 330.|Trigonometry
+1447|The base area 25 root 3 times 10.|Trigonometry
+1448|Root of 36 + 81.|Trigonometry
+1449|It is 100! / 20!, with 24 - 4 fives.|Probability & Combinations; Number Theory
+1450|42 is 5 eights and 2.|Number Bases & Modular Arithmetic
+1451|The area is 225 / (4 pi).|Trigonometry
+1452|Adding 2 can lift the graph off the axis.|Functions & Transformations
+1453|(x - 7) squared + 64.|Quadratic Equations; Complex Numbers
+1454|6^3 = 216 and 6^4 = 1296.|Logarithms
+1455|180 - 360/65.|Trigonometry
+1456|21 - 15.|Integrals
+1457|20 x 21 x 41 / 6.|Sequences & Series
+1458|(-5, 6), then down 4.|Functions & Transformations
+1459|Check the ends and critical points.|Derivatives
+1460|This function is its own inverse.|Functions & Transformations
+1461|The second side can be at most 6.|Absolute Value & Inequalities
+1462|Both must be white: 2/7 x 1/6.|Probability & Combinations
+1463|d = 4.|Sequences & Series
+1464|Root of 16 + 25.|Complex Numbers
+1465|It reduces to x cubed + 9.|Limits & Continuity
+1466|Square 4/7.|Trigonometry
+1467|The least common multiple 315, plus 2.|Number Bases & Modular Arithmetic; Number Theory
+1468|From 6 to 36.|Probability & Combinations
+1469|It is 4^2014 x 85.|Number Theory
+1470|40 leaves 4.|Number Bases & Modular Arithmetic
+1471|It drops by more than 4 again.|Derivatives
+1472|The radius is 6 and the height 5.|Trigonometry
+1473|The numbers are 5, 6 and 8.|Linear Programming
+1474|A corner has n - 3 diagonals.|Trigonometry
+1475|254 days later is 2 weekdays on.|Number Bases & Modular Arithmetic
+1476|Root of 1 + 9 + 25.|Vectors
+1477|1 - r = 21/40.|Sequences & Series
+1478|82 teams lose 3 times and the winner up to 2.|Probability & Combinations
+1479|Put in x = -2.|Polynomial Division
+1480|Replace x with -x.|Functions & Transformations
+1481|B can be 1 to 29.|Number Theory
+1482|5 starting points and 2 directions.|Probability & Combinations
+1483|234 = 18 x 13 and 2826 = 18 x 157.|Number Theory
+1484|It must be between 5 and 13.|Absolute Value & Inequalities
+1485|Differentiate top and bottom: 4 over 1.|Limits & Continuity
+1486|i to the 33rd is i.|Complex Numbers
+1487|Three squares of 16 and two triangles.|Trigonometry
+1488|72 - 9.|Statistics; Probability Distributions
+1489|It must be even with digits adding to a multiple of 9.|Number Theory
+1490|900 + 40 + 6.|Number Bases & Modular Arithmetic
+1491|Use the cross product formula.|Vectors
+1492|4x - 4 = 5x - 30.|Rational Functions
+1493|Odd means f(-x) = -f(x).|Functions & Transformations
+1494|6 can never be 0.|Rational Functions
+1495|(2x + x squared) times e to the x.|Derivatives
+1496|6 + 8 x 10.|Limits & Continuity
+1497|Divide: x + 5 with a remainder.|Rational Functions; Polynomial Division
+1498|Add the powers.|Logarithms
+1499|The numbers are 4, 6, 8, 9 and 10.|Number Theory
+1500|3 x 2 squared.|Binomial Theorem
+1501|Add them: 3x = 6.|Linear Programming
+1502|The side is 24.|Trigonometry
+1503|10x = 4x - 2.|Logarithms
+1504|Double the midpoint and subtract the point.|Vectors
+1505|3 x 91.|Sequences & Series
+1506|The second derivative is always 12.|Derivatives
+1507|They cross only once, at a negative x.|Functions & Transformations
+1508|x - 3 is 5 or -5.|Absolute Value & Inequalities
+1509|It reduces to x squared + 2x + 4.|Derivatives
+1510|Tangent repeats every pi.|Trigonometry
+1511|650 / 42 is about 15.5.|Number Theory
+1512|y' is negative and y'' is positive.|Derivatives
+1513|(x + 6) squared + (y - 2) squared = 121.|Conic Sections
+1514|Root of 16 + 16.|Vectors
+1515|16 pi over 24 pi.|Trigonometry
+1516|y = (4/7)x - 8/7.|Functions & Transformations
+1517|The integral 28/3 over the width 4.|Integrals
+1518|10 of the 100 rolls match.|Probability & Combinations
+1519|12 + 3n = 72 + 8n.|Rational Functions
+1520|24 - 9.|Set Theory
+1521|144 + 484 + 1024.|Number Theory
+1522|It is 60 degrees past 180, so negative.|Trigonometry
+1523|It makes a cone with radius 4 and height 3.|Trigonometry; Integrals
+1524|Put in x = 3.|Limits & Continuity; Absolute Value & Inequalities
+1525|A turn changes the slope but not shape.|Functions & Transformations
+1526|This is the change of base rule.|Logarithms
+1527|All 6 red and 8 white, then 2 blue.|Probability & Combinations
+1528|36 = 4 x 9 and 92 = 4 x 23.|Number Theory
+1529|Put m - 4 in and expand.|Quadratic Equations; Functions & Transformations
+1530|Two at each corner.|Trigonometry
+1531|x = -2.|Quadratic Equations
+1532|1 - 0.21.|Probability & Combinations
+1533|Integrate x squared + 3 - x cubed.|Integrals
+1534|37 - 6 = 31 is not a multiple of 5.|Number Bases & Modular Arithmetic
+1535|The perpendicular slope is -7/3.|Functions & Transformations
+1536|6 x 5.|Probability & Combinations
+1537|Root of 59 squared - 57 squared.|Trigonometry
+1538|3 x (4x - 6).|Functions & Transformations
+1539|The 12th term is 49, so 6 x 54.|Sequences & Series
+1540|It is on the positive imaginary axis.|Complex Numbers
+1541|0.6 + 3.6 + 1.8 + 2.5.|Statistics
+1542|It is 180 - 67 degrees.|Polar Coordinates
+1543|Multiply by 3 - i over 10.|Complex Numbers
+1544|Differentiate -8x cubed.|Derivatives; Integrals
+1545|1/3 x 2/3 x 2/3.|Probability & Combinations
+1546|The sides differ by 4 and add to 23.|Quadratic Equations
+1547|3 + 3.|Logarithms
+1548|x and z give 3 sign pairs, and y gives 2.|Multivariable Calculus; Vectors
+1549|The bottom can be 1, 2, 4 or 8, but the top must divide 12.|Polynomial Division
+1550|20 cross lines plus the 2 given.|Probability & Combinations
+1551|20 over 5 steps.|Sequences & Series
+1552|Fermat's little theorem gives x back.|Number Bases & Modular Arithmetic
+1553|It reduces to 1 over x + 6.|Limits & Continuity
+1554|45 is 9 x 5, and log 5 is 0.699.|Logarithms
+1555|Flip the sign of the i part.|Complex Numbers
+1556|pi = 36 pi dr/dt.|Derivatives
+1557|Its slope is -5/4.|Functions & Transformations
+1558|Heron's formula with s = 20.|Trigonometry
+1559|Flat and curving down.|Derivatives
+1560|n cubed - 9n is 45 less.|Polynomial Division
+1561|28 of 88.|Probability & Combinations
+1562|(2i) to the 8th.|Complex Numbers
+1563|Each base angle is 56.|Trigonometry
+1564|Put in x = -3.|Polynomial Division
+1565|47 + 53.|Number Theory
+1566|Each side spans 24 degrees: 2 x 6 sin 12.|Trigonometry
+1567|f + g is just -f.|Functions & Transformations
+1568|Multiply the sizes and add the angles.|Complex Numbers; Euler's Formula & Complex Analysis
+1569|4 x 9.|Integrals
+1570|0.3 / 0.6.|Probability & Combinations
+1571|25 - 36.|Quadratic Equations
+1572|Sector minus triangle.|Trigonometry
+1573|The point must lie between 2 and 6.|Derivatives
+1574|The other case does not check.|Absolute Value & Inequalities
+1575|165 = 3 x 5 x 11.|Number Theory
+1576|The squared gaps average 17.|Statistics
+1577|42 - 3.|Trigonometry
+1578|Point plus t times the vector.|Vectors; Parametric Equations
+1579|20 - 14.|Vectors
+1580|55 different pairs plus 11 doubles.|Probability & Combinations
+1581|Treat y as a constant.|Multivariable Calculus
+1582|Win two straight or 2 of 3.|Probability & Combinations
+1583|4 / 0.8.|Trigonometry
+1584|Law of cosines: 16 + 36 + 24.|Polar Coordinates
+1585|5^4 = 625 and 5^5 = 3125.|Logarithms
+1586|The side is 6 root 3.|Trigonometry
+1587|(3, 5), then down 4.|Functions & Transformations
+1588|The ratio is 3.|Sequences & Series
+1589|The second must be one of 3 of the 5 left.|Probability & Combinations
+1590|x + y + z = 9.|Linear Programming; Matrices
+1591|690 + 207.|Number Theory
+1592|Use the cross product formula.|Vectors
+1593|From (-4, 3), go right 2 and down 4.|Functions & Transformations
+1594|The last three digits must divide by 8.|Number Theory
+1595|6 + 40.|Matrices
+1596|Use shells: 2 pi times the integral of x times y.|Integrals; Integration Techniques
+1597|9x squared = -27x.|Quadratic Equations
+1598|Square it, then multiply again.|Complex Numbers
+1599|3 x 5 x 7.|Number Theory
+1600|2 - 8/6 + 32/120.|Taylor & Maclaurin Series
+1601|8 - 3.|Integrals
+1602|It is (x - 3) squared + y squared = 9.|Polar Coordinates
+1603|One more than the power.|Binomial Theorem
+1604|Shift to the center, turn, and shift back.|Functions & Transformations
+1605|8 pi/5 is 288 degrees.|Trigonometry
+1606|9 x 9 x 8.|Probability & Combinations
+1607|Their limit is the definite integral.|Integrals
+1608|1 + 1.|Limits & Continuity
+1609|1 - 0.43.|Probability & Combinations
+1610|The circle covers pi/4 of the square.|Probability & Combinations
+1611|720 leaves 6.|Number Bases & Modular Arithmetic
+1612|It factors into (x - 7)(x squared + 9).|Polynomial Division; Complex Numbers
+1613|Stretching does not move zeros.|Functions & Transformations
+1614|pi/6 times pi cubed over pi cubed.|Trigonometry
+1615|It must be under 39 + 57 = 96.|Absolute Value & Inequalities
+1616|Swap x and y, then solve.|Functions & Transformations
+1617|x/2 must equal 6.|Functions & Transformations
+1618|(1 - cos of 3 pi/2) / 3.|Integrals
+1619|2 x 25.|Number Theory
+1620|Each exterior angle is 5 degrees.|Trigonometry
+1621|Root of 1 + 9 + 36.|Vectors
+1622|It factors into (x + 2)(x - 5)(x + 5).|Polynomial Division
+1623|1 - 6i - 9.|Complex Numbers
+1624|A falling function starts at its highest value.|Derivatives; Functions & Transformations
+1625|A corner has n - 3 diagonals.|Trigonometry
+1626|8 / (4/5).|Sequences & Series
+1627|x + 5 = 32.|Logarithms
+1628|Each leg must be more than 8.|Trigonometry
+1629|16 + 2 + 3.|Functions & Transformations
+1630|380 miles an hour for 15 seconds.|Vectors
+1631|B can be 1 to 22.|Number Theory
+1632|12 + 2 + 0.|Vectors
+1633|184 days later is 2 weekdays on.|Number Bases & Modular Arithmetic
+1634|-8 over -26.|Limits & Continuity
+1635|Pi x (6 + 3) x slant height 5.|Trigonometry
+1636|It is -11 over 2.|Polynomial Division
+1637|It is 5^2016 x 156.|Number Theory
+1638|The derivative is e to the x times (x + 1).|Derivatives
+1639|(x + 5) squared + 49.|Quadratic Equations; Complex Numbers
+1640|40 teams lose 4 times and the winner up to 3.|Probability & Combinations
+1641|The remainders are 29, 15, 14.|Number Theory
+1642|Root of 5 x 4.|Trigonometry
+1643|The squared gaps average 24.|Statistics
+1644|Use the cross product formula.|Vectors
+1645|62 - 10.|Statistics; Probability Distributions
+1646|19 x 20 x 39 / 6.|Sequences & Series
+1647|Root of 36 + 1.|Complex Numbers
+1648|It drops by more than 10 more.|Derivatives
+1649|The base has 7 sides.|Graph Theory
+1650|3x + 3 pi/5 = pi.|Trigonometry
+1651|77 leaves 5.|Number Bases & Modular Arithmetic
+1652|It is just the polynomial at x = 1.|Polynomial Division
+1653|The slopes are -5/4 and -4/5.|Functions & Transformations
+1654|162 pi + 198 pi.|Trigonometry
+1655|924 = 4 x 3 x 7 x 11.|Number Theory
+1656|12 is -6 times -2.|Vectors
+1657|(x - 4) squared + (y + 11) squared = 50.|Conic Sections
+1658|-36 and 2 multiply to -72 and add to -34.|Quadratic Equations
+1659|The slope at x = 1 is 4.|Derivatives
+1660|2 pi / (12 pi).|Trigonometry
+1661|It becomes log base 6 of 36.|Logarithms
+1662|Treat x as a constant.|Multivariable Calculus
+1663|The least common multiple 840, plus 5.|Number Bases & Modular Arithmetic; Number Theory
+1664|The ratio is -3/5.|Sequences & Series
+1665|The integral is (125 - 27) / 3.|Integration Techniques; Integrals
+1666|2^10 = 1024 and 2^11 = 2048.|Logarithms
+1667|Use the law of cosines.|Trigonometry
+1668|The top number must divide 25.|Polynomial Division
+1669|Root of 274 or root of 176.|Trigonometry
+1670|16 / 5.|Integrals
+1671|Odd faces are 2/9 and even ones 1/9.|Probability & Combinations
+1672|It must be between 4 and 14.|Absolute Value & Inequalities
+1673|8c + 6(11 - c) = 75.|Linear Programming
+1674|Flip 7/6 and change the sign.|Functions & Transformations
+1675|1584 = 2^4 x 3^2 x 11.|Number Theory
+1676|The cube root -2 to the fifth.|Logarithms
+1677|1/9 out of a 5/9 chance of heads.|Probability Distributions; Probability & Combinations
+1678|It has one mirror line and no turn symmetry.|Functions & Transformations
+1679|The number is 47.|Functions & Transformations
+1680|Raise 2 to the fifth and subtract 10.|Functions & Transformations
+1681|4 star 5 is 18.|Functions & Transformations
+1682|It turns from 60 to 120 degrees.|Polar Coordinates
+1683|6(t - 3)(t - 8) = 0.|Derivatives
+1684|The top three are 700, 350 and 175.|Number Theory
+1685|The base area 36 root 3 times 12.|Trigonometry
+1686|Any line through the center works.|Functions & Transformations
+1687|180 - 360/17.|Trigonometry
+1688|-1 = 12 + b.|Functions & Transformations
+1689|1 - r = 18/55.|Sequences & Series
+1690|Square 4/5.|Trigonometry
+1691|t = 4 or -2.|Parametric Equations; Quadratic Equations
+1692|Root of 85.|Trigonometry
+1693|Check the ends and critical points.|Derivatives
+1694|26 - 16.|Integrals
+1695|Root of 510.|Statistics
+1696|37 + 28 - 60.|Set Theory
+1697|Divide: 2x - 6 with a remainder.|Rational Functions; Polynomial Division
+1698|Replace x with -x.|Functions & Transformations
+1699|8 + 7 + ... + 1.|Probability & Combinations
+1700|An ellipse has eccentricity between 0 and 1.|Conic Sections
+1701|x becomes y + 4 and y becomes x - 4.|Functions & Transformations
+1702|-5 is between -6 and -4.|Limits & Continuity
+1703|60! has 14 fives and 40! has 9.|Number Theory; Probability & Combinations
+1704|9a - 108 = 0.|Vectors
+1705|It simplifies to (x - 6)/(x - 4).|Limits & Continuity; Rational Functions
+1706|It is an octagonal prism.|Graph Theory
+1707|d = 5.|Sequences & Series
+1708|8 - 4 x 5.|Limits & Continuity
+1709|3i - 5 - 7i + 9.|Complex Numbers
+1710|12 of 52.|Probability & Combinations
+1711|The bottom is 0 at 4/3 and -4/3, and 12/9 is 4/3.|Rational Functions
+1712|It is the y-intercept.|Statistics
+1713|Root of 63 squared - 61 squared.|Trigonometry
+1714|-1 over 3 going the other way.|Functions & Transformations
+1715|Integrate 3x squared + 4 - x^4.|Integrals
+1716|Flat and curving down.|Derivatives
+1717|108 pi over 6.75 pi.|Trigonometry
+1718|800 = 32 x 25.|Number Theory
+1719|Double the center and subtract.|Vectors
+1720|One more than the power.|Binomial Theorem
+1721|21 pi over 39 pi.|Trigonometry
+1722|4 out of 7 + 4.|Probability & Combinations
+1723|Multiply by 1 + 2i over 5.|Complex Numbers
+1724|12 / 1.5.|Trigonometry
+1725|Cancel x to get 29y = -17.|Linear Programming; Matrices
+1726|3/5 x 2/5 x 3/5.|Probability & Combinations
+1727|The perpendicular slope is 5/3.|Functions & Transformations
+1728|The radius is 16.|Conic Sections
+1729|12 / (5 x 6 x 7).|Integrals
+1730|It is on the positive real axis.|Complex Numbers
+1731|Use the law of cosines.|Trigonometry
+1732|60 = 4 x 15 and 285 = 19 x 15.|Number Theory
+1733|0.64 of the jar is 112.|Functions & Transformations
+1734|The second derivative is always 14.|Derivatives
+1735|30 + 5n = 56 + 8n.|Rational Functions
+1736|5 = 12 + b.|Functions & Transformations
+1737|Use the product rule.|Derivatives
+1738|The 5, y and x factors cancel.|Rational Functions
+1739|Multiply the sizes and add the angles, then take off 360.|Complex Numbers
+1740|8 x 7 pi/4.|Trigonometry
+1741|Put in x = -2.|Polynomial Division
+1742|67 + 71.|Number Theory
+1743|Heron's formula with s = 21.|Trigonometry
+1744|It is 5 units from 0.|Complex Numbers
+1745|Add the squares from 1 to 7.|Probability & Combinations; Sequences & Series
+1746|Root of 16 + 4.|Vectors
+1747|It is 2 x 6 - 3 x 6.|Limits & Continuity; Derivatives
+1748|y' is negative and y'' is positive.|Derivatives
+1749|The cone has radius 3 and slant height 6.|Trigonometry
+1750|x - 2 is 9 or -9.|Absolute Value & Inequalities
+1751|Divide: 4x + 5 with a remainder.|Rational Functions; Polynomial Division
+1752|4 x (3x - 7).|Functions & Transformations
+1753|The integral -24 over the width 3.|Integrals
+1754|Each base angle is 54.|Trigonometry
+1755|Count the sevens: 14 + 2.|Number Theory; Number Bases & Modular Arithmetic
+1756|g cannot be 0.|Functions & Transformations
+1757|n cubed - 16n is 112 less.|Polynomial Division
+1758|Each derivative multiplies by 4.|Derivatives
+1759|(-2i) to the 6th.|Complex Numbers
+1760|V - E + F = 2.|Graph Theory
+1761|45 pairs, less 18, plus the 2 lines.|Probability & Combinations
+1762|Angle CAD is 51, and the arc is double.|Trigonometry
+1763|0.3 / 0.7.|Probability & Combinations
+1764|"A implies not B" fails only when both are true.|Boolean Algebra & Logic Gates
+1765|The ratio is 4.|Sequences & Series
+1766|2 x 3 x 7.|Number Theory
+1767|Each side spans 10 degrees: 2 x 8 sin 5.|Trigonometry
+1768|12 - 5 + 0.|Vectors
+1769|75 is 3 x 25, and log 5 is 0.699.|Logarithms
+1770|40 - 3.|Trigonometry
+1771|500 of the 600 without security have no dog.|Probability & Combinations; Set Theory
+1772|Two one-to-one functions stay one-to-one.|Set Theory; Functions & Transformations
+1773|Square it, then multiply again.|Complex Numbers
+1774|25 + 9.|Complex Numbers
+1775|The squared gaps average 6.|Statistics
+1776|It reduces to -1 over x + 7.|Limits & Continuity
+1777|The sum is -8/3 and the product 2/3.|Quadratic Equations; Polynomial Division
+1778|4 cubed.|Logarithms
+1779|Use the cross product formula.|Vectors
+1780|12 of the 144 rolls.|Probability & Combinations
+1781|3 x 2 x 9.|Binomial Theorem
+1782|The bottom number must divide 6.|Polynomial Division
+1783|The sides differ by 3 and add to 14.|Quadratic Equations
+1784|Base 6 times height 7, halved.|Trigonometry
+1785|1 minus the chance all four differ, 55/96.|Probability & Combinations
+1786|Treat y as a constant.|Multivariable Calculus
+1787|(x + 9) squared + 25.|Quadratic Equations; Complex Numbers
+1788|The point must lie between 4 and 8.|Derivatives
+1789|1 - r = 21/65.|Sequences & Series
+1790|It is 180 - 31 degrees.|Polar Coordinates
+1791|Shift to the center, turn, and shift back.|Functions & Transformations
+1792|(-7, -6), then left 2.|Functions & Transformations
+1793|It is 4 pi - 8.|Trigonometry
+1794|6^4 = 1296 and 6^5 = 7776.|Logarithms
+1795|Use shells: 2 pi times the integral of x times y.|Integrals; Integration Techniques
+1796|It is (x - 4) squared/4 - (y + 3) squared/9 = 1.|Conic Sections
+1797|1 + 2 + 2 + 4/3.|Taylor & Maclaurin Series
+1798|6 - 2.|Integrals
+1799|The 70th term is 215, so 35 x 223.|Sequences & Series
+1800|Opposite angles add to 180.|Trigonometry
+1801|It is (1 - cos 1) / 3.|Integration Techniques; Integrals
+1802|13 can be made 12 ways.|Probability Distributions; Probability & Combinations
+1803|The largest is 888 and the smallest 252.|Number Theory
+1804|It makes a cone with radius 5 and height 6.|Trigonometry; Integrals
+1805|The side is 8 root 3.|Trigonometry
+1806|From (4, -3), go left 2 and down 4.|Functions & Transformations
+1807|14 choose 3.|Probability & Combinations
+1808|The fifth root -3, cubed.|Logarithms
+1809|Win two straight or 2 of 3.|Probability & Combinations
+1810|1200 + 216.|Number Theory
+1811|Integrate by parts.|Integration Techniques
+1812|162 pi + 270 pi.|Trigonometry
+1813|1 - 2 times -1/6.|Trigonometry
+1814|49 + 64.|Quadratic Equations
+1815|The slopes are -5/4 and 4/5.|Functions & Transformations
+1816|It factors into (x + 2)(x squared + 36).|Polynomial Division; Complex Numbers
+1817|The six roots are evenly spaced on a circle.|Complex Numbers
+1818|Divide: 2x - 6 with a remainder.|Rational Functions; Polynomial Division
+1819|Volume goes with radius squared.|Trigonometry
+1820|The slope is -9.5 over 11.5.|Derivatives
+1821|One-fourth percent is 1/400.|Number Theory
+1822|x = 48y / z squared.|Functions & Transformations
+1823|The ratio is -4/7.|Sequences & Series
+1824|105 pairs, less 31, plus the 3 lines.|Probability & Combinations
+1825|Put in x = 2.|Polynomial Division
+1826|The squared gaps average 14.|Statistics
+1827|14 x 13 / 2.|Probability & Combinations
+1828|It must stay below 9 + 6 x 5/3 = 19.|Derivatives
+1829|Root of 7 x 8.|Trigonometry
+1830|90! has 21 fives and 50! has 12.|Number Theory; Probability & Combinations
+1831|The top four are 1600, 800, 400 and 320.|Number Theory
+1832|The tangent line is 4x + 3y = 25.|Conic Sections; Derivatives
+1833|Use factors of 10 over factors of 6.|Polynomial Division
+1834|10 choose 3.|Combinatorics (Advanced); Probability & Combinations
+1835|It is e^x ln y = 2 x 1.|Multivariable Calculus
+1836|Square it, then multiply again.|Complex Numbers
+1837|Only 5, 10, 15 and 20 give a 5.|Number Theory
+1838|B can be 1 to 13.|Number Theory
+1839|Only the parallelogram looks the same after a half turn.|Functions & Transformations
+1840|The numbers are 4, 6 and 11.|Linear Programming
+1841|The diameter squared is 740.|Trigonometry
+1842|Mirror the positive zeros; -3 drops out.|Functions & Transformations; Absolute Value & Inequalities
+1843|Use shells: 2 pi times the integral of x times y.|Integrals; Integration Techniques
+1844|Add 1/4 + 1/16 + 1/64 and so on.|Probability Distributions; Sequences & Series
+1845|Root of 10 x root of 5.|Complex Numbers
+1846|Shift to the center, turn, and shift back.|Functions & Transformations
+1847|(3x squared + x cubed) times e to the x.|Derivatives
+1848|Use the cross product formula.|Vectors
+1849|52 teams lose 3 times and the winner up to 2.|Probability & Combinations
+1850|In base ten it is 46 x 23 = 1058.|Number Bases & Modular Arithmetic
+1851|An ellipse is a closed curve.|Conic Sections
+1852|The other digit must be 3.|Number Theory
+1853|Root of 9 + 1.|Vectors
+1854|Angles on the same leg add to 180.|Trigonometry
+1855|40 - 27.|Set Theory
+1856|x = -28/2.|Quadratic Equations; Derivatives
+1857|Complete both squares.|Conic Sections
+1858|The integral 98/3 over the width 8.|Integrals
+1859|It must be divisible by 210.|Number Theory
+1860|Divide: 3x + 9 with a remainder.|Rational Functions; Polynomial Division
+1861|3a - 48 = 0.|Vectors
+1862|21.7 squared is about 471.|Number Theory
+1863|Treat x as a constant.|Multivariable Calculus
+1864|3 pairs x 1/12 x 11/12.|Probability & Combinations
+1865|16 + 81.|Complex Numbers
+1866|Divide 3 by the sum of 1/20, 1/25 and 1/40.|Statistics
+1867|19 x 29.|Number Theory
+1868|Each side is root 130.|Trigonometry
+1869|It is largest when they meet at a right angle.|Trigonometry
+1870|n cubed - 16n is 96 less.|Polynomial Division
+1871|The sum of coefficients is the value at 1.|Polynomial Division
+1872|x = -4.|Quadratic Equations
+1873|The solids have 4, 6, 8, 12 or 20 vertices.|Graph Theory
+1874|Use the law of cosines.|Trigonometry
+1875|240k / 15.|Number Theory
+1876|It starts 3, 7.|Recurrence Relations; Sequences & Series
+1877|It is x squared - 4x - 21.|Derivatives
+1878|The radius is half the hypotenuse, root 26.|Trigonometry
+1879|3600 / 575.|Number Theory
+1880|16 x 17 x 33 / 6.|Sequences & Series
+1881|22 x 21.|Probability & Combinations
+1882|Win two straight or 2 of 3.|Probability & Combinations
+1883|The point must lie between 4 and 7.|Derivatives
+1884|It is x - 4 with a hole at x = 3.|Rational Functions
+1885|3 x 7 x 11.|Number Theory
+1886|Root of 13 x 25.|Trigonometry
+1887|1 / (1 + 36).|Derivatives
+1888|Use factors of 12 over factors of 8.|Polynomial Division
+1889|Turn 90 degrees from 337.5 to 67.5.|Trigonometry
+1890|The antiderivative is e^x (x squared + x + 4).|Integration Techniques
+1891|50% plus 34%.|Statistics; Probability Distributions
+1892|Find t from x, then check y and z.|Parametric Equations
+1893|14 - 6.|Polynomial Division
+1894|12 over root 45 x root 20.|Vectors
+1895|They must be multiples of 24.|Number Theory
+1896|(12 + 35 - 37) / 2.|Trigonometry
+1897|Treat x as a constant.|Multivariable Calculus
+1898|The values are about 7.7, 2.0, 0.7, then negative.|Logarithms
+1899|Root 2 gives a rational diagonal, but pi does not.|Number Theory; Proof Techniques
+1900|Multiply by 1 - 2i over 5.|Complex Numbers
+1901|From (-5, -4), go right 2 and up 6.|Functions & Transformations
+1902|The sum is -2 and the product 7/4.|Quadratic Equations; Polynomial Division
+1903|The closest gaps are 1 and 2.|Number Theory
+1904|The 60th term is 187, so 30 x 197.|Sequences & Series
+1905|8 - 6.|Integrals
+1906|Its square must be under 961 - 576.|Trigonometry
+1907|The fifth root -2, cubed.|Logarithms
+1908|15 x 12 / 2.|Trigonometry; Probability & Combinations
+1909|15 choose 3.|Probability & Combinations
+1910|It makes a cone with radius 6 and height 4.|Trigonometry; Integrals
+1911|The largest is 8778 and the smallest 2112.|Number Theory
+1912|89 + 97.|Number Theory
+1913|It is (1 - cos 16) / 4.|Integration Techniques; Integrals

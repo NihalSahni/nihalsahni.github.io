@@ -347,3 +347,1713 @@
 346|From the ground, the fast-moving muons' clocks run slow, so they live long enough to reach us.|Special Relativity
 347|Its thin leaves spread apart when they're charged.|Electrostatics
 348|A compressor squeezes gas to a higher pressure instead of making a vacuum. The others are all vacuum pumps.|Pressure
+349|Bigger pressure swings sound louder.|Sound
+350|This bending and spreading is diffraction.|Diffraction & Interference
+351|Leading zeros do not count, but the last zero does.|Dimensional Analysis
+352|Lightning is a giant electric spark.|Electrostatics
+353|A steady net force gives steady acceleration.|Newton's Laws
+354|Light goes about 30 centimeters, or one foot, in a nanosecond.|Light & Photons; Dimensional Analysis
+355|Mass is the amount of matter.|Newton's Laws
+356|The same turning rate at a bigger radius means more acceleration.|Circular Motion & Gravitation
+357|Normal body temperature is about 37 degrees Celsius.|Thermodynamics
+358|At the top the velocity is flat and along the circle.|Circular Motion & Gravitation; Projectile Motion
+359|This is inertia.|Newton's Laws
+360|A manometer measures gas pressure.|Pressure
+361|Speed is fixed, so higher frequency means shorter waves.|Waves; Sound
+362|One bar is 100,000 pascals.|Pressure; Dimensional Analysis
+363|Electrons give off light when they drop back down.|Bohr Model & Atomic Spectra
+364|500 divided by 20.|Waves
+365|Common hydrogen is just one proton.|Nuclear Physics
+366|Oxygen has 8 protons, and 15 minus 8 is 7.|Nuclear Physics
+367|The car's metal body is the return path.|Electric Circuits
+368|Braking accelerates opposite to the motion.|Kinematics; Vectors & Scalars
+369|200 coulombs divided by 0.5 second.|Electric Circuits
+370|These can all push current through a circuit.|Electric Circuits; Magnetism & Induction
+371|Estimating between points is interpolation.|Dimensional Analysis
+372|This is the same as 1 gram per cubic centimeter.|Dimensional Analysis; Buoyancy & Archimedes
+373|Earth bulges and its mass is uneven.|Gravitational Fields
+374|The period is 1 divided by the frequency.|Waves
+375|The armature is the coil that becomes a magnet.|Magnetism & Induction
+376|80 times 9.8.|Newton's Laws
+377|The length is the square root of 325, about 18.|Vectors & Scalars
+378|The overtones are 2 and 3 times 440.|Resonance & Standing Waves; Sound
+379|This is the Lorentz force.|Magnetism & Induction
+380|Moving objects shorten along their motion.|Special Relativity
+381|Current into a point equals current out.|Electric Circuits
+382|A coulomb is a unit of charge, not power.|Electric Power & Energy
+383|It stores charge on two plates.|Capacitors
+384|The farad is coulombs per volt.|Capacitors
+385|Volta used salt water.|Electric Circuits
+386|9 volts divided by 0.05 amp.|Electric Circuits
+387|Shorter wavelengths bend more.|Optics; Electromagnetic Spectrum
+388|Longer wavelengths bend the least.|Optics; Electromagnetic Spectrum
+389|7.48 gallons per cubic foot times 60.|Dimensional Analysis; Fluid Mechanics
+390|Waves add to a bigger height.|Waves; Diffraction & Interference
+391|This is Faraday's first law of electrolysis.|Electric Circuits
+392|He used water's freezing and boiling points.|Thermodynamics
+393|Acid gets weaker and less dense as the battery drains.|Electric Power & Energy
+394|Charge is only moved, never made or lost.|Electrostatics
+395|Half a wave fits in the pipe.|Resonance & Standing Waves; Sound
+396|The focal length is half the radius.|Optics
+397|1 amp for 14,400 seconds.|Electric Circuits
+398|50 F is 10 C, then add 273.|Thermodynamics
+399|How easily a material polarizes sets it.|Electrostatics; Capacitors
+400|Permittivity is in farads per meter.|Electrostatics; Capacitors
+401|Adding impurities is doping.|Electric Circuits; Modern Physics
+402|Arsenic adds an extra electron.|Modern Physics
+403|Two hydrogen molecules share the 4 units.|Electric Circuits
+404|110 x 15 gives 1,650 watts.|Electric Power & Energy
+405|They work as switches and amplifiers.|Electric Circuits
+406|The MOSFET is the common one.|Electric Circuits
+407|Force is proportional to each mass.|Circular Motion & Gravitation
+408|Silk pulls electrons off glass.|Electrostatics
+409|Shaking atoms get in the way of electrons.|Electric Circuits
+410|The bale ends 4 meters below, so m g h is negative.|Work, Energy & Power
+411|Bonds between atoms are electric.|Particle Physics
+412|Add about 0.6 meters per second per degree.|Sound
+413|Nuclei are about a femtometer across.|Nuclear Physics
+414|Half of 5 times 4 squared.|Kinematics
+415|Multiply by 3.6.|Dimensional Analysis; Kinematics
+416|This is the Faraday constant.|Electrostatics
+417|The magnetic force is at right angles to the field.|Magnetism & Induction
+418|A proton turns into a neutron.|Nuclear Physics
+419|Only very heavy nuclei release energy by splitting.|Nuclear Physics
+420|This is stimulated emission, used in lasers.|Light & Photons; Bohr Model & Atomic Spectra
+421|About 373, 600, 1,358 and a million kelvin.|Thermodynamics
+422|Superconductors push out magnetic fields.|Modern Physics; Magnetism & Induction
+423|Friction is 0.20 x 120 x 9.8.|Friction
+424|Light takes the fastest route.|Optics
+425|250 divided by 2.5.|Torque & Rotational Equilibrium; Work, Energy & Power
+426|Neutrinos have a tiny mass.|Particle Physics
+427|50 meters per second over 2.5 meters.|Rotational Motion; Circular Motion & Gravitation
+428|The force is 2 times kinetic energy over radius.|Circular Motion & Gravitation
+429|200 watts for 24 hours.|Electric Power & Energy
+430|These are visible lines from hydrogen.|Bohr Model & Atomic Spectra
+431|Only the weak force changes quark type.|Particle Physics
+432|A vacuum has an index of exactly 1.|Optics
+433|100 x 3 x cos 45 is about 212.|Work, Energy & Power
+434|Cathode ray tubes showed the particles.|Modern Physics
+435|I = 2/5 m r squared.|Rotational Motion
+436|Coulomb used a torsion balance.|Electrostatics
+437|X-rays pass through most and alpha the least.|Nuclear Physics; Electromagnetic Spectrum
+438|Uranium decays end at stable lead.|Nuclear Physics
+439|1.6 minus half of 1.63.|Projectile Motion; Kinematics
+440|Alpha particles bounced off a dense center.|Modern Physics; Nuclear Physics
+441|Quarks are always bound together.|Particle Physics
+442|It stores charge like a capacitor.|Capacitors; Electrostatics
+443|Power is 8 squared times 20, for 300 seconds.|Electric Power & Energy
+444|The collider uses protons, not electrons.|Particle Physics
+445|This is the Higgs field.|Particle Physics
+446|Bigger nuclei here hold more total binding energy.|Nuclear Physics
+447|It is measured by experiment.|Gravitational Fields
+448|One slit first makes the light coherent.|Diffraction & Interference
+449|Some turned into other types along the way.|Particle Physics
+450|One f-stop smaller halves the light.|Optics
+451|Spin tells which way the electron's own angular momentum points.|Modern Physics
+452|Muons have spin one half like electrons.|Particle Physics
+453|Both mostly give off alpha particles.|Nuclear Physics
+454|Wilson invented the cloud chamber.|Particle Physics
+455|Equal temperature is the only requirement.|Thermodynamics
+456|0.25 kg x 1 x 50 degrees.|Heat & Specific Heat Capacity
+457|65 minus the average of 70 and 30.|Heat & Specific Heat Capacity
+458|Only certain energy jumps are possible.|Bohr Model & Atomic Spectra
+459|A changing magnetic field makes an electric field.|Magnetic Flux & Faraday's Law
+460|A neutron turns into a proton.|Nuclear Physics
+461|The sign of the Hall voltage does tell the charge.|Magnetism & Induction
+462|This is the Rydberg constant.|Bohr Model & Atomic Spectra
+463|G times 100 divided by 100.|Gravitational Fields
+464|Uranium decay keeps making new radium.|Nuclear Physics
+465|The tracers decay within hours.|Nuclear Physics
+466|Quarks feel all four forces.|Particle Physics
+467|The Tevatron at Fermilab made top quarks.|Particle Physics
+468|Speed is the square root of stiffness over density.|Sound
+469|The decay gives an electron and an antineutrino.|Particle Physics; Nuclear Physics
+470|The Higgs was found in 2012.|Particle Physics
+471|Fusion energy leaves as light and neutrinos.|Nuclear Physics
+472|Escape velocity does not depend on the object's mass.|Gravitational Fields
+473|F = qvB.|Magnetism & Induction
+474|50 divided by 25 doubles g.|Gravitational Fields
+475|Wavelength equals h over momentum.|Light & Photons; Modern Physics
+476|At terminal speed drag equals weight.|Newton's Laws
+477|Constant velocity means zero net force.|Newton's Laws
+478|5 times the change of 17 meters per second.|Momentum & Impulse
+479|Its eastward part of 100 cancels the wind.|Vectors & Scalars
+480|Light slows in glass with the same frequency.|Optics; Waves
+481|The stick's weight acts 10 cm right, so hang 10 cm left.|Torque & Rotational Equilibrium
+482|Gravity grows 16 times, so each charge grows 4 times.|Electrostatics; Gravitational Fields
+483|300 meters plus 75 meters.|Kinematics
+484|Resistance grows with resistivity and length.|Electric Circuits
+485|The coil blocks current at first, then acts like a wire.|RC & LR Circuits
+486|Precession slows when spin is faster.|Angular Momentum Conservation
+487|Field is 12 / 0.02, times the charge.|Electrostatics
+488|sin 60 divided by sin 30.|Optics
+489|Speed goes as 1 over the square root of distance.|Circular Motion & Gravitation
+490|Square root of 20 over 5.|Simple Harmonic Motion
+491|The voltage is divided by 5.|Capacitors
+492|The radius depends on momentum, charge and field only.|Magnetism & Induction
+493|B = 2 x 10^-7 x current / distance.|Magnetism & Induction
+494|F = BIL sin 30.|Magnetism & Induction
+495|The point is twice as far from the larger charge.|Electrostatics
+496|Buoyancy becomes three times the weight.|Buoyancy & Archimedes
+497|Acceleration is 2.5 for 3 seconds.|Newton's Laws; Kinematics
+498|Still speeding up, so weight is bigger than drag.|Newton's Laws; Fluid Mechanics
+499|sin of the critical angle is 1 / 1.4.|Optics
+500|Both forces point down, 600 newtons on 50 kg.|Circular Motion & Gravitation
+501|Doubling the period means one quarter the gravity.|Simple Harmonic Motion
+502|Intensity goes as 1 over distance squared.|Sound
+503|Density is tension over speed squared.|Waves
+504|The smallest parallel resistor dominates.|Electric Circuits
+505|It falls for 6 seconds.|Projectile Motion; Kinematics
+506|Inside a conductor the field is zero.|Electrostatics
+507|The magnetic push is west, so the electric push must be east.|Magnetism & Induction
+508|Half of 2,000 times 27.8 squared.|Work, Energy & Power
+509|The wave goes along E cross B.|Electromagnetic Spectrum
+510|One third divided by one half squared.|Gravitational Fields
+511|3 divided by 2.5.|Optics
+512|v = omega times the square root of A squared minus x squared.|Simple Harmonic Motion
+513|Outside the focal point the image is real and flipped.|Optics
+514|About 4.45 newtons per pound.|Newton's Laws; Dimensional Analysis
+515|It acts like a longer pendulum.|Simple Harmonic Motion
+516|5 volts over 0.1 amp.|Electric Circuits
+517|Less inertia swings faster.|Simple Harmonic Motion; Rotational Motion
+518|A tenth submerged means a tenth of water's density.|Buoyancy & Archimedes
+519|RC is a time constant.|RC & LR Circuits; Dimensional Analysis
+520|All light has the same speed in vacuum.|Electromagnetic Spectrum
+521|Each piece is a projectile.|Projectile Motion
+522|Energy drops from 18,000 to 6,000 joules.|Momentum & Impulse
+523|A moving box feels kinetic friction.|Friction
+524|Each has 1,200 microcoulombs of charge.|Capacitors
+525|The steeper rope carries more of the load.|Torque & Rotational Equilibrium; Vectors & Scalars
+526|Inside, E = kQr over R cubed.|Electrostatics
+527|The Sun is at a focus, not the center.|Circular Motion & Gravitation
+528|Speed is E divided by B.|Magnetism & Induction
+529|Half the force moves half as far.|Work, Energy & Power
+530|120 minus 80.|Kinematics; Projectile Motion
+531|The solid sphere has the least rotational inertia.|Rotational Motion
+532|-13.6 divided by 3 squared.|Bohr Model & Atomic Spectra
+533|With no change in index there is no reflection or bending.|Optics
+534|Gravity keeps angular momentum and energy fixed.|Angular Momentum Conservation; Circular Motion & Gravitation
+535|Reflecting off a denser medium flips the wave.|Optics; Waves
+536|6 + 12 - 5.|Work, Energy & Power; Vectors & Scalars
+537|The field inside is the same everywhere.|Magnetism & Induction
+538|1,500 x 340 / 310.|Doppler Effect
+539|Closer wires pull harder.|Magnetism & Induction
+540|One sixteenth the area means 16 times the speed.|Fluid Mechanics
+541|The shock cone trails behind the plane.|Sound; Doppler Effect
+542|Shrinking makes it spin faster.|Angular Momentum Conservation
+543|The total resistance is 10 ohms.|Electric Circuits
+544|RMS matches the average heating power.|Electric Power & Energy
+545|Maxwell predicted it.|Electromagnetic Spectrum
+546|Planets move fastest when closest.|Circular Motion & Gravitation
+547|Only a water-rich mix is denser than ice.|Buoyancy & Archimedes
+548|It sets the limit for telling two points apart.|Diffraction & Interference; Optics
+549|1 divided by 1.6 x 10^-19.|Electrostatics
+550|The bob drops L (1 - cos theta).|Simple Harmonic Motion; Work, Energy & Power
+551|The heat goes into changing phase.|Heat & Specific Heat Capacity
+552|Energy over Planck's constant gives frequency.|Light & Photons
+553|Momentum stays at 40 to the left.|Momentum & Impulse
+554|Like charges push apart, so the outside work is negative.|Electrostatics
+555|The current is 0.05 amp through 20 ohms.|Electric Circuits
+556|Real depth is apparent depth times the index.|Optics
+557|Fields cancel but potentials add.|Electrostatics
+558|Ten times the faintest sound is 10 decibels.|Sound
+559|Position and momentum cannot both be exact.|Modern Physics
+560|This happens at amplitude over root 2.|Simple Harmonic Motion
+561|Frequency stays the same while the wave slows.|Optics; Waves
+562|Wavelength = hc divided by energy.|Light & Photons
+563|A photon never has rest mass.|Light & Photons; Special Relativity
+564|h divided by m v.|Modern Physics
+565|10 millinewtons over a centimeter is 1 newton over a meter.|Magnetism & Induction; Dimensional Analysis
+566|Earth's spin pushes it slightly sideways over 200 seconds.|Circular Motion & Gravitation
+567|A dynamo turns motion into electricity.|Magnetic Flux & Faraday's Law
+568|Slope length of 44.7 over height of 20.|Work, Energy & Power
+569|30 across and 40 down make 50.|Projectile Motion
+570|Find the charge on the wires, then their attraction.|Electrostatics; Capacitors
+571|Frequency grows with the field, so triple it.|Nuclear Physics; Magnetism & Induction
+572|The speed must rise from about 7.7 to 10.6 kilometers per second.|Circular Motion & Gravitation
+573|Losing an electron is ionization.|Modern Physics
+574|P V times the natural log of 10.|Thermodynamics
+575|Mass times velocity is momentum.|Momentum & Impulse
+576|One kilogram is about 2.2 pounds.|Dimensional Analysis
+577|Bigger amplitude sounds louder.|Sound
+578|Frequency sets pitch.|Sound
+579|Meter, kilogram and second.|Dimensional Analysis
+580|One square meter is a million square millimeters.|Dimensional Analysis
+581|Waves in matter are mechanical.|Waves
+582|Polarization shows light is a wave.|Optics
+583|Series resistances add.|Electric Circuits
+584|Almost all carbon is carbon-12.|Nuclear Physics
+585|The outer wheels go farther in the same time.|Rotational Motion; Circular Motion & Gravitation
+586|8 times 9.5.|Kinematics
+587|A newton meter is a joule.|Work, Energy & Power; Dimensional Analysis
+588|40 teeth divided by 10.|Torque & Rotational Equilibrium
+589|The right hand rule points north.|Rotational Motion; Vectors & Scalars
+590|Fired straight up, it has no sideways speed.|Projectile Motion
+591|45 degrees gives the longest range.|Projectile Motion
+592|60 seconds over 20 drops.|Waves
+593|A volt per amp is an ohm.|Electric Circuits
+594|3,600 divided by 240.|Electric Power & Energy
+595|They always match only if velocity never changes.|Kinematics
+596|Tension equals one team's total pull.|Newton's Laws
+597|Velocity has size and direction.|Vectors & Scalars
+598|Beyond the elastic limit the law fails.|Simple Harmonic Motion
+599|Red bends the least.|Optics; Electromagnetic Spectrum
+600|The first overtone is the second harmonic.|Resonance & Standing Waves
+601|Energy goes as speed squared.|Work, Energy & Power
+602|25 newtons times 5 meters.|Work, Energy & Power
+603|Cyan is blue and green, so adding red gives white.|Light & Photons
+604|240 divided by 24.|Electric Circuits
+605|283 K is about 10 C, or 50 F.|Thermodynamics
+606|The shortest wavelength resolves best.|Optics; Diffraction & Interference
+607|600 joules at 200 watts.|Work, Energy & Power
+608|Mild steel is an alloy, not a composite.|Thermal Expansion
+609|25,000 minus 3,000.|Torque & Rotational Equilibrium
+610|Copper stretches easily.|Thermal Expansion
+611|Ductile materials stretch a lot before breaking.|Thermal Expansion
+612|Transistors replaced tubes.|Electric Circuits
+613|Uranium has many isotopes.|Nuclear Physics
+614|Roman numeral I means a neutral atom.|Bohr Model & Atomic Spectra
+615|1,400 pounds over 200 square inches.|Pressure
+616|A ray through the center goes straight.|Optics
+617|A voltage reading with no load does not show remaining life.|Electric Circuits
+618|Wavelets explain reflection and refraction.|Optics; Waves
+619|Different expansion rates cause stress.|Thermal Expansion
+620|30 decibels is three factors of 10.|Sound
+621|4 times 9.8.|Newton's Laws
+622|Thorium oxide glows brightly when hot.|Light & Photons
+623|0.030 times 56.|Momentum & Impulse
+624|Speed is the square root of stiffness over inertia.|Sound; Waves
+625|343 divided by 880.|Sound
+626|n = c over v.|Optics
+627|600 divided by 1.25.|Optics
+628|20 divided by 4 is 5.|Electric Circuits
+629|5,000 times (10 + 6).|Newton's Laws
+630|One joule over 60 seconds.|Work, Energy & Power
+631|100 times 15.|Momentum & Impulse
+632|Matching vibrations build each other up.|Resonance & Standing Waves
+633|500 x 0.750 x 25.|Heat & Specific Heat Capacity
+634|500 divided by 10.|Newton's Laws
+635|3 x 10^8 divided by 1.55.|Optics
+636|Longer wavelengths bend more in a grating.|Diffraction & Interference
+637|300 times sin 45.|Friction; Vectors & Scalars
+638|It uses the index of refraction.|Optics
+639|3 x 10^8 divided by 500 nanometers.|Electromagnetic Spectrum
+640|One third the charge gives one ninth the energy.|Capacitors
+641|About 347 meters per second for 5 seconds.|Sound
+642|Charge in equals charge out.|Electric Circuits
+643|60 x 10^-6 times 8.|Electrostatics
+644|Interference shows light is a wave.|Diffraction & Interference
+645|Gravity is weakest high up and strongest at the pole.|Gravitational Fields
+646|50 divided by 80.|Friction
+647|0.10 times 580 newtons.|Friction
+648|A sharp tip makes a very strong field.|Electrostatics
+649|20,000 joules times cos 45.|Work, Energy & Power
+650|Rutherford studied this scattering.|Modern Physics
+651|150 x 25 divided by 2 seconds.|Momentum & Impulse
+652|Radar senses motion with radio waves.|Doppler Effect; Electromagnetic Spectrum
+653|The echo shift is 2 x (1 m/s over the speed of light) x 10.5 gigahertz.|Doppler Effect
+654|Square root of 2 x 2 / 9.8.|Kinematics; Projectile Motion
+655|20 times 0.6.|Projectile Motion
+656|1 atmosphere of air plus 2 from the water.|Pressure
+657|f = 1 / (2 pi square root of LC).|RC & LR Circuits; Resonance & Standing Waves
+658|Calcium and sodium make strong lines.|Bohr Model & Atomic Spectra
+659|It is about 2.7 kelvin.|Electromagnetic Spectrum
+660|This is nuclear magnetic resonance.|Nuclear Physics; Magnetism & Induction
+661|Scattering with no energy change is Thomson scattering.|Light & Photons
+662|Weak red cones make some reds and greens look alike.|Light & Photons; Optics
+663|Two times two.|Torque & Rotational Equilibrium
+664|Elastic behavior is the straight part of the curve.|Simple Harmonic Motion; Thermal Expansion
+665|A rounded corner spreads the stress.|Torque & Rotational Equilibrium
+666|Phosphorus adds an extra electron.|Modern Physics
+667|The voltage drops 100 times, so turns do too.|Magnetic Flux & Faraday's Law
+668|Dark matter plus normal matter is about 27 percent.|Modern Physics
+669|Water polarizes far more than the others.|Capacitors
+670|360 divided by 1.8 meters.|Resonance & Standing Waves
+671|Only about 5 percent is normal matter.|Modern Physics
+672|Brighter light means more photons.|Light & Photons
+673|Quarks are never found alone.|Particle Physics
+674|60 seconds over 100 turns.|Circular Motion & Gravitation
+675|Half of 3 times 89.|Work, Energy & Power
+676|Gluons carry the strong force.|Particle Physics
+677|This is the uncertainty principle.|Modern Physics
+678|Bouncing back showed a tiny dense nucleus.|Modern Physics; Nuclear Physics
+679|Zinc sulfide flashes when hit.|Nuclear Physics
+680|U-235 is the one that splits with slow neutrons.|Nuclear Physics
+681|Force carriers are bosons.|Particle Physics
+682|The gray measures absorbed dose.|Nuclear Physics
+683|A convex mirror has a negative focal length of half the radius.|Optics
+684|The reaction makes oxygen-17 and a proton.|Nuclear Physics
+685|3 meters per second over 1 meter.|Rotational Motion
+686|1,100 kg of water, less 100 for the boat, over 50.|Buoyancy & Archimedes
+687|It could make a super lens.|Optics
+688|Diffraction shows spacing, not what impurities there are.|Diffraction & Interference
+689|Stress is small near a support and in the middle depth.|Torque & Rotational Equilibrium
+690|7.5 percent of 10 meters.|Thermal Expansion
+691|It uses electron spin in electronics.|Modern Physics
+692|Electric fields push the particles.|Particle Physics
+693|A straight path loses less energy to radiation.|Particle Physics
+694|Multiply 262 by 2 and by 3.|Resonance & Standing Waves
+695|Small round things spin fastest and rings roll slowest.|Rotational Motion
+696|Penzias and Wilson used a horn antenna.|Electromagnetic Spectrum
+697|The bullet cluster shows mass apart from the gas.|Gravitational Fields; Modern Physics
+698|West errors are added.|Vectors & Scalars
+699|Fast particles have very short wavelengths.|Particle Physics
+700|Hadrons are made of quarks.|Particle Physics
+701|These three merge first at high energy.|Particle Physics
+702|This is the anthropic principle.|Modern Physics
+703|9,800 joules in 10 seconds.|Work, Energy & Power
+704|Net 9.8 newtons over 3 kilograms.|Newton's Laws
+705|Without enough gravity it never stops expanding.|Gravitational Fields; Modern Physics
+706|Free electrons scattered the light.|Light & Photons
+707|Electrons do not feel the strong force.|Particle Physics
+708|Speed is the square root of 2 x 9.8 x 0.5.|Work, Energy & Power
+709|Paired electrons carry the current.|Modern Physics
+710|Lasers have a start threshold, not a turn-off one.|Light & Photons
+711|Blue plus yellow looks white.|Light & Photons
+712|E = rho r over 3 epsilon.|Electrostatics
+713|This is the cosmological constant.|Modern Physics
+714|A photon is not a lepton.|Particle Physics
+715|It ends where it began.|Kinematics; Vectors & Scalars
+716|Displacement is a vector.|Vectors & Scalars
+717|A slinky bends and stretches.|Rotational Motion
+718|Radio and TV use radio waves, while P waves are sound-like.|Electromagnetic Spectrum
+719|Friction lets the road push the car.|Friction; Newton's Laws
+720|Air resistance is drag.|Friction; Fluid Mechanics
+721|Alternating and direct.|Electric Circuits
+722|A turning magnet induces current that switches direction.|Magnetic Flux & Faraday's Law
+723|Square root of 2 x 51 / 9.8.|Kinematics
+724|Gravity changes the vertical speed.|Projectile Motion
+725|Speed keeps growing with time.|Kinematics
+726|Light acts as both particle and wave.|Light & Photons
+727|Gamma rays have the highest frequency.|Electromagnetic Spectrum
+728|This is supersymmetry.|Particle Physics
+729|It helps those three strengths meet.|Particle Physics
+730|A wavelength runs between matching points.|Waves
+731|Yellow has the lowest frequency of these.|Electromagnetic Spectrum
+732|Weight is mass times g.|Gravitational Fields
+733|The potatoes do not bounce.|Momentum & Impulse
+734|A straight line is the shortest.|Kinematics; Vectors & Scalars
+735|The 3 and 4 make 5.|Vectors & Scalars
+736|It depends on charge and velocity.|Magnetism & Induction
+737|1 amp for 10,800 seconds.|Electric Circuits
+738|Approaching sources sound higher.|Doppler Effect
+739|This is string theory.|Particle Physics
+740|Fission splits big nuclei.|Nuclear Physics
+741|Fusion fuel like deuterium is plentiful.|Nuclear Physics
+742|A milligram is a thousandth of a gram.|Dimensional Analysis
+743|Acceleration is the change in speed each second.|Kinematics
+744|A denser liquid gives more buoyancy.|Buoyancy & Archimedes
+745|Pressure depends only on depth.|Pressure; Fluid Mechanics
+746|A coil around a core makes an electromagnet.|Magnetism & Induction
+747|10 squared over 1.|Electric Power & Energy
+748|Sticking together is perfectly inelastic.|Momentum & Impulse
+749|Kinetic energy is lost in many collisions.|Momentum & Impulse
+750|18 inches of effort arm over 6 inches.|Torque & Rotational Equilibrium
+751|2 pi times 1 divided by 0.25.|Work, Energy & Power
+752|Each half gets its own north and south poles.|Magnetism & Induction
+753|Force grows with how far it is stretched.|Simple Harmonic Motion
+754|Half of the final 8.|Kinematics
+755|Steam under the drop holds it up.|Heat & Specific Heat Capacity
+756|45 degrees gives the longest range.|Projectile Motion
+757|It lands with its starting vertical speed of 30 x sin 30.|Projectile Motion
+758|Forces between two things are equal and opposite.|Newton's Laws
+759|Same force on less mass means more acceleration.|Newton's Laws
+760|Both reach the same speed, so energy follows mass.|Work, Energy & Power
+761|Momentum is conserved in a collision.|Momentum & Impulse
+762|Any turn would make displacement shorter.|Kinematics
+763|Centripetal acceleration points inward.|Circular Motion & Gravitation
+764|This gives the most capacitance and the most voltage.|Capacitors
+765|4 x 3 microfarads and 1.5 x 2 volts.|Capacitors; Electric Circuits
+766|The lighter car gets the bigger change in velocity.|Momentum & Impulse
+767|The column of liquid pushes back equally.|Pressure; Fluid Mechanics
+768|Hot air bends light by a different amount.|Optics
+769|Static friction builds up, then drops to kinetic friction.|Friction
+770|Two equal resistors in parallel halve.|Electric Circuits
+771|3,300 watts less 1,900 leaves 1,400.|Electric Power & Energy
+772|The positron is the anti-electron.|Particle Physics
+773|Dark matter and dark energy make most of it.|Modern Physics
+774|These are particle accelerators.|Particle Physics
+775|Force goes as 1 over distance squared.|Electrostatics
+776|This is the uncertainty principle.|Modern Physics
+777|Energy and time have the same kind of limit.|Modern Physics
+778|Aluminum is not ferromagnetic.|Magnetism & Induction
+779|The field pushes on current in the wire coil.|Magnetism & Induction
+780|Iron, cobalt and nickel are the common magnetic metals.|Magnetism & Induction
+781|The field grows with the number of turns.|Magnetism & Induction
+782|Forces balance, so speed stops changing.|Newton's Laws; Fluid Mechanics
+783|Gravity alone gives at most 9.8 meters per second after 1 second.|Kinematics
+784|This is the skin effect.|Electric Circuits
+785|Transformers change voltage.|Magnetic Flux & Faraday's Law
+786|Light pushing on things is radiation pressure.|Light & Photons
+787|A critical reactor keeps its own chain reaction going.|Nuclear Physics
+788|It turns heat into work.|Thermodynamics
+789|20 kilocalories is about 84,000 joules.|Thermodynamics
+790|The missing mass became binding energy.|Nuclear Physics
+791|Momentum of 76.2 minus the boy's 68.2.|Momentum & Impulse
+792|Positive nuclei repel each other.|Nuclear Physics
+793|The core is about 27 million degrees.|Nuclear Physics
+794|One electron gains this much across one volt.|Electric Power & Energy
+795|This is the Large Hadron Collider.|Particle Physics
+796|The beat rate is the difference.|Sound
+797|Harmonics are 2 and 3 times 70.|Resonance & Standing Waves
+798|Escape velocity depends on the planet's mass and radius.|Gravitational Fields
+799|Every charge adds to the field, inside or outside.|Electrostatics
+800|Each bulb gets less voltage in series.|Electric Circuits
+801|10 squared times 20.|Electric Power & Energy
+802|Waves out of step cancel.|Diffraction & Interference
+803|A smaller index contrast spreads the colors less.|Optics
+804|100 newtons times 2 meters.|Torque & Rotational Equilibrium
+805|The curve carries the load down as squeezing forces.|Torque & Rotational Equilibrium
+806|Mapping electrons does not probe strings.|Particle Physics
+807|20 kilograms a second times 400 meters per second.|Momentum & Impulse
+808|14,000 divided by 2,100.|Momentum & Impulse
+809|The water holds much more heat than the iron.|Heat & Specific Heat Capacity
+810|Power is how fast work is done.|Work, Energy & Power
+811|36 minus 2 x 9.8 x 0.68, then square root.|Kinematics; Projectile Motion
+812|Totally inelastic means they stick.|Momentum & Impulse
+813|This is angular velocity.|Rotational Motion
+814|Its mass sits farther from the axis.|Rotational Motion
+815|All three of these are vectors.|Vectors & Scalars
+816|Pitch and tone color affect how loud it seems.|Sound
+817|164 divided by 65 x 9.8.|Friction
+818|A unit mix-up sent it too low.|Dimensional Analysis
+819|Friction removes 60 of the 900 joules.|Work, Energy & Power; Friction
+820|26 divided by 14.7.|Pressure; Dimensional Analysis
+821|More weight presses from above while less mass is below.|Gravitational Fields; Pressure
+822|Laser cooling leads to ultracold physics.|Light & Photons; Modern Physics
+823|Half speed time needs a factor of 2, at 0.87 c.|Special Relativity
+824|Speed keeps rising, so the slope does too.|Kinematics
+825|Shrinking 25 times means 25 times farther than 2.1.|Optics
+826|Ideal collisions bounce with no loss.|Thermodynamics
+827|2 x 10 divided by 5 squared.|Kinematics
+828|The electric and magnetic pushes can cancel.|Magnetism & Induction
+829|120 squared over 100.|Electric Power & Energy
+830|Beta minus is an electron and beta plus a positron.|Nuclear Physics
+831|Four times the area gives a quarter of the resistance.|Electric Circuits
+832|20 minus 10 x 2.5.|Kinematics
+833|3 x 10^8 divided by 6 x 10^14.|Electromagnetic Spectrum
+834|Fluid swirls fastest near the middle, so pressure is higher outside.|Fluid Mechanics
+835|1 newton over pi square meters.|Pressure
+836|Stepping on the cord does not change the circuit.|Electric Circuits
+837|600 divided by 120.|Electric Power & Energy
+838|The net 3.2 newtons acts over 10 meters.|Work, Energy & Power
+839|60 divided by 196.|Friction
+840|The proton becomes a neutron and sends out a neutrino.|Nuclear Physics; Particle Physics
+841|The slope 4 - 2t changes sign at 2 seconds.|Kinematics
+842|Equilibrium means no acceleration.|Newton's Laws
+843|The force is at right angles to the motion.|Work, Energy & Power; Circular Motion & Gravitation
+844|Parallel connection adds current.|Electric Circuits
+845|20 divided by 5,000.|Electric Circuits
+846|Square root of 2 x 197 / 9.8.|Kinematics
+847|Half of 10 times 2 squared.|Capacitors
+848|This is the work function.|Light & Photons
+849|Fast moving air lowers pressure and lifts dirt.|Fluid Mechanics
+850|No magnetic force acts along the field.|Magnetism & Induction
+851|80 x 5 divided by 100.|Momentum & Impulse
+852|Four times the distance gives one sixteenth.|Electrostatics
+853|That radius is inside the metal shell.|Electrostatics
+854|All three have been suggested.|Particle Physics; Modern Physics
+855|3 x 10^8 divided by 1,410,000.|Electromagnetic Spectrum
+856|Gluons carry the strong force.|Particle Physics
+857|Each holds 25 microcoulombs.|Capacitors
+858|Bosons can share one state.|Particle Physics; Modern Physics
+859|1.35 watt hours cost 1.49 dollars.|Electric Power & Energy
+860|290 kelvin times 3.|Thermodynamics
+861|The first group mixes different units.|Dimensional Analysis
+862|Antimatter has positive mass.|Particle Physics; Gravitational Fields
+863|The distance from the center is 10 centimeters.|Electrostatics
+864|Bending makes the fish look shallower than it is.|Optics
+865|Square root of 2 x 10 x 50,000.|Kinematics
+866|It stops for an instant while gravity still pulls down.|Kinematics; Projectile Motion
+867|20 decibels is a factor of 100.|Sound
+868|30 newtons over 10 meters.|Work, Energy & Power
+869|200 divided by 490.|Friction
+870|It displaces 0.4 cubic meter of water.|Buoyancy & Archimedes
+871|They move at nearly the same speed, so the shift is tiny.|Doppler Effect
+872|These are hadrons.|Particle Physics
+873|2 pi times the square root of 1/16.|Simple Harmonic Motion
+874|2 coulombs times 100 volts.|Electrostatics
+875|Weight each x position by its mass.|Torque & Rotational Equilibrium
+876|Inside a long solenoid the field is uniform.|Magnetism & Induction
+877|Momentum is not energy, and resting objects can have potential energy.|Momentum & Impulse; Work, Energy & Power
+878|0.1 x 9.8 x the 0.5 meter lost.|Work, Energy & Power
+879|1,600 joules less 800 lost leaves 800.|Work, Energy & Power
+880|Each material responds differently to a magnet.|Magnetism & Induction
+881|Half of 32 times 0.1 squared.|Simple Harmonic Motion; Work, Energy & Power
+882|Capacitance halves at the same voltage.|Capacitors
+883|7 divided by 0.08 x 9.8.|Friction; Kinematics
+884|Energy goes as the nuclear charge squared.|Bohr Model & Atomic Spectra
+885|1,200 kg of water, less the boat, over 60.|Buoyancy & Archimedes
+886|It drops about 0.19 meters.|Simple Harmonic Motion; Work, Energy & Power
+887|Square root of 2 x 1.25 / 10.|Projectile Motion
+888|This is a phasor.|Waves; Vectors & Scalars
+889|The small piston moves 10 times farther, so force grows 10 times.|Fluid Mechanics; Work, Energy & Power
+890|Both need 50 joules.|Work, Energy & Power
+891|16 meters plus 8 meters.|Kinematics
+892|The area is 50 times bigger.|Fluid Mechanics; Pressure
+893|9 squared over 0.81.|Circular Motion & Gravitation
+894|A transistor is NPN or PNP.|Electric Circuits
+895|0.10 x current x 1 meter equals 0.5 newton.|Magnetism & Induction
+896|A force along the rim gives the most torque.|Torque & Rotational Equilibrium
+897|Each molecule delivers twice its momentum.|Pressure; Thermodynamics
+898|Electron charge is the same everywhere.|Electrostatics
+899|4.8 x 860 x 210.|Heat & Specific Heat Capacity
+900|A side part would make charges move until it vanished.|Electrostatics
+901|100 squared times sin 60 over 10.|Projectile Motion
+902|1,000 newtons times 20 meters.|Work, Energy & Power
+903|At constant velocity she presses with her weight.|Newton's Laws
+904|Constant pressure is isobaric.|Thermodynamics
+905|1,000 x 9.8 x 2.|Pressure; Fluid Mechanics
+906|6 joules over 2 volts.|Electrostatics
+907|The fall plus the sound takes 3 seconds.|Kinematics; Sound
+908|500 joules in 20 seconds.|Work, Energy & Power
+909|3.5 amps for 30 seconds.|Electric Circuits
+910|Double the wavelength needs double the spacing.|Diffraction & Interference
+911|The block gets 2 meters per second and rises.|Momentum & Impulse; Work, Energy & Power
+912|The distances must be in the ratio 1 to 2.|Electrostatics
+913|Add air, water and oil pressures.|Pressure; Fluid Mechanics
+914|Lasers slow the atoms and magnets hold them.|Light & Photons; Modern Physics
+915|Aluminum and water meet in between.|Heat & Specific Heat Capacity
+916|The strong force is stronger at short range.|Nuclear Physics
+917|200 x the change in flux over 8 seconds.|Magnetic Flux & Faraday's Law
+918|Hot resistance is 400, so cold is 40.|Electric Power & Energy
+919|Image and object sizes match their distances.|Optics
+920|Same direction currents attract.|Magnetism & Induction
+921|Mass times speed times radius.|Angular Momentum Conservation
+922|This is the commutator.|Magnetism & Induction
+923|Solve T = 2 pi square root of m over k.|Simple Harmonic Motion
+924|At the same spin rate force follows radius.|Rotational Motion; Circular Motion & Gravitation
+925|0.5 x 10 x 1.5.|Work, Energy & Power
+926|Beats equal the frequency difference.|Sound
+927|The spring still pulls up 5mg just after the cut.|Newton's Laws
+928|150 volts at 15 milliamps needs about 10,000 ohms.|Electric Circuits
+929|700 squared over 49.|Circular Motion & Gravitation
+930|This is pair production.|Particle Physics; Light & Photons
+931|About 35 cubic meters of air weigh 420 newtons.|Pressure; Dimensional Analysis
+932|Period is the circle length over speed.|Circular Motion & Gravitation
+933|Its density works out to 8,000.|Buoyancy & Archimedes
+934|Speed is the square root of 2 x 10 x 20.|Work, Energy & Power
+935|Use 2 x 10^-7 x I / r and the right hand rule.|Magnetism & Induction
+936|Opposite charges attract.|Electrostatics
+937|The pendulum must be slightly shorter.|Simple Harmonic Motion
+938|Only constant velocity has no acceleration.|Newton's Laws
+939|0.2 x 0.094 x 80.|Heat & Specific Heat Capacity
+940|A neutron is three quarks.|Particle Physics
+941|40 newtons over 0.50 meters.|Work, Energy & Power
+942|Nothing can leave or enter the universe, not even energy.|Thermodynamics
+943|Speed is h over mass times wavelength.|Modern Physics
+944|Air density and speed also set drag.|Fluid Mechanics
+945|The possum is 1 meter below the zero level.|Work, Energy & Power
+946|Gravity affects only the vertical part.|Projectile Motion
+947|The speed drops by root 2 to about 70 kilometers per hour.|Fluid Mechanics
+948|A ground lets charge move without touching the charger.|Electrostatics
+949|h divided by 64,000.|Modern Physics
+950|Doing work means expanding.|Thermodynamics
+951|900 north and 480 south share 210 kg.|Momentum & Impulse
+952|Power goes as voltage squared.|Electric Power & Energy
+953|3 x 10^8 divided by 9.47 x 10^7.|Electromagnetic Spectrum
+954|Gluons have no electric charge.|Particle Physics
+955|About 1 kilowatt for 24 hours.|Electric Power & Energy
+956|Pulling in lowers inertia, so spin rises.|Angular Momentum Conservation
+957|Doubling inertia halves the spin.|Angular Momentum Conservation
+958|The upward rock comes back down at the same speed v.|Projectile Motion
+959|Speed grows with the square root of force.|Circular Motion & Gravitation
+960|Frequency goes as the square root of tension.|Resonance & Standing Waves
+961|The left side loses some downward pull.|Torque & Rotational Equilibrium; Buoyancy & Archimedes
+962|Separate inductors in parallel halve.|RC & LR Circuits
+963|45 meters minus 20 meters.|Kinematics
+964|Longer wavelengths bend more in a grating.|Diffraction & Interference
+965|A bigger loop puts the wires farther away.|Magnetism & Induction
+966|It is a helium nucleus.|Nuclear Physics
+967|5 times 2 pi.|Rotational Motion
+968|Sound waves move along their direction of travel.|Waves; Sound
+969|Wave speed can be found from these three.|Waves
+970|At constant speed the pull equals the weight.|Newton's Laws
+971|Falling grain adds no sideways momentum.|Momentum & Impulse
+972|Series springs stretch more than parallel ones.|Simple Harmonic Motion
+973|Less total resistance means more current.|Electric Circuits
+974|The reaction to Earth pulling the object is the object pulling Earth.|Newton's Laws
+975|Gravity acts the same all along the path.|Projectile Motion
+976|Period is 1 over frequency.|Waves
+977|3 x 10^8 divided by 2.5.|Electromagnetic Spectrum
+978|A downward field pushes a negative charge up.|Electrostatics
+979|Alpha decay makes helium.|Nuclear Physics
+980|All objects fall at the same rate.|Gravitational Fields
+981|This is total internal reflection.|Optics
+982|A lower reading means downward acceleration.|Newton's Laws
+983|The image is 10 behind the mirror and you are 30 in front.|Optics
+984|Force times speed is power.|Work, Energy & Power; Dimensional Analysis
+985|It speeds up twice as fast as it slows down.|Rotational Motion
+986|Work depends on weight and height only.|Work, Energy & Power
+987|100 watts out of 1,000.|Work, Energy & Power
+988|Gluons carry the strong force.|Particle Physics
+989|1,100 times 24 over 20.|Momentum & Impulse; Newton's Laws
+990|0.20 x 10 x 7.0.|Work, Energy & Power
+991|20 newtons over 40 newtons.|Friction
+992|12 volts over 0.004 amp.|Electric Circuits
+993|Twice the distance gives one quarter.|Gravitational Fields
+994|The spin energy divided by the time.|Rotational Motion; Work, Energy & Power
+995|Speed is the square root of 2 x 10 x 5.|Work, Energy & Power
+996|Constant acceleration is the same at every moment.|Rotational Motion; Kinematics
+997|The force pushes negative charges down.|Magnetism & Induction
+998|45 minus 34.|Thermodynamics
+999|Forces come in equal pairs.|Newton's Laws
+1000|40 times 2.5.|Waves
+1001|Twice the distance drops it about 6 decibels.|Sound
+1002|Current is the same all along one path.|Electric Circuits
+1003|Later the coil acts as a wire, so 9 over 30.|RC & LR Circuits
+1004|9 volts over 1.2 ohms inside.|Electric Circuits
+1005|100 times the intensity adds 20 decibels.|Sound
+1006|0.20 x 30 x 9.8.|Friction
+1007|10 log 3 is about 4.8.|Sound
+1008|1 minus 300 / 500.|Thermodynamics
+1009|36 divided by 20.|Kinematics
+1010|Linewidth is about 1 over the time.|Bohr Model & Atomic Spectra
+1011|A thermocouple uses two metals.|Thermodynamics
+1012|18 divided by 20.|Diffraction & Interference
+1013|1,482 divided by 22,000.|Sound
+1014|No single magnetic poles appear in the equations.|Magnetism & Induction
+1015|300 squared over 9,184 is 9.8.|Circular Motion & Gravitation
+1016|A net 6 newtons gives 3 meters per second squared.|Newton's Laws; Kinematics
+1017|At the top, v squared must equal g times r.|Circular Motion & Gravitation
+1018|Both end with one extra electron.|Electrostatics
+1019|1,200 watts in, less 960 used.|Electric Power & Energy
+1020|Series parts share one current, and a resistor is in phase.|RC & LR Circuits
+1021|The coil and capacitor cancel.|Resonance & Standing Waves; RC & LR Circuits
+1022|RMS is the peak over root 2.|Electric Power & Energy
+1023|1,500 out of 4,500 joules taken in.|Thermodynamics
+1024|The energy per length depends only on current.|Magnetism & Induction
+1025|Moving clocks run slow by a factor of 1.67.|Special Relativity
+1026|Use the square root of the glass index.|Optics
+1027|Passing the rest point repeatedly means underdamped.|Simple Harmonic Motion
+1028|The force is the stored energy over the plate gap.|Capacitors
+1029|W is half the force times x, so F = 2W/x.|Work, Energy & Power
+1030|The square root of 1 minus v squared is 4/5.|Special Relativity
+1031|This is linear polarization.|Electromagnetic Spectrum; Optics
+1032|Period squared goes as radius cubed.|Circular Motion & Gravitation
+1033|Both forces point the same way between opposite charges.|Electrostatics
+1034|Friction keeps the fingers balanced under the center.|Torque & Rotational Equilibrium; Friction
+1035|Time dilation lowers the sideways energy to 0.8 of 0.5.|Special Relativity; Doppler Effect
+1036|Energy of 1.25 and momentum of 0.75 must be shared.|Special Relativity; Particle Physics
+1037|Frequency stays fixed, so wavelength changes.|Optics; Light & Photons
+1038|Relativistic speeds add to 1.5 over 1.56.|Special Relativity
+1039|Six motions less two slides and one turn.|Simple Harmonic Motion
+1040|This is Cherenkov light.|Special Relativity; Light & Photons
+1041|Faster air over the wing means lower pressure.|Fluid Mechanics
+1042|Magnetic charge and magnetic current would appear.|Magnetism & Induction
+1043|10 + 10 + 20 cos 60.|Diffraction & Interference
+1044|P V stays at 6.|Thermodynamics; Pressure
+1045|1,000 x 9.8 x 10.|Buoyancy & Archimedes
+1046|Young's modulus is stress over strain.|Thermal Expansion
+1047|It comes with the electron.|Particle Physics
+1048|A charged sphere also attracts a neutral one.|Electrostatics
+1049|15 minus 1.5.|Kinematics; Vectors & Scalars
+1050|Two equal ones can be opposite, while unequal ones need a triangle.|Vectors & Scalars
+1051|3 million volts per meter times 2,000 meters.|Electrostatics
+1052|Equal series capacitors split 20 volts evenly.|Capacitors
+1053|A parallel total is below the smallest resistor.|Electric Circuits
+1054|6 x 10^9 volts over 20,000 ohms.|Electric Circuits
+1055|The triple point is 273.16 kelvin.|Heat & Specific Heat Capacity
+1056|A quarter of the area means 4 times the speed.|Fluid Mechanics
+1057|Light always travels at c.|Special Relativity
+1058|Going up, gravity and friction act together.|Friction; Newton's Laws
+1059|Acceleration is the rate of change of velocity, which the force depends on.|Fluid Mechanics; Newton's Laws
+1060|m1 v1 equals the total mass times V.|Momentum & Impulse
+1061|30 decibels is a factor of 1,000.|Sound
+1062|10 cm of mercury is 136 cm of water.|Pressure; Fluid Mechanics
+1063|Speed of light times the period.|Light & Photons
+1064|1 cm split 10,000 ways.|Diffraction & Interference
+1065|The magnetic push is up, so the electric push must be down.|Magnetism & Induction
+1066|The average rate is half a turn per second.|Rotational Motion
+1067|Disconnected, so the charge stays at 100 x 1.5.|Capacitors
+1068|Higher index means slower light.|Optics
+1069|4 to the 3/2 power.|Circular Motion & Gravitation
+1070|Frequency never changes between media.|Optics
+1071|0.10 x 3 x 10 over 0.04.|Heat & Specific Heat Capacity
+1072|Average speed 15 for 3 seconds.|Kinematics
+1073|v squared equals 50 x 8.|Circular Motion & Gravitation
+1074|57,900 newtons less 3,000 of buoyancy.|Buoyancy & Archimedes
+1075|v squared over 10 equals 2g.|Circular Motion & Gravitation
+1076|Mass farther from the axis means more inertia.|Rotational Motion
+1077|Push is work, fuel is matter, light is radiation and sound is a wave.|Work, Energy & Power; Waves
+1078|1.7 x 10^-5 x 10 x 10 meters.|Thermal Expansion
+1079|Faraday's law of induction explains it.|Magnetic Flux & Faraday's Law
+1080|3 x 10^8 divided by 5 x 10^6.|Electromagnetic Spectrum
+1081|Speed grows in step with the stretch.|Simple Harmonic Motion; Work, Energy & Power
+1082|Beta decay is a weak force process.|Nuclear Physics; Particle Physics
+1083|Differentiate twice to get 18t.|Kinematics
+1084|1 over 2 pi times the square root of LC.|RC & LR Circuits; Resonance & Standing Waves
+1085|Total momentum stays 3 to the left.|Momentum & Impulse
+1086|120 divided by root 2.|Electric Power & Energy
+1087|The force on a negative charge flips to west.|Magnetism & Induction
+1088|Charge divided by epsilon naught.|Electrostatics
+1089|It is the core equation of quantum mechanics.|Modern Physics
+1090|The acceleration is 800 meters per second squared.|Newton's Laws; Kinematics
+1091|k times charge squared over distance.|Electrostatics
+1092|125,000 joules over 120,000 newtons.|Work, Energy & Power
+1093|Use 2 x 10^-7 x I / r and the right hand rule.|Magnetism & Induction
+1094|A solid sphere puts 2/7 into spin.|Rotational Motion
+1095|Weight 5,000 less the 4,500 needed to turn.|Circular Motion & Gravitation
+1096|1,600 divided by 16.|Friction; Kinematics
+1097|50 divided by 12.|Torque & Rotational Equilibrium
+1098|0.2 amp squared x 30 x 60.|Electric Power & Energy
+1099|0.1 meter times the square root of 5/20.|Simple Harmonic Motion
+1100|3 spins per 2 orbits, and 1/50 minus 1/75 gives the solar day.|Circular Motion & Gravitation; Rotational Motion
+1101|Total reflection needs light going to a lower index.|Optics
+1102|20 times longer and twice as wide gives a tenth.|Heat & Specific Heat Capacity
+1103|The three can form a triangle.|Vectors & Scalars; Newton's Laws
+1104|8 x 10^25 joules over 5 x 10^20 per year.|Electric Power & Energy
+1105|The angle has tangent 8/6.|Momentum & Impulse; Vectors & Scalars
+1106|h c divided by 10^-7.|Light & Photons
+1107|0.015 kg x 9 x 10^16.|Special Relativity
+1108|2.5 divided by 1.6 x 10^-19.|Electrostatics
+1109|Up, down, charm, strange, top and bottom.|Particle Physics
+1110|A light year is about 9.5 trillion km.|Light & Photons
+1111|5 meters per second squared stops 30 in 6 seconds.|Momentum & Impulse; Newton's Laws
+1112|No energy is lost.|Magnetic Flux & Faraday's Law; Electric Power & Energy
+1113|It must make two particle masses.|Particle Physics
+1114|Both read about 575.|Heat & Specific Heat Capacity
+1115|An electron antineutrino balances the decay.|Nuclear Physics; Particle Physics
+1116|Speed and wavelength drop, not frequency.|Optics
+1117|The field is minus the slope of V.|Electrostatics
+1118|60 x 5 = F x 12.|Torque & Rotational Equilibrium
+1119|A longer path through air scatters more of the blue away.|Light & Photons; Optics
+1120|The weak force uses all three bosons.|Particle Physics
+1121|Ten times the turns gives ten times the voltage.|Magnetic Flux & Faraday's Law
+1122|This is the zeroth law.|Thermodynamics
+1123|About 11.2 km per second.|Gravitational Fields
+1124|Particles hitting the walls make pressure.|Fluid Mechanics; Pressure
+1125|Solve 30 + 5t - 5t squared = 0.|Projectile Motion
+1126|1 volt gives a proton 1 electronvolt.|Electrostatics; Particle Physics
+1127|Integrate 3t squared to get t cubed.|Momentum & Impulse; Kinematics
+1128|Newton's third law makes them equal and opposite.|Momentum & Impulse
+1129|Fall time depends on the height, which is not given.|Projectile Motion
+1130|The acceleration is 30 / 5 = 6.|Newton's Laws; Kinematics
+1131|An erg is one ten millionth of a joule.|Dimensional Analysis; Work, Energy & Power
+1132|Distance x 1.5 divided by 3 x 10^8.|Optics
+1133|Total internal reflection needs light going to a lower index.|Optics
+1134|Tiny flaws make low spots where it can settle.|Rotational Motion
+1135|A large sheet's field is the same at any distance.|Electrostatics
+1136|1.5 seconds times a Lorentz factor of 5/3.|Special Relativity
+1137|Integrate 4t from 0 to 3.|Momentum & Impulse
+1138|It is a ratio of two permittivities.|Capacitors; Dimensional Analysis
+1139|Half C V squared, with V equal to 0.01 volt.|Capacitors
+1140|Drag grows until it balances gravity.|Newton's Laws; Fluid Mechanics
+1141|Potential energy follows height, and 60% of 60 is 36.|Work, Energy & Power
+1142|1,450 / 110 is about 13.2, so round up.|Electric Power & Energy
+1143|200 joules of work out of 500.|Thermodynamics
+1144|9 million joules warm 150 kg of air.|Heat & Specific Heat Capacity
+1145|It displaces the same volume at either depth.|Buoyancy & Archimedes
+1146|2 pi m over q B is about 6 x 10^-4.|Magnetism & Induction
+1147|Snell's law links the two angles.|Optics
+1148|Pressure follows moles x temperature, 3 against 2.5.|Thermodynamics
+1149|An up quark has no strangeness to cancel the strange quark.|Particle Physics
+1150|The focal length is 100, and 1/100 = 5 / distance.|Optics
+1151|Taking the position as 3i + 2t squared j, the velocity is 4t j.|Kinematics; Vectors & Scalars
+1152|Stretch is mg / k, giving 3 x 1/2.|Simple Harmonic Motion
+1153|Speed goes as the square root of tension.|Waves
+1154|1.5 k T at 400 kelvin.|Thermodynamics
+1155|This is the motional voltage B L v.|Magnetic Flux & Faraday's Law; Dimensional Analysis
+1156|Force is B x I x L.|Magnetism & Induction
+1157|A proton is up, up, down.|Particle Physics
+1158|Three helium nuclei join to make carbon.|Nuclear Physics
+1159|500 joules / 20 coulombs.|Electrostatics
+1160|Twice the time means a quarter of the acceleration.|Friction; Kinematics
+1161|Magnetic field lines have no start or end.|Magnetism & Induction
+1162|Period goes as the square root of length over gravity, largest for the Moon.|Simple Harmonic Motion
+1163|20 webers lost in 10 seconds gives 2 volts across 2 ohms.|Magnetic Flux & Faraday's Law
+1164|Add 1/6 for the rod and 1/2 for the two masses.|Rotational Motion
+1165|Big swings take longer than the simple formula predicts.|Simple Harmonic Motion
+1166|The net 20 volts across 5 ohms.|Electric Circuits
+1167|1,000 x 0.01 cubic meter x 10.|Buoyancy & Archimedes
+1168|Momentum of light is energy over c.|Light & Photons; Momentum & Impulse
+1169|The jump from n = 2 to 1 is ultraviolet.|Bohr Model & Atomic Spectra
+1170|500 watts x 3,600 seconds.|Electric Power & Energy
+1171|Solve 1 / square root of (1 - v squared) = 3.|Special Relativity
+1172|40 m/s lost in 4 seconds is about 10 m/s squared.|Kinematics
+1173|Half life is the mean life times ln 2.|Nuclear Physics; Particle Physics
+1174|An object at twice the focal length images at twice the focal length.|Optics
+1175|E = m c squared gives 9 x 10^16 joules.|Special Relativity; Nuclear Physics
+1176|The wavelength is about 4.5 mm.|Sound
+1177|Density x speed x diameter / viscosity.|Fluid Mechanics
+1178|240 x the square root of 2.|Electric Power & Energy
+1179|Two slits make interference fringes, as waves do.|Diffraction & Interference
+1180|Beryllium 9 plus helium 4 leaves carbon 12 after the neutron.|Nuclear Physics
+1181|Capacitance goes as area over separation.|Capacitors
+1182|Two 0.511 MeV rest energies.|Particle Physics
+1183|Distance is speed over the Hubble constant.|Doppler Effect; Light & Photons
+1184|While speeding up, about 3.6 Earth hours pass after the 10:00 a.m. start.|Special Relativity
+1185|The splitting is proportional to the field.|Magnetism & Induction; Modern Physics
+1186|2 d sin 30 = 2 wavelengths.|Diffraction & Interference
+1187|An electron takes the photon and jumps up.|Bohr Model & Atomic Spectra
+1188|1.5 volts x 0.1 amp.|Electric Power & Energy
+1189|Photons carry the electromagnetic force.|Particle Physics
+1190|The Higgs field gives particles mass.|Particle Physics
+1191|Waves spread after passing narrow openings.|Diffraction & Interference
+1192|Equal acceleration keeps the gap at 20.|Kinematics
+1193|A capacitor stores energy in an electric field.|Capacitors
+1194|Weight, friction and drag all act.|Newton's Laws; Friction
+1195|Frequency is set by the source.|Optics
+1196|The energy goes as 100 first, then 400 - 100 = 300.|Work, Energy & Power
+1197|Charges move until the inside field cancels.|Electrostatics
+1198|True depth is apparent depth x 1.3.|Optics
+1199|Only a reversible process keeps total entropy the same.|Thermodynamics
+1200|344 / 20.|Sound; Waves
+1201|The two potentials at the third corner cancel.|Electrostatics
+1202|Moving away stretches the waves toward red.|Doppler Effect
+1203|Radio waves carry no charge, so an electric field does not bend them.|Electromagnetic Spectrum
+1204|A skidding wheel moves faster than it spins, and the total is largest.|Rotational Motion; Work, Energy & Power
+1205|One decay per second is a becquerel.|Nuclear Physics
+1206|Half of 15 x (132.25 - 56.25).|Work, Energy & Power
+1207|The photon and gluon are in the model, but the graviton is not.|Particle Physics
+1208|Quarks are never found alone.|Particle Physics
+1209|81 / 6 watts for 8 seconds.|Electric Power & Energy
+1210|Nothing, even light, can escape inside that radius.|Gravitational Fields
+1211|Sticking together turns motion energy into heat.|Momentum & Impulse
+1212|The fraction discarded is 300 / 500.|Thermodynamics
+1213|This is Huygens' wavelet idea.|Waves
+1214|The background is a blackbody at about 2.7 kelvin, not 6.|Electromagnetic Spectrum
+1215|The drops showed that charge comes in steps of one electron.|Electrostatics
+1216|Pulsars slowly lose spin by giving off radiation.|Angular Momentum Conservation
+1217|An object at twice the focal length images at twice the focal length.|Optics
+1218|22 newtons over 8 meters gives 176 joules, so v squared is 16.|Work, Energy & Power
+1219|E cross B must point the way the wave travels.|Electromagnetic Spectrum
+1220|Only the slow clock is seen, since length shrinks and departing light reddens.|Special Relativity
+1221|They are called quantum numbers.|Modern Physics
+1222|100 squared / 20.|Kinematics
+1223|Faster gas has lower pressure.|Fluid Mechanics
+1224|1,000 newtons over 20 meters.|Work, Energy & Power
+1225|The strange quark has a charge of -1/3.|Particle Physics
+1226|The positive rod draws electrons up, away from the leaves.|Electrostatics
+1227|Gravity acts on all mass and energy.|Gravitational Fields; Particle Physics
+1228|It keeps its forward speed while falling.|Projectile Motion
+1229|Power is V squared / R, so 4 x 2.|Electric Power & Energy
+1230|q v B sin 30.|Magnetism & Induction
+1231|Uneven mass, shape and spin all change g.|Gravitational Fields
+1232|The name is German for braking radiation.|Modern Physics
+1233|Wind fed a growing twisting motion in the deck.|Resonance & Standing Waves
+1234|The field is proportional to the charge.|Electrostatics
+1235|The force is always at right angles to the motion.|Magnetism & Induction
+1236|This is drag.|Fluid Mechanics
+1237|Period goes as 1 over the square root of gravity.|Simple Harmonic Motion
+1238|This is the Pauli exclusion principle.|Modern Physics
+1239|At 3 Earth radii from the center, g is 9.8 / 9.|Gravitational Fields
+1240|1.5 volts / 0.02 amp.|Electric Circuits
+1241|Light bends toward the normal in a higher index.|Optics
+1242|Nuclear volume grows with the number of nucleons.|Nuclear Physics
+1243|sin 30 / 2.|Optics
+1244|Neutrinos change flavor on the way.|Particle Physics
+1245|250 / (300 - 250).|Thermodynamics
+1246|Each particle of hydrogen is replaced by its antiparticle.|Particle Physics
+1247|2 x 0.1 / (1,000 x 10 x 0.0001).|Fluid Mechanics
+1248|Magnetic fields push only on moving charges and magnets.|Magnetism & Induction
+1249|1/0.25 - 1/1 = 3.|Optics
+1250|273 x 80 calories at 273 kelvin.|Thermodynamics
+1251|Energy follows charge, and the alpha has twice as much.|Electrostatics
+1252|This is the permittivity of free space.|Electrostatics
+1253|100 x 10 x cos 60.|Work, Energy & Power
+1254|The angular acceleration is 4, over a change of 60.|Rotational Motion
+1255|19,600 / (1,000 x 9.8).|Buoyancy & Archimedes
+1256|The 1s orbital is a sphere.|Bohr Model & Atomic Spectra
+1257|EMF is B L v, and v cross B points to the far end.|Magnetic Flux & Faraday's Law
+1258|These all decay in well under a second.|Particle Physics
+1259|A magnetic field splits energy levels.|Bohr Model & Atomic Spectra
+1260|C / 1.1 is about 0.9C.|Optics
+1261|10 squared / 1,000.|Electric Power & Energy
+1262|1 over the square root of mu times epsilon is light speed.|Electromagnetic Spectrum
+1263|Bulk modulus measures resistance to squeezing volume.|Pressure; Fluid Mechanics
+1264|10 = half x C x 1 squared.|Capacitors
+1265|This is called population inversion.|Light & Photons
+1266|Phosphorus makes the n side and aluminum the p side.|Electric Circuits
+1267|Each J degree is 1.25 Celsius degrees, giving -50 C.|Heat & Specific Heat Capacity
+1268|This is the blue Cherenkov glow.|Light & Photons; Special Relativity
+1269|From 250 m/s at 2 m/s squared, 62,500 / 4.|Kinematics
+1270|Phosphorus and antimony have five outer electrons.|Electric Circuits
+1271|(256 - 36) / 20.|Kinematics
+1272|The minus sign means the current opposes the change.|Magnetic Flux & Faraday's Law
+1273|All three are true of the Carnot cycle.|Thermodynamics
+1274|The other two show wave behavior.|Light & Photons
+1275|Bohr used fixed circular orbits, not orbital clouds.|Bohr Model & Atomic Spectra
+1276|Joints are slipperiest and rubber grips most.|Friction
+1277|Peak wavelength sets the color.|Thermodynamics; Electromagnetic Spectrum
+1278|Potential goes as 1 / distance.|Electrostatics
+1279|Interference is also a wave effect.|Diffraction & Interference; Light & Photons
+1280|This is Archimedes' principle.|Buoyancy & Archimedes
+1281|Friction points up the ramp to make the wheel turn.|Friction; Rotational Motion
+1282|Balmer lines end on n = 2.|Bohr Model & Atomic Spectra
+1283|Neither is ever seen alone.|Particle Physics
+1284|0.1 watt / 2.50 x 10^17.|Light & Photons
+1285|The sievert measures dose equivalent.|Nuclear Physics
+1286|Entropy depends only on the state of the system.|Thermodynamics
+1287|The force removes 12 of the 8 units of momentum, leaving 4 south.|Momentum & Impulse
+1288|It is a sine shaped wave.|Simple Harmonic Motion; Waves
+1289|Energy swaps back and forth between the coil and capacitor.|RC & LR Circuits; Resonance & Standing Waves
+1290|Radium alpha decays into radon.|Nuclear Physics
+1291|All three changes would lower the capacitance.|Capacitors
+1292|This is Huygens' wavelet idea.|Waves
+1293|Half of 60 x 10 squared is 3,000.|Work, Energy & Power
+1294|Electrons and neutrinos are leptons.|Particle Physics
+1295|The unseen neutrino carries the missing energy.|Particle Physics; Nuclear Physics
+1296|A neutron is slightly heavier than a proton.|Particle Physics
+1297|As much field leaves the cube as enters it.|Electrostatics
+1298|Gas molecules bounce without loss, while everyday hits lose energy.|Momentum & Impulse
+1299|A metal shell like this is a Faraday cage.|Electrostatics
+1300|Index is 1 / sin 45.|Optics
+1301|Square root of 2 x 200 / 9.8.|Projectile Motion
+1302|Parallel paths lower the total resistance.|Electric Circuits
+1303|Four half waves of 1 meter each.|Resonance & Standing Waves
+1304|60 x distance must make up 160 - 80.|Torque & Rotational Equilibrium
+1305|This is synchrotron light.|Modern Physics; Special Relativity
+1306|Isotopes differ in neutrons, which changes the mass.|Nuclear Physics
+1307|The strong force holds protons together.|Nuclear Physics
+1308|The Stern-Gerlach beam split into separate spots.|Modern Physics
+1309|The two potentials at the third corner cancel.|Electrostatics
+1310|The first three have no acceleration.|Newton's Laws
+1311|Only the electron is a lepton.|Particle Physics
+1312|3 turns a second on a 0.9 meter radius.|Rotational Motion
+1313|This is the everyday low speed rule.|Special Relativity
+1314|10 meter waves are radio.|Electromagnetic Spectrum
+1315|Glass is an insulator.|Electric Circuits
+1316|Momentum and kinetic energy are both kept.|Momentum & Impulse
+1317|2.25 / 2 watts for 8 seconds.|Electric Power & Energy
+1318|Only charged particles are deflected.|Magnetism & Induction
+1319|A smaller upright image means a convex mirror.|Optics
+1320|This is the Biot-Savart law.|Magnetism & Induction
+1321|Air molecules scatter blue light without changing its energy.|Light & Photons; Optics
+1322|The first postulate is about the laws of physics.|Special Relativity
+1323|This is triboluminescence.|Light & Photons
+1324|10 decibels is a factor of 10.|Sound
+1325|6 volts on 0.25 farad.|Capacitors
+1326|x squared plus y squared equals 1.|Circular Motion & Gravitation
+1327|Square root of 2 x 9.8 x 1.2.|Work, Energy & Power
+1328|At the top it moves sideways and accelerates toward the center.|Circular Motion & Gravitation
+1329|Davisson and Germer saw electrons diffract.|Modern Physics
+1330|A uniform field's push does not depend on the sphere's size.|Electrostatics
+1331|Flux depends on field, angle and area.|Magnetic Flux & Faraday's Law
+1332|Gravity goes as mass over radius squared.|Gravitational Fields
+1333|The two momenta are equal and opposite.|Momentum & Impulse
+1334|The heaviest has the most momentum.|Modern Physics
+1335|All three describe equipotential surfaces.|Electrostatics
+1336|Only elastic collisions keep kinetic energy.|Momentum & Impulse
+1337|980 newtons acts 0.4 meters from the support.|Torque & Rotational Equilibrium
+1338|Gravity barely changes over a small height.|Gravitational Fields
+1339|Two atoms have 3 coordinates each.|Thermodynamics
+1340|eV = h f - work function.|Light & Photons
+1341|All three describe how motors work.|Magnetic Flux & Faraday's Law; Magnetism & Induction
+1342|This is Thomson scattering.|Light & Photons
+1343|The fall before the water does not change the final balance of forces.|Fluid Mechanics
+1344|Paschen lines end on n = 3, in infrared.|Bohr Model & Atomic Spectra
+1345|The charge still makes a field outside the shell.|Electrostatics
+1346|This is the Coriolis force.|Rotational Motion
+1347|The pixels are semiconductor, not metal.|Light & Photons
+1348|This is the Copenhagen view.|Modern Physics
+1349|0.5 amp flows back through the 1.5 volt cell.|Electric Circuits
+1350|6 volts = 100 x 0.005 x the rate.|Magnetic Flux & Faraday's Law
+1351|10% of X is left, a bit over 3 half lives.|Nuclear Physics
+1352|This is dark matter.|Gravitational Fields
+1353|The D shaped chambers make a cyclotron.|Magnetism & Induction; Particle Physics
+1354|It needs R / 2 of height above the loop top.|Circular Motion & Gravitation; Work, Energy & Power
+1355|Thomas Young did the double slit experiment.|Diffraction & Interference
+1356|81 / 9 plus 81 / 3.|Electric Power & Energy
+1357|Bragg's law gives the angles.|Diffraction & Interference
+1358|A tesla is a newton per ampere meter.|Magnetism & Induction
+1359|This is the no-hair theorem.|Gravitational Fields
+1360|Strain is 9 x 10^6 stress over 9 x 10^9.|Thermal Expansion
+1361|The Faraday effect shows magnetism turning light's polarization.|Electromagnetic Spectrum
+1362|Intensity grows with the square of the field, so the first is false.|Optics
+1363|This is resonance.|Resonance & Standing Waves
+1364|The force stays at right angles to the motion.|Magnetism & Induction
+1365|The limit is Planck's constant over 4 pi.|Modern Physics
+1366|Divide each peak by root 2.|Electric Power & Energy
+1367|A uniform field only twists a dipole.|Electrostatics
+1368|Oersted saw a current move a compass.|Magnetism & Induction
+1369|This is the Leidenfrost effect.|Heat & Specific Heat Capacity
+1370|1 nanosecond each way at 10^8 meters per second.|Optics; Light & Photons
+1371|Michelson and Morley found no difference.|Special Relativity; Diffraction & Interference
+1372|The image is 10 feet from the mirror, a third as far as you.|Optics
+1373|The water holds far more heat than the copper.|Heat & Specific Heat Capacity
+1374|The nucleus captures one of its own electrons.|Nuclear Physics
+1375|The velocity is -3t squared + 3.|Kinematics
+1376|15 x 12/8 x 308/280.|Thermodynamics
+1377|All four are part of the Standard Model.|Particle Physics
+1378|Both carry forces.|Particle Physics
+1379|Coherent waves keep a fixed phase.|Light & Photons; Diffraction & Interference
+1380|The train must shrink to 60 meters, a factor of 0.6.|Special Relativity
+1381|A CT scan is built from many x-ray views.|Electromagnetic Spectrum
+1382|A torque changes momentum.|Angular Momentum Conservation; Rotational Motion
+1383|The W boson turns into the electron and antineutrino.|Particle Physics
+1384|Fields vanish inside conductors.|Electrostatics
+1385|It pushes out magnetic fields.|Magnetism & Induction
+1386|Molecules, emitted light and charge all come in set steps.|Modern Physics
+1387|The third number runs from -1 to +1.|Bohr Model & Atomic Spectra
+1388|All three are true.|RC & LR Circuits
+1389|General relativity explains the extra turning.|Gravitational Fields; Special Relativity
+1390|Diesel and Otto burn fuel inside the cylinder.|Thermodynamics
+1391|Each gas glows its own color.|Bohr Model & Atomic Spectra
+1392|Match the surface to the symmetry of the charge.|Electrostatics
+1393|Energy comes in small packets.|Light & Photons; Modern Physics
+1394|Static friction can reach 98 newtons, more than the push.|Friction
+1395|Laser light spreads very little.|Light & Photons
+1396|Beyond the focal point the image is real and upside down.|Optics
+1397|The counter force on the body is the third law at work.|Newton's Laws; Torque & Rotational Equilibrium
+1398|1 over the square root of LC.|RC & LR Circuits
+1399|Uranium 233 splits with slow neutrons.|Nuclear Physics
+1400|1/6 - 1/8 = 1/24.|Electric Circuits
+1401|300 x 3 millimeters.|Optics
+1402|X-ray diffraction shows crystal spacing.|Diffraction & Interference
+1403|With no force it moves straight at constant speed.|Newton's Laws; Circular Motion & Gravitation
+1404|Gold can be beaten into very thin sheets.|Dimensional Analysis
+1405|sin 60 / sin 30.|Optics
+1406|A half sphere is 2 pi steradians.|Light & Photons
+1407|5 plus 2.|Electric Circuits
+1408|Square root of 2 x 10 x 180.|Kinematics
+1409|6.28 divided by pi / 4.|Rotational Motion
+1410|The image forms 2.5 cm away.|Optics
+1411|80 x 0.2.|Rotational Motion
+1412|One full cycle is the period.|Waves
+1413|The other two only appear in rotating frames.|Newton's Laws
+1414|Equal masses swap velocities.|Momentum & Impulse
+1415|Parallel parts share the same voltage.|Electric Circuits
+1416|Square root of 2 x 125 / 10.|Projectile Motion
+1417|A metal shell blocks outside fields.|Electrostatics
+1418|Half the mass at 4 times the speed squared.|Work, Energy & Power
+1419|Fermions have half number spins.|Particle Physics
+1420|Charge per volt is capacitance.|Capacitors
+1421|A higher index inside traps the light.|Optics
+1422|100 - 64 = 2 x acceleration x 72.|Rotational Motion
+1423|That light nucleus is an alpha particle.|Nuclear Physics
+1424|625 / 100.|Circular Motion & Gravitation
+1425|W bosons carry the weak force.|Particle Physics
+1426|Ganymede is the most massive of these.|Gravitational Fields
+1427|The bending is refraction.|Optics
+1428|Useful energy is lost as entropy grows.|Thermodynamics
+1429|c = 1 / square root of mu times epsilon.|Electromagnetic Spectrum
+1430|2.5 plus 2.|Electric Circuits
+1431|X-rays are the shortest here.|Electromagnetic Spectrum
+1432|500 forward less 600 back.|Momentum & Impulse
+1433|The tau is the heaviest lepton.|Particle Physics
+1434|The siemens is 1 / ohm.|Electric Circuits; Dimensional Analysis
+1435|Drag limits the fall to terminal velocity.|Fluid Mechanics
+1436|10.2 eV compared with 1.89 eV.|Bohr Model & Atomic Spectra
+1437|Gravity keeps the energy, while friction and drag remove it.|Simple Harmonic Motion
+1438|A full magnet period is 10 cm, so 3 x 10^7 / 0.1 is 300 MHz.|Electromagnetic Spectrum; Modern Physics
+1439|The weber measures magnetic flux.|Magnetic Flux & Faraday's Law
+1440|The push and pull balance out.|Pressure; Gravitational Fields
+1441|The spring is relaxed there.|Simple Harmonic Motion
+1442|Helium 4 atoms and photons are bosons.|Particle Physics
+1443|3 m/s for 0.4 second.|Projectile Motion
+1444|The amplitude there is 0.4 sin 30 = 0.2, and it swings both ways.|Resonance & Standing Waves
+1445|The added 1 + 1/2 + 1/3 and so on grows without limit.|Electric Circuits
+1446|This is the Rayleigh criterion.|Diffraction & Interference; Optics
+1447|1,200 newtons x 1,100 meters.|Work, Energy & Power
+1448|Speed is E / B, with E equal to 600 / 0.005.|Magnetism & Induction
+1449|LEDs are solid semiconductors.|Electric Power & Energy
+1450|This is a Bose-Einstein condensate.|Particle Physics; Modern Physics
+1451|Losing energy to the molecule is Stokes scattering.|Light & Photons
+1452|The two electrons form a Cooper pair.|Modern Physics
+1453|This is the zeroth law.|Thermodynamics
+1454|0.3 cubic meter in 300 seconds.|Fluid Mechanics
+1455|Alpha particles ionize air strongly.|Nuclear Physics
+1456|25 meters in about 0.9 second.|Projectile Motion
+1457|0.25 x 100 x 9.8.|Friction
+1458|Mass is k over angular frequency squared.|Simple Harmonic Motion
+1459|Two time constants of 0.2 second.|RC & LR Circuits
+1460|A year is about 31.5 million seconds.|Kinematics
+1461|Current goes as voltage over frequency.|RC & LR Circuits
+1462|Solve 100 + 40t - 5t squared = 0.|Projectile Motion
+1463|A weak pull along the field is paramagnetism.|Magnetism & Induction
+1464|The name is German for braking radiation.|Modern Physics
+1465|(2,500 - 900) / 320.|Kinematics
+1466|Bill checkers read ink and light, while eddy currents test coins.|Magnetic Flux & Faraday's Law
+1467|Capacitors and inductors hold energy.|Capacitors; RC & LR Circuits
+1468|1 over (1/5 + 1/3 + 1/6).|Electric Circuits
+1469|This is a weak force decay.|Particle Physics; Nuclear Physics
+1470|Aluminum is light and fairly stiff.|Sound
+1471|Jet engines follow the Brayton cycle.|Thermodynamics
+1472|Polonium 210 is an alpha emitter found in his body.|Nuclear Physics
+1473|This is the correspondence principle.|Modern Physics
+1474|The Carnot compression is adiabatic and reversible.|Thermodynamics
+1475|This is tunneling.|Modern Physics
+1476|Half C V squared.|Capacitors
+1477|Silicon and germanium are semiconductors.|Electric Circuits
+1478|Beta, alpha and gamma cover the others.|Nuclear Physics
+1479|Gluons bind quarks.|Particle Physics
+1480|0.1 kg x a change of 45 m/s.|Momentum & Impulse
+1481|This is efficiency.|Thermodynamics
+1482|Intensity goes as frequency squared x amplitude squared.|Sound; Waves
+1483|It is called a Gaussian surface.|Electrostatics
+1484|A galvanometer detects current.|Electric Circuits; Magnetism & Induction
+1485|Charm has a charge of +2/3.|Particle Physics
+1486|With fixed volume no work is done.|Thermodynamics
+1487|560 plus 100 gives 660 for the 60 kg man.|Momentum & Impulse
+1488|Faraday's law gives the EMF.|Magnetic Flux & Faraday's Law
+1489|Spin splits the beam.|Modern Physics
+1490|The coefficient equals tan 30.|Friction
+1491|This is the working distance.|Optics
+1492|The Reynolds number honors Osborne Reynolds.|Fluid Mechanics
+1493|It soaks up many neutrons.|Nuclear Physics
+1494|The frequency ratio 1.2 is the square root of (1 + v) / (1 - v).|Doppler Effect; Special Relativity
+1495|This is Gauss's law.|Electrostatics
+1496|This is the Meissner effect.|Magnetism & Induction
+1497|All of a hoop's mass is at the rim.|Rotational Motion
+1498|Raman spectroscopy uses scattered laser light.|Light & Photons
+1499|Bernoulli links speed and pressure.|Fluid Mechanics
+1500|Standing wave loud spots pass by faster when you move faster.|Resonance & Standing Waves; Sound
+1501|Each degree of freedom gives half k.|Thermodynamics
+1502|WIMPs are weakly interacting massive particles.|Particle Physics
+1503|20 newtons x 2 m/s.|Work, Energy & Power
+1504|Set 2k - 9 + 6/k equal to 4k - 9.|Waves
+1505|6 = half x acceleration x 4.|Rotational Motion
+1506|A SQUID uses superconducting junctions.|Magnetism & Induction
+1507|10^-8 amp / 1.6 x 10^-19.|Electric Circuits
+1508|These are detectors on the LHC ring.|Particle Physics
+1509|1,000 watts for 3,600 seconds.|Electric Power & Energy
+1510|Kaons showed CP violation.|Particle Physics
+1511|Bernoulli's principle is the usual account.|Fluid Mechanics
+1512|9 = half x 0.005 x angular speed squared.|Rotational Motion
+1513|0.1 meter is 10^8 nanometers.|Dimensional Analysis
+1514|More room means more possible arrangements.|Thermodynamics
+1515|Half a wavelength of a 440 Hz sound.|Resonance & Standing Waves; Sound
+1516|P = nRT / V with R = 0.0821.|Thermodynamics; Pressure
+1517|All three depend on temperature differences.|Heat & Specific Heat Capacity
+1518|Equal temperature means equal average molecular kinetic energy.|Thermodynamics
+1519|1 / 0.0224 moles times 6 x 10^23.|Thermodynamics
+1520|Outside a shell, gravity acts as if all the mass is at the center.|Gravitational Fields
+1521|A steady force gives steady acceleration.|Newton's Laws
+1522|600 x 298 / 398.|Thermodynamics
+1523|The smallest energy gap gives the longest wave.|Bohr Model & Atomic Spectra
+1524|His equation gives how wavefunctions evolve.|Modern Physics
+1525|Silicon dioxide is an insulator.|Electric Circuits
+1526|Pressure and work match, while force and distance differ.|Fluid Mechanics; Pressure
+1527|A class 3 lever always has less than 1.|Torque & Rotational Equilibrium
+1528|The force must point to the center.|Circular Motion & Gravitation
+1529|Maximum motion happens at antinodes.|Resonance & Standing Waves
+1530|Escape speed goes as 1 over the square root of radius.|Gravitational Fields
+1531|Jet turbines follow the Brayton cycle.|Thermodynamics
+1532|The Big Bang made mostly light elements and its glow is still seen.|Modern Physics
+1533|A missing electron acts as a positive hole.|Electric Circuits
+1534|Two full waves fit in the box.|Modern Physics
+1535|5 minus 3, shared over two equal masses.|Momentum & Impulse
+1536|141 x 4 / 94.|Momentum & Impulse; Nuclear Physics
+1537|Surface forces can pull liquid up a narrow tube.|Fluid Mechanics
+1538|This is Coulomb's law.|Electrostatics
+1539|1,000 x 225 / 50 newtons.|Circular Motion & Gravitation; Friction
+1540|0.1 x 200 / 50.|Momentum & Impulse
+1541|Curl your fingers with the current and the thumb points along +x.|Magnetism & Induction
+1542|Resistor and capacitor make an RC circuit.|RC & LR Circuits
+1543|Acceleration is 6t - 2.|Kinematics
+1544|A stiffer spring vibrates faster.|Simple Harmonic Motion
+1545|Gluons are not leptons.|Particle Physics
+1546|15 out of 50 joules.|Thermodynamics
+1547|Force over time gives impulse.|Momentum & Impulse
+1548|A quarter wave fits the tube.|Resonance & Standing Waves; Sound
+1549|Clock errors add up to kilometers each day.|Special Relativity
+1550|Square root of 9.8 x 50.|Circular Motion & Gravitation
+1551|Entropy is heat over temperature.|Thermodynamics; Dimensional Analysis
+1552|(100 + 50) / 100.|Doppler Effect
+1553|36 inches against 6 inches.|Torque & Rotational Equilibrium
+1554|1 / 440 second.|Sound; Waves
+1555|State n = 4 has 3 inner nodes.|Modern Physics
+1556|A field pushing from p to n drives current forward.|Electric Circuits
+1557|Velocity changes in a straight line, position as a square.|Kinematics
+1558|Bromine 79 and 81 are about equal.|Nuclear Physics
+1559|Many devices do not follow Ohm's law.|Electric Circuits
+1560|1/75 - 1/200 = 2 / X.|Electric Circuits
+1561|800 newtons over 15 meters.|Work, Energy & Power
+1562|4 divided by root 2.|Simple Harmonic Motion
+1563|Huygens' wavelets explain it.|Diffraction & Interference
+1564|This is Hund's rule.|Bohr Model & Atomic Spectra
+1565|This is the fine structure constant.|Modern Physics
+1566|A change of 3 m/s at 2.5 m/s each second.|Kinematics
+1567|1.5 volts x 2 amps.|Electric Power & Energy
+1568|20 decibels is 100 times.|Sound
+1569|A coil and capacitor swap energy back and forth.|Resonance & Standing Waves; RC & LR Circuits
+1570|290 kelvin over a 10 degree difference.|Thermodynamics
+1571|Only the turning rate stays fixed, as acceleration changes direction.|Circular Motion & Gravitation
+1572|This is the Aufbau principle.|Bohr Model & Atomic Spectra
+1573|It swings past zero several times.|Simple Harmonic Motion
+1574|Up and down quarks make both.|Particle Physics
+1575|Uranium hexafluoride is a gas used for enrichment.|Nuclear Physics
+1576|B x L x v.|Magnetic Flux & Faraday's Law
+1577|3 x 3 - 5.|Thermodynamics
+1578|Pressure and bigger targets shorten the path.|Thermodynamics
+1579|The field outside an ideal solenoid stays zero.|Magnetism & Induction
+1580|Quartz is piezoelectric.|Resonance & Standing Waves
+1581|The limit uses Planck's constant.|Modern Physics
+1582|The strong force splits off first.|Particle Physics
+1583|Back EMF is L times the rate of change of current.|RC & LR Circuits; Magnetic Flux & Faraday's Law
+1584|The armature is where the EMF appears.|Magnetic Flux & Faraday's Law
+1585|They used an interferometer.|Diffraction & Interference; Special Relativity
+1586|The ground state is n = 1.|Bohr Model & Atomic Spectra
+1587|It compares resistances.|Electric Circuits
+1588|Deuterium has twice the mass, and frequency goes as 1 over root mass.|Simple Harmonic Motion
+1589|Light arrives in packets.|Light & Photons
+1590|It is a derivative with respect to position.|Modern Physics
+1591|6.6 x 10^-34 / 70.|Modern Physics
+1592|His 1921 prize was for the photoelectric effect.|Light & Photons
+1593|Frequency goes as 1 over the square root of length.|Simple Harmonic Motion
+1594|The Doppler factor is 2.|Doppler Effect; Special Relativity
+1595|A dipole falls off one power faster.|Electrostatics
+1596|Force / (density x speed squared) leaves an area.|Dimensional Analysis; Fluid Mechanics
+1597|The photon bounces off an electron.|Light & Photons
+1598|A free neutron lasts about 10 minutes.|Nuclear Physics
+1599|This is the photoelectric effect.|Light & Photons
+1600|They are charge, parity and time.|Particle Physics
+1601|Gravity acts on anything with mass or energy.|Gravitational Fields; Particle Physics
+1602|Momentum is h / wavelength.|Light & Photons
+1603|A charge gains no net energy around a loop.|Electric Circuits
+1604|20 plus twice 13.|Momentum & Impulse; Gravitational Fields
+1605|Two photons are needed to keep momentum.|Particle Physics
+1606|Only particles with mass can oscillate.|Particle Physics
+1607|Impedance is lowest at resonance.|RC & LR Circuits; Resonance & Standing Waves
+1608|0.1 newton = 1 tesla x current x 0.5 meter.|Magnetism & Induction
+1609|Both turn light into electric signals.|Light & Photons
+1610|Intensity changes how many electrons come out, not their energy.|Light & Photons
+1611|This is superconductivity.|Electric Circuits; Modern Physics
+1612|A stable ship has its metacenter above its center of gravity.|Buoyancy & Archimedes
+1613|2 x 9 x 1.|Electrostatics
+1614|Sameness under shifts in place conserves linear momentum.|Momentum & Impulse
+1615|General relativity gave the extra turning.|Special Relativity; Gravitational Fields
+1616|Equal voltage means charge splits by radius, 2 to 1.|Electrostatics
+1617|The top quark was found in 1995.|Particle Physics
+1618|A magnetic field cannot change speed, and an electron moves against the electric field.|Magnetism & Induction; Electrostatics
+1619|The slope is acceleration.|Kinematics
+1620|Frequency goes as 1 over the square root of mass.|Simple Harmonic Motion
+1621|Same speed and height, so energy follows mass.|Work, Energy & Power
+1622|It makes helium 4 and a neutron.|Nuclear Physics
+1623|3 x 6 / 9.|Capacitors
+1624|200 minutes against 150.|Kinematics
+1625|10 decibels more is 10 times.|Sound
+1626|1/9 - 1/15 = 2/45.|Optics
+1627|It senses changes far smaller than a proton.|Diffraction & Interference; Gravitational Fields
+1628|Spin is angular momentum.|Modern Physics; Dimensional Analysis
+1629|3 coulombs out of 7,200.|Electric Circuits
+1630|1.8 x 1.5.|Work, Energy & Power
+1631|30 units of momentum over 20 kg.|Momentum & Impulse
+1632|Roentgen found X-rays in 1895.|Electromagnetic Spectrum
+1633|8 squared over 2 x 0.005 km.|Kinematics
+1634|The force is up while the book moves down.|Work, Energy & Power
+1635|150 m/s upward over 9.8.|Projectile Motion
+1636|Farther galaxies move away faster.|Doppler Effect
+1637|Average velocity is zero over a full lap.|Kinematics; Vectors & Scalars
+1638|A neutron turns into a proton.|Nuclear Physics
+1639|Half of 9.8 x 16.|Kinematics
+1640|Both are kinds of diffraction.|Diffraction & Interference
+1641|The top quark is the heaviest.|Particle Physics
+1642|1 - 250 / 2,000.|Thermodynamics
+1643|540 km each hour.|Waves
+1644|These are Hund's rules.|Bohr Model & Atomic Spectra
+1645|Three quarters of 300,000 km per second.|Optics
+1646|The weight is 9.8, so the slope part is about 7.8.|Newton's Laws
+1647|This is Young's modulus.|Thermal Expansion
+1648|395 x 1.8.|Optics
+1649|60 x 18.|Newton's Laws
+1650|The block leaves at 6 m/s.|Momentum & Impulse
+1651|70 x 9.8 x 0.55.|Work, Energy & Power
+1652|2 meters along the ladder is 1 meter up.|Work, Energy & Power
+1653|Period goes as the square root of length.|Simple Harmonic Motion
+1654|Each ray is 65 degrees from the normal.|Optics
+1655|A metal shell shields its inside.|Electrostatics
+1656|1 over (1/2 + 1/3 + 1/4).|Capacitors
+1657|Energy has no direction.|Vectors & Scalars
+1658|20 / 4.9.|Friction; Kinematics
+1659|The cycle has two isothermal and two adiabatic steps.|Thermodynamics
+1660|Add the five forces, each lasting 1 second.|Momentum & Impulse
+1661|The henry measures inductance.|RC & LR Circuits
+1662|Acceleration goes as 1 over period squared.|Circular Motion & Gravitation
+1663|The tau is the heaviest lepton.|Particle Physics
+1664|From rest, the 2 second distance is 4 times the 1 second one.|Kinematics
+1665|2 and 6 ohms in parallel.|Electric Circuits
+1666|The push weakens with distance while speed keeps building.|Electrostatics
+1667|Any angle passes half of unpolarized light.|Optics
+1668|B is a low point and D is a peak.|Work, Energy & Power
+1669|500 / 0.1.|Electric Circuits
+1670|250,000 pascals x 0.005 cubic meter.|Thermodynamics
+1671|Half of 220 x 0.01.|Work, Energy & Power; Simple Harmonic Motion
+1672|Inductance goes as turns squared, 16 times.|RC & LR Circuits
+1673|A boiling mix stays at the boiling point.|Heat & Specific Heat Capacity
+1674|Mass goes up 100 times, and speed as its square root.|Gravitational Fields
+1675|Gluons carry the strong force.|Particle Physics
+1676|The photon is a boson.|Particle Physics
+1677|50 x 5.25 / 3.5.|Friction
+1678|50 / 1.2.|Optics
+1679|Half of the 10 km wavelength.|Diffraction & Interference
+1680|Half of 7.2 x 9 equals half of 8,000 x squared.|Work, Energy & Power
+1681|The mass 2 target bounces it back at a third of the speed.|Momentum & Impulse; Nuclear Physics
+1682|600 / 1.333.|Optics
+1683|Entropy goes as the log, from 1 to 3.|Thermodynamics
+1684|10 x 15 x cos 45, divided by 50.|Momentum & Impulse
+1685|These are Lagrange points.|Gravitational Fields
+1686|PVC grabs electrons most and fur gives them up.|Electrostatics
+1687|The object is outside the 15 cm focal length.|Optics
+1688|0.18 x 30 / 10.|Momentum & Impulse
+1689|The background matches a blackbody very closely.|Electromagnetic Spectrum
+1690|The coefficient equals tan 30.|Friction
+1691|A W plus boson carries the change.|Particle Physics
+1692|r squared = 9 x 10^9 / 22.5.|Electrostatics
+1693|The same sine fits two angles, a small one and one near 180.|Vectors & Scalars
+1694|120 x the square root of 2.|Electric Power & Energy
+1695|7 x 9.8 x 3.|Work, Energy & Power
+1696|Sameness under rotation conserves angular momentum.|Angular Momentum Conservation
+1697|No magnetic charge means no divergence.|Magnetism & Induction
+1698|None of them has a net color.|Particle Physics
+1699|80 = 4 x speed + 20.|Rotational Motion
+1700|The critical angle has sine 1 / 1.414.|Optics
+1701|Twice the mass and twice the length squared gives 8 times.|Rotational Motion
+1702|600 x 20 / 240.|Magnetic Flux & Faraday's Law
+1703|It falls from 3 volts to 1.5 volts.|Electrostatics
+1704|It sits in the gap between the two bands.|Electric Circuits
+1705|Charge divided by epsilon naught.|Electrostatics
+1706|That integral is electric flux.|Electrostatics
+1707|1 over the square root of LC.|RC & LR Circuits; Resonance & Standing Waves
+1708|c = 1 / square root of mu times epsilon.|Electromagnetic Spectrum
+1709|Kinetic energy goes as momentum squared for massive particles.|Momentum & Impulse; Light & Photons
+1710|1 / 880 second.|Sound; Waves
+1711|Stress of about 5,100 pascals over a strain of 10^-6.|Thermal Expansion
+1712|Nuclei are packed like drops of the same liquid.|Nuclear Physics
+1713|2 x 9 x cos 45.|Magnetic Flux & Faraday's Law
+1714|Half the radius.|Optics
+1715|Lighter helium atoms move faster than xenon.|Thermodynamics
+1716|4 x 2 pi.|Rotational Motion; Work, Energy & Power
+1717|At the bottom of the energy well the force is zero.|Work, Energy & Power
+1718|60 x 2 equals the mass x 1.5.|Momentum & Impulse
+1719|The spring is squeezed about 0.39 meter.|Simple Harmonic Motion; Work, Energy & Power
+1720|cos squared of 30 is 3/4.|Optics
+1721|All three describe resonance.|RC & LR Circuits
+1722|The 1 volt drop per amp gives 3 amps at 6 volts.|Electric Power & Energy
+1723|Speed squared rises from 16 to 36.|Fluid Mechanics
+1724|Photons follow Bose-Einstein statistics.|Light & Photons; Modern Physics
+1725|Energy triples while momentum stays the same.|Angular Momentum Conservation
+1726|An up quark has two thirds of a charge.|Particle Physics
+1727|The potential is constant inside and falls outside.|Electrostatics
+1728|Similar triangles: 0.1 x 30 / 0.4.|Optics
+1729|Speed squared is 100 x g.|Projectile Motion
+1730|This is the bulk modulus.|Pressure; Fluid Mechanics
+1731|Strain is a length divided by a length.|Dimensional Analysis
+1732|9.8 x 2.|Kinematics
+1733|10^-5 x 1,200 x 8.|Thermal Expansion
+1734|No net force or torque means equilibrium.|Torque & Rotational Equilibrium
+1735|Paths of 2, 2 and 1 ohm are in parallel.|Electric Circuits
+1736|One side stretches and the other squeezes.|Torque & Rotational Equilibrium
+1737|64 / 400 = 0.16.|Gravitational Fields
+1738|One electron across 1 volt changes by 1 electron volt.|Electrostatics
+1739|At right angles the dot product is zero but the cross product is not.|Vectors & Scalars
+1740|Excess charge moves to the outer surface.|Electrostatics
+1741|A peak in potential energy is unstable.|Work, Energy & Power
+1742|Integrating acceleration gives only the change in velocity.|Kinematics
+1743|This is a shock wave.|Sound
+1744|343 / 260.|Sound; Waves
+1745|Acceleration has a direction.|Vectors & Scalars
+1746|Momentum and acceleration change direction.|Angular Momentum Conservation; Circular Motion & Gravitation
+1747|The sphere has the least drag and the feather the most.|Fluid Mechanics
+1748|64 - 2 x 9.8 x 3 is about 5.|Fluid Mechanics
+1749|This is the Schwarzschild radius.|Gravitational Fields
+1750|0.5 x 200 / 0.0025.|Momentum & Impulse
+1751|The mass is 125 kg.|Gravitational Fields; Newton's Laws
+1752|Melting takes 1.5 minutes at 25 kJ per minute.|Heat & Specific Heat Capacity
+1753|Torque over angle is rotational work.|Rotational Motion; Work, Energy & Power
+1754|Gauss's law only reveals total charge.|Electrostatics
+1755|Only the spring period depends on mass.|Simple Harmonic Motion
+1756|Mu times current over 2 pi r.|Magnetism & Induction
+1757|It stores charge like a capacitor.|Capacitors
+1758|Charge / electric constant.|Electrostatics
+1759|9 x 6 ohms.|Electric Power & Energy
+1760|Charge is trapped, and capacitance rises 10 times.|Capacitors
+1761|Diffraction is a wave effect.|Light & Photons
+1762|E cross B must point along +x.|Electromagnetic Spectrum
+1763|Carbon dioxide behaves least like an ideal gas.|Thermodynamics
+1764|It says magnetic field lines have no source.|Magnetism & Induction
+1765|The integral of 3 e^-2t is 3/2.|Kinematics
+1766|The valence band is full and the next one is empty.|Electric Circuits
+1767|392 newtons x 0.25 meter level distance.|Torque & Rotational Equilibrium
+1768|Series capacitors give less than the smallest one.|Capacitors
+1769|1/image = -1/5 - 1, so the image is 5/6 cm from the lens.|Optics
+1770|Xenon 135 soaks up neutrons.|Nuclear Physics
+1771|A reversible adiabatic step keeps entropy the same.|Thermodynamics
+1772|A quark and antiquark make a meson.|Particle Physics
+1773|2/5 m r squared plus m r squared.|Rotational Motion
+1774|v cross B points to -y, and the negative charge flips it.|Magnetism & Induction
+1775|Half a wavelength fits, with sound at 343 m/s.|Resonance & Standing Waves; Sound
+1776|Both start at absolute zero.|Heat & Specific Heat Capacity
+1777|MRI uses radio waves and magnets.|Electromagnetic Spectrum; Nuclear Physics
+1778|Speed goes as the square root of temperature.|Sound; Thermodynamics
+1779|Acceleration is 6t + 8.|Kinematics
+1780|Gluons carry the strong force.|Particle Physics
+1781|Four side pairs and two diagonal pairs give 4 plus root 2.|Electrostatics
+1782|A tilted orbit can drift north and south and still take one day.|Circular Motion & Gravitation
+1783|200 / (5 x 9.8).|Work, Energy & Power
+1784|10 m across and about 19.6 m down, joined as a diagonal.|Projectile Motion
+1785|Centrifugal and Coriolis only appear in rotating frames.|Newton's Laws
+1786|Half the time needs twice the acceleration.|Kinematics
+1787|12 powers of ten is 120 decibels.|Sound
+1788|The transistor replaced the tube.|Electric Circuits
+1789|Lower weight means downward acceleration, which reverses when stopping.|Newton's Laws
+1790|A fifth of 9.8.|Gravitational Fields
+1791|Speed goes as root of 90 / 10, or 3 times.|Gravitational Fields
+1792|1,000 x 9.8 x 20 pascals.|Pressure; Fluid Mechanics
+1793|300,000 / 400 squared.|Gravitational Fields
+1794|These are names of quark flavors.|Particle Physics
+1795|3 amps total leaves 2 volts across the pair.|Electric Circuits
+1796|Different polarizations see different indices.|Optics
+1797|The pair drifts together with the total momentum.|Momentum & Impulse
+1798|The Bohr radius is about 0.53 angstrom.|Bohr Model & Atomic Spectra
+1799|1/4 - 1/12 = 1/6.|Electric Circuits
+1800|Orbit energy is negative and goes as 1 / radius.|Gravitational Fields
+1801|3 x 8.31 x 40 is about 1,000 joules.|Thermodynamics
+1802|It splits into two helium 4 nuclei.|Nuclear Physics
+1803|Each peaks at 170 volts squared / 4,000.|Electric Power & Energy
+1804|This is viscosity.|Fluid Mechanics
+1805|1 - 273 / 819.|Thermodynamics
+1806|A spring's energy goes as stretch squared.|Simple Harmonic Motion
+1807|Frequency must be at least blue, and violet qualifies at any strength.|Light & Photons
+1808|300,000 / 1.5.|Optics
+1809|Current density / conductivity.|Electric Circuits
+1810|The area inside a cycle is net work.|Thermodynamics
+1811|Capacitance depends on area and gap, not voltage.|Capacitors
+1812|Constant force gives a straight line.|Work, Energy & Power
+1813|Friction can do work around a closed path without net displacement.|Work, Energy & Power
+1814|Flow goes as radius to the fourth power.|Fluid Mechanics
+1815|A wider slit squeezes the pattern together.|Diffraction & Interference
+1816|Field times distance is voltage.|Electrostatics
+1817|e to the -t equals half.|Simple Harmonic Motion
+1818|2.5 x 4 + 3 x 5.|Work, Energy & Power; Vectors & Scalars
+1819|All three are moment of inertia rules.|Rotational Motion
+1820|The excited radon then gives off the gamma ray.|Nuclear Physics
+1821|k = 5 x 1.5 squared.|Simple Harmonic Motion
+1822|Thin hot gases act most ideally.|Thermodynamics
+1823|A disc yo-yo falls at g / 1.5.|Rotational Motion
+1824|Anderson had found the positron.|Particle Physics
+1825|(-1)(3) - (-4)(2) = 5.|Torque & Rotational Equilibrium; Vectors & Scalars
+1826|This is capillary action.|Fluid Mechanics
+1827|8 times the period means 4 times the distance.|Circular Motion & Gravitation
+1828|It equals 3/2 k T.|Thermodynamics
+1829|Wave speed of about 11.3 over 0.08 meter.|Resonance & Standing Waves
+1830|Parallel gives the most capacitance.|Capacitors
+1831|The upward force outweighs the lifted part, so momentum grows.|Momentum & Impulse
+1832|This is the principle of relativity.|Special Relativity
+1833|1.2 / 1.36.|Special Relativity
+1834|Each parallel bulb still gets the full voltage.|Electric Circuits
+1835|200 / 50 gives 4 rad/s each second.|Rotational Motion
+1836|Nitrogen 14 plus alpha, less a proton, is oxygen 17.|Nuclear Physics
+1837|Young's modulus x area x 0.02 strain.|Thermal Expansion
+1838|A rectifier turns AC into DC.|Electric Circuits
+1839|1,245 = 1.5 x 8.31 x temperature change.|Thermodynamics
+1840|The nucleus is treated like a liquid drop.|Nuclear Physics
+1841|(f + 2) / f approaches 1.|Thermodynamics
+1842|The second law is about equal areas, not equal distances.|Circular Motion & Gravitation
+1843|400 x sin 60 / 9.8.|Projectile Motion
+1844|G is very hard to measure.|Gravitational Fields
+1845|The same flow at higher speed needs less width.|Fluid Mechanics
+1846|Momentum left over points north.|Momentum & Impulse
+1847|x = c t squared has steady acceleration 2c.|Kinematics
+1848|Half of 0.1 x 144.|Work, Energy & Power
+1849|3 x 10^8 / 10^8.|Electromagnetic Spectrum
+1850|This is the centrifugal force.|Circular Motion & Gravitation
+1851|49 newtons of weight plus 20.|Newton's Laws
+1852|F = m a, so the slope is mass.|Newton's Laws
+1853|He sees light that left Kevin's ship 2 minutes earlier.|Light & Photons
+1854|Energy goes as 1 / distance.|Gravitational Fields
+1855|Speed goes as 1 / square root of radius.|Circular Motion & Gravitation
+1856|Photons carry momentum without rest mass.|Light & Photons
+1857|If B and C share a sign, A is opposite or neutral, so it attracts C.|Electrostatics
+1858|This is water's triple point.|Heat & Specific Heat Capacity
+1859|5 x 0.3 / 0.2.|Momentum & Impulse
+1860|The henry measures inductance.|RC & LR Circuits
+1861|It may still move or spin at a steady rate.|Torque & Rotational Equilibrium
+1862|Force goes as charge squared.|Capacitors
+1863|sin of the angle is 0.6 / 2.|Diffraction & Interference
+1864|It goes as distance to the -2.|Electrostatics
+1865|The new speed is 50, and 2,500 / 250 = 10.|Circular Motion & Gravitation
+1866|2 amps squared x 1 ohm.|Electric Power & Energy
+1867|The normal force is perpendicular to the ramp, not straight up.|Newton's Laws; Friction
+1868|It still holds the same charge.|Electrostatics
+1869|1 meter holds 5 half waves.|Resonance & Standing Waves
+1870|Capacitor discharge follows an exponential.|RC & LR Circuits
+1871|Only Pascal's principle holds in every case.|Fluid Mechanics; Pressure
+1872|40 joules against 4.|Work, Energy & Power
+1873|The tangent from the horizontal is 9.8 / 2.|Newton's Laws
+1874|Torque changes angular momentum.|Angular Momentum Conservation
+1875|0.001 x 1,000 / 0.0001.|Momentum & Impulse
+1876|The circle is pi x 0.5 meter long.|Circular Motion & Gravitation
+1877|4 times from current, halved by distance.|Magnetism & Induction
+1878|Newton's second law in momentum form.|Momentum & Impulse; Newton's Laws
+1879|Twice the peak of 141.|Electric Power & Energy
+1880|The current swings are largest at resonance.|RC & LR Circuits; Resonance & Standing Waves
+1881|10 joules into 4 kg.|Work, Energy & Power
+1882|r cross p has a z part of 2.|Angular Momentum Conservation; Vectors & Scalars
+1883|54 radians is about 8.6 turns.|Rotational Motion
+1884|Lenz's law gives the direction.|Magnetic Flux & Faraday's Law
+1885|Acceleration is 6t + 4.|Kinematics
+1886|The coefficient equals tan 60.|Friction
+1887|1.51 eV against 12.09 eV.|Bohr Model & Atomic Spectra
+1888|Point your right thumb at yourself and curl your fingers.|Magnetism & Induction
+1889|More viscosity means more shear stress, and the forces lose energy.|Fluid Mechanics
+1890|Faraday's law gives EMF from changing flux.|Magnetic Flux & Faraday's Law
+1891|Visible photons carry about 2 to 3 electron volts.|Light & Photons
+1892|The integral gives voltage, which is work per charge.|Electrostatics
+1893|It reaches 10 rad/s.|Rotational Motion
+1894|Doubling one and flipping the other gives -2.|Magnetism & Induction
+1895|A convex mirror image is small, upright and virtual.|Optics
+1896|This is the Coriolis force.|Rotational Motion
+1897|150 / 52.|Momentum & Impulse
+1898|With no resistance there is no damping.|RC & LR Circuits; Simple Harmonic Motion
+1899|1.7 x sin 30 = 0.85.|Optics
+1900|Weak repulsion is diamagnetism.|Magnetism & Induction
+1901|Hot side is 3 x 273 = 819 kelvin.|Thermodynamics
+1902|Area grows 4 times.|Electric Circuits
+1903|Angular speed pi / 3 squared times 0.25 meter.|Circular Motion & Gravitation
+1904|MRI uses the magnetism of hydrogen nuclei.|Magnetism & Induction; Nuclear Physics
+1905|9.8 / 9.|Gravitational Fields
+1906|This is Gauss's law.|Electrostatics
+1907|Negative energy is bound and zero energy is a parabola.|Gravitational Fields
+1908|Phosphorus adds extra electrons.|Electric Circuits
+1909|Integrate x squared to get 216 / 3.|Work, Energy & Power
+1910|Carbon 10 gives off a positron.|Nuclear Physics
+1911|Space-like events can be made simultaneous.|Special Relativity
+1912|Force times time is impulse.|Momentum & Impulse; Dimensional Analysis
+1913|Energy is half Q V.|Capacitors
+1914|Energy goes as voltage squared.|Capacitors
+1915|One alpha and two beta decays.|Nuclear Physics
+1916|The whole shape scales up, hole included.|Thermal Expansion
+1917|It has the most mass far from the axis.|Rotational Motion
+1918|The ratio of wavelength to spacing is unchanged.|Diffraction & Interference
+1919|Twice the intensity over c.|Pressure; Light & Photons
+1920|Three phases split 360 degrees.|Electric Power & Energy
+1921|A rolling cylinder has a third of its energy in spin.|Rotational Motion
+1922|Velocity x cross field y points along z.|Magnetism & Induction
+1923|5 x 30 squared.|Simple Harmonic Motion
+1924|A large sheet gives a uniform field.|Electrostatics
+1925|It is a whole number, zero or more.|Bohr Model & Atomic Spectra
+1926|A p-n junction is a diode.|Electric Circuits
+1927|Gas is lowest and a polar liquid is highest.|Capacitors
+1928|Above about 1 MeV it can make a particle pair.|Particle Physics; Light & Photons
+1929|The first overtone fits three quarter waves.|Resonance & Standing Waves; Sound
+1930|Inductance resists change as mass does.|RC & LR Circuits; Simple Harmonic Motion
+1931|It equals the enclosed charge.|Electrostatics
+1932|A line's field goes as 1 / distance.|Electrostatics
+1933|A uniform field may twist a dipole but not push it.|Electrostatics
+1934|The nodding of the axis is nutation.|Rotational Motion
+1935|About 2,104 against 2,099 hertz.|Doppler Effect
+1936|Outside the two sheets the fields cancel.|Electrostatics
+1937|Half of 1,000 x (49 - 25).|Fluid Mechanics
+1938|The rate of change is 6t.|Magnetic Flux & Faraday's Law
+1939|Young's modulus has pressure units.|Dimensional Analysis; Thermal Expansion
+1940|Field lines form closed loops.|Magnetism & Induction
+1941|10 microfarads x 27 volts.|Capacitors
+1942|Spring energy differentiated twice gives k.|Simple Harmonic Motion
+1943|The mole is just a count, but the meter and kilogram depend on the second.|Dimensional Analysis
+1944|The field goes as 1 / distance.|Magnetism & Induction
+1945|Only oxygen is paramagnetic here.|Magnetism & Induction
+1946|Integrating adds one to the power.|Electrostatics
+1947|That is the defining rule.|Simple Harmonic Motion
+1948|This is the barometric law.|Thermodynamics; Pressure
+1949|Equal 15 microfarad capacitors give the smallest total.|Capacitors
+1950|It is about 70 nanometers.|Thermodynamics
+1951|The other principle is that physics is the same in all inertial frames.|Special Relativity
+1952|Water is densest at 4 degrees.|Thermal Expansion
+1953|3,000 / 343.|Sound
+1954|Entropy is heat over temperature.|Thermodynamics; Dimensional Analysis
+1955|Energy goes as speed squared.|Work, Energy & Power
+1956|Curl your right hand around the wire.|Magnetism & Induction
+1957|Only radiation crosses empty space.|Electromagnetic Spectrum; Heat & Specific Heat Capacity
+1958|This is superposition.|Waves
+1959|4 K, 195 K and 273 K.|Heat & Specific Heat Capacity
+1960|A transformer only changes AC voltage.|Electric Circuits
+1961|The force points opposite to the motion.|Work, Energy & Power
+1962|The wall pushes inward and friction holds them up.|Circular Motion & Gravitation; Friction
+1963|The blast is internal, so the center of mass keeps its path.|Momentum & Impulse; Projectile Motion
+1964|500 calories plus 2,700 calories.|Heat & Specific Heat Capacity
+1965|24 / 3 = 8 ohms in total.|Electric Circuits
+1966|10 log 2 is about 3.|Sound
+1967|The distances are in the ratio 1 to 2.|Electrostatics
+1968|Wien's law links peak color to temperature.|Electromagnetic Spectrum
+1969|Velocity is -2 / t cubed.|Kinematics
+1970|Square root of 2 x 9.8 x 80.|Fluid Mechanics
+1971|Escape speed is root 2 times orbital speed.|Gravitational Fields
+1972|The best efficiency is 1 - 100/400, and 3/4 of 20 is 15.|Thermodynamics
+1973|Visible photons run from about 1.6 to 3.3 electron volts.|Electromagnetic Spectrum; Bohr Model & Atomic Spectra
+1974|100 watts less 1 watt.|Sound
+1975|Twice the mass over 4 gives half of g.|Gravitational Fields
+1976|2 minutes x a Lorentz factor of 1.15.|Special Relativity
+1977|Each photon's energy depends only on frequency.|Light & Photons
+1978|13.6 less 3.4 is 10.2.|Bohr Model & Atomic Spectra
+1979|This is the elastic limit.|Thermal Expansion
+1980|150 volts squared / 40.|Electric Power & Energy; Magnetic Flux & Faraday's Law
+1981|Open at both ends gives multiples of 100 hertz.|Resonance & Standing Waves
+1982|Air pressure can hold up about 10 meters of water.|Pressure; Fluid Mechanics
+1983|Compton scattering is a photon hitting an electron.|Light & Photons
+1984|Power goes as temperature to the fourth over distance squared.|Thermodynamics
+1985|This is why blue light scatters most.|Light & Photons
+1986|A lone proton has no binding energy.|Nuclear Physics
+1987|A hanging chain turned upside down gives the shape.|Torque & Rotational Equilibrium
+1988|The conductances 1 + 1/2 + 1/4 and so on add to 2.|Electric Circuits
+1989|4 times the distance needs 16 times the charge, with opposite sign.|Electrostatics
+1990|All three are part of the stress-energy tensor.|Gravitational Fields; Special Relativity
+1991|Wavelength is h / momentum.|Modern Physics
+1992|Opposite currents repel.|Magnetism & Induction
+1993|Mass must be 4 times, so density and volume both double.|Work, Energy & Power
+1994|0.8 x 1,800 seconds.|Kinematics
+1995|Compressions and stretches make a longitudinal wave.|Waves
+1996|600 watt minutes / 9 watts.|Electric Power & Energy
+1997|Isochoric means constant volume.|Thermodynamics
+1998|50 = half x acceleration x 25.|Kinematics
+1999|The torque makes them speed up in spin.|Torque & Rotational Equilibrium
+2000|4 meters per second squared stops 20 m/s in 50 m.|Kinematics; Newton's Laws
+2001|Friction that grows with speed is damping.|Simple Harmonic Motion
+2002|Other forces turn mechanical energy into heat.|Work, Energy & Power
+2003|Velocities in all directions cancel.|Thermodynamics
+2004|29.4 newtons of weight less 4.4 of buoyancy.|Buoyancy & Archimedes
+2005|No torque means equal areas in equal times.|Angular Momentum Conservation
+2006|Electric force is vastly stronger than gravity.|Electrostatics; Gravitational Fields
+2007|The swings shrink exponentially.|Simple Harmonic Motion
+2008|This is the work function.|Light & Photons
+2009|General relativity includes gravity.|Special Relativity; Gravitational Fields
+2010|Torque changes angular momentum.|Angular Momentum Conservation
+2011|Momentum and impulse share units.|Momentum & Impulse; Dimensional Analysis
+2012|Mass must grow as radius squared.|Gravitational Fields
+2013|The change of speed bends the wave.|Optics; Waves
+2014|Free fall has no restoring force.|Simple Harmonic Motion
+2015|It follows the inverse square law.|Sound
+2016|Teflon is slipperiest and steel grips most.|Friction
+2017|A magnetic force never changes speed.|Magnetism & Induction
+2018|Each filter at 45 degrees passes half.|Optics
+2019|A disk has half m r squared.|Rotational Motion
+2020|With a light electron recoiling, the photon needs four rest energies.|Particle Physics; Special Relativity
+2021|90 x (1 - 200/450).|Thermodynamics
+2022|Square root of 2 G M / r is about 700.|Gravitational Fields
+2023|9 / 2.|Circular Motion & Gravitation
+2024|Square root of 256 + 2 x 9.8 x 6.|Projectile Motion
+2025|This is induction.|Magnetic Flux & Faraday's Law
+2026|1 over (1/2 + 1/5 + 1/7).|Electric Circuits
+2027|Force times lever arm is torque.|Torque & Rotational Equilibrium
+2028|38 / 0.18.|Simple Harmonic Motion
+2029|No time passes along a light path.|Special Relativity
+2030|15,680 x 9 / 39,200.|Torque & Rotational Equilibrium
+2031|Returning to a state is allowed.|Thermodynamics
+2032|Circle of radius 5 at 3 radians per second.|Circular Motion & Gravitation
+2033|It is kinetic energy from momentum plus potential from position.|Work, Energy & Power
+2034|Only a changing field pulls the two ends unequally.|Electrostatics
+2035|Parallel currents in neighboring turns attract.|Magnetism & Induction
+2036|Area and mass enter elsewhere, not the coefficient.|Fluid Mechanics
+2037|No heat flow is adiabatic.|Thermodynamics
+2038|80 volts across 20 ohms.|RC & LR Circuits
+2039|It decays and also oscillates.|Simple Harmonic Motion
+2040|The coefficient equals tan 30.|Friction
+2041|Elastic collisions keep the total energy.|Momentum & Impulse
+2042|18 = mass x 9 / 2.|Circular Motion & Gravitation
+2043|Mass does not affect the period.|Simple Harmonic Motion
+2044|0.6 x 9.8 / 0.015.|Simple Harmonic Motion
+2045|The strong force binds while protons repel.|Nuclear Physics
+2046|3 x 10^8 / 1.501.|Optics
+2047|A capacitor cannot amplify.|Capacitors; Electric Circuits
+2048|The square root of 4.9.|Kinematics
+2049|Current in equals current out.|Electric Circuits
+2050|3,920 joules in 16 seconds.|Work, Energy & Power
+2051|Only gold is denser than mercury.|Buoyancy & Archimedes
+2052|The force needs moving charge.|Magnetism & Induction
+2053|This is Gauss's law.|Electrostatics
+2054|50 x 6 x cos 60.|Work, Energy & Power
+2055|In the boat it displaced its weight, but sunk it only displaces its volume.|Buoyancy & Archimedes
+2056|Full submersion displaces 1.5 times as much as floating.|Buoyancy & Archimedes
+2057|8 to the 5/3 power.|Thermodynamics
+2058|The period does not depend on speed.|Magnetism & Induction

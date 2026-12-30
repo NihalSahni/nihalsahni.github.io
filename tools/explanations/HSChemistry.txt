@@ -357,3 +357,1750 @@
 356|Lithium is an alkali metal, and those all react with water to make hydrogen gas.|Periodic Trends
 357|Hotter molecules move faster, so more of them hit hard enough to react.|Reaction Kinetics
 358|From level 4, the possible drops are 4→3, 4→2, 4→1, 3→2, 3→1 and 2→1. That's 6.|Bohr Model & Atomic Spectra
+359|More OH- than H+ makes a solution basic.|Acids & Bases
+360|Sharing electrons is covalent bonding.|Chemical Bonding
+361|Melting and evaporating take in heat.|Thermochemistry; Phase Diagrams
+362|Iron is about 5 percent of the crust and rusts easily.|Periodic Trends
+363|The Group 1 alkali metals are soft.|Periodic Trends
+364|Two hydrogens balance the 2- charge of sulfide.|Naming Inorganic Compounds
+365|Size grows down the group.|Periodic Trends
+366|Add one H+ to the base.|Acid-Base Equilibria
+367|Vitamin B12 contains cobalt.|Coordination Compounds
+368|The pOH is 0, so the pH is 14.|Acids & Bases
+369|Ammonia only partly forms ions in water.|Acids & Bases; Solutions & Concentration
+370|Weak forces between molecules give low melting points.|Intermolecular Forces
+371|Acid and bleach release chlorine gas.|Types of Chemical Reactions
+372|Acetylene has a triple bond.|Chemical Bonding; Lewis Structures
+373|Sulfite is SO3 with a 2- charge.|Naming Inorganic Compounds
+374|The filling order goes 4p and then 5s.|Electron Configuration
+375|Sulfur has 16 electrons.|Electron Configuration
+376|One compound breaks into two.|Types of Chemical Reactions
+377|Four oxygens give -8 and the ion is 2-.|Oxidation States
+378|These strong bases split fully into ions.|Acids & Bases
+379|Nitrates dissolve very well.|Solubility Product (Ksp); Solutions & Concentration
+380|HDPE is polyethylene.|Polymer Chemistry
+381|Calcium gives two electrons to oxygen.|Chemical Bonding
+382|Remove one H+ from the acid.|Acid-Base Equilibria
+383|Na- has a filled 3s, which is not a noble gas pattern.|Electron Configuration
+384|Warming a gas expands it, so the balloon gets less dense.|Gas Laws
+385|Isopropyl alcohol mixes with both water and gasoline.|Organic Chemistry
+386|It is 40.7 kilojoules per mole.|Thermochemistry
+387|More volume lowers pressure.|Gas Laws
+388|0.05 mol x 142 is about 7 grams.|Solutions & Concentration; Stoichiometry
+389|Four groups spread out as a tetrahedron.|Molecular Geometry (VSEPR)
+390|Formic acid ionizes only partly.|Acids & Bases
+391|Titanium dioxide is a bright white pigment.|Naming Inorganic Compounds
+392|Metal plus acid releases hydrogen.|Types of Chemical Reactions
+393|Bubbling out of gas is effervescence.|Types of Chemical Reactions
+394|Hydrogen takes the place of iron.|Types of Chemical Reactions
+395|Divide 39, 35 and 48 by the formula mass of 122.|Stoichiometry
+396|The equivalence point is where the amounts exactly match.|Titration & Indicators
+397|Strong acid and strong base leave a neutral salt.|Titration & Indicators
+398|Mass and volume are fixed, so density stays the same.|Gas Laws
+399|O2- has 10 electrons, like neon.|Electron Configuration
+400|Copper ions gain electrons and chloride ions lose them.|Electrochemistry
+401|Two NH4+ balance one SO4 2-.|Naming Inorganic Compounds
+402|Melting, warming and boiling add to about 720.|Thermochemistry; Phase Diagrams
+403|A Buchner funnel is used for suction filtering.|Chromatography
+404|Extra oxygen in the fuel helps it burn fully.|Organic Chemistry
+405|0.2 mole broke apart out of 2.|Chemical Equilibrium; Stoichiometry
+406|The two compounds swap partners.|Types of Chemical Reactions
+407|O2- has 17 electrons.|Lewis Structures
+408|Siderites are iron meteorites.|Periodic Trends
+409|Alkenes start at two carbons.|Organic Chemistry
+410|Gold does not react and calcium reacts fastest.|Electrochemistry; Periodic Trends
+411|A catalyst lowers the activation energy.|Reaction Kinetics
+412|M1V1 = M2V2 gives 200 milliliters.|Solutions & Concentration
+413|Oxalic acid gives two protons.|Acids & Bases
+414|A gas compressed slowly can stay at the same temperature.|Gas Laws
+415|Most are carbon compounds made of hydrocarbons.|Organic Chemistry
+416|50 micrograms in 25 microliters is 2,000 parts per million.|Solutions & Concentration
+417|Mass spectrometry is not used to follow a titration.|Titration & Indicators; Spectroscopy
+418|Helium stays liquid near absolute zero.|Phase Diagrams
+419|White phosphorus can catch fire in air.|Periodic Trends
+420|The chlorine atoms are gases, like the ozone.|Reaction Mechanisms
+421|Adding water to a double bond is hydration.|Organic Chemistry
+422|Four times the volume means a quarter of the pressure.|Gas Laws
+423|Ethane is bigger, so it boils higher.|Intermolecular Forces
+424|Three HCO3- balance one Al3+.|Naming Inorganic Compounds
+425|Iron holds carbon monoxide strongly.|Coordination Compounds
+426|Single, double and then triple bond.|Chemical Bonding
+427|Molality does not change with temperature.|Colligative Properties
+428|There are two chlorides per calcium, and you have half the sample.|Stoichiometry
+429|The sublevels have 1, 3, 5 and 7 orbitals, with 2 electrons each.|Quantum Numbers; Electron Configuration
+430|Subtract the water vapor pressure.|Gas Laws
+431|Temperature does not change the activation energy.|Reaction Kinetics
+432|The claim about dilution is the one the question counts as false.|Buffers
+433|Chromate solutions are yellow.|Coordination Compounds
+434|H2S is bent, so it is polar.|Molecular Geometry (VSEPR)
+435|More oxygens make a stronger acid.|Acid-Base Equilibria
+436|A bigger electronegativity gap means more polar.|Chemical Bonding; Periodic Trends
+437|Discs are made of polycarbonate.|Polymer Chemistry
+438|These two are used to make huge amounts of plastics and chemicals.|Organic Chemistry
+439|Ions with more electrons for the same nucleus are larger.|Periodic Trends
+440|Three sodiums swap in, making sodium phosphate and water.|Types of Chemical Reactions; Stoichiometry
+441|This is the molar volume at standard conditions.|Gas Laws
+442|P1V1 = P2V2 gives 1.2.|Gas Laws
+443|Sugar dissolves as whole molecules.|Solutions & Concentration
+444|Each chromium is 3+ and SeO4 is selenate.|Naming Inorganic Compounds
+445|Pitchblende is uranium ore.|Nuclear Chemistry
+446|Benzene is C6H6, with an empirical formula of CH.|Stoichiometry
+447|Five bonds and one lone pair make a square pyramid.|Molecular Geometry (VSEPR)
+448|The formula fits CnH2n+2.|Organic Chemistry
+449|The lightest gas effuses fastest.|Gas Laws
+450|These use volume of solution, which changes with temperature.|Solutions & Concentration
+451|-242 minus -286 is 44.|Thermochemistry
+452|Zinc loses electrons and copper ions gain them.|Electrochemistry; Oxidation States
+453|The pKa is -log of 5.0 x 10^-4.|Acid-Base Equilibria
+454|Two lone pairs sit on opposite sides, leaving a flat square.|Molecular Geometry (VSEPR)
+455|Three bonds and two lone pairs make a T shape.|Molecular Geometry (VSEPR)
+456|The four are n, l, m and spin.|Quantum Numbers
+457|The magnetic number gives orientation.|Quantum Numbers
+458|Platinum is stable and changes resistance very evenly.|Periodic Trends
+459|Most hydroxides and barium sulfate are insoluble.|Solubility Product (Ksp); Types of Chemical Reactions
+460|A drops 0.2 molar in 20 seconds.|Reaction Kinetics
+461|Needing free energy means it is not spontaneous.|Thermodynamic Spontaneity
+462|Ammonia rises 0.06 per minute, and its coefficient is 2.|Reaction Kinetics
+463|Neither pure liquids nor pure solids appear in the expression.|Chemical Equilibrium
+464|180 - 300 x 0.100 = 150.|Thermodynamic Spontaneity
+465|Its two chlorine atoms make it heavier than water.|Organic Chemistry
+466|BeF2 is linear, so the pulls cancel.|Molecular Geometry (VSEPR)
+467|These spheres are micelles.|Colloidal Systems
+468|Count 8 carbons and 20 hydrogens.|Types of Chemical Reactions; Stoichiometry
+469|Saturated means only single bonds.|Organic Chemistry
+470|Each sulfuric acid needs two NaOH.|Titration & Indicators; Stoichiometry
+471|Neighbors are at 90 degrees and opposite atoms at 180.|Molecular Geometry (VSEPR)
+472|Each Ba(OH)2 neutralizes two HNO3.|Titration & Indicators
+473|Three electron pairs are shared over two bonds.|Lewis Structures
+474|It is the square root of 28 / 2.|Gas Laws
+475|Making gas raises entropy and condensing lowers it.|Thermodynamic Spontaneity
+476|K equals 0.02 x 0.02 over PCl5.|Chemical Equilibrium
+477|Cyclohexane can pucker so its angles are natural.|Organic Chemistry
+478|The chair has no angle or torsional strain.|Organic Chemistry; Isomers
+479|They are mirror images.|Isomers
+480|Pentene has 4 C to C and 10 C to H sigma bonds plus one pi.|Chemical Bonding; Hybridization
+481|Rate in M per second divided by M squared.|Reaction Kinetics
+482|A 1 degree drop means 0.2 molal, which is 0.01 mole.|Colligative Properties
+483|Both push the reaction toward products.|Chemical Equilibrium
+484|Water is oxidized to oxygen at the anode.|Electrochemistry
+485|100 mg at 4 mg per milliliter.|Stoichiometry
+486|Add the exponents 1 and 1.|Reaction Kinetics
+487|The molality is about 0.033, times 2.|Colligative Properties
+488|Silver and bromine have the smallest electronegativity gap.|Chemical Bonding
+489|Cold, high pressure gas is least ideal.|Gas Laws
+490|Infrared light makes bonds vibrate.|Spectroscopy
+491|Two chlorides give -2 and the ion is +1.|Oxidation States; Coordination Compounds
+492|A mercaptan has sulfur, not oxygen.|Organic Chemistry
+493|Alkali metals react violently with water.|Periodic Trends
+494|Misreading the meniscus changes the recorded volume of base.|Titration & Indicators
+495|Higher charges and smaller ions attract more.|Chemical Bonding; Periodic Trends
+496|Cooling shrinks the gas, so the same mass is in less space.|Gas Laws
+497|100 J raises 10 g by 100 degrees.|Thermochemistry
+498|Manganese has five unpaired electrons.|Electron Configuration
+499|Water has hydrogen bonds.|Intermolecular Forces
+500|Divide 3 x 10^10 cm per second by the frequency.|Spectroscopy
+501|The equation links vapor pressure to temperature through this heat.|Phase Diagrams; Thermochemistry
+502|Weak forces give low surface tension.|Intermolecular Forces
+503|Sulfur dioxide is large and polar.|Gas Laws; Intermolecular Forces
+504|Aluminum nitrate gives four ions per unit.|Solutions & Concentration
+505|pH uses the hydronium level once equilibrium is reached.|Acid-Base Equilibria
+506|1 + 16 + 35 = 52.|Stoichiometry
+507|BF3 accepts an electron pair but has no proton to give.|Acids & Bases
+508|Two carbons gives ethanoic acid.|Naming Inorganic Compounds; Organic Chemistry
+509|E = hf with a frequency of 10^15 hertz.|Spectroscopy
+510|Sucrose is glucose joined to fructose.|Amino Acids & Proteins (Biochem)
+511|10 mmol of NaOH needs 5 mmol of acid.|Titration & Indicators
+512|A sea of loose electrons holds metals together.|Chemical Bonding
+513|1 mole of O2 makes 0.6 mole of CO2.|Stoichiometry
+514|Metal ions are reduced onto the cathode.|Electrochemistry
+515|Ammonia has a lone pair and N to H bonds.|Intermolecular Forces; Acids & Bases
+516|Solid salts do not conduct because their ions are locked.|Chemical Bonding
+517|Heating raises pressure and kinetic energy, while density stays.|Gas Laws
+518|A strong acid and its base cannot buffer.|Buffers
+519|Pressure scales with kelvin temperature.|Gas Laws
+520|Silicon is between metal and nonmetal.|Periodic Trends
+521|The 1 to 3 gap is about 4.74 times the 2 to 4 gap.|Electron Configuration; Quantum Numbers
+522|CO2 has two double bonds and no lone pairs on carbon.|Molecular Geometry (VSEPR)
+523|Count bonds and lone pairs around each central atom.|Molecular Geometry (VSEPR)
+524|Solubility depends on the identity of the solute.|Colligative Properties
+525|Fe2+ ends in 3d, Sn4+ in 4d and P3- in 3p.|Electron Configuration
+526|E = hf.|Spectroscopy
+527|Lower pressure favors the side with more gas moles.|Chemical Equilibrium
+528|Germanium has 14 p electrons and 8 s electrons.|Electron Configuration
+529|Flat defects include boundaries and surfaces.|Chemical Bonding
+530|Ionic solids melt highest.|Intermolecular Forces; Chemical Bonding
+531|The usual oxidizer is hydrogen peroxide.|Organic Chemistry; Reaction Mechanisms
+532|Where all three meet is the triple point.|Phase Diagrams
+533|The gas does work with no heat coming in, so it cools.|Thermochemistry
+534|3 g is 0.1 mole, and each mole gives 1560 kJ.|Thermochemistry; Stoichiometry
+535|X2+ with 36 electrons has 38 protons.|Atomic Structure
+536|A warmer calorimeter means heat was released.|Thermochemistry
+537|2 x 193 minus 192 minus 3 x 131.|Thermodynamic Spontaneity
+538|Partial pressure follows mole fraction.|Gas Laws
+539|Use the Nernst equation with a ratio of 100.|Electrochemistry
+540|In strong base permanganate is reduced to green manganate.|Electrochemistry; Oxidation States
+541|Four identical ligands give a tetrahedron.|Coordination Compounds; Molecular Geometry (VSEPR)
+542|Chlorine is both oxidized and reduced.|Oxidation States; Types of Chemical Reactions
+543|Pd2+ has 8 d electrons plus 8 from four ligands.|Coordination Compounds
+544|A huge K means a favorable reaction.|Electrochemistry
+545|The answer is the methoxy group.|Polymer Chemistry
+546|CO2 has one main structure.|Lewis Structures
+547|Unfavorable heat and entropy never add up to spontaneous.|Thermodynamic Spontaneity
+548|The biggest, most flexible molecule has the most entropy.|Thermodynamic Spontaneity
+549|Four bonds and two lone pairs leave a flat square.|Molecular Geometry (VSEPR)
+550|80 J at 2 J per kelvin is a 40 degree drop.|Thermochemistry
+551|Polonium is the rare metal with a simple cubic cell.|Chemical Bonding
+552|Heat splits them into radicals.|Polymer Chemistry
+553|pH = pKa + log of 10.|Buffers
+554|Silver chloride is a classic insoluble salt.|Solubility Product (Ksp)
+555|Hydrogen bonding raises the value, but HF gas stays clumped, which lowers it.|Intermolecular Forces; Thermodynamic Spontaneity
+556|Adding a carboxyl group gives malonyl-CoA.|Lipids; Amino Acids & Proteins (Biochem)
+557|The ring current pushes aromatic protons downfield.|Spectroscopy
+558|It is arsenic, which makes Ca3As2.|Chemical Bonding
+559|Equal acid and base means half has split.|Acid-Base Equilibria; Buffers
+560|Equality holds only for reversible changes.|Thermodynamic Spontaneity
+561|0.10 divided by 20.0.|Reaction Kinetics
+562|Extra acetic acid plus its new salt makes a buffer.|Buffers
+563|Fast steps that do not reverse can happen.|Reaction Mechanisms
+564|No bands shared between IR and Raman fits a shape with a center of symmetry.|Spectroscopy; Molecular Geometry (VSEPR)
+565|1 mole of oxygen uses 4 g of hydrogen.|Stoichiometry
+566|100 J per kelvin times 5 kelvin.|Thermochemistry
+567|Nonpolar bromine mixes with a nonpolar solvent.|Intermolecular Forces; Solutions & Concentration
+568|14 minus 5.6 is 8.4.|Acid-Base Equilibria
+569|Their names follow the ion in each one.|Naming Inorganic Compounds
+570|Below critical mass, too many neutrons escape to keep it going.|Nuclear Chemistry
+571|Gallium has 31 electrons and ends in 4p1.|Electron Configuration
+572|The base donates into the empty orbital and adds to the carbonyl.|Organic Chemistry; Reaction Mechanisms
+573|Higher positive charge shrinks an ion and an extra shell grows it.|Periodic Trends
+574|Saturated potassium chloride keeps it steady.|Electrochemistry
+575|Heptane has nine branched and straight forms.|Isomers
+576|Each N2O4 makes two NO2.|Reaction Kinetics
+577|It removes most of the background current.|Electrochemistry
+578|Three half-lives leave one eighth.|Nuclear Chemistry
+579|The side is 4 times the radius divided by the square root of 3.|Chemical Bonding
+580|Kinetic energy depends directly on temperature.|Gas Laws
+581|Charges attract strongly in oil.|Colloidal Systems; Intermolecular Forces
+582|Six ligands surround cobalt.|Coordination Compounds
+583|SN2 likes aprotic, E1 likes protic and E2 works in many.|Reaction Mechanisms
+584|Both sides have two moles of gas.|Chemical Equilibrium
+585|Glutamine gives the first nitrogen.|Amino Acids & Proteins (Biochem)
+586|Each single step is elementary.|Reaction Mechanisms
+587|A methyl side chain makes alanine.|Amino Acids & Proteins (Biochem)
+588|All three push the reaction toward more product.|Chemical Equilibrium
+589|The pOH is 5.7.|Acids & Bases
+590|If volume rose with pressure, a balloon would grow underwater.|Gas Laws
+591|Both close packings fill about 74 percent.|Chemical Bonding
+592|Hydrogen runs out first, giving two thirds of a mole.|Stoichiometry; Gas Laws
+593|Gallium has one fewer outer electron, leaving a hole.|Periodic Trends; Chemical Bonding
+594|0.04 mole of gas at 400 kelvin in 2 liters.|Gas Laws
+595|A mammogram gives the most and bananas the least.|Nuclear Chemistry
+596|Trans hydrogens couple the most strongly.|Spectroscopy
+597|Polystyrene is stiff and dissolves in solvents.|Polymer Chemistry
+598|Redox reactions often mix solids and solutions.|Redox Balancing
+599|The rules say l must change by one, so only p is allowed.|Quantum Numbers; Spectroscopy
+600|Amine nitrogen with a lone pair is trigonal pyramidal.|Organic Chemistry; Molecular Geometry (VSEPR)
+601|Chromium moves a 4s electron to half fill 3d.|Electron Configuration
+602|First order decay follows a curve that shrinks exponentially.|Reaction Kinetics
+603|A diene and an alkene join into a ring.|Organic Chemistry; Reaction Mechanisms
+604|0.693 divided by k.|Reaction Kinetics
+605|You need about 6 moles of acetate per mole of acid.|Buffers
+606|There are no metal ions ready to gain electrons at the cathode.|Electrochemistry
+607|Each process is a classic way to make that product.|Types of Chemical Reactions
+608|Iodide can only give electrons, not take them.|Electrochemistry; Oxidation States
+609|8 minus 3, divided by 2.|Chemical Bonding
+610|Vanadium has three 3d electrons.|Quantum Numbers; Electron Configuration
+611|The OH lands on the end carbon and it turns into an aldehyde.|Organic Chemistry
+612|Nuclei move much more slowly than electrons.|Quantum Numbers
+613|Copper needs 2 electrons, so 0.25 mole plates out.|Electrochemistry
+614|Cations are positive and anions are negative.|Atomic Structure
+615|The order goes from strong acid to base.|Acids & Bases
+616|Methanol catches fire easily.|Organic Chemistry
+617|Not enough oxygen leaves carbon only partly burned.|Types of Chemical Reactions
+618|40 minus 19 is 21.|Atomic Structure
+619|Bromine is one electron short of a full 4p.|Electron Configuration
+620|Viscosity is how much a liquid resists flowing.|Intermolecular Forces
+621|Formaldehyde is not made by yogurt bacteria.|Organic Chemistry
+622|Water moves out into the saltier brine.|Colligative Properties; Solutions & Concentration
+623|Equal osmotic pressure is called isotonic.|Colligative Properties
+624|Rust needs both oxygen and water.|Types of Chemical Reactions
+625|Sort each element by its place on the table.|Periodic Trends
+626|Normal saline is 0.9 percent salt.|Solutions & Concentration
+627|Carbon forms long chains and rings.|Organic Chemistry
+628|The outside 3 multiplies the whole sulfate group.|Stoichiometry
+629|Adding tiny impurities is doping.|Periodic Trends
+630|Distillation separates by boiling point.|Chromatography; Phase Diagrams
+631|Water molecules hydrogen bond.|Intermolecular Forces
+632|Homogenization breaks up the fat.|Colloidal Systems
+633|Electric current forces the reaction.|Electrochemistry
+634|This is the half-life.|Reaction Kinetics
+635|Surface tension pulls drops into spheres.|Intermolecular Forces
+636|Mercury has very strong bonding and ethanol the weakest.|Intermolecular Forces
+637|Adding hydrogen is hydrogenation.|Organic Chemistry
+638|8 micrograms per 2 grams is 4 per million.|Solutions & Concentration
+639|CO plus 2 H2 makes methanol.|Organic Chemistry
+640|Fluorine has 9 electrons.|Electron Configuration
+641|Bauxite is aluminum ore.|Naming Inorganic Compounds
+642|Iron sulfide forms crystals, not glass.|Chemical Bonding
+643|Divide every number by 3.|Stoichiometry
+644|Gas bubbles in a liquid make a foam.|Colloidal Systems
+645|C4H8O2 adds up to 88.|Stoichiometry
+646|An s orbital is a sphere, so it has no angular nodes.|Quantum Numbers
+647|Glucose and galactose make lactose.|Amino Acids & Proteins (Biochem); Organic Chemistry
+648|The two forms differ in how groups sit around the double bond.|Isomers
+649|Three bonds plus one lone pair matches its 5 valence electrons.|Lewis Structures
+650|C6H6 is benzene.|Organic Chemistry
+651|Subtract nitrogen from the total.|Gas Laws
+652|Aluminum sulfate dissolves far better than the others.|Solubility Product (Ksp)
+653|Divide C2H4O2 by 2.|Stoichiometry
+654|Halogens end in ns2 np5.|Periodic Trends; Electron Configuration
+655|12 x 0.6 = 7.2.|Gas Laws; Stoichiometry
+656|The outer 4s electrons leave first.|Electron Configuration
+657|Temperature measures average kinetic energy.|Gas Laws
+658|Octane is C8H18.|Organic Chemistry
+659|n mostly sets the energy level.|Quantum Numbers
+660|Nonpolar molecules only have London forces.|Intermolecular Forces
+661|A base accepts protons.|Acids & Bases
+662|Remove one H+ from carbonic acid.|Acid-Base Equilibria
+663|The partners swap to make water and a salt.|Types of Chemical Reactions
+664|800 torr x 10 L = 1,140 torr x V.|Gas Laws
+665|Anions get smaller from left to right.|Periodic Trends
+666|Six chain carbons plus two methyls gives C8H18.|Organic Chemistry
+667|The pH is -log of 10^-4.|Acids & Bases
+668|The bigger the pull gap, the later in the list.|Periodic Trends; Chemical Bonding
+669|Something that acts as acid or base is amphoteric.|Acids & Bases
+670|More protons pull the electrons in tighter.|Periodic Trends
+671|CO2 is straight, so its pulls cancel.|Molecular Geometry (VSEPR)
+672|One double bond takes away two hydrogens.|Organic Chemistry
+673|Charcoal traps organic molecules on its surface.|Chromatography
+674|It adds up partial pressures in a mixture.|Gas Laws
+675|Each oxygen in a peroxide is -1.|Oxidation States
+676|Count one sigma per single bond, and a double bond has one of each.|Chemical Bonding; Hybridization
+677|ClO4- is perchlorate.|Naming Inorganic Compounds
+678|The pOH is 5, so the pH is 9.|Acids & Bases
+679|67 divided by 22.4.|Gas Laws; Stoichiometry
+680|Hypochlorous acid has only one H to give.|Acids & Bases
+681|More positive charge means smaller, and more shells means bigger.|Periodic Trends
+682|The product HCN is a weak acid.|Titration & Indicators
+683|134.4 divided by 22.4.|Gas Laws
+684|Three orbitals mix to give three.|Hybridization
+685|Two bonds and two lone pairs make water bent.|Molecular Geometry (VSEPR)
+686|Two different metals touching cause it.|Electrochemistry
+687|A benzene ring is a flat hexagon.|Molecular Geometry (VSEPR); Organic Chemistry
+688|Eight in the chain plus two and one.|Organic Chemistry
+689|Sulfuric acid can give two protons.|Acids & Bases
+690|Four oxygens give -8 and the ion is -1.|Oxidation States
+691|Ortho means next to each other.|Organic Chemistry
+692|The OH carbon is joined to three carbons.|Organic Chemistry
+693|Two bonds with no lone pairs make a line.|Molecular Geometry (VSEPR)
+694|Volume grows with the number of moles.|Gas Laws
+695|A chemical reaction makes the light.|Thermochemistry
+696|Three nitrites mean iron is 3+.|Naming Inorganic Compounds
+697|Each unit gives three nitrates.|Solutions & Concentration
+698|The ammonium ion is a weak acid.|Acid-Base Equilibria
+699|Hydrogen must sit on N, O or F.|Intermolecular Forces
+700|The carbonyl carbon holds two carbon groups.|Organic Chemistry
+701|24 out of about 84.|Stoichiometry
+702|Lithium's second electron comes from a full inner shell.|Periodic Trends
+703|A bigger electronegativity gap means more ionic.|Chemical Bonding; Periodic Trends
+704|Hydrogen peroxide is an oxidizer but does not burn.|Types of Chemical Reactions
+705|Five orbitals mix to give five.|Hybridization
+706|0.50 out of about 6.05 total moles.|Solutions & Concentration
+707|Count atoms in C2H4O2 out of 8.|Stoichiometry
+708|Divide each element's mass by 60.|Stoichiometry
+709|Unpaired electrons are weakly pulled by magnets.|Electron Configuration
+710|B2 has two unpaired electrons.|Chemical Bonding
+711|Xylitol is found in plants and feels cool in the mouth.|Organic Chemistry
+712|Five regions point to a trigonal bipyramid.|Molecular Geometry (VSEPR)
+713|Glutamine has no ring.|Amino Acids & Proteins (Biochem)
+714|CO has a very strong triple bond.|Chemical Bonding
+715|Extra iodide pushes AgI out of solution.|Solubility Product (Ksp)
+716|Smaller ions give stronger lattices.|Chemical Bonding
+717|More oxygens make a stronger acid.|Acid-Base Equilibria
+718|With no lone pairs, the two shapes are the same.|Molecular Geometry (VSEPR)
+719|It has five carbons, not four.|Isomers
+720|Nitrogen oxides make nitric acid.|Types of Chemical Reactions
+721|A negative free energy change means spontaneous.|Thermodynamic Spontaneity
+722|Ice is less dense than water, so pressure melts it.|Phase Diagrams
+723|Products minus reactants.|Thermochemistry
+724|Each atom touches six neighbors.|Chemical Bonding
+725|Three bonds spread flat.|Molecular Geometry (VSEPR)
+726|V = nRT / P.|Gas Laws
+727|Five regions with one lone pair make a seesaw.|Molecular Geometry (VSEPR)
+728|Barium and sulfate form the solid, and the rest just watch.|Types of Chemical Reactions; Solubility Product (Ksp)
+729|Steroids are fairly nonpolar, so acetone works best.|Lipids; Solutions & Concentration
+730|The enzyme adds an OH group.|Amino Acids & Proteins (Biochem)
+731|Entropy wins only when temperature is high.|Thermodynamic Spontaneity
+732|It runs from protected cathodic metals to anodic ones.|Electrochemistry
+733|All possible new pairs stay dissolved.|Solubility Product (Ksp)
+734|Ammonium is a weak acid, not a base.|Acids & Bases
+735|This is Hund's rule.|Electron Configuration
+736|Gallium fills 4s and 3d and then one 4p.|Electron Configuration
+737|Glycine has two hydrogens on its central carbon.|Amino Acids & Proteins (Biochem); Isomers
+738|Add 24 x 6 and 16 x 2, then divide by 8.|Gas Laws
+739|Tryptophan has no sulfur.|Amino Acids & Proteins (Biochem)
+740|Bonds to hydrogen are short, and more bonds pull closer.|Chemical Bonding
+741|Straight saturated chains pack tightly.|Lipids; Intermolecular Forces
+742|300 g of solution at 1.5 g per cubic centimeter.|Solutions & Concentration
+743|The gas moles are equal on both sides.|Chemical Equilibrium
+744|Each Sr(OH)2 gives two OH-.|Titration & Indicators
+745|Silicon gains electrons and magnesium loses them.|Electrochemistry; Oxidation States
+746|M = dRT / P.|Gas Laws
+747|Their side chains carry extra nitrogen that picks up H+.|Amino Acids & Proteins (Biochem)
+748|The CO2 adds about 2.05 atmospheres.|Gas Laws
+749|MgO has 2+ and 2- small ions.|Chemical Bonding
+750|-0.126 minus -0.763.|Electrochemistry
+751|The reaction gives off heat, so heating pushes it backward.|Chemical Equilibrium
+752|Use P1V1/T1 = P2V2/T2.|Gas Laws
+753|Five bonds and no lone pairs.|Molecular Geometry (VSEPR)
+754|The shape has angles between flat and top positions.|Molecular Geometry (VSEPR)
+755|A nanoliter is a unit of volume.|Stoichiometry
+756|Electricity splitting water is electrolysis.|Electrochemistry
+757|Heats of formation can be added step by step.|Thermochemistry
+758|Temperature measures motion and heat is energy moving.|Thermochemistry
+759|Any element on its own is zero.|Oxidation States
+760|In metal hydrides hydrogen is -1.|Oxidation States
+761|A food Calorie is a kilocalorie.|Thermochemistry
+762|The heat the water loses melts the ice.|Thermochemistry
+763|Rutherford fired alpha particles at gold foil.|Atomic Structure; Nuclear Chemistry
+764|Uranium decays step by step into radon.|Nuclear Chemistry
+765|Giving and taking electrons makes ions that attract.|Chemical Bonding
+766|An element in its normal form is the zero point.|Thermochemistry
+767|Negative means the products hold less energy.|Thermochemistry
+768|Atoms are about a hundred picometers across.|Atomic Structure
+769|Size shrinks from left to right.|Periodic Trends
+770|Isotopes differ in neutrons.|Atomic Structure
+771|108 minus 47 is 61.|Atomic Structure
+772|Di means two nitrogens and tetra means four oxygens.|Naming Inorganic Compounds
+773|This balances 16 carbons, 36 hydrogens and 50 oxygens.|Types of Chemical Reactions; Stoichiometry
+774|Standard temperature is 0 degrees Celsius.|Gas Laws
+775|The ideal gas law does not use specific gravity.|Gas Laws
+776|A repeating pattern makes a crystal.|Chemical Bonding
+777|Body centered means one in the middle.|Chemical Bonding
+778|0.34 minus -0.76.|Electrochemistry
+779|Complete burning gives carbon dioxide and water.|Types of Chemical Reactions
+780|This balances 8 carbons, 20 hydrogens and 26 oxygens.|Types of Chemical Reactions; Stoichiometry
+781|Square the molar solubility.|Solubility Product (Ksp)
+782|Group 1 and heavier group 2 hydroxides are strong.|Acids & Bases
+783|A proton is about 1,836 times heavier.|Atomic Structure
+784|Each sulfuric acid needs two NaOH.|Titration & Indicators; Stoichiometry
+785|HF only partly ionizes.|Acids & Bases
+786|They neutralize each other.|Acids & Bases
+787|A triple bond makes it an alkyne.|Organic Chemistry
+788|The rare earths are mostly lanthanides.|Periodic Trends
+789|Two elements join into one compound.|Types of Chemical Reactions
+790|The acid and base swap partners.|Types of Chemical Reactions
+791|This is the octet rule.|Lewis Structures
+792|Noble gases have full shells.|Periodic Trends
+793|Four oxygens give -8, so the two carbons add to +6.|Oxidation States
+794|Potassium phosphate makes four ions.|Colligative Properties
+795|A shirt looks blue because it reflects blue.|Spectroscopy
+796|Barium sulfate barely dissolves, so it is safe to swallow for X-rays.|Solubility Product (Ksp)
+797|One eighth of 3 grams is 0.375.|Nuclear Chemistry
+798|Enzymes change speed, not the amount of product.|Enzyme Kinetics (Michaelis-Menten)
+799|Iron sulfide hardly dissolves at all.|Solubility Product (Ksp)
+800|Potassium is +1 and four oxygens are -8.|Oxidation States
+801|Fireflies glow yellow-green.|Spectroscopy
+802|Living things use enzymes to make the light.|Amino Acids & Proteins (Biochem)
+803|Divide by 6.|Stoichiometry
+804|Three Fe2+ balance two PO4 3-.|Naming Inorganic Compounds
+805|Sulfur compounds make you cry.|Organic Chemistry
+806|Each carbon bonds to four others.|Molecular Geometry (VSEPR); Hybridization
+807|Beryl, such as emerald, grows as six-sided columns.|Chemical Bonding
+808|300 kJ is 150 per mole for 2 moles of R.|Thermochemistry
+809|More oxygen means more collisions.|Reaction Kinetics
+810|The slope is two thirds times x to the -1/3, which is -4/3.|Chemical Equilibrium
+811|The weakest acid has the highest pH.|Acids & Bases
+812|Xenon is a noble gas.|Periodic Trends
+813|Sharing electrons is covalent.|Chemical Bonding
+814|Lead is oxidized and lead oxide is reduced.|Electrochemistry
+815|The raised number counts electrons.|Electron Configuration
+816|2 times 4 squared is 32.|Quantum Numbers
+817|Solutes lower vapor pressure rather than raise it.|Colligative Properties
+818|An alloy is uniform throughout.|Colloidal Systems
+819|Heat given off is written with the products.|Thermochemistry
+820|4 x 3 divided by 16.|Chemical Equilibrium
+821|Acting as acid or base is amphoterism.|Acids & Bases
+822|The acid part left over lowers the pH.|Titration & Indicators
+823|Acid plus base makes a salt and water.|Types of Chemical Reactions
+824|More electrons are easier to push around.|Intermolecular Forces
+825|Glucose does not split into ions.|Colligative Properties
+826|Lithium burns red.|Spectroscopy
+827|Sulfurous has one fewer oxygen than sulfuric.|Naming Inorganic Compounds
+828|The long weak H to I bond breaks easily.|Acid-Base Equilibria
+829|Hydrogen bonds are weak attractions, not links in the chain.|Polymer Chemistry
+830|Higher order bonds are shorter.|Chemical Bonding
+831|Nitrous acid is weak.|Acids & Bases
+832|A weak acid and its salt make a buffer.|Buffers
+833|DMSO is polar with no O to H bond.|Organic Chemistry; Intermolecular Forces
+834|They differ at one center and are not mirror images.|Isomers
+835|Transition metals fill d orbitals.|Electron Configuration
+836|It loses both 3s electrons.|Electron Configuration
+837|Ti2+ has 20 electrons.|Electron Configuration
+838|Chromium changes from orange to green as it is reduced.|Electrochemistry; Oxidation States
+839|-log of 0.01 is 2.|Acids & Bases
+840|Mirror image forms are enantiomers.|Isomers
+841|ClO4 is perchlorate.|Naming Inorganic Compounds
+842|Heat depends on the path taken.|Thermochemistry
+843|0.1 molar NaOH has a pOH of 1.|Acids & Bases
+844|The real molecule is a blend, called resonance.|Lewis Structures
+845|Millions of tiny hairs use weak attractions.|Intermolecular Forces
+846|Tiny oxide layers bend light like butterfly scales.|Spectroscopy
+847|A single bond between carbons is longer than one to hydrogen.|Chemical Bonding
+848|H and F pull very unequally.|Chemical Bonding
+849|Water lowers H+ but lets more acid split.|Acid-Base Equilibria
+850|Each acid gives off at least one H+.|Acid-Base Equilibria
+851|Water is densest near 4 degrees.|Intermolecular Forces
+852|Myoglobin is mostly helices.|Amino Acids & Proteins (Biochem)
+853|Two rings equal one triple bond.|Organic Chemistry
+854|Dehydrogenation removes H2.|Organic Chemistry
+855|See-saw is a molecule shape, not a vibration.|Spectroscopy
+856|C double bond O absorbs near 1700.|Spectroscopy
+857|Small 2+ and 2- ions hold tightly.|Chemical Bonding
+858|Large iodide is weakly held by the solvent.|Reaction Mechanisms
+859|Formic acid gives only one proton.|Acids & Bases
+860|The area under the curve is work done by the gas.|Thermochemistry; Gas Laws
+861|An amine has no C double bond O.|Organic Chemistry
+862|P4O10 makes phosphoric acid with water.|Acids & Bases; Naming Inorganic Compounds
+863|2 x 30 = P x 10.|Gas Laws
+864|Zinc is needed for growth and immunity.|Coordination Compounds
+865|Blue glass blocks the yellow sodium light.|Spectroscopy
+866|Na2 is +2 and O6 is -12, so each P is +5.|Oxidation States
+867|Helium boils near 4 kelvin.|Periodic Trends
+868|Boron and fluorine differ the most.|Chemical Bonding; Periodic Trends
+869|Water hydrogen bonds the most.|Intermolecular Forces
+870|Heating raises pressure and doubling volume halves it.|Gas Laws
+871|This is the Haber process.|Chemical Equilibrium
+872|Sr2+ needs two NO2- ions.|Naming Inorganic Compounds
+873|Ceramics are mixtures of different phases.|Chemical Bonding
+874|3p3 ends at phosphorus.|Electron Configuration
+875|Two bonds and one lone pair make three regions.|Molecular Geometry (VSEPR)
+876|l = 2 is a d sublevel, which holds 10.|Quantum Numbers
+877|Two chlorides mean tin is 2+.|Naming Inorganic Compounds
+878|Their thickness changes when pushed or stirred.|Colloidal Systems
+879|Ligands donate electron pairs to metals.|Coordination Compounds
+880|3.75 mmol of base gives 7.5 mmol of OH-.|Titration & Indicators
+881|Pressure barely changes how solids dissolve.|Solutions & Concentration
+882|Size shrinks across a period.|Periodic Trends
+883|Exa means 10^18.|Stoichiometry
+884|C4H10 has 4 plus 10 atoms.|Organic Chemistry
+885|Beta decay turns a neutron into a proton.|Nuclear Chemistry
+886|Nickel is less reactive than iron, so it cannot protect it.|Electrochemistry
+887|They have the same number and arrangement of electrons.|Electron Configuration
+888|Silicon has six 2p and two 3p electrons.|Quantum Numbers; Electron Configuration
+889|Atto means 10^-18.|Stoichiometry
+890|Carbonate is 2-, so lead is 2+.|Naming Inorganic Compounds
+891|Gaining electrons lowers the oxidation number.|Oxidation States
+892|Strong attractions raise surface tension, and longer alcohols boil higher.|Intermolecular Forces
+893|Cold, high pressure liquid holds more gas.|Solutions & Concentration
+894|These are both polyethylene.|Polymer Chemistry
+895|Double bonds bend the chains so oils stay liquid.|Lipids
+896|Oil plus alcohol gives fatty esters and glycerol.|Organic Chemistry; Lipids
+897|1 gram out of 101 grams is about 1 percent.|Solutions & Concentration
+898|The base OH- gains H+ and becomes water.|Acid-Base Equilibria
+899|End to end overlap is a sigma bond.|Chemical Bonding; Hybridization
+900|Its density matches a face-centered cube.|Chemical Bonding
+901|Mercury holds to itself more than to glass.|Intermolecular Forces
+902|Methane gets oxidized.|Oxidation States
+903|Balmer lines are visible.|Spectroscopy
+904|All readings are off the same way.|Titration & Indicators
+905|Big particles scatter light and get caught by filters.|Colloidal Systems
+906|Only silver and chloride form a solid.|Types of Chemical Reactions; Solubility Product (Ksp)
+907|Past the critical point there is no separate liquid.|Phase Diagrams
+908|They contain a metal or ammonium joined to a nonmetal group.|Chemical Bonding
+909|They have a positive bond order.|Chemical Bonding
+910|Every member of each set has the same electron count.|Electron Configuration
+911|Inner electrons block part of the nuclear pull.|Periodic Trends
+912|Multiply each pressure by 0.2.|Solutions & Concentration
+913|NO has an odd number of electrons.|Lewis Structures
+914|Two HCl neutralize one Ca(OH)2.|Types of Chemical Reactions; Titration & Indicators
+915|Percent by mass is just a way to measure amount.|Colligative Properties
+916|1.2 moles of acid H+ needs 0.6 mole of sulfuric acid.|Stoichiometry
+917|2 C6H14 needs 19 O2.|Stoichiometry
+918|Divide by 4.|Reaction Kinetics
+919|Ether does not form ions.|Solutions & Concentration
+920|Benedict's solution tests for reducing sugars.|Amino Acids & Proteins (Biochem); Titration & Indicators
+921|Less volume favors the side with fewer gas moles.|Chemical Equilibrium
+922|See-saw is a shape, not a vibration.|Spectroscopy
+923|Oxygen in peroxide is -1.|Oxidation States
+924|These change how often and how well particles collide.|Reaction Kinetics
+925|Sodium salts dissolve.|Solubility Product (Ksp)
+926|Two acids are needed for one Ca(OH)2.|Stoichiometry
+927|These often settle for six electrons.|Lewis Structures
+928|2-butene has cis and trans forms.|Isomers
+929|Sodium and nitrate stay dissolved.|Types of Chemical Reactions
+930|Higher bond order means more stable.|Chemical Bonding
+931|CO+ has an odd electron.|Chemical Bonding
+932|Chlorine releases the most, even more than fluorine.|Periodic Trends
+933|Potassium is the most reactive of these.|Periodic Trends
+934|Stripping pushes the volatile part out with a gas.|Chromatography; Phase Diagrams
+935|FeO is ferrous oxide.|Naming Inorganic Compounds
+936|The early universe cooled too fast to make much that was heavier.|Nuclear Chemistry
+937|The drop is about three times bigger, so there are three ions.|Colligative Properties
+938|Nonpolar molecules dissolve in a nonpolar liquid.|Intermolecular Forces; Solutions & Concentration
+939|Oxygen freezes even lower than nitrogen.|Phase Diagrams
+940|Nonpolar particles only have London forces.|Intermolecular Forces
+941|Indium has fewer outer electrons, leaving holes.|Chemical Bonding
+942|Stronger forces mean higher melting points.|Intermolecular Forces; Phase Diagrams
+943|This structure is called perovskite.|Chemical Bonding
+944|Only NO appears in the rate law, to the second power.|Reaction Kinetics
+945|These metals give red flames.|Spectroscopy
+946|A proton turns into a neutron, making argon.|Nuclear Chemistry
+947|Nitrogen with two carbon groups is secondary.|Organic Chemistry
+948|One third of 15 plus two thirds of 3.|Colligative Properties
+949|Similar sized atoms replace each other, while carbon in steel fills gaps.|Chemical Bonding
+950|0.01 mole weighs 0.75 gram.|Colligative Properties
+951|Silver chloride forms a cloudy solid.|Solubility Product (Ksp); Types of Chemical Reactions
+952|2 moles times 22.4 liters.|Stoichiometry; Gas Laws
+953|These give blue flames.|Spectroscopy
+954|0.5 mole of O2 makes 2/7 mole of CO2.|Stoichiometry
+955|Phosphorus has three bonds and one lone pair.|Lewis Structures
+956|10 mmol of NaOH in 100 milliliters.|Titration & Indicators
+957|Only nitrogen in HCN has a lone pair.|Lewis Structures
+958|15 out of a possible 20 moles.|Stoichiometry
+959|Six regions need sp3d2.|Hybridization
+960|18 kilojoules split over 2 moles.|Thermochemistry
+961|Beta sheets are held by backbone hydrogen bonds.|Amino Acids & Proteins (Biochem)
+962|HBrO2 has bromine at +3.|Oxidation States
+963|Burning hydrogen has no carbon.|Stoichiometry
+964|Water is not part of the molecule.|Lipids
+965|Chromium can be 2+, 3+ or 6+.|Oxidation States
+966|Cellulose uses beta 1,4 links.|Polymer Chemistry
+967|It is an intermediate.|Reaction Mechanisms
+968|20 plus 94 protons makes element 114.|Nuclear Chemistry
+969|Reducing a ketone gives a secondary alcohol.|Organic Chemistry
+970|They have 1, 2 and 1.5 moles of oxygen.|Stoichiometry
+971|Nickel is farthest right among them.|Periodic Trends
+972|Ceramide is the core.|Lipids
+973|Carbon has four bonds, matching its 4 electrons.|Lewis Structures
+974|Weak bases attack carbon instead of pulling hydrogen.|Reaction Mechanisms
+975|Small two-sugar molecules dissolve easily.|Solutions & Concentration; Organic Chemistry
+976|An equal mix is racemic.|Isomers
+977|Four bonds need sp3.|Hybridization
+978|Plasma is much hotter than a flame.|Spectroscopy
+979|Carbon monoxide is not a major greenhouse gas.|Spectroscopy
+980|Half of 0.3 mmol is 0.15 mmol.|Titration & Indicators; Buffers
+981|Acid and base neutralize.|Types of Chemical Reactions
+982|Formic acid is weak.|Acids & Bases
+983|Baking soda releases carbon dioxide.|Types of Chemical Reactions
+984|Add H+ to acetate.|Acid-Base Equilibria
+985|Copper gives away electrons.|Oxidation States
+986|Rhenium catalysts used for this are scarce.|Electrochemistry; Reaction Kinetics
+987|Chlorine releases more energy than fluorine when it gains an electron.|Periodic Trends
+988|Galactose plus glucose is lactose.|Amino Acids & Proteins (Biochem); Organic Chemistry
+989|Melting takes the heat of fusion.|Thermochemistry; Phase Diagrams
+990|0.25 of 4.0 atmospheres.|Gas Laws
+991|Four C to H bonds plus a double bond.|Hybridization; Chemical Bonding
+992|Six electron pairs make an octahedron.|Molecular Geometry (VSEPR)
+993|These are the alkali metals.|Periodic Trends
+994|Mass is h divided by wavelength times speed.|Quantum Numbers
+995|Elements in normal form are zero.|Thermochemistry
+996|Sodium salts and barium chloride dissolve.|Solubility Product (Ksp)
+997|l = 2 means d.|Quantum Numbers
+998|2.5 mmol of NaOH weighs 0.1 gram.|Titration & Indicators; Stoichiometry
+999|Alkanes follow CnH2n+2.|Organic Chemistry
+1000|Acetone and glucose do not make ions.|Solutions & Concentration
+1001|Benzene is nonpolar.|Intermolecular Forces
+1002|Half as many moles of acid as base.|Titration & Indicators
+1003|Ceramics are brittle, not stretchy.|Chemical Bonding
+1004|Fe3+ loses two 4s and one 3d electron.|Electron Configuration
+1005|Both have multiple bonds.|Organic Chemistry
+1006|Table salt and HCl split fully.|Solutions & Concentration; Acids & Bases
+1007|Silicon mostly shares electrons.|Periodic Trends
+1008|Five in the chain, two in ethyl and two methyls.|Organic Chemistry
+1009|Phenolphthalein turns pink in this range.|Titration & Indicators
+1010|The volume must be four times larger.|Solutions & Concentration
+1011|The corners give one atom and the center another.|Chemical Bonding
+1012|6 x 413 + 348.|Thermochemistry
+1013|They differ in shape but are not mirror images.|Isomers
+1014|2.0 divided by 22.59.|Stoichiometry
+1015|3 times 9 minus 6.|Spectroscopy
+1016|Carbonates release carbon dioxide with acid.|Types of Chemical Reactions
+1017|Lone electrons bend SO2 and NO2.|Molecular Geometry (VSEPR)
+1018|-1000 minus -1200.|Thermochemistry
+1019|More surface makes it faster, not slower.|Reaction Kinetics
+1020|The level energy goes from -1 to -1/4.|Quantum Numbers
+1021|Most carbonates do not dissolve.|Solubility Product (Ksp)
+1022|Krypton has five electron regions and fluorine four.|Hybridization
+1023|21 grams is about 1.31 moles, in 3 liters.|Solutions & Concentration
+1024|Equal acid and salt make pH equal to pKa.|Buffers; Acid-Base Equilibria
+1025|Higher pressure favors fewer gas moles.|Chemical Equilibrium
+1026|A tertiary carbon makes a stable cation.|Reaction Mechanisms
+1027|The two are mirror images, which is chirality.|Isomers; Amino Acids & Proteins (Biochem)
+1028|It sorts proteins by charge, not size.|Amino Acids & Proteins (Biochem); Chromatography
+1029|Three bonds and two lone pairs make a T.|Molecular Geometry (VSEPR)
+1030|By symmetry the average is the middle.|Quantum Numbers
+1031|Acetic acid gives off H+.|Acids & Bases
+1032|The negative charge is shared over two oxygens.|Acid-Base Equilibria; Organic Chemistry
+1033|Above the Curie temperature the magnetism is lost.|Electron Configuration
+1034|A neutron becomes a proton.|Nuclear Chemistry
+1035|Acid makes carbon dioxide bubbles.|Types of Chemical Reactions
+1036|All four split completely.|Acids & Bases; Solutions & Concentration
+1037|Three bonds are shared over two places.|Lewis Structures
+1038|Two regions make a line.|Molecular Geometry (VSEPR); Hybridization
+1039|Benzene is aromatic.|Organic Chemistry
+1040|Free energy drops by T times entropy, so 1500 / 300.|Thermodynamic Spontaneity
+1041|Ethanol freezes near -114 degrees.|Phase Diagrams
+1042|0.5 molal times 2.53.|Colligative Properties
+1043|Nanotubes belong to the fullerene family.|Polymer Chemistry; Chemical Bonding
+1044|Bigger dots glow redder.|Quantum Numbers; Colloidal Systems
+1045|Adding product raises Q.|Chemical Equilibrium
+1046|Bromine comes after argon with 17 more electrons.|Electron Configuration
+1047|A p orbital has l = 1, not 2.|Quantum Numbers
+1048|Five bonds and one lone pair need six orbitals.|Hybridization
+1049|The units appear in no fixed pattern.|Polymer Chemistry
+1050|Each carbon is flat with one spare p orbital.|Hybridization; Organic Chemistry
+1051|Same electrons means similar chemistry.|Atomic Structure
+1052|Divide 10^-14 by 6 x 10^-4.|Acid-Base Equilibria
+1053|Iodine atoms are the biggest.|Periodic Trends; Chemical Bonding
+1054|Ozone cuts double bonds.|Organic Chemistry
+1055|Adiabatic means no heat flows.|Thermochemistry
+1056|First order in A and second order in B.|Reaction Kinetics
+1057|HCl turns residue into chlorides that burn off.|Spectroscopy
+1058|0.5 x 4.2 x 60.|Thermochemistry
+1059|Both sit in the low bonding orbital.|Chemical Bonding
+1060|H+ is the square root of 5 x 2 x 10^-5.|Acid-Base Equilibria
+1061|Helium does not react.|Periodic Trends
+1062|Kelvin temperature shrinks with volume from 350 to 100.|Gas Laws
+1063|Partial pressures show how much of each gas there is.|Gas Laws
+1064|A smaller electronegativity gap means more covalent.|Chemical Bonding; Periodic Trends
+1065|Two rings give only 2.|Organic Chemistry
+1066|Peroxide swaps boron for OH.|Organic Chemistry; Reaction Mechanisms
+1067|The more substituted alkene forms.|Reaction Mechanisms
+1068|The C to F bond is very strong.|Reaction Mechanisms
+1069|One carbon holds both an amine and an OH.|Organic Chemistry
+1070|1 x 19 divided by 20.|Spectroscopy
+1071|Electrons spread out before pairing.|Electron Configuration
+1072|This is l.|Quantum Numbers
+1073|The acid end loses OH and the amine end loses H.|Amino Acids & Proteins (Biochem)
+1074|3 H2 make 2 NH3.|Stoichiometry
+1075|Strong bonds everywhere make it hard with no free electrons.|Chemical Bonding
+1076|Beta minus raises the atomic number by one.|Nuclear Chemistry
+1077|Three half-lives in 96 hours.|Nuclear Chemistry
+1078|Heat favors the endothermic direction.|Chemical Equilibrium
+1079|It is flat and very symmetric.|Molecular Geometry (VSEPR); Spectroscopy
+1080|It stops reduction at the aldehyde.|Organic Chemistry
+1081|Both sides have two moles of gas.|Chemical Equilibrium
+1082|Copper sulfide does not dissolve.|Solubility Product (Ksp); Types of Chemical Reactions
+1083|Both have one s and five d electrons unpaired.|Electron Configuration
+1084|Effusion goes through a tiny hole toward lower pressure.|Gas Laws
+1085|Speed goes as 1 over the square root of mass.|Gas Laws
+1086|Cooler gas has fewer fast molecules.|Gas Laws
+1087|Lighter gases effuse faster.|Gas Laws
+1088|Fibers are strong but barely stretch.|Polymer Chemistry
+1089|The bigger atom lets bonds sit closer to 90 degrees.|Molecular Geometry (VSEPR); Hybridization
+1090|An s orbital is unchanged by every symmetry step.|Spectroscopy
+1091|10 mmol of base over 0.4 mmol of acid.|Titration & Indicators
+1092|Unequal opposite moments leave a net magnet.|Electron Configuration
+1093|The Grignard opens the ring, then ethyl makes the ether.|Organic Chemistry; Reaction Mechanisms
+1094|SO2 is bent and polar.|Intermolecular Forces
+1095|Grubbs catalysts use ruthenium.|Organic Chemistry; Coordination Compounds
+1096|Neon shares nothing and fluorine takes electrons.|Periodic Trends
+1097|An acid plus an amine gives an amide.|Organic Chemistry
+1098|Methyl red changes too early.|Titration & Indicators
+1099|Cutting a triple bond leaves two acids.|Organic Chemistry
+1100|Suzuki coupling skips that step.|Reaction Mechanisms; Coordination Compounds
+1101|Light goes in and light comes out.|Spectroscopy
+1102|It joins an aryl halide to an alkene.|Reaction Mechanisms; Organic Chemistry
+1103|This is the glass transition.|Polymer Chemistry
+1104|Corey developed this method.|Organic Chemistry
+1105|pH = pKa + log of 10.|Buffers
+1106|Each cycle removes two carbons as acetyl-CoA.|Lipids; Enzyme Kinetics (Michaelis-Menten)
+1107|Ozone opens one ring and leaves a six carbon ring.|Organic Chemistry
+1108|Three bonds and one lone pair.|Molecular Geometry (VSEPR)
+1109|It favors one stereoisomer over another.|Reaction Mechanisms; Isomers
+1110|The model assumes far more substrate than enzyme.|Enzyme Kinetics (Michaelis-Menten)
+1111|2 volumes of ammonia give 1 of hydrazine.|Stoichiometry; Gas Laws
+1112|Waves cancel between the atoms, leaving a node.|Hybridization; Chemical Bonding
+1113|Potassium oxide boosts the iron catalyst's electrons.|Reaction Kinetics
+1114|Squeezing shrinks the volume and puts work in.|Thermochemistry
+1115|Their rings are held by interlocking, not ordinary bonds.|Polymer Chemistry
+1116|Nitrogen has a second isotope one mass unit heavier.|Spectroscopy
+1117|This memory keeps data without power.|Polymer Chemistry
+1118|The electrons are localized.|Chemical Bonding
+1119|Low pressure favors making more small molecules.|Organic Chemistry; Chemical Equilibrium
+1120|240 degrees is two turns of 120.|Spectroscopy
+1121|A linear three atom molecule has 3, 2 and 4.|Spectroscopy
+1122|Ligand to ligand jumps need more energy, in ultraviolet.|Spectroscopy; Coordination Compounds
+1123|A racemic mix is not optically pure.|Isomers
+1124|Add 2 and 1.|Reaction Kinetics
+1125|0.005 / 0.08, then divide by 0.5 liter.|Reaction Kinetics
+1126|Oxygen is the biggest of these.|Gas Laws
+1127|Heptane has nine arrangements.|Isomers
+1128|The lightest gas moves fastest.|Gas Laws
+1129|14 minus 4.74.|Acid-Base Equilibria
+1130|In acid you balance oxygen with water.|Redox Balancing
+1131|It gives AgCl with silver and ammonia with base.|Types of Chemical Reactions
+1132|Glycine is not chiral.|Amino Acids & Proteins (Biochem); Isomers
+1133|-log of 0.001.|Acids & Bases
+1134|Crowded molecules feel attractions.|Gas Laws
+1135|For d, m runs from -2 to 2.|Quantum Numbers
+1136|Two bonds and two lone pairs make four regions.|Hybridization
+1137|-150 plus 50.|Thermochemistry
+1138|Metals move heat well.|Periodic Trends
+1139|Boiling points differ, so distill in stages.|Phase Diagrams; Chromatography
+1140|Heat acts as a reactant.|Chemical Equilibrium
+1141|The largest Ksp among these one to one salts.|Solubility Product (Ksp)
+1142|These are the lanthanides.|Periodic Trends
+1143|2 moles of each gives a 1 to 1 ratio.|Stoichiometry
+1144|Heat at constant pressure is enthalpy.|Thermochemistry
+1145|Each double bond has one pi bond and a triple has two.|Lewis Structures; Hybridization
+1146|Opposite moments nearly cancel.|Electron Configuration
+1147|Divide by 6.022 x 10^23.|Stoichiometry
+1148|Three regions make a flat triangle.|Molecular Geometry (VSEPR)
+1149|X-ray diffraction reveals crystal spacing.|Spectroscopy
+1150|Full burning gives carbon dioxide and water.|Types of Chemical Reactions
+1151|Fast electrons hit hard and break molecules apart.|Spectroscopy
+1152|Iodine exists as I2.|Periodic Trends
+1153|Boric acid has no sideways twofold axes.|Molecular Geometry (VSEPR)
+1154|With almost no outside pressure the gas expands.|Gas Laws
+1155|Chlorine gains electrons.|Redox Balancing; Oxidation States
+1156|Two sulfides give -4.|Oxidation States
+1157|This is resolution.|Isomers
+1158|A bond is treated like a spring.|Spectroscopy
+1159|One radical takes a hydrogen from the other.|Polymer Chemistry; Reaction Mechanisms
+1160|All are C4H10O arranged differently.|Isomers
+1161|Enzyme electrodes build up product over time.|Electrochemistry
+1162|H2S is bent.|Molecular Geometry (VSEPR); Intermolecular Forces
+1163|Ionization energy falls down the group.|Periodic Trends
+1164|An alpha particle carries two protons.|Nuclear Chemistry
+1165|The stretched out form has a flip axis, mirror and center.|Spectroscopy; Isomers
+1166|Volta made the first battery.|Electrochemistry
+1167|The area shrank by 8 out of 70.|Chemical Bonding
+1168|Ductile things stretch before breaking.|Chemical Bonding
+1169|It cuts after large ring shaped or bulky side chains.|Amino Acids & Proteins (Biochem); Enzyme Kinetics (Michaelis-Menten)
+1170|Lithography carves patterns from bigger material.|Polymer Chemistry
+1171|A six electron ring closing with heat turns in opposite ways.|Organic Chemistry; Reaction Mechanisms
+1172|Sonication shakes things together.|Chromatography
+1173|Allowed jumps absorb strongly.|Spectroscopy
+1174|A flat cation can be attacked from either side.|Reaction Mechanisms
+1175|The values follow 12 / (1 + t/5).|Reaction Kinetics
+1176|Copper(I) salts make Gilman reagents.|Organic Chemistry; Coordination Compounds
+1177|Naphthenes are rings that lose hydrogen to become aromatic.|Organic Chemistry
+1178|Brackett lines end at n = 4.|Spectroscopy
+1179|Solvents that do not hydrogen bond speed SN2.|Reaction Mechanisms
+1180|SDS wraps proteins in negative charge.|Chromatography; Amino Acids & Proteins (Biochem)
+1181|Removing the repeated stress removes the fatigue.|Thermochemistry
+1182|Vapor carries material onto any surface.|Phase Diagrams
+1183|Freeze-pump-thaw removes the most gas.|Chromatography
+1184|It separates slow nuclei from fast electrons.|Spectroscopy
+1185|Unpolarized light scatters half as strongly sideways.|Spectroscopy
+1186|Histidine is basic and common in active sites.|Amino Acids & Proteins (Biochem)
+1187|These are two bright fluorescent molecules.|Spectroscopy
+1188|Alumina counts as acidic gangue.|Acids & Bases
+1189|This is the Franck-Condon principle.|Spectroscopy
+1190|The fiber forms in a liquid bath.|Polymer Chemistry
+1191|The solvent triplet is at 77 ppm.|Spectroscopy
+1192|Atoms inside each molecule share electrons.|Chemical Bonding
+1193|All of these change how neatly chains pack.|Polymer Chemistry
+1194|Red has the longest wave.|Spectroscopy
+1195|Energy put into a system can raise its potential energy.|Thermochemistry
+1196|Oxalic acid has two acid hydrogens.|Acids & Bases
+1197|A hydrogen atom is about an angstrom wide.|Atomic Structure
+1198|Electron pair acceptors are Lewis acids.|Acids & Bases
+1199|Rings with one carbon chain follow CnH2n.|Organic Chemistry
+1200|A triple bond makes an alkyne.|Organic Chemistry
+1201|Sheets are held by backbone hydrogen bonds.|Amino Acids & Proteins (Biochem)
+1202|This is the triple point.|Phase Diagrams
+1203|With known efficiency no standards are needed.|Electrochemistry
+1204|Bronze uses tin and brass uses zinc.|Periodic Trends
+1205|Boron is happy with six electrons.|Lewis Structures
+1206|Pi bonds are weaker than sigma bonds.|Chemical Bonding; Hybridization
+1207|Gypsum is calcium sulfate with two waters.|Naming Inorganic Compounds
+1208|Each nitride ion is 3-.|Oxidation States
+1209|Glycerol and fatty acids join by ester links.|Lipids; Organic Chemistry
+1210|One thing is both oxidized and reduced.|Redox Balancing; Types of Chemical Reactions
+1211|Four bonds and no lone pairs.|Molecular Geometry (VSEPR)
+1212|Magnesium hydroxide barely dissolves.|Solubility Product (Ksp)
+1213|4 NH3 make 6 H2O.|Reaction Kinetics
+1214|Both drop by the same factor.|Enzyme Kinetics (Michaelis-Menten)
+1215|The pOH is 3.|Acids & Bases
+1216|Wavelength times frequency is light speed.|Spectroscopy
+1217|More protons pull the same electrons closer.|Periodic Trends
+1218|It splits alumina into aluminum.|Electrochemistry
+1219|A determinate error has a fixed cause and direction.|Titration & Indicators
+1220|Large iodine adds the most oily character.|Organic Chemistry; Intermolecular Forces
+1221|This is chromatography.|Chromatography
+1222|They must have opposite spins.|Quantum Numbers
+1223|Each propane makes three CO2.|Stoichiometry
+1224|They help both form and break down clots.|Lipids
+1225|Four bonds and two lone pairs.|Molecular Geometry (VSEPR)
+1226|Barium sulfate drops out but magnesium sulfate stays.|Solubility Product (Ksp)
+1227|O2 is 0, ozonide is -1/3 and peroxide is -1.|Oxidation States
+1228|A broad peak there points to an O to H group.|Spectroscopy
+1229|The N to I bond is very weak and the atoms are crowded.|Chemical Bonding; Thermodynamic Spontaneity
+1230|Triflate leaves as a very stable ion.|Reaction Mechanisms
+1231|One runs by itself and the other needs power.|Electrochemistry
+1232|These are Gilman reagents.|Organic Chemistry; Coordination Compounds
+1233|This pancreas enzyme trims the C-terminal end.|Amino Acids & Proteins (Biochem)
+1234|Nitrogen in ammonia has a full octet.|Lewis Structures
+1235|Cadmium loses electrons as the battery runs.|Electrochemistry
+1236|m runs from -l to +l.|Quantum Numbers
+1237|Boiling takes in heat and adds disorder, while free energy stays equal.|Thermodynamic Spontaneity; Thermochemistry
+1238|Losing electrons shrinks an atom and gaining them grows it.|Periodic Trends
+1239|The pH is pKa minus 1.|Buffers
+1240|Three electron regions give about 120.|Molecular Geometry (VSEPR)
+1241|The orders are 2, 0 and 3.|Reaction Kinetics
+1242|A 90 degree turn swaps the configuration.|Isomers
+1243|Gauche methyl groups crowd each other.|Isomers; Organic Chemistry
+1244|CO2 accepts a pair from water.|Acids & Bases
+1245|Salt and acetic acid dissolve and make ions.|Solutions & Concentration
+1246|MgO has the biggest charges and fluoride is smaller than chloride.|Chemical Bonding
+1247|Large iodide gives up electrons most easily.|Periodic Trends; Oxidation States
+1248|Solubility is a ratio, so the amount of liquid does not matter.|Solutions & Concentration
+1249|C5H12 plus 8 O2.|Stoichiometry
+1250|Heat makes the entropy term win.|Thermodynamic Spontaneity
+1251|Only barium sulfate is insoluble.|Solubility Product (Ksp)
+1252|More oxygens and a stronger pulling halogen make stronger acids.|Acid-Base Equilibria
+1253|H2S is polar.|Intermolecular Forces
+1254|Stearic acid has the longest chain.|Lipids
+1255|Half the rate means four times the mass.|Gas Laws
+1256|Only the two H atoms on oxygen come off.|Acid-Base Equilibria
+1257|Ammonium nitrate turns water cold.|Thermochemistry; Solutions & Concentration
+1258|It measures concentration from light absorbed.|Spectroscopy
+1259|0.48 = E of nickel minus -0.76.|Electrochemistry
+1260|Propane mainly makes propylene.|Organic Chemistry
+1261|Doubling temperature and five times pressure gives 10 x 2/5.|Gas Laws
+1262|Formic acid has H on oxygen.|Intermolecular Forces
+1263|Position and momentum cannot both be exact.|Quantum Numbers
+1264|Only butanol has H on oxygen.|Intermolecular Forces
+1265|T = enthalpy divided by entropy.|Thermodynamic Spontaneity
+1266|The shape has no center of symmetry.|Molecular Geometry (VSEPR); Spectroscopy
+1267|9 moles of H2 make 6 of NH3.|Stoichiometry
+1268|Easily shifted electrons give stronger forces.|Intermolecular Forces
+1269|Charge times distance.|Chemical Bonding
+1270|A straight ln plot means first order.|Reaction Kinetics
+1271|Dipole is charge times distance.|Chemical Bonding
+1272|The heaviest gas effuses slowest.|Gas Laws
+1273|-286 minus -136.|Thermochemistry
+1274|Lyases break or add groups at double bonds.|Enzyme Kinetics (Michaelis-Menten)
+1275|Four chlorides and an ion charge of -1 make cobalt +3.|Coordination Compounds; Oxidation States
+1276|Mass spectrometry measures mass.|Spectroscopy
+1277|Tollens' reagent tests for aldehydes.|Organic Chemistry
+1278|A straight 1/concentration plot means second order.|Reaction Kinetics
+1279|It has an odd number of electrons.|Lewis Structures
+1280|Fluorine radicals are extremely reactive.|Reaction Mechanisms
+1281|3/2 R plus R.|Thermochemistry; Gas Laws
+1282|Baking soda breaks into three things.|Types of Chemical Reactions
+1283|Aromatic rings have 4n + 2 pi electrons.|Organic Chemistry
+1284|The a term corrects pressure for attractions.|Gas Laws
+1285|A longer box lowers the energy.|Quantum Numbers
+1286|Simple amine nitrogen is sp3.|Hybridization
+1287|Tiny beryllium shares electrons.|Periodic Trends
+1288|Two particles collide.|Reaction Mechanisms; Acids & Bases
+1289|Square the silver amount and multiply by the chromate.|Solubility Product (Ksp)
+1290|Ammonia removes hydronium, pulling the reaction forward.|Chemical Equilibrium
+1291|Small molecules melt low, then metal, then ionic salt.|Intermolecular Forces; Phase Diagrams
+1292|Zero order half-life grows with the starting amount.|Reaction Kinetics
+1293|Removing one bonding electron from N2 leaves 2.5.|Chemical Bonding
+1294|Waxes help plants keep water in.|Lipids
+1295|More ions per unit lower the freezing point more.|Colligative Properties
+1296|This is catalytic hydrogenation.|Organic Chemistry
+1297|Copper gives two electrons, so half a mole supplies one mole.|Electrochemistry
+1298|MgO has 2+ and 2- small ions.|Chemical Bonding
+1299|6 mmol of NaOH at 0.03 molar.|Titration & Indicators
+1300|An octahedron has nine mirror planes.|Molecular Geometry (VSEPR); Spectroscopy
+1301|150 torr is three quarters of the 200 torr of nitrogen.|Gas Laws
+1302|Two C to H bonds and one triple bond.|Hybridization; Chemical Bonding
+1303|If it gives its proton to acetate, it is stronger than acetic acid.|Acid-Base Equilibria
+1304|A weak acid and its salt make a buffer.|Buffers
+1305|Count bonds to N and O against bonds to H.|Oxidation States; Organic Chemistry
+1306|Pressure favors the side with fewer gas moles.|Chemical Equilibrium
+1307|28 x 100 divided by 4 x 1.|Chemical Equilibrium
+1308|Titration and potential readings can measure the acid.|Titration & Indicators
+1309|1 over concentration rises in a straight line for second order.|Reaction Kinetics
+1310|Positive enthalpy with negative entropy is never spontaneous.|Thermodynamic Spontaneity
+1311|Temperature stays put during a phase change.|Thermochemistry; Phase Diagrams
+1312|Three bonds and two lone pairs make a T.|Molecular Geometry (VSEPR)
+1313|600 x 30 = 400 x total volume.|Gas Laws
+1314|Drift is movement pushed by an electric field.|Electrochemistry
+1315|More covalent bonding gives separate molecules that stay liquid.|Chemical Bonding
+1316|Populations do not rise exponentially without limit.|Quantum Numbers; Thermodynamic Spontaneity
+1317|6 molal of ions times 0.5 is 3 degrees.|Colligative Properties
+1318|Each H2 gives two electrons.|Electrochemistry
+1319|Diene polymers are rubbers.|Polymer Chemistry
+1320|Sodium oxide is the soda.|Chemical Bonding
+1321|Stereoisomers have the same bonds arranged differently in space.|Isomers; Coordination Compounds
+1322|Elimination favors the more substituted alkene.|Reaction Mechanisms
+1323|Alpha particles are +2 and helium binds less tightly than uranium.|Nuclear Chemistry
+1324|Lithium and calcium burn red.|Spectroscopy
+1325|Chains grow from both ends.|Polymer Chemistry
+1326|This is enthalpy.|Thermochemistry
+1327|Percent yield is actual over theoretical.|Stoichiometry
+1328|Ceramics are held in a continuous bonded network.|Chemical Bonding
+1329|4 NO2 react with each O2.|Reaction Kinetics
+1330|Graphite, not diamond, is carbon's standard form.|Thermochemistry
+1331|Sodium takes the place of hydrogen.|Types of Chemical Reactions
+1332|This is a burette.|Titration & Indicators
+1333|The total becomes 150 milliliters.|Solutions & Concentration
+1334|It is the frequency factor.|Reaction Kinetics
+1335|Oxygen is one quarter of the moles.|Gas Laws
+1336|One part likes water and one likes fat.|Colloidal Systems; Lipids
+1337|-320 minus 150.|Thermochemistry
+1338|No long range order means amorphous.|Chemical Bonding
+1339|Six bonds and one lone pair need seven orbitals.|Hybridization
+1340|O2 has two unpaired electrons.|Chemical Bonding
+1341|Calcium fluoride barely dissolves.|Solubility Product (Ksp)
+1342|They only watch.|Types of Chemical Reactions
+1343|About 30 grams of sugar per liter over 342.|Solutions & Concentration
+1344|Second order half-life depends on concentration.|Reaction Kinetics
+1345|Face centered cubic is cubic close packing.|Chemical Bonding
+1346|This is the Nernst equation.|Electrochemistry
+1347|It is phosphorus with only one acid hydrogen.|Naming Inorganic Compounds
+1348|This is sublimation.|Phase Diagrams
+1349|Only strong with strong ends neutral.|Titration & Indicators
+1350|Two bonds and one lone pair.|Hybridization; Molecular Geometry (VSEPR)
+1351|Amine and methyl push electrons into the ring.|Organic Chemistry; Reaction Mechanisms
+1352|Milk of magnesia is Mg(OH)2 and limestone is CaCO3.|Naming Inorganic Compounds
+1353|Products -970 minus reactant -75.|Thermochemistry
+1354|Iodic acid is fairly strong.|Acid-Base Equilibria
+1355|Radium has no stable isotopes.|Nuclear Chemistry; Periodic Trends
+1356|Hydrogen adds across the double bond.|Organic Chemistry
+1357|Leftover water adds false mass.|Stoichiometry
+1358|Osmotic pressure changes enough to measure big molecules.|Colligative Properties; Polymer Chemistry
+1359|Each body centered atom touches eight.|Chemical Bonding
+1360|Those units fit third order.|Reaction Kinetics
+1361|Heat favors the endothermic product.|Chemical Equilibrium
+1362|Single atoms only move in three directions.|Gas Laws
+1363|Four bonds and no lone pairs.|Molecular Geometry (VSEPR)
+1364|Same free energy over fewer electrons gives more volts.|Electrochemistry
+1365|Proline's nitrogen is in a ring.|Amino Acids & Proteins (Biochem)
+1366|Thomson used cathode rays.|Atomic Structure
+1367|Moles per kilogram is molality.|Colligative Properties
+1368|A catalyst only raises the rate.|Reaction Kinetics
+1369|Ammonia makes OH- that drops out iron hydroxide.|Types of Chemical Reactions; Solubility Product (Ksp)
+1370|Baking soda is sodium hydrogen carbonate.|Naming Inorganic Compounds
+1371|Boron has only three outer electrons.|Lewis Structures; Hybridization
+1372|Intermediates sit in dips between energy peaks.|Reaction Mechanisms
+1373|Haber makes ammonia.|Chemical Equilibrium
+1374|Nitrate is a spectator.|Types of Chemical Reactions
+1375|Acid dissolves the hydroxide.|Solubility Product (Ksp)
+1376|TLC plates are silica, so use silica.|Chromatography
+1377|Three bonding pairs are spread over two links.|Chemical Bonding
+1378|Five bonds and one lone pair.|Hybridization
+1379|These are carboxylic acids.|Organic Chemistry
+1380|It offers a lower energy path.|Reaction Kinetics
+1381|Lead chloride dissolves poorly.|Solubility Product (Ksp)
+1382|For d, m goes down to -2.|Quantum Numbers
+1383|Only iron hydroxide is insoluble.|Solubility Product (Ksp)
+1384|The enzyme makes superoxide.|Oxidation States
+1385|37,000 x (1 - 373/370) is -300.|Thermodynamic Spontaneity
+1386|Crystals forming release heat and get more ordered.|Thermodynamic Spontaneity; Solutions & Concentration
+1387|Urea is barely basic and barium hydroxide is strong.|Acids & Bases
+1388|PCl5 uses one s, three p and one d orbital.|Hybridization
+1389|SN1 has two steps and likes polar protic solvents.|Reaction Mechanisms
+1390|All three describe how galvanic cells work.|Electrochemistry
+1391|Only hot ice turning to gas happens by itself.|Thermodynamic Spontaneity; Phase Diagrams
+1392|Breaking an ester with base is saponification.|Organic Chemistry; Lipids
+1393|A linear four atom molecule has 3 x 4 - 5.|Spectroscopy
+1394|Oxalic acid has four oxygens.|Acids & Bases; Organic Chemistry
+1395|Flip K and square it.|Chemical Equilibrium
+1396|Ideal solutions follow Raoult's Law.|Colligative Properties
+1397|The step is second order in X.|Reaction Kinetics; Reaction Mechanisms
+1398|At equilibrium the free energy change is zero.|Chemical Equilibrium; Thermodynamic Spontaneity
+1399|0.6 mole of CuCl2 makes 1.8 moles of ions.|Colligative Properties
+1400|Carbon bonds hold extremely tightly.|Periodic Trends
+1401|Zinc can push hydrogen out, but copper cannot.|Electrochemistry
+1402|The forward reaction takes in heat.|Chemical Equilibrium
+1403|Bigger ions give smaller lattice energy.|Chemical Bonding
+1404|A bigger electronegativity gap means more ionic.|Chemical Bonding; Periodic Trends
+1405|Turning single bonds makes conformers.|Isomers
+1406|Energy goes as 1 over n squared.|Quantum Numbers
+1407|Electrons flow from the filled orbital to the empty one.|Reaction Mechanisms
+1408|Bismuth is metallic and does not take electrons.|Oxidation States; Periodic Trends
+1409|More bonding electrons give a higher order.|Chemical Bonding
+1410|This is the Ostwald process.|Types of Chemical Reactions; Reaction Kinetics
+1411|Heat pushes this exothermic reaction backward.|Chemical Equilibrium
+1412|Ammonia has N to H bonds and a lone pair.|Intermolecular Forces
+1413|More particles lower the freezing point more.|Colligative Properties
+1414|All three are giant bonded networks.|Chemical Bonding
+1415|Gas moles are equal on both sides.|Chemical Equilibrium
+1416|Acidic and basic amino acids are charged at pH 7.|Amino Acids & Proteins (Biochem)
+1417|Dichromate and silver ion are oxidizers.|Electrochemistry; Oxidation States
+1418|Thallium often keeps its 6s pair.|Periodic Trends; Oxidation States
+1419|Both have 16 electrons.|Lewis Structures; Chemical Bonding
+1420|This is PVC.|Polymer Chemistry
+1421|Silicon carbide is one giant network.|Chemical Bonding
+1422|Thionyl chloride swaps OH for Cl.|Organic Chemistry
+1423|The chloride is -1, so chromium is +4.|Coordination Compounds; Oxidation States
+1424|Sodium burning in oxygen forms peroxide.|Types of Chemical Reactions; Oxidation States
+1425|C4H8O is short two hydrogens, so it has one double bond.|Organic Chemistry
+1426|The lowest potential metal gives electrons most easily.|Electrochemistry
+1427|Two carbons and four hydrogens leave 48 for oxygen.|Stoichiometry
+1428|Copper gives a deep blue ammonia complex.|Coordination Compounds
+1429|Square planar allows cis and trans.|Coordination Compounds; Isomers
+1430|Water and ethanol attract differently than the pure liquids.|Colligative Properties; Intermolecular Forces
+1431|Molality uses mass, which does not change.|Solutions & Concentration
+1432|Add up each formula mass.|Stoichiometry
+1433|Both have a C double bond O.|Hybridization; Organic Chemistry
+1434|One form reacts faster than the other.|Isomers; Chromatography
+1435|6 x 4 divided by 0.1 squared.|Chemical Equilibrium
+1436|Red phosphorus links P4 units in chains.|Periodic Trends
+1437|Constant pressure needs 5/2 R instead of 3/2 R.|Gas Laws; Thermochemistry
+1438|Losing an antibonding electron raises the order.|Chemical Bonding
+1439|Heat turns into work and it is a Carnot step, but pressure falls.|Gas Laws; Thermochemistry
+1440|Negative free energy change releases usable energy.|Thermodynamic Spontaneity
+1441|Percentages only give the simplest ratio.|Stoichiometry
+1442|This is electron affinity.|Periodic Trends
+1443|A ring would need only 10 hydrogens.|Organic Chemistry; Isomers
+1444|Balancing 2 octane gives 16 and 18.|Stoichiometry
+1445|This is Le Chatelier's principle.|Chemical Equilibrium
+1446|Hydrogen adds on one side, bromine on opposite sides.|Reaction Mechanisms; Organic Chemistry
+1447|Losing 4 mass units and 2 protons is alpha decay.|Nuclear Chemistry
+1448|O to H, N to H and alkyne C to H absorb high.|Spectroscopy
+1449|Cracking makes smaller alkanes and alkenes.|Organic Chemistry
+1450|This is molality.|Solutions & Concentration; Colligative Properties
+1451|Different forms of one element are allotropes.|Isomers
+1452|Carbon has 5 electrons assigned and oxygen 5.|Lewis Structures
+1453|Graphene carbons are sp2.|Hybridization
+1454|Heavier gases effuse slower.|Gas Laws
+1455|The angle is about 107.|Molecular Geometry (VSEPR)
+1456|Head on overlap is strongest.|Chemical Bonding
+1457|Trigonal bipyramidal needs five groups.|Hybridization; Molecular Geometry (VSEPR)
+1458|The gap is large, about 21 electron volts.|Spectroscopy
+1459|The +7 ion is perbromate.|Naming Inorganic Compounds
+1460|A peptide bond has no phosphorus.|Amino Acids & Proteins (Biochem)
+1461|Methanol gives the methyl group.|Organic Chemistry
+1462|The more concentrated acid has the lower pH.|Solutions & Concentration; Acids & Bases
+1463|It has an unpaired electron.|Lewis Structures
+1464|Ni2+ has eight 3d electrons.|Electron Configuration
+1465|Each atom has eight neighbors.|Chemical Bonding
+1466|This is the azimuthal number l.|Quantum Numbers
+1467|Small lithium makes Li3N.|Periodic Trends
+1468|Amylose is just sugar.|Amino Acids & Proteins (Biochem); Polymer Chemistry
+1469|Sulfur has a full 2p.|Electron Configuration
+1470|N2 and H2 make ammonia.|Chemical Equilibrium
+1471|This is diamagnetism.|Electron Configuration
+1472|It is the only choice with H on an oxygen.|Intermolecular Forces
+1473|Small fluorine makes a short bond.|Chemical Bonding; Periodic Trends
+1474|This is the Boltzmann constant.|Gas Laws
+1475|NO2 has an odd number of electrons.|Lewis Structures
+1476|Alkanes have only single bonds.|Organic Chemistry
+1477|Chadwick found the neutron.|Atomic Structure; Nuclear Chemistry
+1478|These are carbohydrates.|Organic Chemistry
+1479|Cyclohexane can pucker.|Isomers; Organic Chemistry
+1480|With matching concentrations the two halves cancel.|Electrochemistry
+1481|Iodine is made of separate I2 molecules.|Chemical Bonding; Intermolecular Forces
+1482|This is an amine group.|Amino Acids & Proteins (Biochem)
+1483|The cathode makes OH-.|Electrochemistry; Titration & Indicators
+1484|It is heavier and hydrogen bonds more.|Intermolecular Forces
+1485|CCl4 is nonpolar.|Intermolecular Forces
+1486|A long half-life isotope still has some left.|Nuclear Chemistry
+1487|The nitrogen in the ring pulls electrons.|Molecular Geometry (VSEPR); Organic Chemistry
+1488|Boron's lone 2p electron leaves easily.|Periodic Trends
+1489|Fluorine grabs electrons the hardest.|Electrochemistry; Periodic Trends
+1490|NaCl splits into two ions, so its factor is near 2.|Colligative Properties
+1491|The total entropy must rise.|Thermodynamic Spontaneity
+1492|Raising pH removes the acid the reaction needs.|Chemical Equilibrium
+1493|Silver chloride does not dissolve.|Solubility Product (Ksp)
+1494|Exothermic reactions favor products when cold.|Chemical Equilibrium; Thermodynamic Spontaneity
+1495|Mixed metals usually conduct worse.|Chemical Bonding
+1496|Calorimetry measures heat.|Thermochemistry
+1497|Pressure times the volume swept.|Thermochemistry; Gas Laws
+1498|12.4 x 250 / 300.|Gas Laws
+1499|Black phosphorus is the most stable form.|Periodic Trends
+1500|Charge balance gives 0.64 and 0.36.|Oxidation States; Stoichiometry
+1501|Two lobes overlapping side by side make a pi bond.|Chemical Bonding
+1502|Ka is 0.001 squared over 0.1.|Acid-Base Equilibria
+1503|The zinc and copper cell gives 1.1 volts.|Electrochemistry
+1504|Alkenes react with ozone and bromine.|Organic Chemistry
+1505|Light from a singlet state is fluorescence.|Spectroscopy
+1506|9.2 divided by a 40 percent excess.|Isomers; Spectroscopy
+1507|The COOH group is a carboxylic acid.|Organic Chemistry
+1508|Reverse it and square it, giving 20 squared.|Chemical Equilibrium
+1509|They all contain sulfur.|Organic Chemistry
+1510|An s subshell has one orbital.|Quantum Numbers
+1511|Bigger sulfur holds charge better.|Acid-Base Equilibria; Periodic Trends
+1512|Ka is 10^-8 over 0.1.|Acid-Base Equilibria
+1513|Silicon is in group 14.|Electron Configuration
+1514|Energy and n rise, but l stays zero.|Quantum Numbers
+1515|Water helps the acid ionize most and DMSO least.|Acid-Base Equilibria
+1516|Red has the least energy and violet the most.|Spectroscopy
+1517|Methanol has all three.|Intermolecular Forces
+1518|Graphite carbon is flat, not tetrahedral.|Hybridization; Chemical Bonding
+1519|The volume grows 100 times.|Gas Laws
+1520|CaCl2 has a factor near 3 and solids lower vapor pressure.|Colligative Properties
+1521|Speed goes as 1 over the square root of mass.|Gas Laws
+1522|These gain bonds to hydrogen or lose bonds to oxygen.|Organic Chemistry; Oxidation States
+1523|Aluminum is made from alumina in molten cryolite.|Electrochemistry
+1524|Neighboring bonds are at right angles.|Molecular Geometry (VSEPR)
+1525|Oxide is smallest, then chloride, then bromide.|Periodic Trends
+1526|It carries reactants between layers.|Reaction Kinetics
+1527|This is the kinetic isotope effect.|Reaction Kinetics; Reaction Mechanisms
+1528|Average the two pKa values.|Acid-Base Equilibria
+1529|Adiabatic means no heat moves.|Thermochemistry
+1530|Grignard reagents use magnesium.|Organic Chemistry
+1531|Three atoms and one lone pair on sulfur.|Molecular Geometry (VSEPR)
+1532|This is the Born-Haber cycle.|Thermochemistry; Chemical Bonding
+1533|It speeds up making sulfuric acid.|Reaction Kinetics
+1534|This is pi backbonding.|Coordination Compounds
+1535|R is the Boltzmann constant for a mole.|Gas Laws
+1536|Each N has three bonds and one lone pair.|Molecular Geometry (VSEPR)
+1537|Alkyl groups push electrons to nitrogen.|Acids & Bases; Organic Chemistry
+1538|Small hard ions stick together tightly.|Acids & Bases
+1539|That shape comes from four electron pairs.|Molecular Geometry (VSEPR)
+1540|4 times from A and 2 from B.|Reaction Kinetics
+1541|Solubility rises down the group.|Solubility Product (Ksp); Periodic Trends
+1542|Triiodide has an expanded octet.|Lewis Structures
+1543|Partners swap in the first two.|Types of Chemical Reactions
+1544|One bonding electron is removed.|Chemical Bonding
+1545|None of the three is correct.|Reaction Kinetics
+1546|Ca2+ is about 100 picometers like Na+.|Periodic Trends
+1547|Chloroacetic and formic acid are stronger than acetic, but propanoic is slightly weaker.|Acid-Base Equilibria
+1548|First order means double gives double.|Reaction Kinetics
+1549|This is the contact process.|Reaction Kinetics
+1550|Rutherford found the nucleus.|Atomic Structure
+1551|CO splits strongly and tetrahedral splitting is small.|Coordination Compounds
+1552|The numbers are 6, 8 and 12.|Chemical Bonding
+1553|This is Zaitsev's rule.|Reaction Mechanisms
+1554|One atom gives both electrons.|Chemical Bonding
+1555|Elsewhere it pairs up by hydrogen bonds.|Intermolecular Forces
+1556|The x axis is used by the sigma bond.|Hybridization
+1557|Sulfate barely dissolves and chlorate dissolves well.|Solubility Product (Ksp)
+1558|Boron has one fewer electron than silicon.|Chemical Bonding
+1559|Benzene is nonpolar and does not mix with water.|Organic Chemistry
+1560|The edge is 2 times the square root of 2 times the radius.|Chemical Bonding
+1561|Ethers have no H on oxygen.|Intermolecular Forces
+1562|Size grows down and to the left.|Periodic Trends
+1563|Iron is often +3.|Oxidation States
+1564|All depend only on the current state.|Thermochemistry
+1565|Six ligands make an octahedron.|Coordination Compounds
+1566|Branching lowers boiling point and more carbons raise it.|Intermolecular Forces
+1567|The gas cools, so it expands less than five times.|Gas Laws; Thermochemistry
+1568|Zeolites swap ions.|Solubility Product (Ksp); Chromatography
+1569|Hydrated iron and ammonium give off H+.|Acid-Base Equilibria
+1570|Average 1.8 and 7.2.|Acid-Base Equilibria
+1571|Nitric acid splits fully.|Acids & Bases
+1572|Vitamin C has two acid steps.|Acid-Base Equilibria
+1573|This is hydrazine.|Types of Chemical Reactions
+1574|First order constants are per second.|Reaction Kinetics
+1575|A positive cell voltage always means negative free energy change.|Thermodynamic Spontaneity; Electrochemistry
+1576|Three nodes between atoms plus the molecular plane.|Hybridization; Spectroscopy
+1577|CO2 is made of separate molecules.|Chemical Bonding
+1578|Methane releases the most heat.|Thermochemistry
+1579|Helium holds its electrons the tightest.|Periodic Trends
+1580|Dimethyl ether is bent and polar.|Molecular Geometry (VSEPR)
+1581|Higher charge and fewer shells make ions smaller.|Periodic Trends
+1582|This is red phosphorus.|Periodic Trends
+1583|Chlorine pulls charge away and steadies the ion.|Acid-Base Equilibria; Organic Chemistry
+1584|This is an isosbestic point.|Spectroscopy
+1585|Two bonds and three lone pairs need five orbitals.|Hybridization
+1586|SF4 has five electron regions.|Hybridization
+1587|Calcium gives electrons to sulfur.|Chemical Bonding
+1588|1.5 mmol of acid at 0.5 molar.|Titration & Indicators; Stoichiometry
+1589|At equilibrium and at standard state their voltage is zero.|Electrochemistry
+1590|Three moles of gas become two, so work is done on the system.|Thermochemistry
+1591|Be2 has a bond order of zero.|Chemical Bonding
+1592|2 to the fifth power.|Isomers
+1593|A chiral column or chiral acid can tell them apart.|Isomers; Chromatography
+1594|Molality is moles per kilogram of solvent.|Solutions & Concentration
+1595|Heavier deuterium bonds react more slowly.|Reaction Kinetics
+1596|Water left behind makes the count too low.|Stoichiometry
+1597|Neon has a full shell close to the nucleus.|Periodic Trends
+1598|The innermost electrons shield best.|Periodic Trends; Electron Configuration
+1599|Formaldehyde gives a primary alcohol.|Organic Chemistry
+1600|Two boron atoms and a hydrogen share two electrons.|Chemical Bonding; Lewis Structures
+1601|Their shapes differ, so crystals and NMR show it.|Isomers; Spectroscopy
+1602|Trans refers to a double bond.|Lipids; Isomers
+1603|Silver metal coats the glass.|Organic Chemistry; Electrochemistry
+1604|Water is densest at 4 degrees.|Intermolecular Forces
+1605|Nickel(II) often forms flat square complexes.|Coordination Compounds
+1606|In hydrogen, orbitals with the same n have the same energy.|Quantum Numbers
+1607|B2 has two unpaired electrons.|Chemical Bonding
+1608|Strong acid, then weak acid, then a weakly acidic salt.|Acids & Bases
+1609|Methyl bromide has an electron poor carbon.|Reaction Mechanisms
+1610|The C to I bond breaks first, leaving a cation.|Reaction Mechanisms
+1611|Stronger acids have lower pKa.|Acid-Base Equilibria
+1612|H2S is small and does not hydrogen bond.|Intermolecular Forces
+1613|None of the three is true.|Electrochemistry
+1614|A weak acid with strong base ends slightly basic.|Titration & Indicators
+1615|In neutral solution it only drops to MnO2.|Oxidation States; Titration & Indicators
+1616|t-Butyl lithium is an extremely strong base.|Acids & Bases; Organic Chemistry
+1617|Nitro and ester groups direct to meta.|Organic Chemistry; Reaction Mechanisms
+1618|HCP and FCC pack equally tightly.|Chemical Bonding
+1619|They have four bonds and two lone pairs.|Molecular Geometry (VSEPR)
+1620|x of each product over 5 minus x left.|Chemical Equilibrium
+1621|This is nuclear magnetic resonance.|Spectroscopy
+1622|Ether has the weakest attractions.|Intermolecular Forces
+1623|Heat favors this reaction, while solids do not matter.|Chemical Equilibrium
+1624|Larger orbitals overlap poorly sideways.|Chemical Bonding
+1625|CO splits d orbitals strongly and binds neutral metals.|Coordination Compounds
+1626|The steric factor is a plain ratio.|Reaction Kinetics
+1627|Adding a reactant pushes it forward.|Chemical Equilibrium
+1628|Five groups are briefly crowded around carbon.|Reaction Mechanisms
+1629|BCC has only 2 atoms per cell.|Chemical Bonding
+1630|The least polar compound travels farthest.|Chromatography
+1631|They rise from hydroxyl to benzene to aldehyde.|Spectroscopy
+1632|P4O10 reduces to P2O5.|Stoichiometry; Naming Inorganic Compounds
+1633|Neon and hydrogen are nonpolar.|Intermolecular Forces
+1634|Water picks up H+.|Acids & Bases
+1635|Higher charges give stronger lattices.|Chemical Bonding
+1636|The poisoned catalyst stops at the cis alkene.|Organic Chemistry; Reaction Mechanisms
+1637|Only the E2 statement is right.|Reaction Mechanisms
+1638|Mirror images have the same mass.|Isomers; Spectroscopy
+1639|It is an azeotrope that does not follow Raoult's law.|Phase Diagrams; Colligative Properties
+1640|Four nitrogens bind the metal.|Coordination Compounds
+1641|CO2 is zero, CO small, then HCl and HF.|Chemical Bonding; Molecular Geometry (VSEPR)
+1642|The constant is 10 to the (16 - 25).|Acid-Base Equilibria
+1643|Co3+ is d6 with four unpaired when high spin.|Coordination Compounds; Electron Configuration
+1644|Cyanide is a very strong field ligand.|Coordination Compounds
+1645|12 carbons would need 26 hydrogens, so 10 are missing.|Organic Chemistry
+1646|Pressure favors the side with less gas.|Chemical Equilibrium
+1647|DMSO leaves the nucleophile bare.|Reaction Mechanisms
+1648|Nitrogen's half full p shell resists an extra electron.|Periodic Trends
+1649|This is the Joule-Thomson effect.|Gas Laws
+1650|Four carbons in a ring.|Organic Chemistry
+1651|Double bonds allow addition.|Organic Chemistry
+1652|Early transition metals hold electrons less tightly.|Periodic Trends
+1653|Water is the strongest acid and acetylene the weakest.|Acid-Base Equilibria
+1654|Those units fit third order.|Reaction Kinetics
+1655|Heck joins aryl halides to alkenes.|Organic Chemistry; Reaction Mechanisms
+1656|Zinc ion and BH3 accept electron pairs.|Acids & Bases
+1657|It needs one value at each point.|Quantum Numbers
+1658|Three bonds are shared over two links.|Lewis Structures
+1659|The biggest stable nucleus has far fewer than 92 protons.|Nuclear Chemistry
+1660|Six ligands are needed for meridional forms.|Coordination Compounds; Isomers
+1661|A tetrahedral set shows one band.|Spectroscopy; Coordination Compounds
+1662|C16H29 is short of hydrogens.|Lipids
+1663|This is the Wittig reaction.|Organic Chemistry
+1664|Their lone pairs make them lopsided.|Molecular Geometry (VSEPR)
+1665|There is no octagonal system.|Chemical Bonding
+1666|Three regions need sp2.|Hybridization
+1667|Technetium is simply 4d5 5s2.|Electron Configuration
+1668|Carbon pulls electrons more than the others.|Periodic Trends
+1669|Tiny suspended drops scatter the light.|Colloidal Systems
+1670|The principal number is the shell.|Quantum Numbers
+1671|Both halves use the same reaction, so the standard value is zero.|Electrochemistry
+1672|Lighter gases effuse faster.|Gas Laws
+1673|Pull rises from left to right.|Periodic Trends
+1674|Constant volume heat is internal energy.|Thermochemistry
+1675|Diamond is pure carbon.|Stoichiometry
+1676|Equal moles take equal volumes.|Gas Laws
+1677|The bomb keeps volume fixed.|Thermochemistry
+1678|Groups farther apart cancel more.|Molecular Geometry (VSEPR); Organic Chemistry
+1679|Only the two 1s electrons remain.|Electron Configuration
+1680|A proton turns into a neutron.|Nuclear Chemistry
+1681|Al2(SO4)3 has two.|Naming Inorganic Compounds; Stoichiometry
+1682|A floating solid gives a negative slope.|Phase Diagrams
+1683|Volume times pressure stays constant.|Gas Laws
+1684|More protons pull the outer shell in.|Periodic Trends
+1685|An amalgam uses mercury.|Organic Chemistry
+1686|The final state of water changes the heat.|Thermochemistry
+1687|A free element is zero.|Oxidation States
+1688|EDTA grabs the metal at six points.|Coordination Compounds
+1689|Each can give more than one proton.|Acids & Bases
+1690|A secondary alcohol loses water through a cation.|Reaction Mechanisms; Organic Chemistry
+1691|Samples hold different mixes of isotopes.|Atomic Structure
+1692|The energy goes as 1 over distance to the sixth.|Intermolecular Forces
+1693|Those units fit fourth order.|Reaction Kinetics
+1694|Nitrogen has a much lower critical temperature than water.|Phase Diagrams; Intermolecular Forces
+1695|Carbon sticks to four bonds.|Lewis Structures
+1696|100 grams of salt is 0.5 mole, per 900 grams of water.|Solutions & Concentration
+1697|This is the carbonyl group.|Organic Chemistry
+1698|Beryllium and magnesium hold electrons tighter.|Periodic Trends
+1699|Nitrogen keeps one lone pair.|Lewis Structures
+1700|The two xenon fluorides have more than four electron regions.|Hybridization
+1701|Lithium is lowest and sulfur is higher than oxygen.|Periodic Trends
+1702|Ionization energy falls down the group.|Periodic Trends
+1703|Calcium and phosphate drop out as a solid.|Types of Chemical Reactions; Solubility Product (Ksp)
+1704|This is Gibbs free energy.|Thermodynamic Spontaneity
+1705|Only the xenon pairing is right.|Hybridization
+1706|Germanium filled that gap.|Periodic Trends
+1707|It takes in heat, makes more gas and does not happen on its own.|Thermodynamic Spontaneity
+1708|Ammonia donates a pair, so it is a base.|Acids & Bases
+1709|Ethanol is weakest and acetic acid strongest.|Acid-Base Equilibria
+1710|Acid removes carbonate, pulling more solid into solution.|Solubility Product (Ksp)
+1711|A 60 degree twist is gauche.|Isomers
+1712|The cyano group pulls charge away, so the proton comes off much more easily.|Acid-Base Equilibria; Organic Chemistry
+1713|Nitrogen gives its lone pair to empty boron.|Chemical Bonding
+1714|Iodine sits on carbon 1.|Organic Chemistry
+1715|The tetrahedron of four chlorines cancels out.|Molecular Geometry (VSEPR)
+1716|This is crystal field theory.|Coordination Compounds
+1717|Zero or three lone pairs can give a line.|Molecular Geometry (VSEPR)
+1718|Heat goes into separating molecules.|Phase Diagrams; Intermolecular Forces
+1719|Matching methyl groups count once.|Spectroscopy
+1720|A chlorine and a methyl sit on carbon 2.|Organic Chemistry
+1721|Ammonium salts dissolve.|Solubility Product (Ksp)
+1722|One mole of water gives half a mole of O2.|Electrochemistry; Stoichiometry
+1723|Ideal gas particles do not attract at all.|Gas Laws
+1724|Only the carbon dioxide pressure matters.|Gas Laws; Solutions & Concentration
+1725|Hydrogen is tiny and sulfur is larger than carbon.|Periodic Trends; Chemical Bonding
+1726|Three bonds and two lone pairs make five regions.|Hybridization
+1727|More gas is made, heat is given off and solid amount does not matter.|Chemical Equilibrium
+1728|Al3+ has the most protons for 10 electrons.|Periodic Trends
+1729|Radial nodes equal n minus l minus 1.|Quantum Numbers
+1730|Extra chloride pushes salt out of solution.|Solubility Product (Ksp)
+1731|Mercury sticks to itself more than to glass.|Intermolecular Forces
+1732|Four cyanides and two potassiums make copper 2+.|Coordination Compounds
+1733|10 minus 5, divided by 2.|Chemical Bonding
+1734|Those two hydrogens are acidic enough.|Acids & Bases; Organic Chemistry
+1735|Sodium hydroxide is left in solution.|Electrochemistry
+1736|Boron dips below beryllium.|Periodic Trends
+1737|A negative value means K is above 1.|Thermodynamic Spontaneity; Chemical Equilibrium
+1738|The sugar has a ring oxygen and OH groups.|Organic Chemistry; Amino Acids & Proteins (Biochem)
+1739|Long runs of each unit make a block polymer.|Polymer Chemistry
+1740|Four times the concentration gives four times the pressure.|Colligative Properties
+1741|An acid plus an amine makes an amide.|Polymer Chemistry; Organic Chemistry
+1742|None of these is a strong base.|Organic Chemistry; Acids & Bases
+1743|Second order half-life grows as the reactant runs low.|Reaction Kinetics
+1744|There are fewer gas moles on the right.|Chemical Equilibrium
+1745|Nickel is zero since CO is neutral.|Coordination Compounds
+1746|The first half takes 10 seconds and the next quarter takes 5.|Reaction Kinetics
+1747|The scan uses a glucose look-alike.|Nuclear Chemistry
+1748|Bigger groups clash more.|Isomers; Organic Chemistry
+1749|Water can donate a pair or a proton.|Acids & Bases
+1750|Ligands split the d orbitals into different levels.|Coordination Compounds
+1751|The reaction makes equal amounts of both mirror forms.|Isomers
+1752|Heat favors elimination over substitution.|Reaction Mechanisms
+1753|Calcium is about the same size.|Periodic Trends
+1754|Donation from O or N calms the carbonyl carbon.|Organic Chemistry
+1755|End on gives sigma and side by side gives pi.|Chemical Bonding
+1756|He2 has a bond order of zero.|Chemical Bonding
+1757|Pentane is very much like hexane.|Colligative Properties; Intermolecular Forces
+1758|Aldehyde hydrogens show up near 10.|Spectroscopy
+1759|The electrons sit a bit closer to one atom.|Chemical Bonding
+1760|Acid plus alcohol makes an ester.|Organic Chemistry
+1761|Chloride leaves easily.|Organic Chemistry; Reaction Mechanisms
+1762|Electrons go into the empty antibonding orbital and break C to Br.|Reaction Mechanisms
+1763|Alcohol turns to aldehyde and then to acid.|Organic Chemistry
+1764|Cyanide makes the biggest splitting.|Coordination Compounds; Spectroscopy
+1765|Cyclohexane is nearly strain free and mixes with benzene.|Organic Chemistry
+1766|It is a strong reducing agent.|Organic Chemistry
+1767|They contain different atoms, so formation values cannot rank them.|Thermochemistry
+1768|The carbonyl carbon is attacked.|Reaction Mechanisms; Organic Chemistry
+1769|Sucrose has many OH groups.|Organic Chemistry
+1770|X-rays map where every atom sits.|Spectroscopy
+1771|The link between amino acids is an amide.|Amino Acids & Proteins (Biochem)
+1772|Alkenes and square planar complexes have fixed sides.|Isomers
+1773|A Grignard adds a carbon group to the aldehyde.|Organic Chemistry
+1774|All three name the same molecule.|Organic Chemistry
+1775|The partners swap.|Types of Chemical Reactions
+1776|Ammonia binds copper into a dissolved complex.|Coordination Compounds; Solubility Product (Ksp)
+1777|Nonpolar dissolves in nonpolar.|Intermolecular Forces; Solutions & Concentration
+1778|This is the Clausius-Clapeyron plot.|Phase Diagrams; Thermodynamic Spontaneity
+1779|The other two bind at 3 and 6 points.|Coordination Compounds
+1780|Acetone has only three carbons.|Isomers; Organic Chemistry
+1781|This is the endpoint.|Titration & Indicators
+1782|Ethanol adds its own vapor.|Colligative Properties
+1783|Both reduce to CH2O.|Stoichiometry
+1784|None of them holds in every case.|Chemical Equilibrium
+1785|This is the Haber process.|Chemical Equilibrium
+1786|Melting point falls down the alkali metals.|Periodic Trends
+1787|1 divided by 0.0125.|Chemical Equilibrium
+1788|OCl- is hypochlorite.|Naming Inorganic Compounds
+1789|The shared fluoride ion pushes back.|Chemical Equilibrium; Acid-Base Equilibria
+1790|Hertz means per second.|Reaction Kinetics
+1791|First order gives a straight ln plot.|Reaction Kinetics
+1792|Tin is low and carbon very high.|Periodic Trends
+1793|Melting takes heat and adds disorder.|Thermodynamic Spontaneity; Phase Diagrams
+1794|Methane is lowest and water highest.|Phase Diagrams
+1795|Hydrogen is set to zero volts.|Electrochemistry
+1796|0.15 mole from a 12 molar stock.|Solutions & Concentration
+1797|Backbone hydrogen bonds make helices and sheets.|Amino Acids & Proteins (Biochem)
+1798|They have 1, 3 and 4 carbons.|Organic Chemistry
+1799|The weaker the partner acid, the stronger the base.|Acid-Base Equilibria
+1800|Both give an electron pair.|Reaction Mechanisms
+1801|This is Charles's law.|Gas Laws
+1802|Carbon-14 has extra neutrons.|Nuclear Chemistry
+1803|This is the Downs cell.|Electrochemistry
+1804|Each oxygen in a peroxide is -1.|Oxidation States
+1805|About 9 moles of helium.|Gas Laws; Stoichiometry
+1806|Use the Arrhenius equation.|Reaction Kinetics
+1807|Stronger bonds and smaller atoms are shorter.|Chemical Bonding; Periodic Trends
+1808|H2 with 2- has as many antibonding as bonding electrons.|Chemical Bonding
+1809|Lone pairs take the roomier equator spots.|Molecular Geometry (VSEPR)
+1810|It is second order and lowers entropy.|Reaction Kinetics
+1811|Carbon-13 is only about 1 percent of carbon.|Spectroscopy
+1812|Gas moles are equal on both sides.|Chemical Equilibrium
+1813|3s is the lowest of these.|Electron Configuration
+1814|Amides are calmest and anhydrides most reactive.|Organic Chemistry
+1815|The pi electrons are held loosely.|Organic Chemistry; Reaction Mechanisms
+1816|Heat splits N2O4 back into NO2.|Chemical Equilibrium
+1817|Iron loses its 4s electrons first.|Electron Configuration
+1818|Both gases must stick to the surface first.|Reaction Mechanisms; Reaction Kinetics
+1819|Five ligands make one of these two shapes.|Coordination Compounds; Molecular Geometry (VSEPR)
+1820|Permanganate drops to brown MnO2.|Oxidation States; Types of Chemical Reactions
+1821|Fluorine is small and lithium large.|Periodic Trends
+1822|Both have C-O-C ether links.|Organic Chemistry
+1823|Free energy depends on amount, but voltage does not.|Electrochemistry; Thermodynamic Spontaneity
+1824|KrF4 is flat and square, so it cancels.|Molecular Geometry (VSEPR)
+1825|A ketone already has two carbon groups.|Organic Chemistry
+1826|The second chlorine attacks from the other side.|Reaction Mechanisms
+1827|Losing water gives an alkene.|Organic Chemistry
+1828|The axes are pH and voltage.|Electrochemistry
+1829|Silver is in the d block.|Periodic Trends
+1830|Cooling favors the exothermic side.|Chemical Equilibrium
+1831|Bismuth has five outer electrons.|Periodic Trends; Chemical Bonding
+1832|Ionization energy rises across a period.|Periodic Trends
+1833|Two nitrogens and four oxygens.|Naming Inorganic Compounds
+1834|Large cesium gives up its electron readily.|Electrochemistry; Periodic Trends
+1835|These are enantiomers.|Isomers
+1836|It is made of separate CO2 molecules.|Intermolecular Forces; Chemical Bonding
+1837|This is benzene.|Organic Chemistry
+1838|0.2 divided by 0.8 times 0.8.|Chemical Equilibrium
+1839|2.5 moles of nitrogen weigh 70 grams.|Gas Laws; Stoichiometry
+1840|Two bonds and two lone pairs.|Hybridization
+1841|Sulfuric acid has two hydrogens to give.|Acids & Bases
+1842|HBr adds across the double bond.|Organic Chemistry
+1843|HCl is polar but cannot hydrogen bond.|Intermolecular Forces
+1844|Boron is lowest and carbon highest.|Periodic Trends
+1845|1s, 2s and 3s each hold two.|Electron Configuration
+1846|This is hydrazine.|Types of Chemical Reactions
+1847|Only polarized light tells mirror forms apart.|Isomers; Spectroscopy
+1848|Three ions times 0.0821 times 333.|Colligative Properties
+1849|Three atoms expand like a cube of (1 + 1).|Spectroscopy; Atomic Structure
+1850|Each carbon becomes formaldehyde.|Organic Chemistry
+1851|A straight 1/concentration plot means second order.|Reaction Kinetics
+1852|Y3+ matches krypton.|Electron Configuration
+1853|Carbon in CCl4 is already full.|Acids & Bases
+1854|Methyl red changes first and phenolphthalein last.|Titration & Indicators
+1855|A distant dipole has a very weak pull.|Intermolecular Forces
+1856|A warm, strong nucleophile attacks in one step.|Reaction Mechanisms
+1857|Noble gases hold electrons the tightest.|Periodic Trends
+1858|Only 10 fits 4n + 2.|Organic Chemistry
+1859|Hydrogen turns it into cyclohexane.|Organic Chemistry
+1860|The energies are about 1.5, 2.55 and 10.2 electron volts.|Electron Configuration; Spectroscopy
+1861|Chromium is 4s1 3d5.|Electron Configuration
+1862|Al2O3 with two waters adds to 138.|Stoichiometry
+1863|The electronegativity gap grows along the list.|Chemical Bonding
+1864|Their double bonds are conjugated.|Organic Chemistry
+1865|Fluorine pulls hardest on hydrogen.|Chemical Bonding; Periodic Trends
+1866|Two new single bonds close the ring.|Reaction Mechanisms; Organic Chemistry
+1867|CO is neutral, so nickel is zero.|Oxidation States; Coordination Compounds
+1868|Ammonia bonds to cobalt as a ligand.|Coordination Compounds
+1869|The filled cyanide orbital feeds the empty carbonyl orbital.|Reaction Mechanisms
+1870|More product ion lowers the voltage.|Electrochemistry
+1871|Sodium nitrate has an ionic bond and covalent bonds inside nitrate.|Chemical Bonding
+1872|3/2 times R times 300.|Gas Laws
+1873|More ions means a stronger electrolyte.|Solutions & Concentration
+1874|Borohydride reduces instead.|Organic Chemistry
+1875|Gas and dissolving add disorder, while squeezing removes it.|Thermodynamic Spontaneity
+1876|Teflon is made from tetrafluoroethylene.|Polymer Chemistry
+1877|Two extra antibonding electrons lower it to 2.|Chemical Bonding
+1878|Helium-4 is especially tightly bound.|Nuclear Chemistry
+1879|This is Diels-Alder.|Reaction Mechanisms; Organic Chemistry
+1880|A closer LUMO reacts faster.|Reaction Kinetics; Reaction Mechanisms
+1881|0.1 mole fills 2.24 liters.|Gas Laws
+1882|Only the bromide has a good leaving group on a branched carbon.|Reaction Mechanisms
+1883|Yeast makes alcohol and carbon dioxide.|Organic Chemistry
+1884|They grab with two points.|Coordination Compounds
+1885|d = wavelength / (2 sin 15).|Spectroscopy
+1886|Six fits 4n + 2.|Organic Chemistry
+1887|All three have negative free energy change at room temperature.|Thermodynamic Spontaneity
+1888|Becoming spontaneous on heating needs positive H and S.|Thermodynamic Spontaneity
+1889|The light energy ends up as heat.|Thermochemistry
+1890|Neighbors are ortho.|Organic Chemistry
+1891|Metals lose electrons.|Periodic Trends
+1892|Chromium half fills 3d.|Electron Configuration
+1893|Heavier halogens boil higher.|Intermolecular Forces
+1894|Three fill singly before one pairs.|Electron Configuration
+1895|Identical atoms share equally.|Chemical Bonding
+1896|He chooses the temperature.|Solutions & Concentration
+1897|Transition metals fill the d block.|Periodic Trends
+1898|Heat and more reactant give more collisions.|Reaction Kinetics
+1899|This is the principal number.|Quantum Numbers
+1900|2 + 1 + 1 + 2.|Stoichiometry; Types of Chemical Reactions
+1901|Molecules have a spread of speeds.|Gas Laws
+1902|150 kelvin doubled is 300.|Gas Laws
+1903|Nitrogen bonds to three hydrogens.|Lewis Structures
+1904|Volume is a number.|Stoichiometry
+1905|Both directions run at the same speed.|Chemical Equilibrium
+1906|Carbon has 5 electrons assigned but brings 4.|Lewis Structures
+1907|These are alkynes.|Organic Chemistry
+1908|Heat makes the entropy term win.|Thermodynamic Spontaneity
+1909|A burette reads very finely.|Titration & Indicators
+1910|This is dehydrogenation.|Organic Chemistry
+1911|This is lattice energy.|Chemical Bonding
+1912|pKa is 4.8, minus 1.|Buffers
+1913|The readings agree but are far from 1.|Titration & Indicators
+1914|Triple, double, then single bond.|Chemical Bonding
+1915|This is the triple point.|Phase Diagrams
+1916|The square root of 10^-4 is 10^-2.|Acids & Bases
+1917|Lithium and chlorine have the biggest gap.|Chemical Bonding
+1918|25 x 2.1 x 25 joules.|Thermochemistry
+1919|Benzene is nonpolar.|Organic Chemistry; Intermolecular Forces
+1920|Barium sulfate barely dissolves and magnesium sulfate dissolves well.|Solubility Product (Ksp)
+1921|The carbonyl needs a carbon on each side.|Organic Chemistry
+1922|It gives Avogadro's number.|Stoichiometry
+1923|The end point is slightly acidic.|Titration & Indicators
+1924|A single bond is weaker than a double.|Chemical Bonding; Organic Chemistry
+1925|31 x 1.8 + 32.|Thermochemistry
+1926|They share electrons.|Chemical Bonding
+1927|Barium burns green.|Spectroscopy
+1928|MgCl2 splits into three ions.|Colligative Properties
+1929|Ammonia is lowest and heavy iodine highest.|Intermolecular Forces
+1930|Double or triple bonds make it unsaturated.|Organic Chemistry
+1931|Warm water splits more and is a bit less dense.|Acids & Bases
+1932|Six carbons make hexane.|Organic Chemistry
+1933|Sulfate is 2- and chloride 1-, so cobalt is 3+.|Coordination Compounds; Oxidation States
+1934|Three hydrogens and one oxygen give -2.|Oxidation States
+1935|It is the energy needed to pull an electron out.|Quantum Numbers
+1936|When n is 3, l is at most 2, so ml cannot be 3.|Quantum Numbers
+1937|O2 has 16 electrons, not 14.|Lewis Structures
+1938|This is effusion.|Gas Laws
+1939|The square root of 32 over 4.|Gas Laws
+1940|Sulfur is 3p4.|Electron Configuration
+1941|One from the double bond and two from C triple bond N.|Chemical Bonding; Organic Chemistry
+1942|Neon is the lightest choice.|Gas Laws
+1943|Nine orbitals times two spins.|Quantum Numbers
+1944|This is Hess's law.|Thermochemistry
+1945|Fluorine is highest and sodium lowest.|Periodic Trends
+1946|It measures mass to charge, not polarity.|Spectroscopy
+1947|Toluene, then THF, then acetonitrile.|Intermolecular Forces; Organic Chemistry
+1948|Cyclohexane puckers into a chair.|Isomers; Organic Chemistry
+1949|Only 2-butene has two different groups on each carbon.|Isomers
+1950|Nitrate is +5, NO2 is +4 and NO is +2.|Oxidation States
+1951|Extra product or heat pushes it backward.|Chemical Equilibrium
+1952|This is Le Chatelier's principle.|Chemical Equilibrium
+1953|Ethane, then methanol, then butanoic acid.|Intermolecular Forces
+1954|Carbon in methane has no oxygen pulling on it.|Oxidation States; Organic Chemistry
+1955|MgF2 has higher charge and bromide is larger than chloride.|Chemical Bonding
+1956|First order means double gives double.|Reaction Kinetics
+1957|Density follows molar mass.|Gas Laws
+1958|Manganese gives up electrons more easily than chromium.|Electrochemistry
+1959|None of them holds OH to release.|Acids & Bases
+1960|Ice turns straight into vapor.|Phase Diagrams
+1961|The partners swap.|Types of Chemical Reactions; Naming Inorganic Compounds
+1962|This is synthesis.|Types of Chemical Reactions
+1963|The diene gives electrons into ethylene's empty orbital.|Reaction Mechanisms
+1964|The molar mass turns the simplest ratio into the real formula.|Stoichiometry; Spectroscopy
+1965|Silver iodide and lead iodide are solids.|Solubility Product (Ksp)
+1966|A carbon rod is the positive end.|Electrochemistry
+1967|Extra electrons make As3- the biggest.|Periodic Trends
+1968|This is viscosity.|Intermolecular Forces
+1969|Ideal collisions are elastic.|Gas Laws
+1970|These are geometric isomers.|Isomers
+1971|In random motion the squared distance grows with time.|Gas Laws
+1972|These are amphoteric.|Acids & Bases
+1973|The chloride supplies the carbon group.|Organic Chemistry; Reaction Mechanisms
+1974|Acid plus base gives sodium benzoate.|Naming Inorganic Compounds; Organic Chemistry
+1975|More carbons release more heat.|Thermochemistry
+1976|This is collision theory.|Reaction Kinetics
+1977|Network solids are hard and melt very high.|Chemical Bonding
+1978|Gas dissolves less when hot.|Solutions & Concentration
+1979|A light beam shows hidden tiny particles.|Colloidal Systems
+1980|The 4f electrons shield poorly.|Periodic Trends
+1981|See-saw has four bonds and one lone pair.|Molecular Geometry (VSEPR)
+1982|Fluorine gains electrons most eagerly.|Electrochemistry
+1983|Ice, then sugar, then salt.|Intermolecular Forces
+1984|This is the transition state.|Reaction Mechanisms
+1985|MgO has the strongest ionic bonds and CsCl the weakest.|Chemical Bonding
+1986|Four carbons with OH at the end.|Organic Chemistry
+1987|It reaches more product, but says nothing about speed.|Thermodynamic Spontaneity; Chemical Equilibrium
+1988|A fuel cell can be fed more fuel.|Electrochemistry
+1989|The base removes HI to make the more substituted alkene.|Reaction Mechanisms; Organic Chemistry
+1990|This is body centered cubic.|Chemical Bonding
+1991|Oxygen is small and barium large.|Periodic Trends
+1992|HClO2 is chlorous acid.|Naming Inorganic Compounds
+1993|Energy goes as 1 over n squared.|Quantum Numbers
+1994|The entropy change is R ln 2.|Thermodynamic Spontaneity; Gas Laws
+1995|Same molecular formula always means same simplest ratio.|Isomers; Stoichiometry
+1996|This is the choice for a non-ideal mixture.|Phase Diagrams
+1997|Antiaromatic rings have 4n pi electrons.|Organic Chemistry
+1998|Radial nodes equal n minus l minus 1.|Quantum Numbers
+1999|Beryllium's third electron comes from a full inner shell.|Periodic Trends
+2000|Hot gases behave most ideally.|Gas Laws
+2001|Voltaic cells run on their own.|Electrochemistry; Thermodynamic Spontaneity
+2002|One quarter squared.|Reaction Kinetics
+2003|Copper fills 3d with one 4s electron.|Electron Configuration
+2004|Pressure reaches zero at absolute zero.|Gas Laws
+2005|Acid ties up phosphate, so more dissolves.|Solubility Product (Ksp)
+2006|Negative free energy change means spontaneous.|Thermodynamic Spontaneity
+2007|-3 x 96,485 x 1.5.|Electrochemistry
+2008|Aluminum oxide in base makes aluminate.|Acids & Bases; Coordination Compounds
+2009|Bauxite is the ore.|Naming Inorganic Compounds
+2010|First add a halogen, then swap it for OH.|Organic Chemistry
+2011|This is Markovnikov's rule.|Organic Chemistry; Reaction Mechanisms
+2012|Infrared makes bonds vibrate.|Spectroscopy
+2013|1.6 minus 1.5.|Electrochemistry
+2014|Hydrogen bonding lowers volatility.|Intermolecular Forces
+2015|But means four carbons.|Organic Chemistry
+2016|Six ammonia molecules surround cobalt.|Coordination Compounds
+2017|Sugar dissolves without making ions.|Solutions & Concentration
+2018|Ethane with an NH2 group.|Organic Chemistry
+2019|This is the activation energy.|Reaction Kinetics
+2020|The double bond can be at position 1, 2 or 3.|Isomers
+2021|Aldehyde protons sit far downfield.|Spectroscopy
+2022|Longer alkanes have more negative values.|Thermochemistry
+2023|3d sits close to 4s.|Electron Configuration
+2024|K = e to the power of 5,000 / (8.314 x 300).|Chemical Equilibrium; Thermodynamic Spontaneity
+2025|D and L are mirror image stereoisomers.|Isomers; Amino Acids & Proteins (Biochem)
+2026|The line's slope is -E over R.|Reaction Kinetics
+2027|EDTA grabs a metal at six points.|Coordination Compounds
+2028|Nitration puts a nitro group on the ring.|Organic Chemistry; Reaction Mechanisms
+2029|Three regions and no lone pairs.|Molecular Geometry (VSEPR)
+2030|More polar compounds travel less.|Chromatography
+2031|Fluorine releases the most energy when it bonds with these metals.|Thermochemistry; Periodic Trends
+2032|It often looks yellow in water.|Coordination Compounds
+2033|These are free radicals.|Reaction Mechanisms
+2034|Hydrogen turns propene into propane.|Organic Chemistry
+2035|Nickel is used to harden oils.|Organic Chemistry; Lipids
+2036|Both groups sit equatorial in the cis form.|Isomers
+2037|Remove H+ from nitric acid.|Acid-Base Equilibria
+2038|Silicon, then phosphorus, then nitrogen.|Periodic Trends
+2039|Carbonate has three equal forms.|Lewis Structures
+2040|Soap lowers surface tension.|Intermolecular Forces; Colloidal Systems
+2041|A d set has five orbitals.|Quantum Numbers
+2042|N2O3 has two nitrogens at +3.|Oxidation States
+2043|2 out of 34 is 5.9 percent.|Stoichiometry
+2044|Phosphoric acid can give three protons.|Acids & Bases
+2045|Three regions make sp2.|Hybridization
+2046|This is ionization energy.|Periodic Trends
+2047|Pulling off a hydrogen leads to elimination.|Reaction Mechanisms
+2048|All three readily take electrons.|Electrochemistry; Oxidation States
+2049|Polar molecules attract by their dipoles.|Intermolecular Forces
+2050|Three parts 35 to one part 37 averages 35.5.|Atomic Structure
+2051|This is Avogadro's law.|Gas Laws
+2052|Ionization energy falls down the group.|Periodic Trends
+2053|This is racemization.|Isomers
+2054|The same fraction reacts in each time step.|Reaction Kinetics
+2055|Water forms a shell around each ion.|Solutions & Concentration
+2056|Alkaline cells use potassium hydroxide.|Electrochemistry
+2057|Both are streams of electrons.|Atomic Structure; Nuclear Chemistry
+2058|Arenes contain an aromatic ring.|Organic Chemistry
+2059|All have lone pairs to donate.|Reaction Mechanisms
+2060|This is a dative bond.|Chemical Bonding
+2061|These are micelles.|Colloidal Systems
+2062|It is locked together by cross-links.|Polymer Chemistry
+2063|Sodium, then barium, then cesium.|Periodic Trends
+2064|Wavelength is h divided by momentum.|Quantum Numbers
+2065|Molecules have many different speeds.|Gas Laws
+2066|Both form 2+ and 2- ions.|Periodic Trends; Chemical Bonding
+2067|All three are weak.|Acids & Bases
+2068|It cleans up alumina from the ore.|Electrochemistry; Types of Chemical Reactions
+2069|-6007 divided by 273.|Thermodynamic Spontaneity
+2070|Two neighboring hydrogens split it into three.|Spectroscopy
+2071|Its color change is near pH 7.|Titration & Indicators
+2072|Amylose is the starch chain.|Polymer Chemistry; Amino Acids & Proteins (Biochem)
+2073|Ethers have no C double bond O.|Organic Chemistry
+2074|Both terms favor the reaction.|Thermodynamic Spontaneity
+2075|Krypton, then fluorine, then neon.|Periodic Trends
+2076|The slope is nR over pressure.|Gas Laws
+2077|The levels with numbers 3, 1, 1 come in three ways.|Quantum Numbers
+2078|The top electrons are in pi antibonding orbitals.|Chemical Bonding
+2079|The empty orbital is pi star.|Chemical Bonding; Hybridization
+2080|Energy goes as Z squared.|Quantum Numbers
+2081|Anti is lowest and eclipsed highest.|Isomers
+2082|Energy goes as 1 over length squared.|Quantum Numbers
+2083|S = k ln W.|Thermodynamic Spontaneity
+2084|Big iodide has a loose electron cloud.|Periodic Trends; Intermolecular Forces
+2085|Heating pushes an exothermic dissolving backward.|Solubility Product (Ksp); Chemical Equilibrium
+2086|It depends on one reactant to the first power.|Reaction Kinetics
+2087|This is the choice the question gives.|Chemical Equilibrium
+2088|A strong acid makes the most ions.|Solutions & Concentration
+2089|All follow Le Chatelier's principle.|Chemical Equilibrium
+2090|Aluminum is light, so oxygen is a big share.|Stoichiometry
+2091|It gives off heat and loses entropy.|Thermodynamic Spontaneity
+2092|Zn2+ balances SO3 2-.|Naming Inorganic Compounds
+2093|Heavier gases move slower.|Gas Laws
+2094|A ring counts as one.|Organic Chemistry
+2095|Hydrocarbons hold only carbon and hydrogen.|Organic Chemistry
+2096|Small 3+ aluminum makes water acidic.|Acid-Base Equilibria
+2097|It boils highest.|Intermolecular Forces; Phase Diagrams
+2098|The free carbonyl can reduce other things.|Organic Chemistry
+2099|Neodymium and uranium have f electrons.|Electron Configuration
+2100|Nitrate, reduce and swap for bromine in the para position.|Organic Chemistry; Reaction Mechanisms
+2101|Gentle permanganate adds two OH groups.|Organic Chemistry
+2102|The acid carbon has the most bonds to oxygen.|Oxidation States; Organic Chemistry
+2103|O2 and H2 have no changing dipole.|Spectroscopy
+2104|Aniline has NH2 on benzene.|Organic Chemistry
+2105|Boiling point rises with chain length.|Intermolecular Forces

@@ -433,3 +433,1848 @@
 432|16/24 divided by 8 is 2/3, and 36/54 divided by 18 is 2/3. −4/6 is negative.|Fractions, Decimals & Percents
 433|The line makes 4 angles at each crossing, and they add to 360°. Two crossings make 720°.|Angle Relationships
 434|2.5 minutes is 1/24 of an hour. 2 × 24 = 48.|Proportional Relationships & Unit Rate
+435|A right angle is 90, and a third of 90 is 30.|Angle Relationships
+436|The thousands digit is 5, so 535,279 rounds up to 540,000.|Place Value & Number Systems
+437|4.56 x 10^11 is 456 followed by 9 zeroes.|Scientific Notation (Detail)
+438|The side across from the right angle is the hypotenuse.|Triangles
+439|5, 12, 13 is a Pythagorean triple.|Pythagorean Theorem
+440|A radius runs from the center to the circle.|Geometry: Circles
+441|One third is 0.333 repeating.|Fractions, Decimals & Percents
+442|Half a gallon is one tenth of 5 gallons, so 64 ounces.|Ratios & Proportions
+443|Circumference is 2 times pi times 3, or 6 pi.|Geometry: Circles
+444|Multiply top and bottom to reach 30: 10/30, 18/30 and 25/30.|Fractions, Decimals & Percents
+445|A triangle has three corners.|Triangles
+446|45 minus 16 minus 12 is 17.|Geometry (Area & Perimeter)
+447|Area is base times height, 8 x 10 = 80.|Geometry (Area & Perimeter)
+448|A fraction equal to 1 is not a mixed fraction.|Fractions, Decimals & Percents
+449|290 divided by 25 is 11 and 15/25, or 11 3/5.|Fractions, Decimals & Percents
+450|1 divided by 7 is about 0.1429.|Fractions, Decimals & Percents
+451|13/6 x 13/25 = 169/150, or 1 19/150.|Fractions, Decimals & Percents
+452|0.000328 is 3.28 x 10^-4, and 10^-4 x 10^-6 is 10^-10.|Scientific Notation (Detail)
+453|30 divided by 3 is 10.|Factors, Multiples & Divisibility
+454|Perimeter is twice length plus twice width, 20A + 12B.|Geometry (Area & Perimeter)
+455|One costs 8.25 dollars, so five cost 41.25.|Proportional Relationships & Unit Rate
+456|Multiply each term by -3.|Algebra Basics
+457|Exterior angles add to 360, so 360 - 215 = 145.|Angle Relationships
+458|A square bracket includes -10 and a round one leaves out 5.|Inequalities
+459|33 is 3 x 11. The others are prime.|Factors, Multiples & Divisibility
+460|You cannot divide by zero.|Integers & Number Properties
+461|11 1/2 plus 2 3/4 is 14 1/4.|Fractions, Decimals & Percents
+462|A square's diagonal is the side times the square root of 2.|Pythagorean Theorem
+463|Width is 200 / 20 = 10, so the perimeter is 60.|Geometry (Area & Perimeter)
+464|Perpendicular slopes are negative reciprocals.|Linear Equations & Graphing
+465|Each base angle is 80, so the exterior angle is 100.|Angle Relationships
+466|50 x 5 = 250 miles.|Proportional Relationships & Unit Rate
+467|Add exponents to get 10^7, then subtract 2.|Exponents & Scientific Notation
+468|Subtract exponents: 5 - 3 = 2.|Exponents & Scientific Notation
+469|9 5/10 minus 5 4/10 is 4 1/10.|Fractions, Decimals & Percents
+470|The left side is 20x, so x = 6.|Algebra Basics
+471|5/9 x 5/3 = 25/27.|Fractions, Decimals & Percents
+472|A scalene triangle has no equal sides, so only 1 and 2 are true.|Triangles
+473|2,520 is the smallest number divisible by 1 through 8.|Factors, Multiples & Divisibility
+474|Any nonzero number divided by itself is 1.|Order of Operations
+475|2 - 10 is -8, so the bracket is 0 and the total is 10.|Order of Operations
+476|Zero divided by a nonzero number is 0.|Integers & Number Properties
+477|10 dimes and 5 quarters make 2.25 dollars.|Systems of Equations
+478|Both negative is the lower left, quadrant 3.|Coordinate Plane
+479|12 bottles cost 7.20, so the change is 2.80.|Proportional Relationships & Unit Rate
+480|Eight slices at 45 degrees through any point split into equal halves.|Geometry: Circles
+481|Opposite angles match and neighbors add to 180.|Angle Relationships
+482|MM is 2000 and IX is 9.|Place Value & Number Systems
+483|A nonzero number to the zero power is 1.|Exponents & Scientific Notation
+484|20! / 18! is 20 x 19 = 380.|Probability & Combinations
+485|There are four terms, and -x has coefficient -1.|Algebra Basics
+486|Each makes 6 an hour, so 12 together.|Proportional Relationships & Unit Rate
+487|b is where the line crosses the y-axis.|Linear Equations & Graphing
+488|10n - 3 = 4n + 15 gives n = 3.|Algebra: Solving Multi-Step Equations
+489|8 x 9 = 72.|Exponents & Scientific Notation
+490|The values are 125, 200, 243 and 400.|Exponents & Scientific Notation
+491|The absolute value of 5 is 5.|Absolute Value & Inequalities
+492|She paid 225 in all and received 275.|Percent Applications
+493|When a is 0 or less, its absolute value is -a.|Absolute Value & Inequalities
+494|600 - 350 + 150 = 400.|Order of Operations
+495|The third is false because an altitude makes 30, 60, 90 triangles.|Triangles
+496|4,000 is 20 groups of 200, and 20 x 5 = 100.|Ratios & Proportions
+497|x + 1 is at least 3, so x is at least 2.|Inequalities
+498|The top is 13/7 and the bottom is 1/2, giving 26/7.|Fractions, Decimals & Percents
+499|The side opposite an obtuse angle is the longest.|Triangles
+500|A 300 percent raise makes the salary four times as big.|Percent Applications
+501|Equal areas do not force equal perimeters.|Geometry (Area & Perimeter)
+502|The sum is -5, and -5 / 5 = -1.|Measures of Center & Spread
+503|Cube each part: -8, x^6 and y^9.|Exponents & Scientific Notation
+504|Six hours of 3 degrees adds 18 to -8, giving 10.|Negative Numbers & Absolute Value
+505|Multiply 200 by 8/5 to get 320.|Algebra Basics
+506|2 percent of 800 is 16.|Percent Applications
+507|Add exponents: x^3 x^2 is x^5 and y times y is y^2.|Exponents & Scientific Notation
+508|The total is 63 over 6, and the two middle values average 10.5.|Measures of Center & Spread
+509|56 - 10 - 26 = 20.|Algebra Basics
+510|Subtracting flips the signs, giving -3x + y.|Algebra Basics
+511|5/8 x 4 = 2.5 feet.|Scale Drawings & Measurement
+512|Like radicals subtract: 5 - 2 = 3.|Square Roots & Cube Roots
+513|2/7 of 1400 is 400.|Ratios & Proportions
+514|4y = 16, so y = 4.|Linear Equations & Graphing
+515|Left 4 in all and down 1 in all gives (-1, 1).|Transformations
+516|Square the first, double the product and square the last.|Algebra Basics
+517|Multiply each term and combine the xy terms.|Algebra Basics
+518|Set y to 0, so x = 1.|Linear Equations & Graphing
+519|Multiply every term by -3xy.|Algebra Basics
+520|60 miles per hour is 88 feet per second.|Scale Drawings & Measurement
+521|Each term is half the one before.|Number Patterns & Sequences
+522|180 is the smallest number all three divide.|Factors, Multiples & Divisibility
+523|The top and bottom share no factor, so it stays the same.|Rational Functions
+524|90 is 2 x 3 x 3 x 5.|Factors, Multiples & Divisibility
+525|10 x 23 = 230.|Order of Operations
+526|-x - 14 = -2x - 10, so x = 4.|Algebra: Solving Multi-Step Equations
+527|An angle in a semicircle is 90 degrees.|Geometry: Circles
+528|It is a difference of squares.|Algebra Basics
+529|The middle term is -2 x 1/4 times x, or -x/2.|Algebra Basics
+530|1,000 x 0.10 x 3 = 300.|Simple & Compound Interest
+531|27 is 9 x 3, and the root of 9 is 3.|Square Roots & Cube Roots
+532|You need 348 total and have 253, so 95.|Measures of Center & Spread
+533|Divide each term by 15.|Algebra Basics
+534|2x^5 divided by x^-3 is 2x^8.|Exponents & Scientific Notation
+535|360 degrees divided by 24 is 15.|Ratios & Proportions
+536|4 x 2 x 5 = 40.|Square Roots & Cube Roots
+537|The values are 0.008, 0.04, about 2.24 and 5.|Exponents & Scientific Notation
+538|The slope -2 is negative.|Linear Equations & Graphing
+539|Divide the numbers and subtract the exponents.|Exponents & Scientific Notation
+540|7.1 squared is about 50.4.|Square Roots & Cube Roots
+541|Each term drops by 8.|Number Patterns & Sequences
+542|Take the root of 36 and halve each exponent.|Square Roots & Cube Roots
+543|The root of 25x^3 is 5x root x.|Square Roots & Cube Roots
+544|79 squared is (80 - 1) squared, or 6241.|Exponents & Scientific Notation
+545|It is (3x + 2) squared, so x = -2/3.|Quadratic Equations
+546|12 plus 2 x 30 is 72.|Linear Equations & Graphing
+547|The values are about 0.16, 0.5, 0.71 and 2.24.|Rational & Irrational Numbers
+548|x and y are only to the first power, so it is a line.|Linear Equations & Graphing
+549|50 bags at 6 dollars is 300, minus 200 cost.|Percent Applications
+550|One more than an even number is odd.|Integers & Number Properties
+551|180 plus 300 is 480, divided by 5 is 96.|Measures of Center & Spread
+552|96 inches gives 6 gaps of 16, needing 7 studs.|Scale Drawings & Measurement
+553|36 degrees is one tenth of the circle.|Geometry: Circles
+554|A minute holds 60 seconds of arc.|Angle Relationships
+555|A line has the same slope everywhere.|Linear Equations & Graphing
+556|Log base 10 of 10^20 is the exponent, 20.|Logarithms
+557|A line touching a circle once is a tangent.|Geometry: Circles
+558|256 is 2^8, so x + 1 = 8.|Exponents & Scientific Notation
+559|4 x 3 x 2 x 1 = 24.|Probability & Combinations
+560|The area is 100 square yards at 20 dollars each.|Scale Drawings & Measurement
+561|A square root of x is not a whole number power.|Algebra Basics
+562|Multiply each pair, then combine -27 and +20.|Algebra Basics
+563|25 out of 100 is 25 percent.|Probability (Basic)
+564|log 6 is log 2 plus log 3.|Logarithms
+565|Self-similar shapes are fractals.|Number Patterns & Sequences
+566|6 liters for 30 dollars is the lowest unit price.|Proportional Relationships & Unit Rate
+567|Add the exponents: 2 + 3 + 4 = 9.|Algebra Basics
+568|180 x (n - 2) = 540 gives n = 5.|Angle Relationships
+569|A square base plus four triangles is a square pyramid.|Geometry: Volume & Surface Area
+570|0.1 x 2^8 = 25.6.|Number Patterns & Sequences
+571|The second term is 5 a^4 b.|Probability & Combinations
+572|It is a difference of squares.|Algebra Basics
+573|y = x^2 opens upward through quadrants 1 and 2.|Functions (Basic)
+574|2 x 3 x 4 = 24.|Probability & Combinations
+575|A scatter plot shows how two variables relate.|Measures of Center & Spread
+576|Each flip is one half, so 1/16.|Probability: Compound Events
+577|Opposite over hypotenuse is sine.|Trigonometry
+578|4/3 pi r^3 = 36 pi gives r^3 = 27.|Geometry: Volume & Surface Area
+579|1081 minus three full turns leaves 1 degree.|Trigonometry
+580|0.1 + 0.2 + 0.4 + 0.8 + 1.6 + 3.2 = 6.3.|Number Patterns & Sequences
+581|The second is just twice the first.|Systems of Equations
+582|This is the difference of cubes pattern.|Polynomial Division
+583|The square root of variance is standard deviation.|Measures of Center & Spread
+584|8 x 7 / 2 = 28.|Probability & Combinations
+585|Add neighbors to get 1, 5, 10, 10, 5, 1.|Number Patterns & Sequences
+586|1/2 x 1/6 = 1/12.|Probability: Compound Events
+587|A squared x term with plain y is a parabola.|Quadratic Equations
+588|pi x 1 x 20 is 62.8, and a quarter is 15.7.|Geometry: Volume & Surface Area
+589|65 cents is two quarters, a dime and a nickel.|Number Patterns & Sequences
+590|Subtract exponents to get 10^2.|Exponents & Scientific Notation
+591|2 x 5 + 5 = 15.|Order of Operations
+592|156 divided by 2 is 78.|Order of Operations
+593|4 x 3 x 2 x 1 = 24.|Probability & Combinations
+594|This is the Pythagorean theorem.|Pythagorean Theorem
+595|M is 1000, CM is 900, LX is 60 and I is 1.|Place Value & Number Systems
+596|Multiply both sides by 6.|Algebra Basics
+597|Pi times 100 is about 314.|Geometry: Circles
+598|10 is the first number with two digits.|Place Value & Number Systems
+599|The gain of 14 is a quarter of 56.|Percent Applications
+600|A sphere's surface is 4 pi r squared.|Geometry: Volume & Surface Area
+601|Five negatives give a negative: -120.|Integers & Number Properties
+602|One pair of parallel sides makes a trapezoid.|Geometry (Area & Perimeter)
+603|Half of 8 x 6 is 24.|Geometry (Area & Perimeter)
+604|3 x 100 = 300 meters.|Proportional Relationships & Unit Rate
+605|1 + 2 + 3 = 6.|Factors, Multiples & Divisibility
+606|15 is divided by 3 to give 5.|Integers & Number Properties
+607|Square x, double 7x and square 7.|Algebra Basics
+608|Add 4 to both sides.|Algebra Basics
+609|The middle of the five values is 68.|Measures of Center & Spread
+610|Multiplying by 1 changes nothing.|Integers & Number Properties
+611|10,000 is 80 percent of the price, so it was 12,500.|Percent Applications
+612|0.7 x 0.7 = 0.49.|Square Roots & Cube Roots
+613|Subtract each term and combine like ones.|Algebra Basics
+614|1,000 meters at 2 meters per second takes 500 seconds.|Proportional Relationships & Unit Rate
+615|Distribute the 3 and combine the x terms.|Algebra Basics
+616|Divide top and bottom by 18.|Fractions, Decimals & Percents
+617|-8 + 18 = 10.|Order of Operations
+618|30 is the smallest number 2, 3 and 5 all divide.|Factors, Multiples & Divisibility
+619|This sieve leaves the primes.|Factors, Multiples & Divisibility
+620|6, 8, 10 is a Pythagorean triple.|Pythagorean Theorem
+621|5 percent of 1000 is 50.|Simple & Compound Interest
+622|The primes are 2, 3, 5 and 7.|Factors, Multiples & Divisibility
+623|5 and -2 multiply to -10 and add to 3.|Quadratic Equations
+624|No number is both rational and irrational.|Rational & Irrational Numbers
+625|-5 and -1 multiply to 5 and add to -6.|Quadratic Equations
+626|It is a^2 plus 2ab plus b^2.|Algebra Basics
+627|Removing 2x leaves 4 = 6, which is false.|Algebra: Solving Multi-Step Equations
+628|A U.S. bill is about 15.6 cm long.|Scale Drawings & Measurement
+629|It is true only for one value of x.|Algebra Basics
+630|75 is 25 x 3.|Square Roots & Cube Roots
+631|1/2 x 1/2 = 1/4.|Square Roots & Cube Roots
+632|Distributing -3 gives -3a + 3b.|Algebra Basics
+633|Position does not change over time.|Functions (Basic)
+634|5 - 10 = -5.|Algebra Basics
+635|25 is 5 x 5.|Factors, Multiples & Divisibility
+636|The side is 40 feet and the perimeter 160, so 16 posts.|Geometry (Area & Perimeter)
+637|Primes thin out as numbers grow but never end.|Factors, Multiples & Divisibility
+638|2^12 = 4,096.|Exponents & Scientific Notation
+639|y is multiplied into each part of the sum.|Algebra Basics
+640|12xy - 20xy = -8xy, so the result is -8xy - 4x + 6y.|Algebra Basics
+641|1 cent out of 33 is about 3 percent.|Percent Applications
+642|Subtract exponents to leave one x below.|Exponents & Scientific Notation
+643|3 + 3 = 6 and 3 x 3 = 9.|Quadratic Equations
+644|There are ten in the ones place and ten in the tens place.|Place Value & Number Systems
+645|A binomial has two terms.|Algebra Basics
+646|22 is 1 x 22 and 2 x 11.|Factors, Multiples & Divisibility
+647|It is true for every x.|Algebra: Solving Multi-Step Equations
+648|12 + 13 + 14 = 39.|Algebra Basics
+649|A penny is about 1.9 cm across.|Scale Drawings & Measurement
+650|In twelfths, 42 + 28 + 13 = 83, or 6 11/12.|Fractions, Decimals & Percents
+651|196 miles over 8 hours is 24.5.|Proportional Relationships & Unit Rate
+652|540 degrees shared by 5 angles is 108.|Angle Relationships
+653|10 gaps need 11 posts.|Scale Drawings & Measurement
+654|Trees grow taller at the top, so the mark stays put.|Sampling & Statistics
+655|It is only 0.005 away from 10.|Place Value & Number Systems
+656|The average of 1 to 29 is the middle number.|Measures of Center & Spread
+657|47 + 4.7 + 0.47 = 52.17.|Place Value & Number Systems
+658|18.000 - 2.049 = 15.951.|Place Value & Number Systems
+659|Three decimal places: 0.001.|Exponents & Scientific Notation
+660|2 x 30 plus 4 x 18 is 132.|Order of Operations
+661|The tens digit is 9, so round up to 590,700.|Place Value & Number Systems
+662|Only 23 and 29 have no other factors.|Factors, Multiples & Divisibility
+663|327 / 11 is about 29.727.|Fractions, Decimals & Percents
+664|Flip the fraction for one and change the sign for the other.|Integers & Number Properties
+665|Dividing by zero is undefined.|Integers & Number Properties
+666|Anything nonzero to the zero power is 1.|Exponents & Scientific Notation
+667|1/2 - 7/6 = -2/3.|Fractions, Decimals & Percents
+668|Only the grouping changes.|Integers & Number Properties
+669|The values are -16, 1, 9 and 27.|Order of Operations
+670|Two negatives make a positive, and 30/66 is 5/11.|Fractions, Decimals & Percents
+671|7/9 - (-7/9) = 14/9.|Fractions, Decimals & Percents
+672|80 divided by 2.5 is 32.|Scale Drawings & Measurement
+673|-3 is smallest and the root of 2, about 1.41, is largest.|Rational & Irrational Numbers
+674|1, 2, 3 and 5 work, so 4 out of 6.|Probability: Compound Events
+675|630 minutes is 10 hours 30 minutes.|Order of Operations
+676|3, 4, 5 is a right triangle.|Pythagorean Theorem
+677|The side is 7, so the area is 49.|Geometry (Area & Perimeter)
+678|1200 pounds is 19,200 ounces, divided by 4.|Proportional Relationships & Unit Rate
+679|The parentheses give 8, then 6 + 16.|Order of Operations
+680|Its last two digits, 36, divide by 4.|Factors, Multiples & Divisibility
+681|3,000 feet in 120 minutes is 25.|Proportional Relationships & Unit Rate
+682|12 - 9 + 3 - 23 = -17.|Negative Numbers & Absolute Value
+683|180 - 96 = 84, split in two.|Triangles
+684|x plus x + 32 is 90, so the larger is 61.|Angle Relationships
+685|Half of 10 x 5 is 25.|Geometry (Area & Perimeter)
+686|A square is a regular polygon.|Angle Relationships
+687|192 / 3 = 64, the middle number.|Algebra Basics
+688|10/4 is above 1, and 13/18 is bigger than 7/12.|Fractions, Decimals & Percents
+689|It is 10 times the root of 2.|Pythagorean Theorem
+690|The gap grows 10 miles each hour.|Proportional Relationships & Unit Rate
+691|Triangles on a sphere add to more than 180.|Triangles
+692|c is 5, so b is 15 and a is -3.|Systems of Equations
+693|3.14 x 100 squared is 31,400.|Geometry: Circles
+694|x^2 = 4096 / 16 = 256.|Quadratic Equations
+695|Together they paint 1/3 + 1/6, or half a wall per hour.|Ratios & Proportions
+696|2 root 5 minus 6 root 5 is -4 root 5.|Square Roots & Cube Roots
+697|A horizontal line has slope 0.|Linear Equations & Graphing
+698|120 - 24 = 96.|Probability & Combinations
+699|Slope 4 and y-intercept 15.|Linear Equations & Graphing
+700|9 is at least 4x.|Inequalities
+701|Average the x values and the y values.|Coordinate Plane
+702|The midpoint is 10 right, so go 10 more.|Coordinate Plane
+703|The three share only 1, and 24 is the smallest shared multiple.|Factors, Multiples & Divisibility
+704|It is a difference of squares.|Algebra Basics
+705|Divide each term by x.|Algebra Basics
+706|It factors as (x + 4)(x + 8).|Polynomial Division
+707|7 has the most ways, six of them.|Probability: Compound Events
+708|6x + 24 = 10x - 20, so x = 11.|Algebra: Solving Multi-Step Equations
+709|Solving for y gives a slope of 3/4.|Linear Equations & Graphing
+710|The rise is 10 and the run is -5.|Linear Equations & Graphing
+711|2^5 = 32.|Set Theory
+712|The square root of 104 is about 10.2.|Coordinate Plane
+713|5 x 4 x 3 x 2 x 1 = 120.|Probability & Combinations
+714|Square the first, double the product and square the last.|Algebra Basics
+715|x + 1 = 3, so x = 2.|Logarithms
+716|Adding logs multiplies the numbers.|Logarithms
+717|Dodeca means twelve.|Geometry (Area & Perimeter)
+718|(6 - 2) x 180 = 720.|Angle Relationships
+719|The root of 144 over 9 is 4, with a minus sign.|Square Roots & Cube Roots
+720|The slope is -4, and passing through (2, 1) gives 9.|Linear Equations & Graphing
+721|25! / 24! is 25.|Probability & Combinations
+722|The root of 16 is 4, and 5 x 4 = 20.|Square Roots & Cube Roots
+723|5 is the square root of 25.|Logarithms
+724|2 x (60 + 40 + 24) = 248.|Geometry: Volume & Surface Area
+725|The short leg is half, and the long leg is that times root 3.|Trigonometry
+726|3a + 6 = 2a + 12, so Alice is 6.|Systems of Equations
+727|Add like terms.|Algebra Basics
+728|2h squared = 54, so h is about 5.2.|Geometry (Area & Perimeter)
+729|Root 12 is 2 root 3.|Square Roots & Cube Roots
+730|It equals k cubed.|Exponents & Scientific Notation
+731|The slope is 5, and then b is -7.|Linear Equations & Graphing
+732|The square root halves the exponent.|Exponents & Scientific Notation
+733|The third term has coefficient 10.|Probability & Combinations
+734|It is a difference of squares.|Algebra Basics
+735|The middle score does not change.|Measures of Center & Spread
+736|Multiply both coordinates by 2.|Transformations
+737|36 degrees is one tenth of the circle.|Geometry: Circles
+738|Root 8 is 2 root 2, then rationalize.|Square Roots & Cube Roots
+739|1/3 x pi x 9 x 10 = 30 pi.|Geometry: Volume & Surface Area
+740|The 4s cancel and y moves to the bottom.|Exponents & Scientific Notation
+741|Square the first, double the product and square the last.|Algebra Basics
+742|8 x 2 x 3 = 48.|Geometry: Volume & Surface Area
+743|6 x 5 x 4 = 120.|Probability & Combinations
+744|3 root 2 is the biggest, about 4.24.|Square Roots & Cube Roots
+745|6 times the cube root of 64 is 24.|Square Roots & Cube Roots
+746|30 grams plus 5 grams is 35.|Scale Drawings & Measurement
+747|6 matching rolls out of 36.|Probability: Compound Events
+748|One third of 12 h equals 36.|Geometry: Volume & Surface Area
+749|x - 2 = 16.|Square Roots & Cube Roots
+750|2 x (13w + 42) = 188 gives w = 4.|Geometry: Volume & Surface Area
+751|x^2 plus y^2 equal to a number is a circle.|Conic Sections
+752|They are 6 apart on a flat line.|Coordinate Plane
+753|Square the first, double the product and square the last.|Algebra Basics
+754|8 x 7 x 6 = 336.|Probability & Combinations
+755|The root of 16 is 4, then 2, with a minus sign.|Square Roots & Cube Roots
+756|The fourth root is -2x when x is negative, and the minus sign flips it.|Exponents & Scientific Notation
+757|This is the circle form with radius 3.|Conic Sections
+758|2 x 3.14 x 4 x 10 is about 251.|Geometry: Volume & Surface Area
+759|Around a circle there are 4 factorial orders.|Probability & Combinations
+760|35 - 5 root 2 + 7 root 2 - 2.|Square Roots & Cube Roots
+761|The term x^3 y^3 has degree 6.|Algebra Basics
+762|1/3 x pi x 9 x 8 = 24 pi.|Geometry: Volume & Surface Area
+763|They have 6, 8, 12 and 16 sides.|Geometry (Area & Perimeter)
+764|Each exterior angle is 45, and 360 / 45 is 8.|Angle Relationships
+765|The coefficients mirror, so the next is also 35.|Probability & Combinations
+766|The ratio is -1/2.|Number Patterns & Sequences
+767|This is the sum of cubes pattern.|Algebra Basics
+768|10 choose 6 is 210.|Probability & Combinations
+769|1135 minus three turns is 55 degrees.|Trigonometry
+770|pi x (25 - 9) is about 50.|Geometry: Circles
+771|5 to the -2 is 1/25.|Logarithms
+772|Two ends give 18 pi and the side 60 pi.|Geometry: Volume & Surface Area
+773|The minus sign turns it downward.|Conic Sections
+774|300 cubic meters at 0.5 a minute is 600 minutes.|Geometry: Volume & Surface Area
+775|A negative discriminant means no real roots.|Quadratic Equations
+776|The difference is 6 and the first term -11.|Number Patterns & Sequences
+777|The sum 1373.58 rounds to 1374.|Place Value & Number Systems
+778|The tens digit is 5, so round up.|Place Value & Number Systems
+779|3 plus -3 is 0.|Integers & Number Properties
+780|1/2 + 1/5 = 7/10.|Fractions, Decimals & Percents
+781|The inside is 121.|Square Roots & Cube Roots
+782|39 divided by -30 is -1.3.|Order of Operations
+783|Divide top and bottom by 4.|Fractions, Decimals & Percents
+784|0.2 + 3.4 = 3.6, and half is 1.8.|Fractions, Decimals & Percents
+785|600 meters beats 500, 400 and a few centimeters.|Scale Drawings & Measurement
+786|This line is a transversal.|Angle Relationships
+787|The product is very close to 0.|Place Value & Number Systems
+788|1 divided by 0.00009 is about 11,111.|Exponents & Scientific Notation
+789|Factor out 2 and cancel with 4.|Algebra Basics
+790|3f - 2f is f and 7 - 3 is 4.|Algebra Basics
+791|Pi x 16 is about 50.|Geometry: Circles
+792|Doubling both sides makes the area 4 times as big.|Geometry (Area & Perimeter)
+793|19 is prime and below 20.|Factors, Multiples & Divisibility
+794|47 + 49 = 96.|Factors, Multiples & Divisibility
+795|11 and 23 share no factor.|Fractions, Decimals & Percents
+796|Less than means an open circle and shading left.|Inequalities
+797|That is 2 tiles by 6 tiles.|Geometry (Area & Perimeter)
+798|48 square inches divided by 6 per triangle is 8.|Geometry (Area & Perimeter)
+799|500 divided by 1.3 is about 384.6.|Proportional Relationships & Unit Rate
+800|Putting x = 5 - y into the second gives y = 0.|Systems of Equations
+801|The rise of 5 is half of 10.|Percent Applications
+802|20 percent of 60 is 12, times 4 weeks.|Percent Applications
+803|4 and 14 each appear twice.|Measures of Center & Spread
+804|Values far from the rest are outliers.|Measures of Center & Spread
+805|3 doubled twice is 12.|Number Patterns & Sequences
+806|A diagonal is longer than a side.|Geometry (Area & Perimeter)
+807|4 + 8 = 12.|Absolute Value & Inequalities
+808|The rise is 4 and the run is 5.|Linear Equations & Graphing
+809|These all divide 12 evenly.|Factors, Multiples & Divisibility
+810|The outside is 16 by 22.|Geometry (Area & Perimeter)
+811|A sphere's surface is 4 pi r squared.|Geometry: Volume & Surface Area
+812|The root of 2 never ends or repeats.|Rational & Irrational Numbers
+813|An equilateral triangle has three 60 degree angles.|Triangles
+814|39/12 is 3 1/4, minus 1/2.|Fractions, Decimals & Percents
+815|14/15 is about 0.933.|Fractions, Decimals & Percents
+816|0.75 is the fraction 3/4.|Rational & Irrational Numbers
+817|The x term is -6x.|Algebra Basics
+818|The cube's long diagonals cross at its center.|Geometry: Volume & Surface Area
+819|60 seconds is 30 sets of 2, times 3.|Proportional Relationships & Unit Rate
+820|A's perimeter is 162, times 5.|Proportions & Similar Figures
+821|An isosceles triangle need only have two equal sides.|Triangles
+822|2^4 = 16 is the first to pass 10.|Exponents & Scientific Notation
+823|1/3 x 6 = 2.|Fractions, Decimals & Percents
+824|252 x 5 = 1260.|Factors, Multiples & Divisibility
+825|12 x 12 x 10 = 1440.|Geometry: Volume & Surface Area
+826|36 + 25 = 61.|Pythagorean Theorem
+827|93,000,000 is 9.3 x 10^7.|Scientific Notation (Detail)
+828|Three digits gives 9.10 x 10^11.|Scientific Notation (Detail)
+829|2 x 3 = 6.|Probability & Combinations
+830|4 x 3 x 2 x 1 = 24.|Probability & Combinations
+831|The middle of the five is 220.|Measures of Center & Spread
+832|Both squared terms are positive with different sizes.|Conic Sections
+833|Every angle of an equilateral triangle is 60.|Triangles
+834|Half of 24 x 18 is 216.|Geometry (Area & Perimeter)
+835|All three sides differ, and it has no right angle.|Triangles
+836|All equilateral triangles have the same angles.|Proportions & Similar Figures
+837|540 / 5 = 108.|Angle Relationships
+838|720 + 1080 = 1800.|Angle Relationships
+839|3 - 9 = -6.|Absolute Value & Inequalities
+840|35 - 2 = 33.|Absolute Value & Inequalities
+841|42/45 is about 0.933.|Fractions, Decimals & Percents
+842|91/105 - 95/105 = -4/105.|Fractions, Decimals & Percents
+843|A negative times a positive is negative.|Negative Numbers & Absolute Value
+844|Average the x values and the y values.|Coordinate Plane
+845|The range is 49.|Measures of Center & Spread
+846|57,500 square feet divided by 2,500 is 23.|Geometry (Area & Perimeter)
+847|2^5 = 32.|Exponents & Scientific Notation
+848|320 divided by 2^6 is 5.|Exponents & Scientific Notation
+849|2 pi beats pi, 2 and 1.|Geometry: Circles
+850|2 pi^3 for the ends plus 2 pi^3 for the side.|Geometry: Volume & Surface Area
+851|4 x 9 - 2 = 34.|Order of Operations
+852|1 plus one half plus 2 is 3.5 times (t + 3).|Algebra Basics
+853|The mode is what sells most often.|Measures of Center & Spread
+854|The fifth of nine values is 24.|Measures of Center & Spread
+855|C and T add to 90, with T twice C.|Triangles
+856|Over the y-axis gives (1, -3), then swapping gives (-3, 1).|Transformations
+857|Add the exponents.|Exponents & Scientific Notation
+858|6^4 x 6^3 is 6^7, and 3 + 2 is 5.|Exponents & Scientific Notation
+859|A repeating single digit goes over 9.|Fractions, Decimals & Percents
+860|17s + 8 = 6s - 5.|Algebra: Solving Multi-Step Equations
+861|15 / 60 = 0.25.|Ratios & Proportions
+862|A square holds the most area.|Geometry (Area & Perimeter)
+863|The height is 4, so the area is 12.|Pythagorean Theorem
+864|The slant height becomes the sector's radius.|Geometry: Volume & Surface Area
+865|4 x 3 x 2 x 1 = 24.|Probability & Combinations
+866|The x^3 terms give 7x^3 and the constants give -17.|Algebra Basics
+867|90 - 81 = 9, and its root is 3.|Pythagorean Theorem
+868|It is two equilateral triangles of area 4 root 3.|Triangles
+869|48 inches at 2 a day is 24 days.|Proportional Relationships & Unit Rate
+870|a + 2 = 6, so a = 4.|Algebra Basics
+871|You need 24 minutes and your friend needs 30.|Proportional Relationships & Unit Rate
+872|Order matters in subtraction.|Integers & Number Properties
+873|The fabric is 16 by 18.|Geometry (Area & Perimeter)
+874|The slopes are 1, 1.5, 0.75 and about 1.33.|Linear Equations & Graphing
+875|A line falling to the right is negative.|Linear Equations & Graphing
+876|A slope of 1 makes 45 degrees with a flat line.|Linear Equations & Graphing
+877|The slope is -1/3, then solve for the intercept.|Linear Equations & Graphing
+878|y^2 y^-3 is y^-1.|Exponents & Scientific Notation
+879|2^4 = 16.|Set Theory
+880|196 is smaller than 200, 225 and 256.|Exponents & Scientific Notation
+881|4 pi r squared is about 5.1 x 10^14.|Geometry: Volume & Surface Area
+882|The root of 50 is 5 root 2, plus or minus.|Quadratic Equations
+883|Check by multiplying the two factors back out.|Quadratic Equations
+884|12 squared is 144 and 13 squared is 169.|Square Roots & Cube Roots
+885|Halfway is -7/24, so flip it.|Fractions, Decimals & Percents
+886|The root of 16 is 4.|Square Roots & Cube Roots
+887|Twice the area divided by the base is 6y + 4.|Polynomial Division
+888|Open means less than and closed includes the point.|Inequalities
+889|A dashed line with shading below is a strict less than.|Inequalities
+890|A constant has degree 0.|Functions (Basic)
+891|The height is the root of 91, about 9.5.|Pythagorean Theorem
+892|The fourth root undoes the fourth power.|Square Roots & Cube Roots
+893|5(n - 10)(n + 10) divided by (n + 10).|Polynomial Division
+894|Polynomials use only whole number powers.|Algebra Basics
+895|The slope is -2 and the intercept -4.|Linear Equations & Graphing
+896|54 cubic feet is 2 cubic yards.|Geometry: Volume & Surface Area
+897|Set pi b^2 (2b + 4) equal to 4b^2 h.|Geometry: Volume & Surface Area
+898|Multiplying by -3 flips the sign.|Inequalities
+899|A hexagon's side equals the circle's radius.|Geometry: Circles
+900|50 - 32 = 18, and 18 x 5/9 = 10.|Order of Operations
+901|One third of 225 x 14 is 1050.|Geometry: Volume & Surface Area
+902|Every row starts and ends with 1.|Number Patterns & Sequences
+903|0.75 feet is 9 inches.|Geometry: Volume & Surface Area
+904|A right triangle cannot also be acute.|Triangles
+905|7, 24, 25 doubled is 14, 48, 50.|Pythagorean Theorem
+906|The radius is 1, so the area is pi.|Geometry: Circles
+907|One eighth of 20 pi is about 7.85.|Geometry: Circles
+908|4! is 24, less than 25 and 40.|Order of Operations
+909|250 x 251 / 2 = 31,375.|Number Patterns & Sequences
+910|x^2 y^4 has degree 6.|Algebra Basics
+911|The axis is x = -b / 2a.|Quadratic Equations
+912|Octagons leave square gaps.|Angle Relationships
+913|The sides are 12 times bigger, so the area is 6 x 144.|Proportions & Similar Figures
+914|Read the center from x - 3 and y + 1.|Conic Sections
+915|The slopes are plus or minus 7/5 through (3, -1).|Conic Sections
+916|log 5 + log 2 is log 10.|Logarithms
+917|One third of 14 x 6 is 28.|Geometry: Volume & Surface Area
+918|1 + 2 + 3 + 6 = 12.|Factors, Multiples & Divisibility
+919|Factor everything and cancel.|Rational Functions
+920|1051 is prime.|Factors, Multiples & Divisibility
+921|It factors as (x - 4)(x + 3).|Quadratic Equations
+922|Adding 4 breaks the odd symmetry.|Functions (Basic)
+923|r squared is 144.|Geometry: Volume & Surface Area
+924|8, 15, 17 is a right triangle.|Pythagorean Theorem
+925|Each even number is double, so the sums are 110 and 55.|Number Patterns & Sequences
+926|A tilted slice through a cylinder is an ellipse.|Conic Sections
+927|0.5 x 25 / 40 is about 0.31.|Ratios & Proportions
+928|Four shelves would need more than 72 inches once the cuts are counted.|Scale Drawings & Measurement
+929|Each slanted side is 5 from a 3, 4, 5 triangle.|Geometry (Area & Perimeter)
+930|A slope of 1/2 is the negative reciprocal of -2.|Linear Equations & Graphing
+931|The other leg is 6 root 3.|Pythagorean Theorem
+932|Each edge is 3, so six faces of 9 make 54.|Geometry: Volume & Surface Area
+933|Multiply the numbers and add the exponents.|Exponents & Scientific Notation
+934|The width shrinks to one fifth, so the height does too.|Proportions & Similar Figures
+935|The bottom factors as (x + 5)(x - 2).|Rational Functions
+936|1/3 x pi x 4 x 9 = 12 pi.|Geometry: Volume & Surface Area
+937|Each angle is 54, and the other pair is 180 - 54.|Angle Relationships
+938|4 of the 36 rolls add to 5.|Probability: Compound Events
+939|Half of 10 x 5 is 25.|Geometry (Area & Perimeter)
+940|5 choose 2 is 10.|Probability & Combinations
+941|5 cubed is 125 and 6 cubed is 216.|Square Roots & Cube Roots
+942|The median is 8 and each half's middle gives the quartiles.|Measures of Center & Spread
+943|About 95 percent falls within two standard deviations.|Measures of Center & Spread
+944|25 percent of 250 is 62.5.|Percent Applications
+945|25 take a language, and 35 - 25 = 10 take both.|Set Theory
+946|The top is x(x + y) squared.|Rational Functions
+947|Zero is divisible by every nonzero number.|Factors, Multiples & Divisibility
+948|It is a circle with radius squared equal to 2.|Conic Sections
+949|The median depends only on the middle.|Measures of Center & Spread
+950|The height is 3, so 8 pi for ends plus 12 pi for the side.|Geometry: Volume & Surface Area
+951|x = 4 gives many y values for one x.|Functions (Basic)
+952|216 pi minus 36 pi is 180 pi.|Geometry: Volume & Surface Area
+953|The slopes are 2, 1, 1.5 and 1.25.|Linear Equations & Graphing
+954|Add all six faces to get 1 square foot.|Geometry: Volume & Surface Area
+955|Swap the coordinates and change both signs.|Transformations
+956|The differences are 4 and 5, so 16 + 25 = 41.|Coordinate Plane
+957|20 degrees would require trisecting 60.|Angle Relationships
+958|Both are positive past 0 and both negative below -1/2.|Inequalities
+959|9 times i squared is -9.|Complex Numbers
+960|610 miles in 11 hours is about 55.|Proportional Relationships & Unit Rate
+961|Euclid wrote the Elements.|Angle Relationships
+962|6 choose 3 is 20.|Probability & Combinations
+963|97 is prime, while 98 and 99 are not.|Factors, Multiples & Divisibility
+964|The x value is -3, and plugging in gives -5.|Quadratic Equations
+965|x - 2 is 3 or -3.|Absolute Value & Inequalities
+966|-9x is at least 1, and dividing by -9 flips the sign.|Inequalities
+967|Hexagons are the largest that fit without gaps.|Angle Relationships
+968|The other leg is 3 root 5.|Pythagorean Theorem
+969|A circle encloses the most area for its perimeter.|Geometry: Circles
+970|8 times the adults equals 5,360 - 3,600.|Systems of Equations
+971|90 divided by 6 is 15.|Probability & Combinations
+972|0.6 x 0.5 x 1.08 = 0.324.|Percent Applications
+973|A hexagonal pyramid has 6 triangles and 1 hexagon.|Geometry: Volume & Surface Area
+974|x(9 - x) is positive between 0 and 9.|Inequalities
+975|The discriminant is negative.|Quadratic Equations
+976|3^4 is 81 and 3^5 is 243.|Logarithms
+977|A third of a full turn is 120.|Transformations
+978|The cost is 1,551, and 42 sales bring 1,554.|Percent Applications
+979|It is 90 squared minus 4 squared.|Order of Operations
+980|Each side equals the radius, 8.|Geometry: Circles
+981|2^3 = 8.|Set Theory
+982|Solving the three facts gives Tom as 2.|Systems of Equations
+983|Only integers between 1 and 3 work.|Inequalities
+984|At 45 degrees the rise is 30, plus her 5 feet.|Trigonometry
+985|Only division by zero is a problem.|Functions (Basic)
+986|It is five 7 by 7 squares.|Geometry (Area & Perimeter)
+987|The root of 4 + 9 is root 13.|Complex Numbers
+988|In a normal distribution the mean and median match.|Measures of Center & Spread
+989|Inscribed quadrilaterals have supplementary opposite angles.|Geometry: Circles
+990|x is 12 above 3 or 12 below 9.|Measures of Center & Spread
+991|The harmonic series grows without limit.|Number Patterns & Sequences
+992|pi x (9 - 4) x 5 is about 79.|Geometry: Volume & Surface Area
+993|A falling line with a positive intercept misses quadrant III.|Linear Equations & Graphing
+994|An octahedron has 6 corners and 12 edges.|Geometry: Volume & Surface Area
+995|4 + 9 = 13.|Complex Numbers
+996|Sue leads by 2 miles and Mary gains 4 miles an hour.|Proportional Relationships & Unit Rate
+997|0.9 x 0.9 = 0.81, a 19 percent drop.|Percent Applications
+998|8 x 5 / 2 = 20.|Angle Relationships
+999|Each slanted side reaches 9 across, so y is 30 plus or minus 18.|Triangles
+1000|i squared is -1, giving 11 + 7i.|Complex Numbers
+1001|The other diagonal is 30, so the side is from 8 and 15.|Pythagorean Theorem
+1002|2 x 6 + 4 = 16.|Number Bases & Modular Arithmetic
+1003|It sweeps a cone with radius 4 and height 3.|Geometry: Volume & Surface Area
+1004|The reciprocal swaps the two parts.|Rational Functions
+1005|Both are true only when x is over 7.|Inequalities
+1006|A square has four.|Transformations
+1007|6/10 x 4/9 = 4/15.|Probability: Compound Events
+1008|64 + 81 = 145 is more than 144.|Pythagorean Theorem
+1009|There are 15 scores, so the 8th is the median.|Measures of Center & Spread
+1010|A negative correlation means a negative slope.|Linear Equations & Graphing
+1011|Block the midpoint of the two marks.|Coordinate Plane
+1012|3x - 2 must be greater than 0.|Exponents & Scientific Notation
+1013|Taking the reciprocal twice returns x.|Functions (Basic)
+1014|22.94 plus 2.06 tax is exactly 25.|Percent Applications
+1015|The term y x^4 has degree 5.|Algebra Basics
+1016|The tangent is 1 over root 3.|Trigonometry
+1017|The roots are -1/3 and 2/5, and the values outside work.|Inequalities
+1018|16 x 180 = 2880.|Angle Relationships
+1019|There are 20 pairs of different letters plus SS.|Probability & Combinations
+1020|Set y to 0, so x = 5.|Linear Equations & Graphing
+1021|To the left of 3 the value stays at -2.|Absolute Value & Inequalities
+1022|One standard deviation is 8, and 1.75 of them is 14.|Measures of Center & Spread
+1023|The shorter half axis is 2.|Conic Sections
+1024|a - 7 must divide 7.|Factors, Multiples & Divisibility
+1025|40,000 - 784 = 39,216.|Geometry (Area & Perimeter)
+1026|It falls from a positive intercept.|Linear Equations & Graphing
+1027|The slope is -4/5.|Linear Equations & Graphing
+1028|The sine of C would be 1.5, which is impossible.|Trigonometry
+1029|The wider angle goes with the longer side.|Triangles
+1030|Their rates add to 103/140 of a lawn per hour.|Ratios & Proportions
+1031|3, 4, 5 again, so 5.|Complex Numbers
+1032|Replace x with x + 5, triple it, then flip x.|Transformations
+1033|This is the Koch snowflake.|Number Patterns & Sequences
+1034|2 plus 0.001 is 2.001.|Absolute Value & Inequalities
+1035|The sides are 100 and 40.|Ratios & Proportions
+1036|A field is about 100 meters long.|Scale Drawings & Measurement
+1037|C has edge 2, so D has edge 6.|Geometry: Volume & Surface Area
+1038|Both negative is quadrant III.|Coordinate Plane
+1039|The numbers are 6 and 2.|Systems of Equations
+1040|Flip 5 and change its sign.|Linear Equations & Graphing
+1041|29 squared is 841 and 30 squared is 900.|Square Roots & Cube Roots
+1042|180 - 34 = 146.|Angle Relationships
+1043|Split 108 evenly.|Triangles
+1044|1.47 x 10^-3 rounds to two digits.|Scientific Notation (Detail)
+1045|180 - 45 = 135.|Angle Relationships
+1046|The lengths are 55.8, 78, 72 and 75.6 inches.|Scale Drawings & Measurement
+1047|Faces meeting at a point make a pyramid.|Geometry: Volume & Surface Area
+1048|4 pi is about 13.|Geometry: Volume & Surface Area
+1049|600 / 20 = 30.|Geometry (Area & Perimeter)
+1050|20 / 400 is 5 percent.|Percent Applications
+1051|The radius is 10.|Geometry: Circles
+1052|The bases average 20, and 400 / 20 = 20.|Geometry (Area & Perimeter)
+1053|A median cuts the side in half.|Triangles
+1054|The three choices are (1, 2), (13, 2) and (3, 10).|Coordinate Plane
+1055|8/24 is one third and 4/16 is one fourth.|Ratios & Proportions
+1056|Lengths are 1 to 4, so areas are 1 to 16.|Proportions & Similar Figures
+1057|A vertical line has no defined slope.|Linear Equations & Graphing
+1058|x^2 - 8x + 12 = 0 has roots 2 and 6.|Quadratic Equations
+1059|A rising line with a negative intercept misses quadrant II.|Linear Equations & Graphing
+1060|The perpendicular slope is -1/5.|Linear Equations & Graphing
+1061|Two positive squared terms with different sizes make an ellipse.|Conic Sections
+1062|28 handshakes minus 1.|Probability & Combinations
+1063|The root of 101 is just over 10.|Square Roots & Cube Roots
+1064|Each angle's two sides can cross the other's up to four times.|Angle Relationships
+1065|The number is 40.|Percent Applications
+1066|273 divided by 7/8 is 312.|Ratios & Proportions
+1067|It starts at 60 and rises 50 each step.|Linear Equations & Graphing
+1068|8 cubed is 512 and 521 is not a cube.|Square Roots & Cube Roots
+1069|Clay is 7, so Matt is 19.|Algebra Basics
+1070|-4 x -3 x -2 = -24.|Integers & Number Properties
+1071|-8 - 3c = 2.|Linear Equations & Graphing
+1072|Equal groups average to the middle, 76.|Measures of Center & Spread
+1073|x is -8, and plugging in gives 6.|Quadratic Equations
+1074|360 - 300 = 60.|Angle Relationships
+1075|It factors as (v - 7)(v + 5).|Quadratic Equations
+1076|Half of 32 is 16, and 16 squared is 256.|Quadratic Equations
+1077|pi x 0.25 x 1 cubic meters is 250 pi liters.|Geometry: Volume & Surface Area
+1078|4 cubed is 64 and 5 cubed is 125.|Square Roots & Cube Roots
+1079|The lines are parallel.|Systems of Equations
+1080|Add the coefficients of the like radicals.|Square Roots & Cube Roots
+1081|1800 divided by 120 is 15.|Fractions, Decimals & Percents
+1082|10^6 is a million.|Exponents & Scientific Notation
+1083|-216 + 36 + 7 = -173.|Functions (Basic)
+1084|Set y to 0, so x = -1.|Linear Equations & Graphing
+1085|The inside of the root cannot be negative.|Functions (Basic)
+1086|Four doublings multiply by 16.|Exponents & Scientific Notation
+1087|Complete the square with 64.|Quadratic Equations
+1088|3 x 1 - 2 = 1.|Functions (Basic)
+1089|Use the quadratic formula.|Quadratic Equations
+1090|4/3 x pi x 216 = 288 pi.|Geometry: Volume & Surface Area
+1091|A square fits all four.|Geometry (Area & Perimeter)
+1092|The slope is 3/4, so flip it and change the sign.|Linear Equations & Graphing
+1093|10 x 180 = 1800.|Angle Relationships
+1094|20 down, then up and down 10, then up and down 5.|Number Patterns & Sequences
+1095|40 is the least common multiple.|Factors, Multiples & Divisibility
+1096|101 - 97 = 4.|Factors, Multiples & Divisibility
+1097|Around a circle, spaces equal spokes.|Geometry: Circles
+1098|He falls 16 x 100 = 1600 feet.|Functions (Basic)
+1099|The edge is 30 feet, or 10 yards.|Geometry: Volume & Surface Area
+1100|1,999 cents over about 1,018 square cm is about 2.|Geometry: Circles
+1101|Regular pentagons leave gaps.|Angle Relationships
+1102|8 + 10 + 12 + 14 + 16 + 18 = 78.|Number Patterns & Sequences
+1103|Each turn is 20 pi inches.|Geometry: Circles
+1104|Four use it as a leg and two as the hypotenuse.|Triangles
+1105|The legs are the hypotenuse divided by root 2.|Pythagorean Theorem
+1106|The mirror line bisects the segment joining a point to its image.|Transformations
+1107|Multiply by -2/3 once more.|Number Patterns & Sequences
+1108|Swap x and y and solve.|Functions (Basic)
+1109|2^-3 = 1/8.|Exponents & Scientific Notation
+1110|Each painter does 4 doors an hour.|Proportional Relationships & Unit Rate
+1111|A level cut gives a circle, or a point at the tip.|Conic Sections
+1112|Work backward: 4 comes from 14, which comes from 54.|Algebra: Solving Multi-Step Equations
+1113|The absolute value of x is 3.|Absolute Value & Inequalities
+1114|120 on 2000 is 6 percent.|Simple & Compound Interest
+1115|Volume grows in step with height.|Geometry: Volume & Surface Area
+1116|The net move is 4 west and 5 south.|Pythagorean Theorem
+1117|Those values make the bottom zero.|Rational Functions
+1118|The cone holds 24 pi and half the ball takes 18 pi.|Geometry: Volume & Surface Area
+1119|Similar triangles have equal angles.|Proportions & Similar Figures
+1120|The distance is about 21.2.|Coordinate Plane
+1121|Solving gives x = 7/4 and y = -1/4.|Systems of Equations
+1122|12 x 10 x 2 = 240.|Geometry: Volume & Surface Area
+1123|It was multiplied by 9.|Algebra Basics
+1124|-23 + 49 x 5 = 222.|Number Patterns & Sequences
+1125|The domain is the set of first numbers.|Functions (Basic)
+1126|100 + 324 = 424 is more than 400.|Pythagorean Theorem
+1127|i^4 is 1, so i^8 is too.|Complex Numbers
+1128|He is 24 west and 7 north.|Pythagorean Theorem
+1129|The side is 2r.|Geometry: Circles
+1130|A clockwise quarter turn sends (x, y) to (y, -x).|Transformations
+1131|Different slopes that are not negative reciprocals just cross once.|Linear Equations & Graphing
+1132|The discriminant of 6n^2 - n - 10 = 0 is 241, not a perfect square.|Quadratic Equations
+1133|5^4 = 625.|Logarithms
+1134|It is x = (y - 3)^2 - 1.|Conic Sections
+1135|i^2 is -1, so i^3 is -i.|Complex Numbers
+1136|The bottom cannot be zero and the fraction is never zero.|Rational Functions
+1137|40 divided by 0.2 is 200.|Square Roots & Cube Roots
+1138|Solving for y gives x^2 - 10x + 21.|Conic Sections
+1139|85 x 85 = 7225.|Exponents & Scientific Notation
+1140|108 of the 189 cases with an even have two or more.|Probability: Compound Events
+1141|It is 1 over 2 root 5, then rationalize.|Square Roots & Cube Roots
+1142|8 x 3 x 5 x 7 = 840.|Factors, Multiples & Divisibility
+1143|That list doubles instead of adding the same amount.|Number Patterns & Sequences
+1144|Its bottom is not zero at -1.|Rational Functions
+1145|1 quarter and 3 dimes give a chance of 1/4.|Probability (Basic)
+1146|The volume is the root of 6 x 14 x 21.|Geometry: Volume & Surface Area
+1147|This is the difference of cubes pattern.|Algebra Basics
+1148|Only the orders of 1, 1, 2 work: 3 of 216.|Probability: Compound Events
+1149|32 / 144 = 2/9.|Scale Drawings & Measurement
+1150|The vertex is at x = 1, where y is 2.|Quadratic Equations
+1151|The hypotenuse is 5 and the opposite side 3.|Trigonometry
+1152|9 of the 15 pairs differ by 5 cents.|Probability: Compound Events
+1153|a is 10 and b is 9.|Conic Sections
+1154|The intercepts are 4, 2 and 8.|Linear Equations & Graphing
+1155|Every parabola has eccentricity 1.|Conic Sections
+1156|AC squared is 85, and 169 - 85 = 84.|Pythagorean Theorem
+1157|A regular pentagon has 108 degree angles.|Angle Relationships
+1158|54 cents an ounce against 75.|Proportional Relationships & Unit Rate
+1159|36 pi divided by 12 is 3 pi.|Geometry: Circles
+1160|The exponents 3, 1, 1 give 4 x 2 x 2.|Factors, Multiples & Divisibility
+1161|The signs flip inside, and the radius is squared.|Conic Sections
+1162|60 miles in 6 hours, ending where you began.|Proportional Relationships & Unit Rate
+1163|Only the minimum value, 2, happens just once.|Exponents & Scientific Notation
+1164|Only b = 2, the minimum, has a single solution.|Exponents & Scientific Notation
+1165|Rewriting gives y = 3x - 8.|Linear Equations & Graphing
+1166|The middle two, 80 and 90, average 85.|Measures of Center & Spread
+1167|Only a square's diagonals are perpendicular.|Geometry (Area & Perimeter)
+1168|The dot product -12 + 6k must be 0.|Coordinate Plane
+1169|126 miles in 2.25 hours is 56.|Proportional Relationships & Unit Rate
+1170|3 - 2x is over 7 or under -7.|Absolute Value & Inequalities
+1171|A drop of 400 out of 1200 is one third.|Percent Applications
+1172|The first is 248 and the last 255.|Algebra Basics
+1173|Cross multiply to get x squared - 1 = 48.|Proportions & Similar Figures
+1174|Zero has no reciprocal.|Integers & Number Properties
+1175|Ends give 8 pi and the side 16 pi.|Geometry: Volume & Surface Area
+1176|The fraction is (y - 1) over (y - 1).|Rational Functions
+1177|Each term is one fourth of the one before.|Number Patterns & Sequences
+1178|The a's cancel: 3 + 97 = 100.|Algebra Basics
+1179|-10 + 3y = 5.|Linear Equations & Graphing
+1180|5 of the 36 rolls make 8.|Probability: Compound Events
+1181|32 x 10^5 is 3.2 x 10^6.|Scientific Notation (Detail)
+1182|Only the second is always true.|Angle Relationships
+1183|x squared is 1/81.|Exponents & Scientific Notation
+1184|5/3 + 2/6 is 2, plus 3/5.|Fractions, Decimals & Percents
+1185|The average of -24 and 8 is -8.|Negative Numbers & Absolute Value
+1186|The perimeter of 60 splits three ways.|Geometry (Area & Perimeter)
+1187|The average lies in the middle.|Rational & Irrational Numbers
+1188|60 is 75 percent of 80.|Percent Applications
+1189|The pieces are 10, 10 and 30.|Algebra Basics
+1190|The hypotenuse 13 is the diameter.|Geometry: Circles
+1191|An absolute value is never negative.|Absolute Value & Inequalities
+1192|27 gallons against 18.|Proportional Relationships & Unit Rate
+1193|Square x - 5.|Algebra Basics
+1194|Cross multiplying gives x = 5y.|Ratios & Proportions
+1195|5 x 4 x 3 x 2 x 1 = 120.|Probability & Combinations
+1196|4x + 8 = 6x.|Geometry (Area & Perimeter)
+1197|70 divides by 2, 5 and 7.|Factors, Multiples & Divisibility
+1198|x squared is 1/25.|Exponents & Scientific Notation
+1199|A week has 168 hours.|Fractions, Decimals & Percents
+1200|Group in pairs, then use difference of squares.|Algebra Basics
+1201|0.9 x 0.8 = 0.72.|Percent Applications
+1202|3 star 4 is 81 - 64 = 17.|Exponents & Scientific Notation
+1203|bx + y = t, so x is (t - y)/b.|Algebra Basics
+1204|The root of 32 is 4 root 2.|Square Roots & Cube Roots
+1205|Half of the 4 pi circle is 2 pi.|Geometry: Circles
+1206|The side across from 30 degrees is half the diagonal.|Trigonometry
+1207|The tangent at the far right point is a vertical line.|Geometry: Circles
+1208|600 x root 3 is about 1039.|Trigonometry
+1209|The discriminant 1 - 4k must be 0.|Quadratic Equations
+1210|4^x is 2^(2x), and dividing by 1/8 adds 3.|Exponents & Scientific Notation
+1211|2 of the 4 chairs are in the middle.|Probability (Basic)
+1212|0 squared and the root of 0 are both 0.|Square Roots & Cube Roots
+1213|One sixth of pi r squared is 24 pi.|Geometry: Circles
+1214|Doubling every week is exponential.|Functions (Basic)
+1215|5, 12, 13 makes a right triangle.|Pythagorean Theorem
+1216|A drop of 47 out of 60 is about 78 percent.|Percent Applications
+1217|The complement is 70 - x, and 180 minus that is 110 + x.|Angle Relationships
+1218|One of 8 equal parts is 12.5 percent.|Geometry: Circles
+1219|The circle is 32 pi and the square is 64.|Geometry: Circles
+1220|s squared equals s root 2.|Geometry (Area & Perimeter)
+1221|Use the midpoint (2, 7) and a slope of -5/2.|Linear Equations & Graphing
+1222|Pull out 36, a^4 and b^2.|Square Roots & Cube Roots
+1223|The differences are -1, -2 and -1.|Integers & Number Properties
+1224|240,000 / 2 is 120,000, times 10^6.|Scientific Notation (Detail)
+1225|The sum is 6 times the average.|Percent Applications
+1226|1/2 x root 2 over 2.|Trigonometry
+1227|At least 20 + 15 - 29, and at most the smaller group.|Set Theory
+1228|Exterior angles always add to 360.|Angle Relationships
+1229|A cube's long diagonal is the edge times root 3.|Geometry: Volume & Surface Area
+1230|b is 7.5c, so c is 1/15 of 2b.|Percent Applications
+1231|Average the coordinates.|Coordinate Plane
+1232|Four doublings multiply by 16.|Exponents & Scientific Notation
+1233|6 x 6 x 2 x 2 = 144.|Probability & Combinations
+1234|Completing the square gives (x + 4) squared = 20.|Quadratic Equations
+1235|Complex roots come in conjugate pairs.|Complex Numbers
+1236|400 is 2^4 x 5^2, giving 5 x 3.|Factors, Multiples & Divisibility
+1237|Squaring a number over 1 makes it bigger, so its negative is smaller.|Inequalities
+1238|Put x = y + 2 into the circle.|Systems of Equations
+1239|Five triangles and a pentagon base.|Geometry: Volume & Surface Area
+1240|6 orders of the letters times 24 of the digits.|Probability & Combinations
+1241|The slopes 2/3 and -6/k must multiply to -1.|Linear Equations & Graphing
+1242|1,296 square inches divided by 8 is 162.|Geometry (Area & Perimeter)
+1243|The doorway's diagonal is about 7.6 feet, so 7 fits.|Pythagorean Theorem
+1244|K is H plus J minus I.|Coordinate Plane
+1245|Opposite angles add to 180, so 5x = 180.|Geometry: Circles
+1246|63,360 inches divided by 26 pi is about 776.|Geometry: Circles
+1247|3 x (2x) squared x -3 is -36 x squared.|Probability & Combinations
+1248|50 x 9/5 + 32 = 122.|Linear Equations & Graphing
+1249|Multiply 1/2 twenty times.|Probability: Compound Events
+1250|The edge is 2 root 2, so each face is 8.|Geometry: Volume & Surface Area
+1251|Go the same step again past the midpoint.|Coordinate Plane
+1252|The perimeter is 30 parts and runs from 300 to 600.|Ratios & Proportions
+1253|2^(3x) = 2^4.|Exponents & Scientific Notation
+1254|She is 12 north and 10 west.|Pythagorean Theorem
+1255|Add two thirds of each change.|Coordinate Plane
+1256|(x + y) squared is 16 + 240.|Quadratic Equations
+1257|42 reversed is 24, which is 18 less.|Systems of Equations
+1258|(x - 4) squared plus x squared equals 8.|Coordinate Plane
+1259|36 is more than 9 + 25.|Pythagorean Theorem
+1260|Dividing gives all the powers down to 1.|Polynomial Division
+1261|The radius is 3.5, so the base is 12.25 pi.|Geometry: Volume & Surface Area
+1262|Arc AC is 140, so arc ABC is the rest.|Geometry: Circles
+1263|Heron's formula gives the root of 720.|Geometry (Area & Perimeter)
+1264|5 x 21 = 105.|Number Patterns & Sequences
+1265|4 of 5 paths is 80 percent.|Probability (Basic)
+1266|It is half of 4 pi r squared.|Geometry: Volume & Surface Area
+1267|They run from 2 through 9.|Square Roots & Cube Roots
+1268|Move the y term left.|Linear Equations & Graphing
+1269|Three pairs of sides plus the two ends.|Geometry: Volume & Surface Area
+1270|40 is the least common multiple.|Factors, Multiples & Divisibility
+1271|SSA does not fix the shape.|Proportions & Similar Figures
+1272|75 + 105 = 180.|Angle Relationships
+1273|Multiply 6t into each term.|Algebra Basics
+1274|3/8 is 0.375.|Fractions, Decimals & Percents
+1275|Half of 5 x h is 10.|Geometry (Area & Perimeter)
+1276|A half turn goes to the opposite quadrant.|Transformations
+1277|1/8 is 0.125.|Fractions, Decimals & Percents
+1278|The numbers cancel.|Measures of Center & Spread
+1279|45 + 3 x 70 = 255.|Linear Equations & Graphing
+1280|11/9 is 1.222 repeating.|Place Value & Number Systems
+1281|250 drops to 200, then rises to 240.|Percent Applications
+1282|81 is 3^4.|Exponents & Scientific Notation
+1283|Volume divided by surface area is r/3.|Geometry: Volume & Surface Area
+1284|Every point has y = 4.|Linear Equations & Graphing
+1285|Combine like powers.|Algebra Basics
+1286|The second term is 16xy.|Algebra Basics
+1287|Volume goes with the cube of the radius.|Geometry: Volume & Surface Area
+1288|1353 / 3 = 451.|Measures of Center & Spread
+1289|408 cents divided by 17 is 24.|Algebra Basics
+1290|If a equals b and b equals c, then a equals c.|Algebra Basics
+1291|Complementary angles add to 90.|Angle Relationships
+1292|0.7, 2.4, 2.5 is a right triangle.|Pythagorean Theorem
+1293|6/15 is 2/5, or 0.4.|Fractions, Decimals & Percents
+1294|2, 3 and 5 are prime.|Probability (Basic)
+1295|The 1000 still owed costs 100 extra.|Simple & Compound Interest
+1296|The middle score is 90 and the total is 442.|Measures of Center & Spread
+1297|8 x 9 = 72.|Fractions, Decimals & Percents
+1298|6x - 30 + 14.|Linear Equations & Graphing
+1299|30 percent of 5,700 is 1,710.|Percent Applications
+1300|12 5/15 - 10 12/15 = 1 8/15.|Fractions, Decimals & Percents
+1301|85 divided by 5 is 17.|Measures of Center & Spread
+1302|500 - 200 - 150 = 150.|Fractions, Decimals & Percents
+1303|Each rose earns 50 cents.|Percent Applications
+1304|Pi is about 3.1416, 22/7 about 3.1429 and root 10 about 3.162.|Rational & Irrational Numbers
+1305|15 - 3y = 18.|Linear Equations & Graphing
+1306|A remainder can be written as a fraction or a decimal.|Fractions, Decimals & Percents
+1307|336 - 240 = 96.|Measures of Center & Spread
+1308|With c = 1, b is 7 and a is 21.|Ratios & Proportions
+1309|10x - 5 is 5 times (2x - 1).|Factors, Multiples & Divisibility
+1310|x = 0.5 times y squared.|Proportional Relationships & Unit Rate
+1311|Flip 1/2 and square it.|Exponents & Scientific Notation
+1312|6 is the cube root of 216.|Logarithms
+1313|45 percent of 5,000 is 2,250.|Probability (Basic)
+1314|The two lines leave a region only to the far left.|Inequalities
+1315|36 is one third of 108.|Probability (Basic)
+1316|4 x 6 + 5 = 29.|Number Bases & Modular Arithmetic
+1317|The two differ by x, which must be 2.|Integers & Number Properties
+1318|The box holds 512 cubic inches.|Geometry: Volume & Surface Area
+1319|Add exponents with the same base.|Exponents & Scientific Notation
+1320|Sine over cosine is 4/3.|Trigonometry
+1321|The sine of an angle equals the cosine of its complement.|Trigonometry
+1322|It is (x - 3) squared.|Quadratic Equations
+1323|1/6 x 1/2 = 1/12.|Probability: Compound Events
+1324|10 of the 30 are prime.|Factors, Multiples & Divisibility
+1325|1 + 2 is less than 4.|Triangles
+1326|7 numbers averaging 11 total 77, and 77 - 54 = 23.|Measures of Center & Spread
+1327|When x is 4, y is 0.|Linear Equations & Graphing
+1328|-18 + 20 x 6 = 102.|Number Patterns & Sequences
+1329|The perimeters are 40 and 36.|Geometry (Area & Perimeter)
+1330|1.2 x 1.3 = 1.56.|Percent Applications
+1331|Its slope is -1/6.|Linear Equations & Graphing
+1332|147 is 4 thirty-sixes, 0 sixes and 3.|Number Bases & Modular Arithmetic
+1333|Divide by 2 to get y = 5 - 5x.|Linear Equations & Graphing
+1334|Half of pi a squared is 32 pi.|Geometry: Circles
+1335|2 to the 6th is 64.|Exponents & Scientific Notation
+1336|1.1 cubed is 1.331.|Percent Applications
+1337|7 squared over 7 is 7.|Order of Operations
+1338|(-1, 3) passes all four tests.|Inequalities
+1339|Every point moves 2 right and 3 up.|Transformations
+1340|Trisecting 120 would need a 40 degree angle.|Angle Relationships
+1341|The width is 5.|Geometry: Volume & Surface Area
+1342|2 starting choices x 6 x 6.|Probability & Combinations
+1343|Now the sum is 75, and in 5 years it is 100.|Algebra Basics
+1344|40 can be a base angle or the top angle.|Triangles
+1345|The curve joins (0, 5) to (3, 0), passing through quadrant I.|Quadratic Equations
+1346|Arc AC is 150, so arc ABC is the other 210.|Geometry: Circles
+1347|352 - 252 = 100.|Measures of Center & Spread
+1348|A is 64, so each side is 8.|Percent Applications
+1349|The first term is 5 and the difference 6.|Number Patterns & Sequences
+1350|The distance is the root of 61, about 7.8.|Coordinate Plane
+1351|Opposite over adjacent is tangent.|Trigonometry
+1352|There are 4 with it as each of the three sides.|Triangles
+1353|They are the points made from 5 and 0, or 3 and 4.|Coordinate Plane
+1354|12 columns times 4 rows is 48.|Geometry: Volume & Surface Area
+1355|The primes are 2 and 3.|Factors, Multiples & Divisibility
+1356|11 can be the hypotenuse or a leg.|Pythagorean Theorem
+1357|The number of 5 pound bags can be 0, 3, 6 and so on to 30.|Factors, Multiples & Divisibility
+1358|72 x 3 = 216, which is 6 cubed.|Factors, Multiples & Divisibility
+1359|The total is 11 times the digit sum.|Place Value & Number Systems
+1360|Pythagoras, Euclid, Newton, then Boole.|Pythagorean Theorem
+1361|The 50 degree angle can be placed in different spots.|Proportions & Similar Figures
+1362|7 + 8d lies between -14 and 14.|Absolute Value & Inequalities
+1363|9 x 12 = 108, which is 11000 in base 3.|Number Bases & Modular Arithmetic
+1364|8 x 15 divided by the hypotenuse, 17.|Pythagorean Theorem
+1365|Side-side-angle can give two different triangles.|Proportions & Similar Figures
+1366|1.5 squared is 2.25.|Geometry: Circles
+1367|Secant is one over cosine.|Trigonometry
+1368|2^30 is about 1.07 billion.|Exponents & Scientific Notation
+1369|6 can be a leg or the hypotenuse.|Triangles
+1370|The parabola is falling there, so use x = 5.|Quadratic Equations
+1371|It factors as (x - 6)(x + 2).|Quadratic Equations
+1372|About 19 minutes of driving plus 9 one-minute stops.|Proportional Relationships & Unit Rate
+1373|-3 - 1/8 = -25/8.|Exponents & Scientific Notation
+1374|7 outcomes have a head and 4 have two or more.|Probability: Compound Events
+1375|It is 100 squared minus 11 squared.|Order of Operations
+1376|The slope is -2/3.|Linear Equations & Graphing
+1377|Area goes with the radius squared.|Proportions & Similar Figures
+1378|First (4, -3), then (3, -4).|Transformations
+1379|90 - 27 = 63.|Triangles
+1380|2^(18 - 3x) equals 2^(2x - 2).|Exponents & Scientific Notation
+1381|23 + 17 = 40.|Order of Operations
+1382|225 miles in 3.75 hours is 60.|Proportional Relationships & Unit Rate
+1383|The hypotenuse is 5.|Pythagorean Theorem
+1384|f of 2 is -2, and g of -2 is 1/3.|Functions (Basic)
+1385|The totals are 10, 30, 70 and 150.|Number Patterns & Sequences
+1386|2x - 9 is 9 or -9.|Quadratic Equations
+1387|Divide -143 by -11.|Algebra Basics
+1388|420 is the smallest number 6, 10 and 28 all divide.|Factors, Multiples & Divisibility
+1389|15 squared is 225.|Square Roots & Cube Roots
+1390|1/k is 1/n minus 1/m.|Algebra Basics
+1391|The radius is 10 and the height 9.|Geometry: Volume & Surface Area
+1392|5y + 3 = 15 - y.|Algebra: Solving Multi-Step Equations
+1393|1 + 0.5 - 3 = -1.5.|Exponents & Scientific Notation
+1394|21 gallons paints 9 rooms.|Fractions, Decimals & Percents
+1395|10101 is 21, which is 15 in base 16.|Number Bases & Modular Arithmetic
+1396|Move the decimal four places.|Scientific Notation (Detail)
+1397|The bills are 80 and 40 dollars.|Percent Applications
+1398|360 - 288 = 72.|Angle Relationships
+1399|The sum is tripled, plus 10.|Algebra Basics
+1400|The highest power is 3.|Algebra Basics
+1401|The differences are 4 and 3.|Coordinate Plane
+1402|The side is 6, so the height is 3 root 3.|Triangles
+1403|Work backward by subtracting.|Number Patterns & Sequences
+1404|4 - 3 = 1.|Exponents & Scientific Notation
+1405|Each share is 135, so they give 30 and 10.|Ratios & Proportions
+1406|5 plus 7 percent is 5.35.|Percent Applications
+1407|7 - 1.6 - 2.75 = 2.65.|Fractions, Decimals & Percents
+1408|Half of 18 is 9 and half of 14 is 7.|Systems of Equations
+1409|Cancel the shared factor x + 2.|Rational Functions
+1410|They have 4, 8 and 12 faces.|Geometry: Volume & Surface Area
+1411|DE is 2.5 times AB.|Proportions & Similar Figures
+1412|60 plus 10 percent is 66.|Percent Applications
+1413|Distribute, then combine the x^5 terms.|Algebra Basics
+1414|Solving for y gives -4/5 as the slope.|Linear Equations & Graphing
+1415|33/7 x 3 x 1 = 99/7.|Measures of Center & Spread
+1416|A power of -1 is the reciprocal.|Exponents & Scientific Notation
+1417|The slope is 1/4.|Linear Equations & Graphing
+1418|-2t - 9 + 10t.|Algebra Basics
+1419|3/5 of 30 is 18.|Ratios & Proportions
+1420|-19 - 24 = -43.|Absolute Value & Inequalities
+1421|The inverse of multiplying by 5 is dividing by 5.|Functions (Basic)
+1422|The third side must be between 4 and 22.|Triangles
+1423|152 cm is about 59.8 inches.|Scale Drawings & Measurement
+1424|The edge is 1/3 foot.|Geometry: Volume & Surface Area
+1425|Only the texts add a charge, 5 dollars.|Linear Equations & Graphing
+1426|400 / 2000 = 0.2.|Percent Applications
+1427|The sum is -b/a and the product is c/a.|Quadratic Equations
+1428|Square the 2 and the x^2.|Exponents & Scientific Notation
+1429|A zero discriminant gives a real double root.|Quadratic Equations
+1430|The root of 8 over the root of 2 is 2.|Rational & Irrational Numbers
+1431|Each costs 6 and sells for 8.|Proportional Relationships & Unit Rate
+1432|6 pi divided by 2 pi is 3.|Geometry: Circles
+1433|100 + 70 = 170.|Order of Operations
+1434|18 inches is 6 groups of 3.|Scale Drawings & Measurement
+1435|Average the parallel sides, then times 12.|Geometry (Area & Perimeter)
+1436|Odds compare 3 wanted to 9 others.|Probability (Basic)
+1437|A counterexample meets the if part but breaks the then part.|Geometry (Area & Perimeter)
+1438|A fraction of 50 is between 0 and 50.|Fractions, Decimals & Percents
+1439|32 is 40 percent of 80.|Percent Applications
+1440|A function passes the vertical line test.|Functions (Basic)
+1441|0.2 cubed leaves 0.8 percent.|Percent Applications
+1442|0.2 x 0.8 x 14 = 2.24.|Percent Applications
+1443|96.73 / 8.80 is just under 11.|Inequalities
+1444|x squared is 1.|Quadratic Equations
+1445|A quarter of the base area and 3 times the height.|Geometry: Volume & Surface Area
+1446|The side is the diameter, 10.|Geometry: Circles
+1447|The other leg is 2 root 21.|Pythagorean Theorem
+1448|12 is the largest number dividing both.|Factors, Multiples & Divisibility
+1449|36 + 12 + 4 = 52.|Number Bases & Modular Arithmetic
+1450|2 of 54 cards.|Probability (Basic)
+1451|The root of 80 is about 8.9.|Pythagorean Theorem
+1452|Set y to 0, so x = 12.|Linear Equations & Graphing
+1453|7 x 24 divided by 25.|Pythagorean Theorem
+1454|A trapezoid's sides need not match.|Geometry (Area & Perimeter)
+1455|The slope is 3/2.|Linear Equations & Graphing
+1456|They meet at x = -1, 0 and 1.|Functions (Basic)
+1457|Half of 10 x 5 is 25.|Geometry (Area & Perimeter)
+1458|Only the second follows.|Set Theory
+1459|12 / 80 = 0.15.|Percent Applications
+1460|The side from (-2, 6) to (2, 1) is the longest.|Coordinate Plane
+1461|The bottom is (2x - 9) squared.|Rational Functions
+1462|Divide each term by 8a^2 b.|Algebra Basics
+1463|The base area grows 16 times.|Geometry: Volume & Surface Area
+1464|45 numbers end at 9, so the 54th is the 9th of the next count.|Number Patterns & Sequences
+1465|The first pick changes what is left.|Probability: Compound Events
+1466|Perimeter grows the same as the sides.|Proportions & Similar Figures
+1467|The mean is pulled up by the high value.|Measures of Center & Spread
+1468|List each pair of equal sides with a valid third side.|Triangles
+1469|Vertical angles are always equal. The others need parallel lines.|Angle Relationships
+1470|The area is 4 over pi.|Geometry: Circles
+1471|It cannot be written as a fraction.|Rational & Irrational Numbers
+1472|Arc AC is 130, so arc ABC is 230.|Geometry: Circles
+1473|3600 + 120 + 1.|Exponents & Scientific Notation
+1474|16/3 pizzas were eaten.|Fractions, Decimals & Percents
+1475|9 x 9 x 9 = 729.|Probability & Combinations
+1476|Each end has 6 vertices.|Geometry: Volume & Surface Area
+1477|Side-side-angle does not prove congruence.|Proportions & Similar Figures
+1478|d/40 + d/30 = 1 gives 120/7 each way.|Proportional Relationships & Unit Rate
+1479|It is 80 squared minus 4 squared.|Order of Operations
+1480|6 / 78 is about 7.7 percent.|Percent Applications
+1481|3 x 3 x 2 x 1 = 18.|Probability & Combinations
+1482|10 numbers averaging 94.5.|Number Patterns & Sequences
+1483|Each diameter is 12.|Geometry: Circles
+1484|16 for the base plus 48 for the sides.|Geometry: Volume & Surface Area
+1485|Root 3 over 4 times the side squared, 3.|Triangles
+1486|2/3 x 3/4 x 1 = 1/2.|Probability: Compound Events
+1487|22 squared is 484 and 23 squared is 529.|Square Roots & Cube Roots
+1488|60 percent of 480 minutes is 288.|Percent Applications
+1489|The vertex is at x = -b / 2a, which is p/2.|Quadratic Equations
+1490|Work backward: 5 comes from 21, which comes from 96.|Algebra: Solving Multi-Step Equations
+1491|5/6 x 72/25 = 12/5.|Fractions, Decimals & Percents
+1492|One third of 17 x 18 x 17 is 1734.|Geometry: Volume & Surface Area
+1493|An inscribed angle is half its arc.|Geometry: Circles
+1494|102 is 2 forty-nines, 0 sevens and 4.|Number Bases & Modular Arithmetic
+1495|The average of 3/15 and 5/15 is 4/15.|Fractions, Decimals & Percents
+1496|Halve the first equation and subtract the second.|Systems of Equations
+1497|Every term has 3 and y.|Factors, Multiples & Divisibility
+1498|His change is 19.28, and the coat is 11.47 more.|Order of Operations
+1499|Square x, double -11x and square -11.|Algebra Basics
+1500|The inside is 49.|Order of Operations
+1501|The first and third both equal 15.|Percent Applications
+1502|323 - 160 = 163.|Functions (Basic)
+1503|2/3 of 7.5 is 5.|Proportions & Similar Figures
+1504|The new sides are 10 and 15.|Percent Applications
+1505|The middle of evenly spaced numbers is 85.|Measures of Center & Spread
+1506|Each tank is 250 pi, so r squared is 25.|Geometry: Volume & Surface Area
+1507|5/3 x 6 = 10.|Fractions, Decimals & Percents
+1508|There are 288 combos, and the friend must match one.|Probability: Compound Events
+1509|8 - (-8) = 16.|Order of Operations
+1510|Statements 1 and 4 are true.|Angle Relationships
+1511|It is the Cartesian coordinate system.|Coordinate Plane
+1512|The centers are closer than the radii added.|Conic Sections
+1513|The discriminant is negative.|Quadratic Equations
+1514|2m must be more than 24.|Inequalities
+1515|8 - 9 = -1.|Exponents & Scientific Notation
+1516|Root 3 over 4 times 64.|Triangles
+1517|48 - 27 = 21.|Geometry (Area & Perimeter)
+1518|It is 1 of 15 possible pairs.|Probability & Combinations
+1519|18 + 9 - 6 = 21.|Order of Operations
+1520|pi x 1600 x 100 cubic cm is 160 pi liters.|Geometry: Volume & Surface Area
+1521|Area goes with the radius squared.|Geometry: Volume & Surface Area
+1522|360 - 262 = 98.|Measures of Center & Spread
+1523|The negative reciprocal of 3 is -1/3.|Linear Equations & Graphing
+1524|Their digits add to a multiple of 3.|Factors, Multiples & Divisibility
+1525|Move the decimal six places.|Scientific Notation (Detail)
+1526|30 can be a base angle or the top angle.|Triangles
+1527|Count from -3 through 5.|Integers & Number Properties
+1528|The height is 2 root 10.|Pythagorean Theorem
+1529|1/64 is 4^-3.|Exponents & Scientific Notation
+1530|The square is 100 and the circle 25 pi.|Geometry: Circles
+1531|The tens digit is 9, so round up.|Place Value & Number Systems
+1532|The root of 277 is about 16.6.|Pythagorean Theorem
+1533|121 pi minus 16 pi.|Geometry: Circles
+1534|Multiply by 6 to clear the fractions.|Algebra: Solving Multi-Step Equations
+1535|The parentheses give -84.|Order of Operations
+1536|The smallest is 5 and the largest 30.|Systems of Equations
+1537|The interior angle is 5, leaving 85.|Triangles
+1538|The total is 36 and the middle two are 5 and 7.|Measures of Center & Spread
+1539|Skew lines are never in one plane.|Angle Relationships
+1540|They are 2, 3, 5, 7, 11 and 13.|Factors, Multiples & Divisibility
+1541|2 x 4 x 8.5 = 68.|Geometry: Volume & Surface Area
+1542|Take the cube roots.|Proportions & Similar Figures
+1543|A square root is never negative.|Functions (Basic)
+1544|Only vertical angles match without parallel lines.|Angle Relationships
+1545|Quadrants go counterclockwise from the upper right.|Coordinate Plane
+1546|40 percent of 100 is 40.|Percent Applications
+1547|Area scales by 9/16.|Proportions & Similar Figures
+1548|-14 / 7 = -2.|Integers & Number Properties
+1549|64 times the sine of 60.|Geometry (Area & Perimeter)
+1550|Every point has y = 6.|Linear Equations & Graphing
+1551|Any diameter of the circle on that segment works.|Geometry: Circles
+1552|67 + 5 x 4 = 87.|Linear Equations & Graphing
+1553|x + 3 moves left and + 6 moves up.|Transformations
+1554|Fewer young people than middle aged means shrinking.|Sampling & Statistics
+1555|These are outliers.|Measures of Center & Spread
+1556|Inverses swap x and y.|Functions (Basic)
+1557|x squared is 7, and the root must be negative.|Quadratic Equations
+1558|It has one line down the middle.|Transformations
+1559|26 x 25 x 10 x 10 x 8 = 520,000.|Probability & Combinations
+1560|The slope is 2.|Linear Equations & Graphing
+1561|The other 7 work 188 hours.|Measures of Center & Spread
+1562|Keep three significant figures.|Scientific Notation (Detail)
+1563|100 percent plus 15 percent is 1.15.|Percent Applications
+1564|56/105 - 66/105.|Fractions, Decimals & Percents
+1565|180 - 1 = 179.|Angle Relationships
+1566|5 squared is 25.|Square Roots & Cube Roots
+1567|121 - 81 = 40.|Exponents & Scientific Notation
+1568|Area scales by 9/4.|Proportions & Similar Figures
+1569|Average the coordinates.|Coordinate Plane
+1570|The product 236,654 rounds to 240,000.|Place Value & Number Systems
+1571|In 63rds, 9 + 7 + 1 = 17.|Fractions, Decimals & Percents
+1572|A clockwise quarter turn sends (x, y) to (y, -x).|Transformations
+1573|There are two at each of the 6 corners.|Angle Relationships
+1574|A hexagonal pyramid has only 7 faces.|Geometry: Volume & Surface Area
+1575|10.5 x 60 = 630.|Scale Drawings & Measurement
+1576|Six equilateral triangles with side 8.|Geometry (Area & Perimeter)
+1577|255 is 3 x 85.|Factors, Multiples & Divisibility
+1578|6 + 36 - 1 = 41.|Order of Operations
+1579|A million squared is a trillion.|Square Roots & Cube Roots
+1580|2 pi r h gives 40 pi and 36 pi.|Geometry: Volume & Surface Area
+1581|3 squared is 9.|Geometry: Circles
+1582|Half of 5 is 5/2, and its square is 25/4.|Quadratic Equations
+1583|Set y to 0.|Linear Equations & Graphing
+1584|Take the smaller power of each shared prime.|Factors, Multiples & Divisibility
+1585|Those values make the bottom zero.|Rational Functions
+1586|Half of 14 x 18 is 126.|Geometry (Area & Perimeter)
+1587|Same slope but different lines.|Systems of Equations
+1588|All at 40 cents is 20.00, and the extra 1.80 is 18 ounces.|Systems of Equations
+1589|The degrees add: 1 + 4 + 2.|Algebra Basics
+1590|9 choose 3 is 84.|Probability & Combinations
+1591|60 is the smallest shared multiple.|Factors, Multiples & Divisibility
+1592|The net move is 2 west and 5 south.|Pythagorean Theorem
+1593|1.4 squared is 1.96.|Percent Applications
+1594|Change the sign of all of y.|Transformations
+1595|360 / 20 = 18.|Angle Relationships
+1596|A box has 12 edges and 6 faces.|Geometry: Volume & Surface Area
+1597|A zero at -6 means x + 6 is a factor.|Polynomial Division
+1598|The radius is 5 root 2, so the area is 50 pi.|Geometry: Circles
+1599|It is (x - 2) squared.|Quadratic Equations
+1600|13 x 10 / 2 = 65.|Angle Relationships
+1601|x - 3 is 9 or -9.|Absolute Value & Inequalities
+1602|The root of 174 is about 13.|Pythagorean Theorem
+1603|It is a 3, 4, 5 triangle.|Trigonometry
+1604|Subtracting gives 4y = -8.|Systems of Equations
+1605|Spinning a right triangle makes a cone.|Geometry: Volume & Surface Area
+1606|The base is 3 and the height 6.|Coordinate Plane
+1607|2 x 8 + 6 = 22.|Number Bases & Modular Arithmetic
+1608|Two ends of root 3 plus three squares of 4.|Geometry: Volume & Surface Area
+1609|Take 90 and the highest power of x.|Factors, Multiples & Divisibility
+1610|The arc is 6 pi plus two radii of 8.|Geometry: Circles
+1611|It is 80 squared minus 7 squared.|Order of Operations
+1612|First (2, 4), then turn it to (-4, 2).|Transformations
+1613|80 hours is about 3.3 days.|Proportional Relationships & Unit Rate
+1614|-12 + 59 x 2 = 106.|Number Patterns & Sequences
+1615|8/3 is about 2.67.|Fractions, Decimals & Percents
+1616|Plug in -2.|Polynomial Division
+1617|7 x 180 / 9 = 140.|Angle Relationships
+1618|The legs are 4 and h, with hypotenuse 12.|Pythagorean Theorem
+1619|The edge times root 3.|Geometry: Volume & Surface Area
+1620|3 x 0.8 x 0.8 x 0.2.|Probability: Compound Events
+1621|The slope is 7/3, so flip it and change the sign.|Linear Equations & Graphing
+1622|The base has 9 sides.|Geometry: Volume & Surface Area
+1623|The 8th and 9th scores average 62.5.|Measures of Center & Spread
+1624|Plugging in -4 gives 0.|Polynomial Division
+1625|The exterior angle at B is 130 + 22.|Angle Relationships
+1626|2^18 is 262,144.|Scientific Notation (Detail)
+1627|A falling line with a positive intercept misses quadrant III.|Linear Equations & Graphing
+1628|36 x 9 / 4 = 81.|Geometry: Volume & Surface Area
+1629|The sum 1881 rounds to 1900.|Place Value & Number Systems
+1630|The altitude is 30 over root 61, or 30 root 61 over 61.|Pythagorean Theorem
+1631|An equilateral triangle only has 60 degree angles.|Triangles
+1632|A coin has no memory.|Probability (Basic)
+1633|360 / 15 = 24.|Angle Relationships
+1634|This is deductive reasoning.|Set Theory
+1635|20t = 15(t + 1).|Proportional Relationships & Unit Rate
+1636|Subtract the exponents.|Exponents & Scientific Notation
+1637|The average rate is 60 percent of 200.|Percent Applications
+1638|3 divided by 8 is 0.375.|Fractions, Decimals & Percents
+1639|2 + 0.5 + 0.25.|Fractions, Decimals & Percents
+1640|Multiply top and bottom by 1 - root 3.|Square Roots & Cube Roots
+1641|83 - 19 is 64, plus 17.|Order of Operations
+1642|The other interior angles are 65 and 60.|Triangles
+1643|Add the exponents.|Exponents & Scientific Notation
+1644|5 / 63 is about 7.9 percent.|Percent Applications
+1645|Half of 4 x 7 is 14.|Geometry (Area & Perimeter)
+1646|Each text is 6 cents.|Linear Equations & Graphing
+1647|It is 49 + 1.|Order of Operations
+1648|The rise is -7 and the run 9.|Linear Equations & Graphing
+1649|180 - 89 = 91.|Triangles
+1650|6 of the 36 rolls give a prime.|Probability: Compound Events
+1651|6 with six zeroes.|Order of Operations
+1652|The vertex has y = -b / 2a = -4.|Conic Sections
+1653|Multiply each pair and combine.|Algebra Basics
+1654|471 / 12.7 is about 37.|Proportional Relationships & Unit Rate
+1655|A 45 degree right triangle has a hypotenuse of leg times root 2.|Triangles
+1656|That means paying for 2 out of 3.|Percent Applications
+1657|32 - 30 = 2.|Order of Operations
+1658|The inside is -4, and -4 cubed is -64.|Order of Operations
+1659|The inverse sends 5 back to -3.|Functions (Basic)
+1660|The base has 10 sides.|Geometry: Volume & Surface Area
+1661|It adds to zero.|Integers & Number Properties
+1662|70 percent of 480 is 336.|Percent Applications
+1663|Four of the eight angles are 145.|Angle Relationships
+1664|Divide the first by 3 and subtract the second.|Systems of Equations
+1665|10 mm make 1 cm.|Scale Drawings & Measurement
+1666|The other leg is 2 root 6.|Pythagorean Theorem
+1667|25 - 32 = -7.|Exponents & Scientific Notation
+1668|The root of 81 + 169.|Coordinate Plane
+1669|180 - 27 = 153.|Angle Relationships
+1670|294 is 2 x 3 x 49.|Factors, Multiples & Divisibility
+1671|12 cm is 6 lots of 2 cm.|Scale Drawings & Measurement
+1672|4x - 3 is 5 or -5.|Quadratic Equations
+1673|Flip the fraction and keep the sign.|Integers & Number Properties
+1674|3^5 is 243 and 3^6 is 729.|Logarithms
+1675|f of 3 is 33, and g of 33 is 1/7.|Functions (Basic)
+1676|21/36 is 7/12.|Fractions, Decimals & Percents
+1677|Half of 22 x 28 is 308.|Geometry (Area & Perimeter)
+1678|2 x pi x 9.|Geometry: Circles
+1679|16 x 3 x 11 = 528.|Factors, Multiples & Divisibility
+1680|20 divided by 4/5 is 25.|Fractions, Decimals & Percents
+1681|x^2 + 8x + 16 = 0 gives x = -4.|Quadratic Equations
+1682|1,000 meters make a kilometer.|Scale Drawings & Measurement
+1683|Work backward: 8 comes from 25, which comes from 84.|Algebra: Solving Multi-Step Equations
+1684|x - 12 = 4.|Algebra Basics
+1685|The square's side is 6 root pi.|Geometry (Area & Perimeter)
+1686|The slope is -1 and the intercept 5.|Linear Equations & Graphing
+1687|36 for the base plus 60 for the sides.|Geometry: Volume & Surface Area
+1688|0.36 x 3 = 1.08.|Percent Applications
+1689|The other five total 301.|Measures of Center & Spread
+1690|110 is 2 x 5 x 11.|Factors, Multiples & Divisibility
+1691|112 is 3 thirty-sixes, 0 sixes and 4.|Number Bases & Modular Arithmetic
+1692|The sum 1133 rounds to 1100.|Place Value & Number Systems
+1693|180 minus 6.|Angle Relationships
+1694|The short leg is 12, so the long one is 12 root 3.|Trigonometry
+1695|2^64 divided by 2^20.|Exponents & Scientific Notation
+1696|2 x 5,280 = 10,560.|Scale Drawings & Measurement
+1697|The slope is 4.|Linear Equations & Graphing
+1698|48 x 4 = 192.|Percent Applications
+1699|The root of 185 is about 13.6.|Pythagorean Theorem
+1700|Remainders run from 0 to one less than 8.|Factors, Multiples & Divisibility
+1701|The sum is -b/a and the product is c/a.|Quadratic Equations
+1702|180 - 155 = 25.|Angle Relationships
+1703|2 x 6 x -5 = -60.|Algebra Basics
+1704|21 games cut 53 teams to 32.|Number Patterns & Sequences
+1705|First (5, -3), then move 3 right.|Transformations
+1706|The base has 8 sides.|Geometry: Volume & Surface Area
+1707|Adding gives 2x = 27.|Systems of Equations
+1708|12 pi is about 37.7.|Geometry: Circles
+1709|An inscribed angle is half its arc.|Geometry: Circles
+1710|The radius is 6 and the height 7.|Geometry: Volume & Surface Area
+1711|The legs are altitudes of each other.|Triangles
+1712|143 - 168 = -25.|Measures of Center & Spread
+1713|9 + 7 + 0 = 16.|Place Value & Number Systems
+1714|x squared is 6 or 9, and only -3 is a negative integer.|Quadratic Equations
+1715|1/x undoes itself.|Functions (Basic)
+1716|63 percent of 123 is about 77.|Percent Applications
+1717|2^7 = 128.|Logarithms
+1718|In space all three can happen.|Angle Relationships
+1719|Average the bases.|Geometry (Area & Perimeter)
+1720|The base is 10 and the height 4.|Coordinate Plane
+1721|72 - 65 = 7.|Factors, Multiples & Divisibility
+1722|The area is 16 over pi.|Geometry: Circles
+1723|45 is 60 percent of 75.|Percent Applications
+1724|6 + 4.5 + 3 = 13.5.|Measures of Center & Spread
+1725|It is half the rectangle.|Geometry (Area & Perimeter)
+1726|70 + 50 - 90 = 30.|Set Theory
+1727|It factors as (x - 9)(x + 8).|Quadratic Equations
+1728|Use 9 and 8 at the ends and 7 in the middle.|Place Value & Number Systems
+1729|The sum is quadrupled, plus 12.|Algebra Basics
+1730|8c + 6(9 - c) = 67.|Systems of Equations
+1731|The third side must be more than 5.|Triangles
+1732|20 numbers averaging 79.5.|Number Patterns & Sequences
+1733|26 squared is 676 and 27 squared is 729.|Square Roots & Cube Roots
+1734|The middle two primes are 11 and 13.|Measures of Center & Spread
+1735|1/3 x pi x 4 x 6 = 8 pi.|Geometry: Volume & Surface Area
+1736|The slope is 8/3.|Linear Equations & Graphing
+1737|100 drops to 70, then to 42.|Percent Applications
+1738|The root of 346 is about 18.6.|Pythagorean Theorem
+1739|To deny some, say none.|Set Theory
+1740|160 squared minus 13 squared.|Order of Operations
+1741|Set y to 0.|Linear Equations & Graphing
+1742|Average the downstream and upstream speeds.|Proportional Relationships & Unit Rate
+1743|x must be from -6 to 6.|Functions (Basic)
+1744|Solve 2F = 5/9 x (F - 32).|Linear Equations & Graphing
+1745|Leave at least 1 degree for the third angle.|Triangles
+1746|b is 13.|Functions (Basic)
+1747|4900 + 140 + 1.|Exponents & Scientific Notation
+1748|72 x 9 / 6 = 108.|Geometry: Volume & Surface Area
+1749|-40 divided by -2 is 20.|Negative Numbers & Absolute Value
+1750|The slope is 7/5.|Linear Equations & Graphing
+1751|410 - 320 = 90.|Measures of Center & Spread
+1752|3 x 5 x 36 = 540.|Probability & Combinations
+1753|x is between 2 and 8.|Absolute Value & Inequalities
+1754|List each pair of equal sides with a valid third side.|Triangles
+1755|The hypotenuse is root 10.|Pythagorean Theorem
+1756|Use 9 and 8, with 5 in the middle so the digits add to 39.|Factors, Multiples & Divisibility
+1757|Solve for y to read the slope.|Linear Equations & Graphing
+1758|It is 195 days later, 6 more than whole weeks.|Number Bases & Modular Arithmetic
+1759|5 x 180 = 900.|Angle Relationships
+1760|It is the last digit of 67.|Number Patterns & Sequences
+1761|x + 2 = 6.|Transformations
+1762|1 over (1/12 + 1/10) is about 5.45.|Ratios & Proportions
+1763|It has 4 sides and 2 ends.|Geometry: Volume & Surface Area
+1764|Work backward by subtracting.|Number Patterns & Sequences
+1765|Zero is one of them, so they can run from -6 to 0.|Integers & Number Properties
+1766|Six equilateral triangles with side 4.|Geometry (Area & Perimeter)
+1767|A falling line with a positive intercept misses quadrant III.|Linear Equations & Graphing
+1768|4/3 x pi x 27 is about 113.|Geometry: Volume & Surface Area
+1769|10^8 dwarfs the rest.|Exponents & Scientific Notation
+1770|The net move is 12 east and 6 south.|Pythagorean Theorem
+1771|A perpendicular slope is -1/2.|Linear Equations & Graphing
+1772|The 120 left are 4/15 of the pile.|Fractions, Decimals & Percents
+1773|The ones digit is 7, so round up.|Place Value & Number Systems
+1774|Half of 9 x 32 is 144.|Geometry (Area & Perimeter)
+1775|3 x 4 x 7 = 84.|Geometry: Volume & Surface Area
+1776|8.5 turns x 2 pi x 25 feet is about 1,335.|Geometry: Circles
+1777|The negative reciprocal of -3 is 1/3.|Linear Equations & Graphing
+1778|Their digits add to a multiple of 9.|Factors, Multiples & Divisibility
+1779|24 x 3 = 72.|Square Roots & Cube Roots
+1780|Substituting gives a quadratic with two roots.|Systems of Equations
+1781|The interior angle is 15, leaving 75.|Triangles
+1782|The slope is -8 over 16.|Linear Equations & Graphing
+1783|2y = 32.|Algebra Basics
+1784|196 - 49 pi is about 42.|Geometry: Circles
+1785|42 - 29 = 13.|Geometry (Area & Perimeter)
+1786|The other 8 work 169 hours.|Measures of Center & Spread
+1787|60 percent of 70 is 42.|Percent Applications
+1788|480 meters in 60 seconds.|Proportional Relationships & Unit Rate
+1789|x - 4 = 3.|Square Roots & Cube Roots
+1790|30 pi divided by 5 is about 18.8.|Geometry: Circles
+1791|Those values make the bottom zero.|Rational Functions
+1792|The product 171,518 rounds to 170,000.|Place Value & Number Systems
+1793|250 / 8 is about 31.|Proportional Relationships & Unit Rate
+1794|Round the sum, 3.155, to one decimal place.|Scientific Notation (Detail)
+1795|It factors as (x - 3)(x + 7).|Quadratic Equations
+1796|The new sides are 12 and 16.5.|Percent Applications
+1797|Only one segment bisects it at a right angle with the same length.|Geometry (Area & Perimeter)
+1798|8 pi for the ends plus 40 pi for the side.|Geometry: Volume & Surface Area
+1799|Negative x and positive y is the second quadrant.|Coordinate Plane
+1800|The root of 377 is about 19.4.|Pythagorean Theorem
+1801|5/3 x 9 = 15.|Fractions, Decimals & Percents
+1802|3/5 + 4/5 + 3/4 = 43/20.|Trigonometry
+1803|67 + 6 x 3 = 85.|Linear Equations & Graphing
+1804|80/175 - 84/175.|Fractions, Decimals & Percents
+1805|Flip the fraction and keep the sign.|Integers & Number Properties
+1806|93 x 5/9 is about 51.7.|Order of Operations
+1807|The sum 1935 rounds to 1900.|Place Value & Number Systems
+1808|Root 3 over 4 times 484.|Triangles
+1809|27 / 3 = 9.|Measures of Center & Spread
+1810|Triple the original hypotenuse, root 29.|Proportions & Similar Figures
+1811|x squared is 5, and the root must be negative.|Quadratic Equations
+1812|15 percent of 80 is 12.|Percent Applications
+1813|There is one sign change for f(x) and two for f(-x).|Polynomial Division
+1814|36 cubed is 46,656.|Scale Drawings & Measurement
+1815|Take cube roots of the volume ratio.|Proportions & Similar Figures
+1816|The sum is 139.043.|Place Value & Number Systems
+1817|720 - 180 = 540, split four ways.|Angle Relationships
+1818|A rising line with a positive intercept misses quadrant IV.|Linear Equations & Graphing
+1819|It is 1 of 28 possible pairs.|Probability & Combinations
+1820|It is (x - 11) squared.|Quadratic Equations
+1821|They are 79, 83, 89 and 97.|Factors, Multiples & Divisibility
+1822|y - x must be between -90 and 90.|Angle Relationships
+1823|30 miles per hour is 880 yards a minute.|Proportional Relationships & Unit Rate
+1824|2 of the 16 outcomes are all alike.|Probability: Compound Events
+1825|3m must be more than 54.|Inequalities
+1826|The LCM must include 2, 3, 5 and 7.|Factors, Multiples & Divisibility
+1827|180 minus 8.|Angle Relationships
+1828|The slope is -4.|Linear Equations & Graphing
+1829|-8 x 18 = -144 and -8 + 18 = 10.|Quadratic Equations
+1830|15 x 46 = 690, which is 1262 in base 8.|Number Bases & Modular Arithmetic
+1831|15 + 46 = 61, which is 75 in base 8.|Number Bases & Modular Arithmetic
+1832|2 pi r h gives 72 pi and 70 pi.|Geometry: Volume & Surface Area
+1833|Multiply first: 8 - 12.|Order of Operations
+1834|The legs are 3 and h, with hypotenuse 12.|Pythagorean Theorem
+1835|Average the coordinates.|Coordinate Plane
+1836|One ninth of pi r squared is 30 pi.|Geometry: Circles
+1837|It is half the original perimeter.|Triangles
+1838|Divide 130 by 3.6.|Proportional Relationships & Unit Rate
+1839|Count from -6 through 8.|Integers & Number Properties
+1840|x is 20 over the root of y.|Proportional Relationships & Unit Rate
+1841|4 to the 2.5 is 32.|Logarithms
+1842|Move 3 right, so y drops 12/5.|Linear Equations & Graphing
+1843|17 equals 6 + 11, which makes a flat line.|Triangles
+1844|9 + 16 - 3 = 22.|Logarithms
+1845|1.6 squared is 2.56.|Percent Applications
+1846|74 can be a base angle or the top angle.|Triangles
+1847|It becomes (4, 7).|Transformations
+1848|It has 30 edges.|Geometry: Volume & Surface Area
+1849|Set y to 0.|Linear Equations & Graphing
+1850|Change the sign of all of y.|Transformations
+1851|The slopes are different.|Systems of Equations
+1852|The root of 330 is about 18.|Square Roots & Cube Roots
+1853|x + 2 = -2.|Exponents & Scientific Notation
+1854|pi x 900 x 110 cubic cm is 99 pi liters.|Geometry: Volume & Surface Area
+1855|6 kg x 2.2 is about 13 pounds.|Scale Drawings & Measurement
+1856|Plug in -4.|Polynomial Division
+1857|In 45ths, 9 + 5 + 1 = 15.|Fractions, Decimals & Percents
+1858|The radius is 7 over root pi.|Geometry: Circles
+1859|8 squared is 64.|Geometry: Volume & Surface Area
+1860|3 x 0.6 x 0.6 x 0.4.|Probability: Compound Events
+1861|The slope is 7/4, so flip it and change the sign.|Linear Equations & Graphing
+1862|1,000 feet with a post every 5.|Scale Drawings & Measurement
+1863|The exterior angle at C is 43 + 112.|Angle Relationships
+1864|Take the smaller power of each shared prime.|Factors, Multiples & Divisibility
+1865|50 x 16 minus 16.|Order of Operations
+1866|Squaring gives roots 1 and 8, but only 8 works.|Square Roots & Cube Roots
+1867|Only 5 and 10 work.|Probability (Basic)
+1868|The arc is 5 pi plus two radii of 6.|Geometry: Circles
+1869|The product is 10,000.|Logarithms
+1870|First (-3, 6), then turn it to (-6, -3).|Transformations
+1871|x + 4 moves left and - 6 moves down.|Transformations
+1872|The slower runner has gone about 177 meters.|Proportional Relationships & Unit Rate
+1873|2 x 7 + 5 = 19.|Number Bases & Modular Arithmetic
+1874|100 times the sine of 60.|Geometry (Area & Perimeter)
+1875|Sine squared is 1 - 5/9.|Trigonometry
+1876|Half the x term inside 2(x^2 + 7x), then double the square.|Quadratic Equations
+1877|The degrees add: 1 + 5 + 4.|Algebra Basics
+1878|-10 + 117 x 6 = 692.|Number Patterns & Sequences
+1879|3/5 of 8 is 24/5.|Proportions & Similar Figures
+1880|The units digits repeat 3, 9, 7, 1.|Number Bases & Modular Arithmetic
+1881|360 / 15 = 24.|Angle Relationships
+1882|Plugging in -2 gives 0.|Polynomial Division
+1883|459 is 3 x 153.|Factors, Multiples & Divisibility
+1884|13 choose 3 is 286.|Probability & Combinations
+1885|A square pyramid and a triangular prism have 5 faces.|Geometry: Volume & Surface Area
+1886|The height is root 65.|Pythagorean Theorem
+1887|x - 6 is 7 or -7.|Absolute Value & Inequalities
+1888|72 x 1/9 x 6 = 48.|Geometry: Volume & Surface Area
+1889|The 6th and 7th scores average 61.5.|Measures of Center & Spread
+1890|Each place averages 2.5, so the sum is 6 x 2.5 x 1111.|Probability & Combinations
+1891|Use 9 and 8, with 2 in the middle so the digits add to 36.|Factors, Multiples & Divisibility
+1892|121 - 64 = 57.|Exponents & Scientific Notation
+1893|3 x 25 x -8 = -600.|Probability & Combinations
+1894|Subtracting gives 5y = -15.|Systems of Equations
+1895|17 x 14 / 2 = 119.|Angle Relationships
+1896|450 - 353 = 97.|Measures of Center & Spread
+1897|The root of 218 is about 15.|Pythagorean Theorem
+1898|The half diagonals are 5 and 3.|Pythagorean Theorem
+1899|26 x 25 x 24 x 9 = 140,400.|Probability & Combinations
+1900|13 shares no factor with 2 or 8.|Factors, Multiples & Divisibility
+1901|Put x^2 - 3x into itself and expand.|Functions (Basic)
+1902|The root of 9 is 3.|Rational & Irrational Numbers
+1903|74 woofiness points over 14 dogs.|Measures of Center & Spread
+1904|3x - 7 is 8 or -8.|Quadratic Equations
+1905|5^4 is 625 and 5^5 is 3,125.|Logarithms
+1906|18 x 12 = 216 and 18 - 12 = 6.|Quadratic Equations
+1907|Multiply first: 10 - 6.|Order of Operations
+1908|John leads by 30 and Mary gains 5 an hour.|Proportional Relationships & Unit Rate
+1909|24 divided by 3/4 is 32.|Fractions, Decimals & Percents
+1910|The LCM is 2 x 9 x 5 x 7.|Factors, Multiples & Divisibility
+1911|180 - 32 - 77 = 71.|Triangles
+1912|82 percent of 310 is about 254.|Percent Applications
+1913|Flip the fraction and keep the sign.|Integers & Number Properties
+1914|The arc is 1/20 of 2 pi x 380,000.|Geometry: Circles
+1915|A 45 degree right triangle has a hypotenuse of leg times root 2.|Triangles
+1916|The average rate is 64 percent of 250.|Percent Applications
+1917|Subtract the exponents.|Exponents & Scientific Notation
+1918|15 divided by 8 is 1.875.|Fractions, Decimals & Percents
+1919|It is 2^128 divided by 2^24.|Exponents & Scientific Notation
+1920|4.7 / 8.3 is about 0.57, times 10^7.|Scientific Notation (Detail)
+1921|800 - 555 = 245.|Order of Operations
+1922|The side is 16 pi over 4.|Geometry (Area & Perimeter)
+1923|100 percent minus 37 percent leaves 63 percent.|Percent Applications
+1924|The radius is the root of 36 + 196.|Coordinate Plane
+1925|The rise is 9 and the run -11.|Linear Equations & Graphing
+1926|14 x 9 x 15 / 3 = 630.|Geometry: Volume & Surface Area
+1927|75 x 75 = 5,625.|Exponents & Scientific Notation
+1928|1 over (1/9 + 1/13) is about 5.3.|Ratios & Proportions
+1929|Multiply each pair and combine.|Algebra Basics
+1930|73 percent of 113 is about 82.|Percent Applications
+1931|90 - 32 = 58.|Angle Relationships
+1932|The terms go 2, 7, 22, 67, 202, 607, 1822.|Number Patterns & Sequences
+1933|6 x 3 squared = 54.|Proportional Relationships & Unit Rate
+1934|The other 7 work 151 hours.|Measures of Center & Spread
+1935|Average the coordinates.|Coordinate Plane
+1936|1755 is 27 x 5 x 13.|Factors, Multiples & Divisibility
+1937|70 x 70 x 70 = 343,000.|Exponents & Scientific Notation
+1938|Arc AC is 126, so arc ABC is the rest of the circle.|Geometry: Circles
+1939|Average the middle values, 10 and 14.|Measures of Center & Spread
+1940|The height is 9 and the radius 5.|Geometry: Volume & Surface Area
+1941|It becomes (4, 7).|Transformations
+1942|Each text is 4 cents.|Linear Equations & Graphing
+1943|1/25 is 5 to the -2.|Logarithms
+1944|x squared is 25 or 3.|Quadratic Equations
+1945|Count from -8 through 5.|Integers & Number Properties
+1946|Half of 24 x 28 is 336.|Geometry (Area & Perimeter)
+1947|40 percent of 90 is 36.|Percent Applications
+1948|49 for the base plus 56 for the sides.|Geometry: Volume & Surface Area
+1949|Volume depends on base area times height.|Geometry: Volume & Surface Area
+1950|The units digits repeat 8, 4, 2, 6.|Number Bases & Modular Arithmetic
+1951|The difference is 7.|Number Patterns & Sequences
+1952|80 / 4 = 20.|Measures of Center & Spread
+1953|The area is 100 over pi.|Geometry: Circles
+1954|Solve for y to read the slope.|Linear Equations & Graphing
+1955|Multiply top and bottom by 2 + root 2.|Square Roots & Cube Roots
+1956|The product 3336 rounds to 3300.|Place Value & Number Systems
+1957|The volume is 720, which is 8 x 90.|Square Roots & Cube Roots
+1958|86 - 84 = 2.|Number Bases & Modular Arithmetic
+1959|The other leg is 4 root 3.|Pythagorean Theorem
+1960|The degrees add: 1 + 6 + 4.|Algebra Basics
+1961|24 x 23 / 2 = 276.|Probability & Combinations
+1962|3 times the number is -12.|Algebra: Solving Multi-Step Equations
+1963|27 of the other 51 cards match.|Probability: Compound Events
+1964|Fractions are rational, and so also real.|Rational & Irrational Numbers
+1965|15 games cut 79 teams to 64.|Number Patterns & Sequences
+1966|The axis is x = -b / 2a.|Conic Sections
+1967|360 / 24 = 15.|Angle Relationships
+1968|The perimeter of 24 is scaled by 5/6.|Proportions & Similar Figures
+1969|b is 23.|Functions (Basic)
+1970|g of 5 is 7, and f of 7 is 11.|Functions (Basic)
+1971|Average 125 and 216.|Measures of Center & Spread
+1972|0.23 x 4 = 0.92.|Percent Applications
+1973|45 down, 30 for the first bounce and 10 for the second.|Number Patterns & Sequences
+1974|This is the contrapositive.|Set Theory
+1975|The terms switch between -6 and 6.|Number Patterns & Sequences
+1976|3B + 1 is 16 or 25.|Number Bases & Modular Arithmetic
+1977|Plug in 2.|Polynomial Division
+1978|Divide 111 by 3.6.|Proportional Relationships & Unit Rate
+1979|Average the two fractions.|Fractions, Decimals & Percents
+1980|The root of 241 is about 16.|Pythagorean Theorem
+1981|First (-4, 2), then swap the coordinates.|Transformations
+1982|204 is 5 thirty-sixes, 4 sixes and 0.|Number Bases & Modular Arithmetic
+1983|Remainders run from 0 to one less than 12.|Factors, Multiples & Divisibility
+1984|The slope is 45 over 5.|Linear Equations & Graphing
+1985|The x cancels, leaving log base 3 of 9.|Logarithms
+1986|-2 + 4 - 8 and so on up to 256.|Number Patterns & Sequences
+1987|One base plus five sides.|Geometry: Volume & Surface Area
+1988|3 one-digit, 6 two-digit and 6 three-digit.|Probability & Combinations
+1989|It must be less than 33.|Triangles
+1990|Treat the cats as one block: 4! x 3!.|Probability & Combinations
+1991|13 is 12 + 1 and 14 - 1.|Factors, Multiples & Divisibility
+1992|68 can be a base angle or the top angle.|Triangles
+1993|To break an and, at least one part must be false.|Set Theory
+1994|The slope is 11/8.|Linear Equations & Graphing
+1995|180 - 136 = 44.|Angle Relationships
+1996|It is 1.2 + 4.2 - 3.7.|Logarithms
+1997|Area grows 9 times.|Geometry: Volume & Surface Area
+1998|Work backward from the eighth term, 73.|Number Patterns & Sequences
+1999|-15 x 12 = -180 and -15 + 12 = -3.|Quadratic Equations
+2000|The root of 297 is about 17.|Square Roots & Cube Roots
+2001|The common difference is 5.|Number Patterns & Sequences
+2002|The x values are -3 and 2.|Systems of Equations
+2003|It is 2 over the cube root of 4.|Square Roots & Cube Roots
+2004|The quartiles are 3 and 16.|Measures of Center & Spread
+2005|The slope is -1.|Linear Equations & Graphing
+2006|40 numbers averaging 25.5.|Number Patterns & Sequences
+2007|169 - 81 = 88.|Exponents & Scientific Notation
+2008|It is a x (x - 3), with a = 2.|Quadratic Equations
+2009|Only a rectangle must have equal diagonals.|Geometry (Area & Perimeter)
+2010|The 5s come from 5, 10 and 15.|Factors, Multiples & Divisibility
+2011|5 evens plus 3 multiples of 3, with 6 counted once.|Set Theory
+2012|The vertex has x = -b / 2a.|Conic Sections
+2013|120 is 8 x 3 x 5.|Factors, Multiples & Divisibility
+2014|f(-x) has two sign changes.|Polynomial Division
+2015|2 x 6 x -4 = -48.|Algebra Basics
+2016|Work backward: she had 20 before the second store.|Algebra: Solving Multi-Step Equations
+2017|5 on each base and 5 joining them.|Geometry: Volume & Surface Area
+2018|100 - 50 - 33 + 16 = 33.|Set Theory
+2019|The slope is 7/2, so flip it and change the sign.|Linear Equations & Graphing
+2020|It is the last digit of 109.|Number Patterns & Sequences
+2021|121 - 2 = 119.|Order of Operations
+2022|It is x^2 + (y - 4)^2 = 81.|Conic Sections
+2023|20 degrees is 1/18 of the circle.|Geometry: Circles
+2024|They run from 37 x 3 to 37 x 27.|Factors, Multiples & Divisibility
+2025|First (-4, -3), then add 8 to y.|Transformations
+2026|3 x 5 x 64 = 960.|Probability & Combinations
+2027|x is strictly between 2 and 10.|Absolute Value & Inequalities
+2028|It starts and ends with 8, and its digits add to a multiple of 3.|Factors, Multiples & Divisibility
+2029|4x - 7 = 17.|Functions (Basic)
+2030|It is 102 days later, 4 more than whole weeks.|Number Bases & Modular Arithmetic
+2031|180 - 60 = 120.|Angle Relationships
+2032|It is 1 over 6 x 5.|Probability & Combinations
+2033|A multiple of 3-4-5 has a hypotenuse that is a multiple of 5.|Pythagorean Theorem
+2034|Divide from left to right.|Order of Operations
+2035|The exponents give 8 + 4 - 2.|Exponents & Scientific Notation
+2036|Flour is 7/14 of the mix.|Ratios & Proportions
+2037|Complementary angles add to 90 degrees.|Angle Relationships
+2038|With only two colors, the third sock must match one.|Probability (Basic)
+2039|Multiply the exponents.|Exponents & Scientific Notation
+2040|February in a common year is exactly four weeks.|Number Bases & Modular Arithmetic
+2041|4/3 x pi x 27.|Geometry: Volume & Surface Area
+2042|They are 3 through 8.|Square Roots & Cube Roots
+2043|45 degrees is one eighth of a full turn.|Trigonometry
+2044|48 halves to 24, 12 and 6.|Number Patterns & Sequences
+2045|Pi never ends or repeats.|Rational & Irrational Numbers
+2046|0.005 x 400 = 2.|Percent Applications
+2047|A pint is 16 ounces.|Scale Drawings & Measurement
+2048|5 cubed is 125.|Exponents & Scientific Notation
+2049|Parallel lines have the same slope.|Linear Equations & Graphing
+2050|The radius is 8.|Geometry: Circles
+2051|Going once around the shape is a full turn.|Angle Relationships
+2052|The circumference is 2 pi radii.|Geometry: Circles
+2053|1 is not prime.|Factors, Multiples & Divisibility
+2054|6n = 48.|Algebra: Solving Multi-Step Equations
+2055|3 squared is 9.|Proportions & Similar Figures
+2056|12 of 30 is 40 percent.|Percent Applications
+2057|Girls are 3/5 of 1500.|Ratios & Proportions
+2058|8 x 5 / 2 = 20.|Angle Relationships
+2059|Set x to 0.|Linear Equations & Graphing
+2060|1 + 2 + 4 + 5 + 10 + 20.|Factors, Multiples & Divisibility
+2061|7 x 13 = 91.|Factors, Multiples & Divisibility
+2062|2112 reads the same both ways.|Place Value & Number Systems
+2063|The factors of 12 are 1, 2, 3, 4, 6 and 12.|Factors, Multiples & Divisibility
+2064|2 x 2 x 2 = 8.|Geometry: Volume & Surface Area
+2065|8 turns of 7 pi each.|Geometry: Circles
+2066|The numbers are 5 and 3.|Systems of Equations
+2067|The total is 78, split in half.|Number Patterns & Sequences
+2068|They are 1 squared through 9 squared.|Square Roots & Cube Roots
+2069|24 pi - 20 pi.|Geometry: Circles
+2070|1.2 x 0.8 = 0.96.|Percent Applications
+2071|17/12 + 33/12 = 50/12.|Fractions, Decimals & Percents
+2072|The bases must add to 60.|Geometry (Area & Perimeter)
+2073|The rise is -8 and the run 4.|Linear Equations & Graphing
+2074|The union is 1, 2, 3, 5, 7 and 9.|Set Theory
+2075|105 / 9 is about 11.7.|Fractions, Decimals & Percents
+2076|45 pi for the cylinder plus 18 pi for the hemisphere.|Geometry: Volume & Surface Area
+2077|4 x 7 + 2 = 30.|Fractions, Decimals & Percents
+2078|1285 divided by 27 is about 48.|Proportional Relationships & Unit Rate
+2079|Flip it and keep the sign.|Integers & Number Properties
+2080|85 x 5/9 is about 47.|Order of Operations
+2081|The radius is 4.|Geometry: Circles
+2082|The product 159,132 rounds to 160,000.|Place Value & Number Systems
+2083|A rising line with a negative intercept misses quadrant II.|Linear Equations & Graphing
+2084|20 + 2 - 15 = 7.|Logarithms
+2085|33 / 3 = 11.|Measures of Center & Spread
+2086|1,200 feet with a post every 8.|Scale Drawings & Measurement
+2087|The sum 1337 rounds to 1300.|Place Value & Number Systems
+2088|Areas scale by 16/9.|Proportions & Similar Figures
+2089|6 km at 1.5 minutes difference each.|Proportional Relationships & Unit Rate
+2090|The root of 433 is about 20.8.|Pythagorean Theorem
+2091|Set y to 0.|Linear Equations & Graphing
+2092|228 - 3 x 28 = 144.|Functions (Basic)
+2093|3 x 5 x 6 = 90.|Geometry: Volume & Surface Area
+2094|The 140 left are 7/24 of the pile.|Fractions, Decimals & Percents
+2095|The tens digit is 5, so round up.|Place Value & Number Systems
+2096|32 pi divided by 5 is about 20.|Geometry: Circles
+2097|It factors as (x + 8)(x - 5).|Quadratic Equations
+2098|Half of 13 x 22 is 143.|Geometry (Area & Perimeter)
+2099|3.5 x 36 = 126.|Scale Drawings & Measurement
+2100|77/105 - 95/105.|Fractions, Decimals & Percents
+2101|70 percent of 70 is 49.|Percent Applications
+2102|pi r^2 = 8 pi r, so r is 8.|Geometry: Circles
+2103|23 + n must be at least 0.7 of 40 + n.|Inequalities
+2104|Count from -8 through 9.|Integers & Number Properties
+2105|It factors as (3x - 11)(2x + 5).|Quadratic Equations
+2106|The net move is 14 east and 6 south.|Pythagorean Theorem
+2107|x + 3 = -3.|Exponents & Scientific Notation
+2108|The LCM is 144.|Factors, Multiples & Divisibility
+2109|The negative reciprocal of -6 is 1/6.|Linear Equations & Graphing
+2110|The legs are 8 and 24.|Coordinate Plane
+2111|15 pieces need 14 cuts.|Number Patterns & Sequences
+2112|The new sides are 12 and 19.5.|Percent Applications
+2113|7/3 x 6 = 14.|Fractions, Decimals & Percents
+2114|The ratio is r / 3.|Geometry: Volume & Surface Area
+2115|68 + 6 x 4 = 92.|Linear Equations & Graphing
+2116|An apple is 22 cents and an orange 27.|Systems of Equations
+2117|y = 4y means y is 0.|Algebra Basics
+2118|At most all 27 females are right-handed.|Set Theory
+2119|The slopes are different.|Systems of Equations
+2120|One twelfth of pi r squared is 29 pi.|Geometry: Circles
+2121|6 of the 20 faces work.|Probability (Basic)
+2122|The radius is 8 over root pi.|Geometry: Circles
+2123|It must be less than 50.|Triangles
+2124|Move 4 right, so y drops 10/3.|Linear Equations & Graphing
+2125|12/5 x 5/2 = 6.|Fractions, Decimals & Percents
+2126|1680 is 16 x 105.|Square Roots & Cube Roots
+2127|m must be a multiple of 4.|Factors, Multiples & Divisibility
+2128|x is 140 over the root of y.|Proportional Relationships & Unit Rate
+2129|The degrees add: 2 + 6 + 1.|Algebra Basics
+2130|0.3 x 0.2 = 0.06.|Probability: Compound Events
+2131|The interior angle is 20, leaving 70.|Triangles
+2132|350 / 9 is about 39.|Proportional Relationships & Unit Rate
+2133|The arc is about 21 plus two radii of 10.|Geometry: Circles
+2134|2 x -4 x -5 = 40.|Algebra Basics
+2135|Five pairs of 3, then -38.|Number Patterns & Sequences
+2136|A zero of -5 gives the factor x + 5.|Polynomial Division
+2137|They are even and their digits add to a multiple of 9.|Factors, Multiples & Divisibility
+2138|2 x 6 + 5 = 17.|Number Bases & Modular Arithmetic
+2139|The root of 142 is about 12.|Pythagorean Theorem
+2140|The 7th and 8th scores average 58.5.|Measures of Center & Spread
+2141|Each square has side 13.|Geometry (Area & Perimeter)
+2142|Average -4 and 16.|Coordinate Plane
+2143|Squaring gives -4 and -9, but only -4 works.|Square Roots & Cube Roots
+2144|576 - 441 = 135.|Exponents & Scientific Notation
+2145|Divide 128 by 3.6.|Proportional Relationships & Unit Rate
+2146|91 is 7 x 13, while the others are prime.|Factors, Multiples & Divisibility
+2147|The other 11 work 207 hours.|Measures of Center & Spread
+2148|255 - 124 + 1 = 132.|Number Patterns & Sequences
+2149|Plug in -5.|Polynomial Division
+2150|It is 2.5 x 10^13.|Scientific Notation (Detail)
+2151|576 - 144 pi is about 124.|Geometry: Circles
+2152|The slope is -12.|Linear Equations & Graphing
+2153|The common divisors are the divisors of 12.|Factors, Multiples & Divisibility
+2154|Mutually exclusive events cannot both happen, so that chance is 0.|Probability: Compound Events
+2155|The slant height is root 61.|Geometry: Volume & Surface Area
+2156|x - 5 is 8 or -8.|Absolute Value & Inequalities
+2157|Take the smaller power of each shared prime.|Factors, Multiples & Divisibility
+2158|500 / 7 is about 71.|Proportional Relationships & Unit Rate
+2159|3 x 0.6 x 0.4 x 0.4.|Probability: Compound Events
+2160|The smallest m is 13.|Inequalities
+2161|The exterior angle at C is 46 + 111.|Angle Relationships
+2162|70 x 71 / 2 = 2485.|Number Patterns & Sequences
+2163|The LCM is 4 x 3 x 7.|Factors, Multiples & Divisibility
+2164|pi x 900 x 170 cubic cm is 153 pi liters.|Geometry: Volume & Surface Area
+2165|25 is the square root of 625.|Logarithms
+2166|64 times the sine of 60.|Geometry (Area & Perimeter)
+2167|It is log of 1024 x 40 / 512.|Logarithms
+2168|The root of 6 + 19.|Pythagorean Theorem
+2169|The root of 495 is about 22.|Square Roots & Cube Roots
+2170|17 is halfway between 6 and 28.|Number Patterns & Sequences
+2171|First (-8, -4), then turn it to (4, -8).|Transformations
+2172|50 x 61 plus 61.|Order of Operations
+2173|26 x 23 / 2 = 299.|Angle Relationships
+2174|37 is the largest prime up to 40.|Factors, Multiples & Divisibility
+2175|It is 1 of 56 possible groups.|Probability & Combinations
+2176|The sum of the roots is -b / a.|Quadratic Equations
+2177|8 choose 4 plus 8 choose 5.|Probability & Combinations
+2178|It is half the original perimeter.|Triangles
+2179|The base area is 16 root 3, times 8.|Geometry: Volume & Surface Area
+2180|2 x pi x 3 x 8.|Geometry: Volume & Surface Area
+2181|13 x 39 = 507, which is 1323 in base 7.|Number Bases & Modular Arithmetic
+2182|425 is 5 x 85.|Factors, Multiples & Divisibility
+2183|The base has 43 sides.|Geometry: Volume & Surface Area
+2184|20 x 0.8 x 0.6 = 9.60.|Percent Applications
+2185|The 60 minus the 31 who play tennis.|Set Theory
+2186|Each inscribed angle is half its arc.|Geometry: Circles
+2187|Its digits are distinct and add to 18.|Factors, Multiples & Divisibility
+2188|In 30ths, 6 + 5 + 1 = 12.|Fractions, Decimals & Percents
+2189|(x - 5) squared = 7.|Quadratic Equations
+2190|Multiply the constants: 25 x -1.|Algebra Basics
+2191|55 pairs, less the 10 on one line, plus that line.|Probability & Combinations
+2192|-18 x 22 = -396 and -18 + 22 = 4.|Quadratic Equations
+2193|-10 + 219 x 7 = 1523.|Number Patterns & Sequences
+2194|Only the product of two odds stays odd.|Integers & Number Properties
+2195|72 x 1/9 x 4 = 32.|Geometry: Volume & Surface Area
+2196|11 + 15 = 26, which is 42 in base 6.|Number Bases & Modular Arithmetic
+2197|The slower runner has gone about 371 meters.|Proportional Relationships & Unit Rate
+2198|360 / 5 = 72.|Angle Relationships
+2199|It must pass the tests for both 3 and 4.|Factors, Multiples & Divisibility
+2200|7 kg x 2.2 is about 15 pounds.|Scale Drawings & Measurement
+2201|Each place averages 2, so the sum is 6 x 2 x 1111.|Probability & Combinations
+2202|The sum is 3x/4.|Percent Applications
+2203|7x - 6 is 8 or -8.|Quadratic Equations
+2204|The bases must add to 24.|Geometry (Area & Perimeter)
+2205|5.7 / 8.9 is about 0.64, times 10^9.|Scientific Notation (Detail)
+2206|The slope is -9/4, so flip it and change the sign.|Linear Equations & Graphing
+2207|The height is 13 and the radius 9.|Geometry: Volume & Surface Area
+2208|The slope is 1.|Linear Equations & Graphing
+2209|-32 x 15 = -480 and -32 + 15 = -17.|Quadratic Equations
+2210|100 percent minus 54 percent leaves 46 percent.|Percent Applications
+2211|13 x 9 x 15 / 3 = 585.|Geometry: Volume & Surface Area
+2212|Multiply first: 21 - 15.|Order of Operations
+2213|2385 is 45 x 53.|Factors, Multiples & Divisibility
+2214|The root is about 63,000.|Scientific Notation (Detail)
+2215|It is (x + 6)^2 + (y - 3)^2 = 29.|Conic Sections
+2216|It factors as x(x + 2)(x - 1).|Polynomial Division
+2217|360 / 39 is about 9.|Angle Relationships
+2218|One base plus eight sides.|Geometry: Volume & Surface Area
+2219|f(-x) has two sign changes.|Polynomial Division
+2220|To deny it, some element of A must be outside B.|Set Theory
+2221|z is 2.8x over y.|Proportional Relationships & Unit Rate
+2222|48 minutes is 4/5 of a 30 pi circle.|Geometry: Circles
+2223|The difference is 6 and the first term -11.|Number Patterns & Sequences
+2224|279 - 146 + 1 = 134.|Number Patterns & Sequences
+2225|They run from 23 x 5 to 23 x 43.|Factors, Multiples & Divisibility
+2226|16 x 12 minus 12 x 8.|Geometry (Area & Perimeter)
+2227|It is a x (x - 6), with a = 3.|Quadratic Equations
+2228|8 x 3 squared = 72.|Proportional Relationships & Unit Rate
+2229|There are 7 multiples of 7, and 49 adds one more.|Factors, Multiples & Divisibility
+2230|First (3, -5), then flip the sign of x.|Transformations
+2231|The radius squared is a quarter of 144 + 196.|Geometry: Circles
+2232|2 x 3 x -6 = -36.|Algebra Basics
+2233|Odds go in 5 places (5!) and evens in 4 (4!).|Probability & Combinations
+2234|0.7 squared is 0.49.|Percent Applications
+2235|100 - 16 - 14 + 2 = 72.|Set Theory
+2236|The base has 24 sides.|Geometry: Volume & Surface Area
+2237|Work backward from the eighth term, 81.|Number Patterns & Sequences
+2238|The slope is 7/6, so flip it and change the sign.|Linear Equations & Graphing
+2239|The center is the midpoint of the point and its image.|Transformations
+2240|It is 2 x 68.|Exponents & Scientific Notation
+2241|The sum is 781/256.|Number Patterns & Sequences
+2242|11 odds plus 4 multiples of 5, with 2 counted twice.|Set Theory
+2243|Hide red cubes in the center, then faces, then edges.|Geometry: Volume & Surface Area
+2244|Double the product for the middle term.|Algebra Basics
+2245|-18 divided by -3 is 6.|Order of Operations
+2246|10 pieces need 9 cuts.|Number Patterns & Sequences
+2247|13 x 7 x 5 = 455.|Square Roots & Cube Roots
+2248|The tens digit is 6, so round up.|Place Value & Number Systems
+2249|The new slope is -1/3.|Linear Equations & Graphing
+2250|The digits add to 30, which leaves 3.|Number Bases & Modular Arithmetic
+2251|10 choose 6 is 210.|Probability & Combinations
+2252|It is 7/49 + 1/49.|Exponents & Scientific Notation
+2253|The remainders go 111, 16, 15.|Factors, Multiples & Divisibility
+2254|A 9 by 19 block is left.|Geometry (Area & Perimeter)
+2255|x + 3x - 8 = 180.|Angle Relationships
+2256|3 x 5 - 10 x 2 = -5.|Algebra Basics
+2257|712 - 488 = 224.|Measures of Center & Spread
+2258|100 percent plus 120 percent is 220 percent.|Percent Applications
+2259|4/52 x 3/51 is 1/221.|Probability: Compound Events
+2260|3,600 seconds divided by 453 is about 8.|Proportional Relationships & Unit Rate
+2261|The diagonal is 26 root 2.|Pythagorean Theorem
+2262|1 + 3 + 9 + 27.|Number Patterns & Sequences
+2263|The sphere is 4/3 pi r^3 and the cone 2/3 pi r^3.|Geometry: Volume & Surface Area
+2264|e^x is always positive, so f stays above -2.|Functions (Basic)
+2265|Multiply the sizes and add the angles.|Complex Numbers
+2266|Half of 15 minus -7.|Trigonometry
+2267|The x + 4 cancels, leaving 2 over x - 3.|Rational Functions
+2268|3 of every 11 outcomes are in favor.|Probability (Basic)
+2269|Squaring gives 2 and 12, but only 12 works.|Square Roots & Cube Roots
+2270|They run from 24 to 96.|Factors, Multiples & Divisibility
+2271|Unequal angles in a parallelogram add to 180.|Angle Relationships
+2272|2031 is the first after 2019 with no repeats.|Place Value & Number Systems
+2273|It is (x + 5)^2 + (y - 2)^2 = 40.|Conic Sections
+2274|Lines through matching points meet at the center.|Transformations
+2275|1 - r is 5/8 divided by 6/7.|Number Patterns & Sequences
+2276|100 - 25 primes - the number 1.|Factors, Multiples & Divisibility
+2277|There are 8 fractions, each positive or negative.|Polynomial Division
+2278|6s^2 must be at least 144.|Geometry: Volume & Surface Area
+2279|The exterior angle can be at most 1.7 degrees.|Angle Relationships

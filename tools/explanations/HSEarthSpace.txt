@@ -335,3 +335,1871 @@
 334|Jupiter spins once in just under 10 hours.|Solar System
 335|Rigel is a B star at about 12,000 K. Sirius is white, and the other two are orange and red.|Star Life Cycles
 336|The Crab was once a standard candle for X-ray telescopes, until small changes were noticed around 2010.|Electromagnetic Spectrum; Star Life Cycles
+337|Lighter positive ice rises and negative charge collects near the base.|Weather Systems; Cloud Formation & Precipitation
+338|Thunder takes about 5 seconds to travel a mile.|Weather Systems
+339|Polaris sits very close to the point the sky turns around.|Solar System; Galaxies & Cosmology
+340|Seven of its bright stars form the Big Dipper.|Galaxies & Cosmology
+341|Sandstone is made of cemented sand.|Rock Cycle
+342|Streak color often differs from the color of the whole mineral.|Minerals
+343|Lith comes from the Greek word for stone.|Rock Cycle
+344|The Sun looks by far the brightest from Earth.|Solar System
+345|Venus is nearly Earth's twin in size and density.|Solar System
+346|Albedo is the share of light reflected.|Solar System; Climate Change Evidence
+347|The Moon never gets close to being over the poles.|Solar System; Moon Phases
+348|The north celestial pole is straight above Earth's North Pole.|Solar System
+349|It is one of the spiral arms of our galaxy.|Galaxies & Cosmology
+350|Granite cools slowly underground.|Rock Cycle
+351|Granite is mostly feldspar with quartz.|Minerals; Rock Cycle
+352|Gravity from the Sun keeps planets in orbit.|Solar System
+353|These are the planets you can see without a telescope.|Solar System
+354|Precambrian covers all the time before the Cambrian.|Geologic Time Scale
+355|Neap tides happen when the Sun and Moon pull at right angles.|Tides
+356|The Cretaceous was a very warm time.|Geologic Time Scale; Glaciers & Ice Ages
+357|One hectopascal equals one millibar.|Weather Systems
+358|Earth's air is about 78 percent nitrogen.|Atmosphere Layers; Solar System
+359|Small dwarf galaxies far outnumber large ones.|Galaxies & Cosmology
+360|Sleet is rain that freezes before it lands.|Cloud Formation & Precipitation; Weather Systems
+361|Marble changed from limestone, pumice is volcanic and conglomerate is cemented pebbles.|Rock Cycle
+362|Glowing living things are most common in the sea.|Ocean Circulation
+363|The giant planets are far less dense than the rocky ones.|Solar System
+364|Uranus gives off very little internal heat.|Solar System
+365|Cirrus are high clouds made of ice.|Cloud Formation & Precipitation
+366|Sinking plates make andesite magma.|Volcanoes; Plate Tectonics
+367|Orion is a winter evening constellation.|Galaxies & Cosmology
+368|The day and night line is called the terminator.|Moon Phases
+369|Slow churning in the mantle helps move the plates.|Plate Tectonics; Earth's Interior
+370|The upper mantle rock is mostly olivine.|Earth's Interior; Minerals
+371|Luminosity is the true light output of a star.|Stellar Evolution
+372|Betelgeuse marks Orion's shoulder above the belt.|Galaxies & Cosmology
+373|Everest was pushed up by colliding plates.|Plate Tectonics; Volcanoes
+374|Thick sticky lava piles up as a dome in the crater.|Volcanoes
+375|The weight of the planet squeezes hydrogen into a metal.|Solar System
+376|Cassiopeia is far from the path of the Sun and planets.|Solar System
+377|Tuff is rock made from volcanic ash.|Volcanoes; Rock Cycle
+378|Sandstone is made of broken pieces of older rock.|Rock Cycle
+379|Mercury has the most stretched orbit of the rocky planets.|Solar System
+380|Uranus is only barely visible in very dark skies.|Solar System
+381|The layer of fast temperature change is the thermocline.|River Systems & Hydrology; Heat Transfer
+382|Trilobites were sea animals.|Fossils & Paleontology
+383|Oysters filter water, so polluted water makes them unsafe to eat.|River Systems & Hydrology
+384|10 cm a year for 100 million years is 10,000 km.|Plate Tectonics
+385|The orbit of Mars did not fit a circle.|Solar System
+386|A full Moon shines at about that brightness.|Moon Phases
+387|Sunlight splits oxygen, which rejoins as ozone.|Ozone Layer
+388|A front with alternating colors on opposite sides is not moving much.|Weather Systems
+389|Massive stars burn fuel fast and die sooner.|Stellar Evolution
+390|Sirius is in Canis Major.|Galaxies & Cosmology
+391|Limestone often has many open spaces.|Groundwater; Rock Cycle
+392|Gypsum does not lower acidity.|Soil Formation & Types; Minerals
+393|Huge pressure from gravity makes the metallic layer.|Solar System
+394|Global average temperature peaks in July, when the northern land is warmest.|Weather Systems; Biomes & Climate Zones
+395|Currents on the west side of oceans are narrow and fast.|Ocean Circulation; Coriolis Effect
+396|Trenches belong to active margins.|Plate Tectonics
+397|Mercury is dark and reflects little light.|Solar System
+398|Most of Jupiter's hydrogen is liquid.|Solar System
+399|Sinking dry air makes deserts near these latitudes.|Hadley Cells & Atmospheric Circulation; Biomes & Climate Zones
+400|Breccia has sharp angular pieces.|Rock Cycle
+401|The poles have about 6 months of daylight.|Solar System
+402|Friable means it crumbles easily.|Minerals
+403|Comets leave dust trails that Earth passes through.|Solar System
+404|Redshift shows galaxies moving away.|Galaxies & Cosmology
+405|Pillow shapes form when lava cools under water.|Volcanoes; Rock Cycle
+406|Water gathers on these tiny particles to make droplets.|Cloud Formation & Precipitation
+407|Tropic comes from a Greek word for turning.|Biomes & Climate Zones; Atmosphere Layers
+408|High pressure lets vent water get very hot without boiling.|Ocean Circulation; Volcanoes
+409|An orbit measured against the stars is sidereal.|Solar System
+410|Mars is the farthest rocky planet from the Sun.|Solar System
+411|Strong cold winds twist and stunt the trees.|Biomes & Climate Zones
+412|Alpine tundra usually has more kinds of species.|Biomes & Climate Zones
+413|The Sun's apparent magnitude is about -27.|Solar System; Stellar Evolution
+414|Astronomers call everything past helium a metal.|Stellar Evolution
+415|The Pacific coast has mixed tides with unequal highs.|Tides
+416|Polar water is cold from top to bottom.|Ocean Circulation
+417|On the equinox every latitude has about 12 hours of day.|Solar System
+418|Ice turns straight into gas.|Solar System
+419|A transit needs Venus between Earth and the Sun.|Solar System
+420|Gabbro is basalt that cooled slowly underground.|Rock Cycle
+421|Scoria is full of gas bubble holes.|Volcanoes; Rock Cycle
+422|How far and how bright it really is set how it looks.|Stellar Evolution
+423|It is very faint and moves very slowly across the sky.|Solar System
+424|Mono Lake is very salty and alkaline.|River Systems & Hydrology
+425|Water leaves only by evaporating, so salt builds up.|River Systems & Hydrology
+426|Cepheid pulse period tells their true brightness.|Stellar Evolution; Galaxies & Cosmology
+427|A thin hot gas gives a bright line spectrum.|Stellar Evolution
+428|Zircon can glow and often holds uranium.|Minerals
+429|Both are corundum.|Minerals
+430|River runoff feeds a large dead zone there.|Ocean Circulation; River Systems & Hydrology
+431|Extra nitrogen feeds algae that use up oxygen.|River Systems & Hydrology
+432|Charged particles can harm satellites.|Solar System; Earth's Magnetic Field
+433|Hot bright stars sit at the upper left.|Stellar Evolution
+434|Aeolian means wind.|Weathering & Erosion
+435|The split began late in the Cretaceous.|Plate Tectonics
+436|The giants kept mostly hydrogen and helium.|Solar System; Nebular Hypothesis
+437|B is hotter than K, and a lower number is hotter within a letter.|Stellar Evolution
+438|Argon comes after nitrogen and oxygen.|Atmosphere Layers
+439|Earth gives off infrared, and greenhouse gases trap it.|Climate Change Evidence; Atmosphere Layers
+440|Red supergiants are cooler than the Sun.|Stellar Evolution
+441|Carbon is far more common than lithium.|Stellar Evolution; Galaxies & Cosmology
+442|Biotite is the soft black mica.|Minerals
+443|Gabbro is intrusive but basalt is extrusive.|Rock Cycle
+444|The oil layer keeps water from drying up.|Weather Systems; Water Cycle
+445|Mercury stays near the Sun, so it is not seen high overhead at night.|Solar System
+446|15 degrees an hour for 8 hours.|Solar System
+447|Ground cooling on calm nights makes radiation fog.|Cloud Formation & Precipitation
+448|The ground loses heat with no sunlight coming in.|Weather Systems
+449|It compares wet and dry bulb readings.|Weather Systems
+450|Mercury's small orbit keeps it closest to the Sun in the sky.|Solar System
+451|A new Moon moves across the sky with the Sun.|Moon Phases
+452|The sea is full grown when breaking loses what the wind adds.|Ocean Waves & Tsunamis
+453|Quartz usually forms six sided crystals.|Minerals
+454|Swift was launched in 2004 to catch gamma ray bursts.|Remote Sensing & GPS; Galaxies & Cosmology
+455|The rings blocked starlight before and after the planet did.|Solar System
+456|The mantle is very rich in magnesium and iron.|Earth's Interior
+457|Runny basalt magma usually holds the least gas.|Volcanoes
+458|Peer review does not prove that data is true.|Remote Sensing & GPS
+459|Over time we can see about 59 percent of the Moon.|Moon Phases
+460|Spiral arms are where new stars form.|Galaxies & Cosmology
+461|Ice crystals bend moonlight into halos.|Cloud Formation & Precipitation
+462|Small bursts that build cones are Strombolian.|Volcanoes
+463|The pole's height equals your latitude.|Solar System
+464|At superior conjunction the whole lit side faces us.|Solar System
+465|Trees need enough summer heat to grow.|Biomes & Climate Zones
+466|In El Nino the eastern Pacific has lower pressure.|El Niño & La Niña
+467|85 F is about 29 C and 310 K is about 37 C.|Heat Transfer; Weather Systems
+468|Younger stars formed from gas already enriched by older ones.|Stellar Evolution
+469|60 minutes in each hour.|Solar System
+470|Chert is made of tiny quartz crystals.|Rock Cycle
+471|Phyllite has fine mica with a silky shine.|Rock Cycle
+472|The big deposits are in western states.|Minerals
+473|Its tiny pores make it a good filter.|Minerals
+474|Balmer lines run from visible light into the ultraviolet.|Stellar Evolution
+475|It will become a white dwarf.|Stellar Evolution
+476|A land breeze is a local, mesoscale circulation.|Weather Systems; Hadley Cells & Atmospheric Circulation
+477|The chart gives about -16, nearest to -20.|Weather Systems
+478|Z is the fraction the wavelength grew.|Galaxies & Cosmology
+479|Period squared equals distance cubed.|Solar System
+480|Black spruce has shallow roots and grows over frozen ground.|Biomes & Climate Zones; Soil Formation & Types
+481|Thawing permafrost slumps and tilts the trees.|Glaciers & Ice Ages; Biomes & Climate Zones
+482|Some pulsate as Cepheid variables.|Stellar Evolution
+483|3.2 solar masses does not describe B stars as a whole.|Stellar Evolution
+484|Placodonts lived in shallow seas.|Fossils & Paleontology
+485|S-waves cannot pass through liquid.|Earthquakes & Seismic Waves; Earth's Interior
+486|It glows along the plane where the planets orbit.|Solar System
+487|Dust between the planets scatters sunlight.|Solar System
+488|Auroras glow in the thermosphere.|Atmosphere Layers; Earth's Magnetic Field
+489|Winds circle a northern low counterclockwise.|Weather Systems; Coriolis Effect
+490|3 times the temperature gives 3 to the fourth power.|Stellar Evolution
+491|The hottest class is O.|Stellar Evolution
+492|Meromictic layers never fully mix.|River Systems & Hydrology
+493|All four vary from place to place.|Biomes & Climate Zones
+494|East of the Sun means it sets after the Sun.|Solar System
+495|5 magnitudes is exactly 100 times.|Stellar Evolution
+496|What the filter catches counts as particles.|Carbon Cycle; Ocean Circulation
+497|Aluminum sulfate makes soil more acidic.|Soil Formation & Types
+498|Carbon dioxide makes clean rain slightly acidic.|Acid Rain & Air Pollution
+499|Buffering by soil and rock decides the damage.|Acid Rain & Air Pollution
+500|They date from the birth of the solar system.|Solar System; Nebular Hypothesis
+501|Hydrogen lines peak in A stars.|Stellar Evolution
+502|Warm air rises at the equator to start the cell.|Hadley Cells & Atmospheric Circulation
+503|Thicker lavas like these build steep cones.|Volcanoes
+504|It sweeps the whole sky many times a day.|Galaxies & Cosmology; Remote Sensing & GPS
+505|The limit is about 1.4 times the Sun's mass.|Stellar Evolution
+506|Full Moon comes about 14.8 days after new Moon.|Moon Phases
+507|Diorite is the coarse intermediate rock.|Rock Cycle
+508|Silica-rich magma erupts coolest.|Volcanoes
+509|It starts as a T Tauri star and ends as a white dwarf.|Stellar Evolution
+510|Cool but very bright stars are giants at upper right.|Stellar Evolution
+511|The date slips about a quarter day each year, 17 days in 70.|Solar System
+512|Most meteors burn up around the mesosphere.|Atmosphere Layers
+513|Temperature falls in the other two.|Atmosphere Layers
+514|Apogee and perigee are only about two weeks apart.|Solar System; Moon Phases
+515|Jupiter was bright in the south that August.|Solar System
+516|They look for light made by neutrinos in ice and water.|Galaxies & Cosmology
+517|Farther north the winter day would be shorter.|Solar System
+518|Ice ages have come about every 100,000 years.|Glaciers & Ice Ages; Milankovitch Cycles
+519|Saturated air cools about 6 degrees per kilometer, so 10 is closest.|Cloud Formation & Precipitation
+520|The CNO cycle uses carbon, nitrogen and oxygen.|Stellar Evolution
+521|2,900,000 / 15,000 is about 193 nm.|Stellar Evolution
+522|Slightly acidic soil keeps most nutrients available.|Soil Formation & Types
+523|Acid releases aluminum that harms roots.|Soil Formation & Types; Acid Rain & Air Pollution
+524|London summer time is 7 hours behind Beijing.|Solar System
+525|Glowing hydrogen clouds are emission nebulae.|Galaxies & Cosmology
+526|Globular clusters hold old stars.|Galaxies & Cosmology; Stellar Evolution
+527|Olivine forms first at the highest temperature.|Rock Cycle; Minerals
+528|Andesite is the middle type.|Volcanoes; Rock Cycle
+529|Fusion stops at iron.|Stellar Evolution
+530|250 / 0.50.|Remote Sensing & GPS; Solar System
+531|The net water moves at a right angle to the wind.|Ocean Circulation; Coriolis Effect
+532|Hot dry air from Mexico is continental tropical.|Weather Systems
+533|Hydrogen is most common, then helium, then oxygen.|Stellar Evolution
+534|35,000 parsecs x 3.26 light years.|Galaxies & Cosmology; Stellar Evolution
+535|Phosphorus usually runs out first in lakes.|River Systems & Hydrology
+536|Broken angular pieces cement into breccia.|Mass Wasting; Rock Cycle
+537|Wegener proposed that continents move.|Plate Tectonics
+538|Schistosity is named for schist.|Rock Cycle
+539|Collapsed craters are calderas.|Volcanoes
+540|Stars form in cold dense clouds.|Stellar Evolution
+541|A stars show the strongest hydrogen lines.|Stellar Evolution
+542|Barchans form under one wind direction.|Weathering & Erosion
+543|The Coriolis effect comes from Earth spinning.|Coriolis Effect
+544|The Permian ended with the biggest die off.|Geologic Time Scale; Fossils & Paleontology
+545|Hawaii is over a hot spot, not a plate boundary.|Plate Tectonics; Volcanoes
+546|Hawaii erupts basalt.|Volcanoes
+547|Venus spins very slowly.|Solar System
+548|Steam is the most common volcanic gas.|Volcanoes
+549|The Atlantic is the saltiest ocean.|Ocean Circulation
+550|Pulling apart makes normal faults.|Earthquakes & Seismic Waves; Plate Tectonics
+551|Population III stars formed with almost no heavy elements.|Stellar Evolution
+552|It compares air pressure at Tahiti and Darwin.|El Niño & La Niña
+553|They come from wrapping a globe in a cylinder, cone or plane.|Remote Sensing & GPS
+554|Euphotic means well lit.|Ocean Circulation
+555|Olivine contains silicon and oxygen.|Minerals
+556|San Francisco lies east of the San Andreas Fault.|Plate Tectonics
+557|A rock mostly of hornblende is amphibolite.|Rock Cycle; Minerals
+558|Sulfuric acid droplets reflect sunlight.|Volcanoes; Climate Change Evidence
+559|The Big Island is over the hot spot now.|Plate Tectonics; Volcanoes
+560|A volcanic mudflow is a lahar.|Volcanoes; Mass Wasting
+561|Toba was the largest of these eruptions.|Volcanoes
+562|Io is closest to Jupiter.|Tides; Solar System
+563|The Wasatch Range sits at the edge of the Basin and Range.|Plate Tectonics
+564|Most groundwater moves through pores and cracks.|Groundwater
+565|Green sand is rich in olivine.|Minerals; Volcanoes
+566|These are the three reef types.|Ocean Circulation
+567|Water warms and cools slowly.|Heat Transfer
+568|Copper gives azurite its blue.|Minerals
+569|Biotite is not a basalt mineral.|Minerals; Rock Cycle
+570|Plates pull apart there.|Plate Tectonics
+571|A gas vent is a fumarole.|Volcanoes
+572|The Cocos Plate sinks under Central America.|Plate Tectonics
+573|More plankton and dissolved carbon absorb more light.|River Systems & Hydrology
+574|Seafloor shape was not mapped well enough in his time.|Plate Tectonics
+575|Galena is a heavy lead mineral.|Minerals
+576|Both take light out of the beam.|Atmosphere Layers
+577|Lithosphere, asthenosphere, then outer and inner core.|Earth's Interior
+578|Carbon 14 only reaches back about 50,000 years.|Fossils & Paleontology; Geologic Time Scale
+579|600 km per hour for a quarter hour.|Ocean Waves & Tsunamis
+580|Low oxygen is called hypoxia.|Ocean Circulation
+581|This is Olbers' paradox.|Galaxies & Cosmology
+582|Serpentinite is altered mantle rock.|Rock Cycle
+583|The depth where the disk vanishes shows water clarity.|River Systems & Hydrology; Ocean Circulation
+584|Water stays in the air only about 9 days.|Water Cycle
+585|S0 galaxies have a disk but little gas.|Galaxies & Cosmology
+586|Jupiter's large mass and wide orbit give it the most.|Solar System
+587|It runs from Category 1 to 5.|Weather Systems
+588|Solar particles make the aurora.|Earth's Magnetic Field; Atmosphere Layers
+589|Diamond is carbon formed under high pressure.|Minerals
+590|Earth's magnetic field flips and rocks record it.|Seafloor Spreading; Earth's Magnetic Field
+591|About half of Sun-like stars have a partner.|Stellar Evolution
+592|Shadowed craters can keep ice.|Solar System
+593|Titan's air is about 95 percent nitrogen, Earth's about 78.|Solar System
+594|Earth's yearly orbit makes the star trace an ellipse.|Solar System; Galaxies & Cosmology
+595|The Sun is a G star near 6,000 kelvin.|Stellar Evolution
+596|Mercury keeps a slight frozen bulge.|Solar System; Tides
+597|Massive first stars died quickly and early.|Stellar Evolution; Galaxies & Cosmology
+598|The very early universe was ruled by radiation.|Galaxies & Cosmology
+599|Neutrinos change type on the way here.|Stellar Evolution
+600|Chelation is chemical weathering.|Weathering & Erosion
+601|They are old and poor in metals.|Galaxies & Cosmology; Stellar Evolution
+602|Greenhouse gases trap infrared, not ultraviolet.|Climate Change Evidence
+603|Only very hot O and B stars ionize hydrogen well.|Stellar Evolution
+604|The two clocks line up around the September equinox.|Solar System
+605|Steepness, looseness and water control slope failure.|Mass Wasting
+606|Stars make up most of the mass there.|Galaxies & Cosmology
+607|The ocean steadies coastal temperatures.|Heat Transfer; Biomes & Climate Zones
+608|Both describe water held in soil.|Soil Formation & Types; Groundwater
+609|Microlensing surveys found too few.|Galaxies & Cosmology
+610|This is a magnetar.|Stellar Evolution
+611|Bigger black holes are less dense, near that of rock.|Galaxies & Cosmology
+612|The resting slope angle depends on the sediment, not fan size.|River Systems & Hydrology; Mass Wasting
+613|It has to move on two axes at once.|Remote Sensing & GPS
+614|Type I spectra show no hydrogen.|Stellar Evolution
+615|Slices of ocean crust added to continents contain it.|Rock Cycle; Plate Tectonics
+616|The first confirmed planets circled a pulsar.|Galaxies & Cosmology; Stellar Evolution
+617|About one system in ten is triple.|Stellar Evolution
+618|Something cannot flicker faster than light crosses it.|Galaxies & Cosmology
+619|It was about 3,000 kelvin.|Galaxies & Cosmology
+620|Radio dishes are deep for their width.|Remote Sensing & GPS
+621|5 x log of 1,000,000, minus 5.|Galaxies & Cosmology
+622|Iron and other metals make thousands of lines.|Stellar Evolution
+623|The planet barely moves while Earth circles once.|Solar System
+624|Meromictic lakes never mix fully.|River Systems & Hydrology
+625|These are the top, middle and bottom layers.|River Systems & Hydrology
+626|Darcy's law gives water flow through soil.|Groundwater
+627|They even appear where no new stars form.|Stellar Evolution
+628|Snow is brightest, and water under a high Sun is darkest.|Climate Change Evidence; Heat Transfer
+629|This is stellar aberration.|Solar System
+630|Fans form where fast streams spread onto flat ground.|River Systems & Hydrology; Glaciers & Ice Ages
+631|The rings dimmed a star as they passed in front.|Solar System
+632|These are the two Magellanic Clouds.|Galaxies & Cosmology
+633|Microlensing finds planets around all kinds of stars.|Galaxies & Cosmology
+634|Sand with little clay or organic matter holds few ions.|Soil Formation & Types
+635|Active nuclei were more common in the past.|Galaxies & Cosmology
+636|They burn fuel very slowly.|Stellar Evolution
+637|Green feldspar is amazonite.|Minerals
+638|Alkalinity is the ability to resist acid.|River Systems & Hydrology
+639|Basalt is common in ocean crust, not continents.|Rock Cycle
+640|Ice sheets spread out from a center.|Glaciers & Ice Ages
+641|The solar wind blows the tail outward.|Solar System
+642|It is a G type yellow dwarf.|Stellar Evolution
+643|It blows from west to east.|Hadley Cells & Atmospheric Circulation
+644|The Dead Sea is about ten times saltier than the ocean.|Ocean Circulation
+645|The match for latitude is declination.|Solar System
+646|The zenith is straight up.|Solar System
+647|Water vapor is the main volcanic gas.|Volcanoes
+648|Mare is Latin for sea.|Moon Phases; Solar System
+649|Mercury has almost no air to hold heat.|Solar System
+650|Weather happens in the troposphere.|Atmosphere Layers
+651|Sedimentation is not part of the water cycle.|Water Cycle
+652|The Sun is a G type star.|Stellar Evolution
+653|Helium was seen in sunlight before it was found on Earth.|Stellar Evolution; Solar System
+654|The oceans hold far more than air, soil or plants.|Carbon Cycle
+655|Enceladus sprays jets from its south pole.|Solar System
+656|The band runs from hot bright to cool dim.|Stellar Evolution
+657|Direct sunlight and long days matter more than distance.|Solar System
+658|The Aleutians are an ocean to ocean island arc.|Plate Tectonics
+659|Nearly all glaciers are shrinking.|Glaciers & Ice Ages; Climate Change Evidence
+660|The Sun's yearly path is the ecliptic.|Solar System
+661|It is our small group of galaxies.|Galaxies & Cosmology
+662|We are in a warm spell within an ice age.|Glaciers & Ice Ages
+663|Ring of Fire volcanoes mostly erupt andesite.|Volcanoes; Plate Tectonics
+664|Cosmic rays are mostly particles.|Galaxies & Cosmology
+665|Two 11 year cycles make 22 years.|Solar System; Earth's Magnetic Field
+666|Above the water table the pores hold both.|Groundwater
+667|P-waves push and pull along their travel direction.|Earthquakes & Seismic Waves
+668|Iron meteorites show this crystal pattern.|Minerals; Solar System
+669|Hot stars are on the left of the diagram.|Stellar Evolution
+670|Ice drops all sizes together with no layers.|Glaciers & Ice Ages
+671|Trilobites first appear in the Cambrian.|Geologic Time Scale; Fossils & Paleontology
+672|The W and the Big Dipper circle on opposite sides of Polaris.|Galaxies & Cosmology
+673|This distance is a parsec.|Galaxies & Cosmology
+674|Plates move centimeters a year, not meters.|Plate Tectonics
+675|Lead heats most easily and liquid water least.|Heat Transfer
+676|This is an active galaxy.|Galaxies & Cosmology
+677|A stars are about 10,000 kelvin.|Stellar Evolution
+678|Oligotrophic means few nutrients.|River Systems & Hydrology
+679|The finest grains are clay.|Soil Formation & Types
+680|Earth is closest to the Sun in early January.|Solar System
+681|A big collision likely tipped it over.|Solar System
+682|Northward air in the north bends east, the way Earth spins.|Coriolis Effect
+683|Silicates make up most of the crust.|Minerals
+684|O is the hottest of the choices.|Stellar Evolution
+685|Perihelion is the closest point to the Sun.|Solar System
+686|Andesite is a volcanic rock.|Solar System; Rock Cycle
+687|Changed winds bring up low oxygen water.|Ocean Circulation
+688|These are zodiac constellations on the Sun's path.|Galaxies & Cosmology; Solar System
+689|Comet dust burns up as meteors.|Solar System
+690|A small strong downburst is a microburst.|Weather Systems
+691|Earth's total water stays nearly constant.|Water Cycle
+692|It is the bubble blown by the solar wind.|Solar System
+693|A first quarter Moon is due south around sunset.|Moon Phases
+694|Steep andesite cones are stratovolcanoes.|Volcanoes
+695|Hematite is iron oxide.|Minerals
+696|Absolute magnitude is defined at 10 parsecs.|Stellar Evolution
+697|Reading which wavelengths are absorbed is spectroscopy.|Stellar Evolution
+698|Magnetic records in rock came after his time.|Plate Tectonics; Earth's Magnetic Field
+699|Surface waves usually cause the most damage.|Earthquakes & Seismic Waves
+700|There is no air to blur the view.|Remote Sensing & GPS
+701|Low metals mean they formed early.|Stellar Evolution; Galaxies & Cosmology
+702|Long Island marks where the ice sheet stopped.|Glaciers & Ice Ages
+703|Highs spin clockwise and outward in the north.|Weather Systems; Coriolis Effect
+704|It photographs a wide patch of sky.|Remote Sensing & GPS
+705|The Moon stays within about 5 degrees of the ecliptic.|Moon Phases
+706|Dried out bare soil blew away.|Soil Formation & Types; Weathering & Erosion
+707|A flooded glacial valley is a fjord.|Glaciers & Ice Ages
+708|Venus has the most nearly circular orbit.|Solar System
+709|At their best, Jupiter and Mars both outshine Sirius.|Solar System
+710|A stream that flows only after rain is ephemeral.|River Systems & Hydrology
+711|Season does not make northern spring tides higher in summer.|Tides
+712|Spitzer observed in the infrared.|Remote Sensing & GPS
+713|7 magnitudes is about 2.5 to the seventh.|Stellar Evolution
+714|Trilobites belong to the Paleozoic.|Fossils & Paleontology
+715|Under ice stream deposits form eskers.|Glaciers & Ice Ages
+716|Listeria is a bacterium found mostly in food.|River Systems & Hydrology
+717|Aphelion comes in early July, after the solstice.|Solar System
+718|Less tilt means milder seasons.|Milankovitch Cycles
+719|Trade winds blow from the east.|Hadley Cells & Atmospheric Circulation; Weather Systems
+720|Galena is lead sulfide.|Minerals
+721|Loud sonar can harm sea animals.|Ocean Circulation
+722|Uranus is mostly hydrogen and Venus carbon dioxide.|Solar System
+723|Betelgeuse is a cool swollen giant.|Stellar Evolution
+724|Failed stars are brown dwarfs.|Stellar Evolution
+725|The layers are set by temperature.|Atmosphere Layers
+726|Plates slide past each other at transform faults.|Plate Tectonics
+727|They formed from the same cloud.|Stellar Evolution; Galaxies & Cosmology
+728|Gas piling on a white dwarf flares as a nova.|Stellar Evolution
+729|Ice slides at the base and also flows.|Glaciers & Ice Ages
+730|The shadow zone is not caused by waves canceling.|Earthquakes & Seismic Waves
+731|Some comets live in the asteroid belt.|Solar System
+732|After sunset Venus is near where the Sun set.|Solar System
+733|The nadir is directly opposite the zenith.|Solar System
+734|Taiga has long cold winters.|Biomes & Climate Zones
+735|Yellowstone's lavas are rich in silica.|Volcanoes; Rock Cycle
+736|This is the Hubble constant.|Galaxies & Cosmology
+737|Earth erases craters fastest and the Moon keeps them.|Solar System; Weathering & Erosion
+738|Reefs need clear warm shallow water.|Ocean Circulation
+739|Chaparral is the Mediterranean shrubland.|Biomes & Climate Zones
+740|Milfoil grows under water.|River Systems & Hydrology
+741|Titan has lakes of liquid methane.|Solar System
+742|The outer layers drift off as a planetary nebula.|Stellar Evolution
+743|Shells peel off in exfoliation.|Weathering & Erosion
+744|Loose wet sediment shakes harder.|Earthquakes & Seismic Waves
+745|200 yottameters is 2 x 10^26 meters.|Galaxies & Cosmology
+746|Gravity bending light is from general relativity.|Galaxies & Cosmology
+747|Bending mirrors to cancel blur is adaptive optics.|Remote Sensing & GPS
+748|Ammonoids lived in the sea.|Fossils & Paleontology
+749|Chrysotile is the common asbestos.|Minerals
+750|Both orbit in the asteroid belt.|Solar System
+751|Light gathering goes with area.|Remote Sensing & GPS
+752|Field runoff comes from a wide area.|River Systems & Hydrology
+753|Wind builds dunes.|Weathering & Erosion; Solar System
+754|5,000 mm / 20 mm.|Remote Sensing & GPS
+755|A rip current flows out from the beach.|Ocean Circulation; Ocean Waves & Tsunamis
+756|Temperature contrasts are sharper in winter.|Weather Systems
+757|It follows the sky as it moves west.|Remote Sensing & GPS; Solar System
+758|WMAP mapped the microwave background.|Galaxies & Cosmology
+759|Water reacts with feldspar to make clay.|Weathering & Erosion
+760|Kerogen rich rock is oil shale.|Rock Cycle
+761|3 times the temperature gives 3 to the fourth power.|Stellar Evolution
+762|Mercury orbits inside Earth, so it is never opposite the Sun.|Solar System
+763|The largest grain a flow can move is its competency.|River Systems & Hydrology
+764|The currents head east across the North Pacific.|Ocean Circulation
+765|These dust grains are usually rich in carbon.|Solar System; Nebular Hypothesis
+766|Jupiter causes the Kirkwood gaps.|Solar System
+767|Varves are yearly lake layers from meltwater.|Glaciers & Ice Ages
+768|Hot water deposits metals as it cools.|Minerals
+769|Energy goes as temperature to the fourth power.|Heat Transfer; Stellar Evolution
+770|60 minutes in each hour.|Solar System
+771|Pangaea started to split around the late Triassic.|Plate Tectonics; Geologic Time Scale
+772|Bending plates crack and let melt up.|Volcanoes; Plate Tectonics
+773|Meteors and bolides are flashes in the sky.|Solar System
+774|The pole's height equals your latitude.|Solar System
+775|Darcy's law describes groundwater flow.|Groundwater
+776|Fog from warm air moving over cold ground is advection fog.|Cloud Formation & Precipitation
+777|Acid frees metals into the water.|Acid Rain & Air Pollution
+778|Red and blue hydrogen lines mix to pink.|Stellar Evolution; Galaxies & Cosmology
+779|A full set of phases shows Venus circles the Sun.|Solar System
+780|This region lies in the northeast trades.|Hadley Cells & Atmospheric Circulation
+781|The dark topsoil is the A horizon.|Soil Formation & Types
+782|Half circles mark a warm front.|Weather Systems
+783|Overall river flow has not been falling.|Water Cycle; Climate Change Evidence
+784|Hot bright stars are at the upper left.|Stellar Evolution
+785|This is the Zeeman effect.|Stellar Evolution; Earth's Magnetic Field
+786|A bergschrund is a crack in the ice.|Glaciers & Ice Ages
+787|Oxygen isotope ratios track temperature.|Climate Change Evidence
+788|Each hour is 15 degrees.|Solar System
+789|A trough shaped fold is a syncline.|Plate Tectonics
+790|Flood is not always faster than ebb.|Tides
+791|Earlier stars made the metals.|Stellar Evolution
+792|The Sun is mostly hydrogen with much helium.|Stellar Evolution
+793|Pressure can melt ice inside a glacier.|Glaciers & Ice Ages
+794|Cold air sliding downhill is katabatic.|Weather Systems
+795|Too many nutrients is eutrophic.|River Systems & Hydrology
+796|Gas above a million degrees gives off x-rays.|Stellar Evolution
+797|SOHO watches the Sun.|Remote Sensing & GPS; Solar System
+798|It is called the Earth Simulator.|Weather Systems; Climate Change Evidence
+799|Birds came from small dinosaurs.|Fossils & Paleontology
+800|Pedalfers are rich in aluminum and iron.|Soil Formation & Types
+801|Most supernovae are found by their visible light.|Stellar Evolution
+802|Photosphere, chromosphere, then corona.|Solar System
+803|Squeezing makes reverse faults.|Plate Tectonics; Earthquakes & Seismic Waves
+804|It flows west to east around Antarctica.|Ocean Circulation
+805|Hot B stars show neutral helium lines.|Stellar Evolution
+806|Cepheids pulse on a regular cycle of days to weeks.|Stellar Evolution
+807|Chromium makes rubies glow red.|Minerals
+808|Wind blown silt is loess.|Soil Formation & Types; Glaciers & Ice Ages
+809|Lucy lived about 3.2 million years ago.|Fossils & Paleontology
+810|The star exploded long before its light reached us in 1054.|Stellar Evolution
+811|Bursts last from a fraction of a second to minutes.|Galaxies & Cosmology
+812|They date to about when oxygen rose.|Geologic Time Scale
+813|Rain that dries up on the way down is virga.|Cloud Formation & Precipitation
+814|Young stars have not yet burned their lithium.|Stellar Evolution
+815|All three mapped the microwave background.|Galaxies & Cosmology
+816|Half lives give numerical ages.|Geologic Time Scale
+817|Sea floor is youngest at the ridge.|Seafloor Spreading
+818|This is the Chandrasekhar limit.|Stellar Evolution
+819|The butterfly diagram tracks sunspots.|Solar System
+820|Snow that lasts the summer marks where ice builds up.|Glaciers & Ice Ages
+821|Grain size grows from slate to gneiss.|Rock Cycle
+822|A proton becomes a neutron to make deuterium.|Stellar Evolution
+823|Deuterium gains a proton to make helium 3.|Stellar Evolution
+824|This was the Wisconsin glaciation.|Glaciers & Ice Ages
+825|Each magnitude step is about 32 times the energy.|Earthquakes & Seismic Waves
+826|Massive stars die fastest.|Stellar Evolution
+827|2,900,000 / 5,000.|Stellar Evolution
+828|Basin and range comes from stretching.|Plate Tectonics
+829|Heat from inside Earth moves the plates.|Ocean Waves & Tsunamis; Earth's Interior
+830|The Andes are a volcanic arc above a sinking plate.|Volcanoes; Plate Tectonics
+831|Iceland sits on the Mid-Atlantic Ridge.|Plate Tectonics
+832|Dark skies show more meteors.|Solar System
+833|Comets shed the dust in these streams.|Solar System
+834|It is a robot astronaut.|Remote Sensing & GPS
+835|Precession will point the axis near Vega.|Milankovitch Cycles
+836|Longer travel sorts, rounds and wears the grains.|Weathering & Erosion
+837|Mass wasting moves material rather than weathering it.|Weathering & Erosion; Mass Wasting
+838|Sea life builds up organic sediment.|Rock Cycle
+839|Strong currents leave rounded gravel.|River Systems & Hydrology
+840|Chalcopyrite is a copper ore.|Minerals
+841|Silicates make up most of the crust.|Minerals
+842|Plate motion does not move the equator.|Glaciers & Ice Ages; Milankovitch Cycles
+843|Land rising makes the local sea drop.|Isostasy
+844|The cliffs show the Moon has shrunk.|Solar System; Remote Sensing & GPS
+845|It kept watching one wide patch of stars.|Remote Sensing & GPS
+846|It searched for planets like Earth.|Remote Sensing & GPS; Galaxies & Cosmology
+847|Volcanoes do not set how much an earthquake destroys.|Earthquakes & Seismic Waves
+848|There are body waves and surface waves.|Earthquakes & Seismic Waves
+849|Kepler wrote the three laws.|Solar System
+850|Gagarin flew in 1961.|Solar System
+851|Coal comes from plants.|Minerals
+852|Calcite breaks into rhombs.|Minerals
+853|Oxygen is about 21 percent.|Atmosphere Layers
+854|Standard pressure is 101.3 kilopascals.|Weather Systems
+855|Sinking air makes high pressure there.|Hadley Cells & Atmospheric Circulation
+856|The trade winds meet near the equator.|Hadley Cells & Atmospheric Circulation
+857|Granite is light and rich in silica.|Rock Cycle
+858|Finer grains settle in calmer water.|Rock Cycle
+859|The Sun slowly brightens as it ages.|Stellar Evolution
+860|These are solar flares.|Solar System; Earth's Magnetic Field
+861|It is the highest of these layers.|Atmosphere Layers
+862|We live in the troposphere.|Atmosphere Layers
+863|Helium does not trap heat.|Climate Change Evidence; Atmosphere Layers
+864|Living things release it and plants take it in.|Carbon Cycle
+865|Contour lines make a topographic map.|Remote Sensing & GPS
+866|Isobars join equal pressure.|Weather Systems
+867|The core is mostly iron and nickel.|Earth's Interior
+868|Inner core, outer core, mantle, then crust.|Earth's Interior
+869|East Antarctica holds most of the world's ice.|Glaciers & Ice Ages
+870|The Transantarctic Mountains divide them.|Glaciers & Ice Ages
+871|Ground level ozone is part of smog.|Acid Rain & Air Pollution; Ozone Layer
+872|The ozone layer is in the stratosphere.|Ozone Layer; Atmosphere Layers
+873|It is about 4.6 billion years old.|Solar System; Nebular Hypothesis
+874|Antarctica gets very little precipitation.|Biomes & Climate Zones
+875|Dark rocks stand out on white ice.|Solar System
+876|It is a giant long lived storm.|Solar System
+877|The rings are mostly chunks of water ice.|Solar System
+878|More silica makes magma thicker.|Volcanoes
+879|Pyroclastic flows race at very high speeds.|Volcanoes
+880|Methane and ethane are hydrocarbons.|Solar System
+881|This formula is tremolite, an amphibole.|Minerals
+882|Zero means a perfect circle.|Solar System
+883|Closed orbits are circles and ellipses.|Solar System
+884|Fresh meltwater floats on salty water in layers.|Ocean Circulation
+885|The deep loop takes about a thousand years.|Ocean Circulation
+886|Olympus Mons is about three times as tall as Everest.|Solar System; Volcanoes
+887|Valles Marineris is about 4,000 km long.|Solar System
+888|Vertisols are a soil type, not bedrock.|Soil Formation & Types; Rock Cycle
+889|It shows the loose material on the surface.|Soil Formation & Types; Remote Sensing & GPS
+890|Day and night are about equal.|Solar System
+891|Height above the horizon is altitude.|Solar System
+892|Acid dissolves limestone.|Weathering & Erosion; Acid Rain & Air Pollution
+893|Carbonate fizzes in acid.|Minerals; Rock Cycle
+894|Its food chain is very short.|Ocean Circulation
+895|Krill link plankton straight to large animals.|Ocean Circulation
+896|The Sun is mostly hydrogen and helium.|Stellar Evolution
+897|The equator spins faster than higher latitudes.|Solar System
+898|The middle group grows and eats more of the level below.|Biomes & Climate Zones
+899|Their shells record the water they grew in.|Climate Change Evidence; Fossils & Paleontology
+900|The other three are made of silicate minerals from magma or metamorphism.|Rock Cycle
+901|Common copper ores are sulfides and carbonates.|Minerals
+902|Temperature and rainfall define biomes.|Biomes & Climate Zones
+903|Each level contains the one before it.|Biomes & Climate Zones
+904|Rising air cools and its vapor condenses.|Cloud Formation & Precipitation
+905|These are the three cells in each hemisphere.|Hadley Cells & Atmospheric Circulation
+906|The farthest planet takes longest.|Solar System
+907|This is called a transit.|Solar System
+908|Most water is salty.|Water Cycle
+909|Few nutrients mean clear water.|River Systems & Hydrology
+910|Mountain sites are usually harder to reach.|Remote Sensing & GPS
+911|Comets leave the dust we pass through.|Solar System
+912|Glaciers carve U shaped valleys.|Glaciers & Ice Ages
+913|Limestone dissolves to make caves and sinkholes.|Groundwater; Weathering & Erosion
+914|Uranus and Neptune are both ice giants.|Solar System
+915|It is tipped on its side.|Solar System
+916|Patagonia holds a large ice field.|Glaciers & Ice Ages
+917|The Gulf Stream carries warmth toward Europe.|Ocean Circulation
+918|Sunlight only reaches the upper ocean.|Ocean Circulation; Carbon Cycle
+919|Volume grows faster than surface area.|Carbon Cycle
+920|No deep water forms in the Indian Ocean.|Ocean Circulation
+921|The ridge in the middle keeps adding sea floor.|Seafloor Spreading
+922|The O horizon is the organic layer.|Soil Formation & Types
+923|Rotted matter is humus.|Soil Formation & Types
+924|Haber-Bosch makes ammonia from nitrogen.|Soil Formation & Types
+925|This is eutrophication.|River Systems & Hydrology
+926|Sandstone has pores that hold oil.|Rock Cycle
+927|Shale lets very little pass through.|Rock Cycle; Groundwater
+928|These are globular clusters.|Galaxies & Cosmology
+929|This is parallax.|Galaxies & Cosmology
+930|1 over 10 squared.|Solar System
+931|A bigger tilt means stronger seasons.|Milankovitch Cycles
+932|Basalt is igneous.|Rock Cycle
+933|Andesite is intermediate.|Rock Cycle
+934|Argon does not react.|Ozone Layer
+935|It peaks in early spring there.|Ozone Layer
+936|Huge lava floods release gases that change climate.|Volcanoes; Climate Change Evidence
+937|Sulfur dioxide is the common sulfur gas.|Volcanoes; Climate Change Evidence
+938|The noon Sun is only overhead in the tropics.|Solar System
+939|North of the tropics, the noon Sun is to the south and highest in June.|Solar System
+940|Volcanic gas would also show sulfur, which was not seen.|Solar System
+941|Spring tides follow about two weeks later at full Moon.|Tides; Moon Phases
+942|Bacteria use oxygen as they break down sewage.|River Systems & Hydrology
+943|Lake effect snow falls close to the lake.|Weather Systems
+944|The rift is pulling apart.|Plate Tectonics
+945|The Nazca Plate sinks under South America.|Plate Tectonics
+946|Air from the ocean is damp.|Weather Systems
+947|Sinking air warms and dries.|Weather Systems
+948|Quartz is silicon dioxide.|Minerals
+949|Pyroxene is rich in iron and magnesium.|Minerals
+950|Ice drifts from the Siberian side toward the Atlantic.|Ocean Circulation
+951|Fram Strait is the main exit.|Ocean Circulation
+952|Mars has ice at its poles.|Solar System
+953|Anything that small counts as dissolved.|Carbon Cycle
+954|A waning crescent comes before new Moon.|Moon Phases
+955|Carbonic acid dissolves limestone.|Groundwater; Weathering & Erosion
+956|The Sun is over a tropic then, not the equator.|Solar System
+957|The Appalachians are far older and the Great Lakes are from the ice age.|Geologic Time Scale
+958|Ocean plates colliding build an island arc.|Plate Tectonics; Volcanoes
+959|Decomposers turn carbon back to carbon dioxide.|Carbon Cycle
+960|Carbon 14 is gone after about 50,000 years.|Geologic Time Scale
+961|The ratio of these two tracks temperature.|Climate Change Evidence
+962|Explorer I launched in 1958.|Remote Sensing & GPS; Solar System
+963|Coarse pegmatites form underground.|Rock Cycle
+964|Sulfur smog is called reducing smog.|Acid Rain & Air Pollution
+965|Lens shaped clouds are lenticular.|Cloud Formation & Precipitation
+966|Both moons hide water under ice.|Solar System
+967|Jupiter's pull flexes Europa and makes heat.|Tides; Solar System
+968|These are a group of archaea.|Climate Change Evidence
+969|The method uses ringed tetraether lipids.|Climate Change Evidence
+970|All four have contained mercury at some time.|Acid Rain & Air Pollution
+971|Both stir the bottom sediment.|River Systems & Hydrology
+972|Monsoon winds drive strong upwelling in the Arabian Sea.|Ocean Circulation
+973|Less upwelling means less food for fish.|El Niño & La Niña
+974|This is nitrification.|Carbon Cycle; Soil Formation & Types
+975|Archaea carry out much of it at depth.|Ocean Circulation
+976|This is the Kuiper belt.|Solar System
+977|It shares its path with many other objects.|Solar System
+978|Explorer I ran on batteries.|Remote Sensing & GPS
+979|Daytime heating builds storms by afternoon.|Weather Systems
+980|The orbit is only tilted about 5 degrees.|Moon Phases; Solar System
+981|Debris hits at around 20,000 miles per hour.|Solar System
+982|Oxidized sulfur becomes sulfate.|Acid Rain & Air Pollution
+983|Sideways transport is advection.|Weather Systems
+984|Io's volcanoes throw out material that gets charged.|Volcanoes; Solar System
+985|More craters mean an older surface.|Solar System
+986|Winter air there comes from cold inland Canada.|Weather Systems
+987|Pangaea, then the dinosaur extinction, humans and last the lakes.|Geologic Time Scale
+988|The land slowly rises once the weight is gone.|Isostasy; Glaciers & Ice Ages
+989|Voyager crossed it at about 120 astronomical units.|Solar System; Remote Sensing & GPS
+990|The Cascades are volcanoes above a sinking plate.|Plate Tectonics; Volcanoes
+991|With low seas, there was little shallow seafloor to preserve marine fossils.|Fossils & Paleontology
+992|Sauropods lived in the Mesozoic.|Fossils & Paleontology
+993|The Triangulum Galaxy is farther than Andromeda.|Galaxies & Cosmology
+994|Land derived sediment is terrigenous.|Rock Cycle; Ocean Circulation
+995|Salt lowers the freezing point.|River Systems & Hydrology
+996|They sit over the equator and see the poles badly.|Remote Sensing & GPS
+997|This is the nebular theory.|Nebular Hypothesis
+998|A front forms, bends into a wave, then rotates.|Weather Systems
+999|Inner to outer they are these three.|Solar System
+1000|The land is still rising.|Isostasy
+1001|Planets sometimes seem to move backward.|Solar System
+1002|This is the Dobson unit.|Ozone Layer
+1003|These storms are nor'easters.|Weather Systems
+1004|Mirrors do not split light into colors.|Remote Sensing & GPS
+1005|This is nucleosynthesis.|Stellar Evolution
+1006|This makes an occluded front.|Weather Systems
+1007|Loihi is still under the sea.|Volcanoes
+1008|Compounds of all but argon break down ozone.|Ozone Layer
+1009|Rigel marks Orion's foot.|Galaxies & Cosmology; Stellar Evolution
+1010|Pangaea was already assembled and broke up then.|Geologic Time Scale; Plate Tectonics
+1011|Eastern Standard Time is 5 hours behind UTC.|Weather Systems
+1012|Wet sticky magma there erupts violently.|Volcanoes
+1013|A coronagraph blocks the Sun's disk.|Solar System; Remote Sensing & GPS
+1014|Ice cores keep a layered record.|Climate Change Evidence; Glaciers & Ice Ages
+1015|This is till.|Glaciers & Ice Ages
+1016|These are cloud condensation nuclei.|Cloud Formation & Precipitation
+1017|Flash floods come first and lightning second.|Weather Systems
+1018|It fell at Tamarack in the Sierra Nevada.|Weather Systems
+1019|Sea floor layers record past climate.|Climate Change Evidence
+1020|A bigger dish or longer baseline sharpens the view.|Remote Sensing & GPS
+1021|Even, visible crystals mean slow steady cooling.|Rock Cycle
+1022|Hanging wall down is a normal fault.|Earthquakes & Seismic Waves; Plate Tectonics
+1023|Slipher saw redshifts before Hubble.|Galaxies & Cosmology
+1024|Reptiles did not grow more dominant.|Geologic Time Scale; Fossils & Paleontology
+1025|They rise from the deep sea floor to high peaks.|Volcanoes; Plate Tectonics
+1026|Squeezing air warms it.|Weather Systems
+1027|Hurricanes caused the most damage in dollars.|Weather Systems
+1028|Trapped seawater evaporates and leaves salts.|Rock Cycle; Minerals
+1029|Thrust folding is itself compression.|Plate Tectonics
+1030|Resin traps, minerals fill and a hollow keeps the shape.|Fossils & Paleontology
+1031|Venus takes about 243 Earth days to turn.|Solar System
+1032|A sand sea is an erg.|Weathering & Erosion
+1033|Retreating ice reveals the piles it left.|Glaciers & Ice Ages
+1034|This is the Cone Nebula.|Galaxies & Cosmology
+1035|Without sunlight ions recombine.|Atmosphere Layers
+1036|Venus spins backward and Uranus is tipped over.|Solar System
+1037|This is the Late Heavy Bombardment.|Geologic Time Scale; Solar System
+1038|Sunlight gives a steady push with no fuel.|Solar System; Remote Sensing & GPS
+1039|Sinking air warms and droplets evaporate.|Cloud Formation & Precipitation
+1040|All four shape the winds.|Hadley Cells & Atmospheric Circulation; Coriolis Effect
+1041|Its steep cliffs flood less.|Climate Change Evidence
+1042|It is a gap from erosion or no deposits.|Geologic Time Scale
+1043|This is a Newtonian telescope.|Remote Sensing & GPS
+1044|Olivine forms first and quartz last.|Rock Cycle; Minerals
+1045|The equator turns fastest.|Solar System
+1046|Nitrogen is second after carbon dioxide.|Solar System
+1047|They are thought to be heavy particles.|Galaxies & Cosmology
+1048|Phosphorus limits growth there.|River Systems & Hydrology
+1049|Indonesia comes from plates colliding.|Plate Tectonics; Volcanoes
+1050|These form above sinking ocean plates.|Plate Tectonics
+1051|Auroras that far south need a much stronger storm.|Earth's Magnetic Field
+1052|Salts left by drying seas are evaporites.|Rock Cycle
+1053|This is the Loop Current.|Ocean Circulation
+1054|Lower magnitude means brighter.|Stellar Evolution; Galaxies & Cosmology
+1055|Scoria is dense enough to sink.|Volcanoes; Rock Cycle
+1056|A good index fossil lasts only a short time.|Fossils & Paleontology
+1057|Sediment on igneous rock is a nonconformity.|Geologic Time Scale; Rock Cycle
+1058|Grade rises from slate to migmatite.|Rock Cycle
+1059|It exploded in the air and left no crater.|Solar System
+1060|Land around Hudson Bay is still rising.|Isostasy
+1061|These are scarps.|Solar System
+1062|This is a cap cloud.|Cloud Formation & Precipitation
+1063|Mineral amounts do not show what came first.|Geologic Time Scale
+1064|This is a dry line.|Weather Systems
+1065|Adding terranes comes from collision, not stretching.|Plate Tectonics
+1066|More algae make the water murkier.|River Systems & Hydrology
+1067|North Carolina has the shallowest one.|Groundwater
+1068|The top layer touches air and gets light.|River Systems & Hydrology
+1069|That is a magnesium silicate mineral, not a cement.|Rock Cycle; Minerals
+1070|Fresh water floats because it is less dense.|Groundwater
+1071|Young stars are in the arms and old ones in clusters.|Stellar Evolution; Galaxies & Cosmology
+1072|Tilt, brightness, period and size shape the curve.|Stellar Evolution
+1073|The noon Sun reaches about 42 degrees in June.|Solar System
+1074|Splitting shows a field and its strength.|Earth's Magnetic Field; Stellar Evolution
+1075|TIROS 1 was the first.|Remote Sensing & GPS; Weather Systems
+1076|Fine grains settle on the calm deep plains.|Rock Cycle; Ocean Circulation
+1077|Köppen is the standard climate system.|Biomes & Climate Zones
+1078|Flat parallel layers do not show which way water went.|Rock Cycle; River Systems & Hydrology
+1079|This is a hydrographic survey.|Remote Sensing & GPS
+1080|The bloom hurt shellfish and shaded eelgrass.|Ocean Circulation
+1081|This is eustasy.|Climate Change Evidence; Glaciers & Ice Ages
+1082|Sailors used a different simpler version much later.|Solar System; Remote Sensing & GPS
+1083|Ruby is aluminum oxide, a compound.|Minerals
+1084|Charged particles make the air glow near the poles.|Earth's Magnetic Field
+1085|Steam and carbon dioxide are the main magma gases.|Volcanoes
+1086|Exploding stars forge heavy elements.|Stellar Evolution
+1087|Water soaking back into an aquifer is recharge.|Groundwater
+1088|A giant impact threw out the material.|Solar System; Nebular Hypothesis
+1089|Longitude alone does not set climate.|Biomes & Climate Zones
+1090|About 4.5 of 13.8 billion years.|Geologic Time Scale; Galaxies & Cosmology
+1091|Cool air to the dew point and it is saturated.|Cloud Formation & Precipitation
+1092|Magnetic minerals record flips of the field.|Seafloor Spreading; Earth's Magnetic Field
+1093|Random jiggling is Brownian motion.|Weather Systems
+1094|Silica content sorts the four groups.|Rock Cycle
+1095|The asthenosphere is in the upper mantle.|Earth's Interior
+1096|The two kinds are mechanical and chemical.|Weathering & Erosion
+1097|The Sun never gets overhead north of 23.5 degrees.|Solar System
+1098|This is desertification.|Biomes & Climate Zones; Soil Formation & Types
+1099|Air comes together there, not apart.|Hadley Cells & Atmospheric Circulation
+1100|Fusing iron takes in energy.|Stellar Evolution
+1101|The mixed layer is well stirred, not layered.|Ocean Circulation
+1102|The north end would swing the other way.|Earth's Magnetic Field
+1103|Methane absorbs red light.|Solar System
+1104|Carbon 14 is radioactive.|Geologic Time Scale
+1105|Galaxies glow in infrared from these sources.|Galaxies & Cosmology; Remote Sensing & GPS
+1106|Ozone absorbs ultraviolet and warms the air.|Ozone Layer; Atmosphere Layers
+1107|The poles are closer to the center and have no spin effect.|Earth's Interior
+1108|Both are rich in water and other ices.|Solar System
+1109|Sugar from cellulose is fermented to ethanol.|Carbon Cycle
+1110|Fog is a cloud at ground level.|Cloud Formation & Precipitation
+1111|Desertification speeds erosion up.|Soil Formation & Types; Weathering & Erosion
+1112|Wind makes sand dunes.|Solar System
+1113|A sleeping volcano is dormant.|Volcanoes
+1114|Heat you can feel as temperature is sensible heat.|Weather Systems
+1115|A Schwarzschild black hole has no spin or charge.|Stellar Evolution
+1116|These are cloud condensation nuclei.|Cloud Formation & Precipitation
+1117|The far side is heavily cratered.|Moon Phases; Solar System
+1118|People need water to live there.|Solar System
+1119|It reaches past the planets.|Solar System
+1120|Hubble's law says farther means faster.|Galaxies & Cosmology
+1121|It swells into a red giant after the main sequence.|Stellar Evolution
+1122|Mafic means rich in magnesium and iron.|Rock Cycle; Minerals
+1123|One tail is gas ions and one is dust.|Solar System
+1124|Hydrogen fuses into helium.|Stellar Evolution
+1125|Angular pieces have not traveled far.|Rock Cycle
+1126|This is El Nino.|El Niño & La Niña
+1127|Fresh snow reflects most sunlight.|Climate Change Evidence; Glaciers & Ice Ages
+1128|The first fusion step gives the most energy.|Stellar Evolution
+1129|Spacecraft send data by radio.|Remote Sensing & GPS
+1130|Cold deep water dissolves calcite.|Carbon Cycle; Ocean Circulation
+1131|Island arcs form where plates collide.|Plate Tectonics
+1132|Thawed soil cannot drain through frozen ground.|Mass Wasting
+1133|Water has a very high specific heat.|Heat Transfer
+1134|Temperature and rainfall set the weathering speed.|Weathering & Erosion
+1135|Venus rotates more slowly than it orbits.|Solar System
+1136|The belt is about 2.6 astronomical units out.|Solar System
+1137|Long weathering gives a mature soil.|Soil Formation & Types
+1138|The orbit is tilted only about 5 degrees.|Moon Phases
+1139|Pressure squeezes out pore space.|Rock Cycle
+1140|Both rocks can hold mica and amphibole.|Minerals; Rock Cycle
+1141|Fast cooling leaves no time to grow.|Rock Cycle
+1142|The refractive index compares light speeds.|Minerals
+1143|A dried lake bed supplies loose sand.|Weathering & Erosion
+1144|The Atlantic began opening in the Mesozoic.|Geologic Time Scale; Seafloor Spreading
+1145|Shale becomes slate.|Rock Cycle
+1146|Banding shows foliation.|Rock Cycle
+1147|More soaking in means less runoff.|River Systems & Hydrology; Water Cycle
+1148|The bedrock there is mostly Devonian.|Geologic Time Scale
+1149|The Gulf Stream carries warm water north.|Ocean Circulation
+1150|The soft asthenosphere flows to let the crust settle.|Isostasy; Earth's Interior
+1151|Mercury is the smallest planet.|Solar System
+1152|Dense and round sinks fastest.|River Systems & Hydrology
+1153|Cold fronts lift air sharply.|Weather Systems
+1154|Huge crystals mark pegmatite.|Rock Cycle
+1155|The loops are gyres.|Ocean Circulation
+1156|Rock salt is the most common.|Minerals
+1157|Reversals come every few hundred thousand years.|Earth's Magnetic Field
+1158|This is an intermittent stream.|River Systems & Hydrology
+1159|It is a wide block waterfall.|River Systems & Hydrology
+1160|A coarse rock rich in plagioclase and pyroxene is gabbro.|Rock Cycle
+1161|Rock salt forms by evaporation.|Rock Cycle
+1162|Wind friction on the water makes waves.|Ocean Waves & Tsunamis
+1163|Gravitational waves carry energy away.|Galaxies & Cosmology
+1164|Mass, spin and charge are all it has.|Stellar Evolution
+1165|Neutrinos carry off most of the energy.|Stellar Evolution
+1166|The path is the figure 8 analemma.|Solar System
+1167|Venus orbits inside Earth, so it is never opposite the Sun.|Solar System
+1168|Earth's axis slowly wobbles.|Milankovitch Cycles
+1169|One axis lines up with Earth's.|Remote Sensing & GPS
+1170|Interior heat is tiny compared with sunlight.|Heat Transfer
+1171|Silicon is +4 and four oxygens are -8.|Minerals
+1172|Ice covered Michigan.|Glaciers & Ice Ages
+1173|It uses spectral type or temperature.|Stellar Evolution
+1174|Gypsum is left when seawater dries.|Rock Cycle; Minerals
+1175|Both are corundum, an aluminum oxide.|Minerals
+1176|Rock breaks down and water carries material downward.|Soil Formation & Types
+1177|50 / 75 is 0.67 megaparsec.|Galaxies & Cosmology
+1178|Scratches follow the way the ice moved.|Glaciers & Ice Ages
+1179|Deep soil has had a long time to form.|Soil Formation & Types
+1180|The Sun's north or south drift turns around.|Solar System
+1181|Blue light is dimmed more, so stars look redder.|Galaxies & Cosmology
+1182|10 magnitudes is 10,000 times.|Stellar Evolution
+1183|Moving objects look shorter.|Galaxies & Cosmology
+1184|Tilt and orbit shape make the analemma.|Solar System
+1185|The outer core flows as a liquid.|Earth's Interior
+1186|India ran into Eurasia.|Plate Tectonics
+1187|The magnetic field steers the solar wind around Earth.|Earth's Magnetic Field
+1188|About 78, 21 and 1 percent.|Atmosphere Layers
+1189|Perihelion and aphelion come in January and July.|Solar System
+1190|Dropstones show icy climate more than plate motion itself.|Plate Tectonics
+1191|The Sun's output has barely changed.|Climate Change Evidence
+1192|Iron meteorites are like the cores of broken planets.|Earth's Interior; Nebular Hypothesis
+1193|Mass extinctions end these eras.|Geologic Time Scale; Fossils & Paleontology
+1194|S-waves cannot cross liquid, leaving a shadow.|Earthquakes & Seismic Waves; Earth's Interior
+1195|Fine grains travel farthest.|River Systems & Hydrology
+1196|Trapped air bubbles keep old air.|Climate Change Evidence; Glaciers & Ice Ages
+1197|Pressure lowers the melting point and water eases sliding.|Glaciers & Ice Ages
+1198|Jupiter's tides flex Io and make heat.|Volcanoes; Tides
+1199|Halite is soft and breaks into cubes.|Minerals
+1200|A wind of that speed can move sand.|Weathering & Erosion
+1201|Long wind transport leaves round quartz grains.|Rock Cycle; Weathering & Erosion
+1202|Dim far stars are missed, which biases the sample.|Stellar Evolution
+1203|Those barrier islands are on a passive margin.|Plate Tectonics
+1204|Small M dwarfs are fully convective.|Stellar Evolution
+1205|The wave starts to feel the bottom.|Ocean Waves & Tsunamis
+1206|These are Lagrange points.|Solar System
+1207|Loose arms make it type c and the bar makes it SB.|Galaxies & Cosmology
+1208|The front right side of a storm is strongest.|Weather Systems
+1209|Solar wind leaves helium 3 in the soil.|Solar System
+1210|This is nimbostratus.|Cloud Formation & Precipitation
+1211|Joined side moraines make a medial moraine.|Glaciers & Ice Ages
+1212|Hutton proposed it.|Geologic Time Scale
+1213|Limestone is calcium carbonate.|Groundwater; Minerals
+1214|Stretching makes normal faults.|Earthquakes & Seismic Waves
+1215|The islands are arcs between ocean plates.|Plate Tectonics
+1216|S-waves stop at the liquid outer core.|Earth's Interior; Earthquakes & Seismic Waves
+1217|They sit low in the sky.|Cloud Formation & Precipitation
+1218|It cools as it ages.|Seafloor Spreading
+1219|This is the meridian.|Solar System
+1220|A shoal is built from deposits.|Weathering & Erosion; Ocean Waves & Tsunamis
+1221|More plants can store more carbon.|Carbon Cycle; Climate Change Evidence
+1222|The first mammals appeared in the Triassic.|Geologic Time Scale; Fossils & Paleontology
+1223|This is Bowen's reaction series.|Rock Cycle; Minerals
+1224|Subduction builds stratovolcanoes.|Volcanoes
+1225|The clouds push back against the warming.|Climate Change Evidence
+1226|The Pacific is ringed by subduction zones.|Ocean Waves & Tsunamis
+1227|This is a barchan.|Weathering & Erosion
+1228|He suggested forces from Earth's rotation.|Plate Tectonics
+1229|Water's charged ends pull substances apart.|Ocean Circulation
+1230|Rivers drop rounded pebbles.|Rock Cycle; River Systems & Hydrology
+1231|Warm water is its fuel.|Weather Systems
+1232|Fluorite breaks four ways into octahedra.|Minerals
+1233|Spinning faster as air draws inward.|Weather Systems
+1234|Ice sheets reached Iowa.|Glaciers & Ice Ages
+1235|Cool dawn air is the most stable.|Weather Systems
+1236|The two set water density.|Ocean Circulation
+1237|Plants take it up in summer and decay releases it later.|Carbon Cycle
+1238|The corona is over a million degrees.|Solar System
+1239|1/32 is left.|Geologic Time Scale
+1240|Shallow reefs are tropical.|Ocean Circulation
+1241|A spinning Earth drags spacetime.|Galaxies & Cosmology; Remote Sensing & GPS
+1242|This leftover glow backs the Big Bang.|Galaxies & Cosmology
+1243|They come from the round Oort cloud.|Solar System
+1244|This is the ergosphere.|Stellar Evolution
+1245|Very long waves feel the bottom everywhere.|Ocean Waves & Tsunamis
+1246|They are too young to have been stirred much.|Galaxies & Cosmology; Stellar Evolution
+1247|Dinosaurs arose in the Triassic. Trilobites and sharks are older and flowers came later.|Fossils & Paleontology
+1248|One uses wind speed and one the damage.|Weather Systems
+1249|Venus air is mostly carbon dioxide, then nitrogen.|Solar System
+1250|The Azores and Iceland pressure gap defines it.|Weather Systems
+1251|Grain features classify them.|Rock Cycle
+1252|Zero total energy gives a parabola.|Solar System
+1253|Chlorite, biotite, garnet, then sillimanite.|Rock Cycle; Minerals
+1254|Water moves to the right of the wind, toward shore.|Ocean Circulation; Coriolis Effect
+1255|Earth is farthest from the Sun in early July.|Solar System
+1256|La Nina usually dries the Southwest.|El Niño & La Niña
+1257|Limestone buffers acid.|Acid Rain & Air Pollution
+1258|The right side of a westward storm is to its north.|Weather Systems
+1259|The river was there first and cut through rising land.|River Systems & Hydrology
+1260|It cuts through thick flood basalts.|Volcanoes; River Systems & Hydrology
+1261|Ice covers about a tenth of the land.|Glaciers & Ice Ages
+1262|Triceratops lived in the late Cretaceous.|Geologic Time Scale; Fossils & Paleontology
+1263|This is the closest of the choices.|Geologic Time Scale; Plate Tectonics
+1264|This is the Ogallala.|Groundwater
+1265|Toba sits above a subduction zone.|Volcanoes; Plate Tectonics
+1266|Aragonite is calcium carbonate.|Minerals
+1267|Pavement forms as fine grains are removed.|Weathering & Erosion
+1268|A strath is cut in rock.|River Systems & Hydrology
+1269|It is a fairly shallow gulf.|Ocean Circulation
+1270|These are its official season dates.|Weather Systems
+1271|Upwelling happens when surface water is pushed away.|Ocean Circulation
+1272|It says output goes as temperature to the fourth.|Heat Transfer; Stellar Evolution
+1273|It came together by the Permian.|Geologic Time Scale; Plate Tectonics
+1274|Earth has the strongest field of the rocky planets.|Earth's Magnetic Field; Solar System
+1275|Land sediment makes up most of the volume.|Ocean Circulation; Rock Cycle
+1276|It is over 4 km thick in places.|Glaciers & Ice Ages
+1277|Helium was found in the Sun first.|Stellar Evolution
+1278|These two dominate the group.|Galaxies & Cosmology
+1279|Lenses split colors and mirrors do not.|Remote Sensing & GPS
+1280|Tides do not start offshore and march in like that.|Tides
+1281|Pressure pushes out and gravity pulls in.|Stellar Evolution
+1282|Mississippi runoff carries heavy nutrients.|River Systems & Hydrology; Ocean Circulation
+1283|This is synchrotron radiation.|Galaxies & Cosmology
+1284|The cycle was predicted to be weaker than average.|Solar System
+1285|Warm water piles up and deepens it.|El Niño & La Niña
+1286|The calm horse latitudes stalled ships.|Hadley Cells & Atmospheric Circulation
+1287|This is Type Ia.|Stellar Evolution
+1288|Changes in sound travel time show warming.|Ocean Circulation; Climate Change Evidence
+1289|Radius goes as mass to the -1/3, so mass goes as radius to the -3.|Stellar Evolution
+1290|Fast electrons conduct the heat.|Stellar Evolution; Heat Transfer
+1291|The listed value is about 21 times carbon dioxide.|Climate Change Evidence
+1292|Much of the Gulf has one high tide a day.|Tides
+1293|It is a giant trilobite.|Fossils & Paleontology
+1294|Spin from curving plus spin from Earth stays fixed.|Coriolis Effect; Hadley Cells & Atmospheric Circulation
+1295|Cycliophora are tiny animals still alive today.|Fossils & Paleontology
+1296|4 cubed is 64, and its square root is 8.|Solar System
+1297|Cold heavy air pours off the high plateau.|Weather Systems
+1298|Australia split, India collided, polar ice formed and then the Red Sea opened.|Geologic Time Scale; Plate Tectonics
+1299|Uneven flow cracks the ice.|Glaciers & Ice Ages
+1300|Steam, nitrogen, a little oxygen from sunlight, then plants.|Geologic Time Scale; Atmosphere Layers
+1301|Shale can bake to hornfels or squeeze to slate.|Rock Cycle
+1302|Starlight itself pushes the gas outward.|Stellar Evolution
+1303|Halos come from ice and coronas from droplets.|Cloud Formation & Precipitation
+1304|Close in planets seen edge on tug the star most visibly.|Galaxies & Cosmology
+1305|Droplets bump and join until they fall.|Cloud Formation & Precipitation
+1306|Its air stays warmer than its surroundings.|Weather Systems
+1307|Fine ash and gas can reach high and spread worldwide.|Volcanoes; Climate Change Evidence
+1308|Isolating Antarctica made that contrast bigger, not smaller.|Plate Tectonics; Ocean Circulation
+1309|It preserves soft bodied Cambrian sea life.|Fossils & Paleontology
+1310|About 4.6 billion years at one orbit per 230 million.|Galaxies & Cosmology
+1311|Birds come from two legged theropods.|Fossils & Paleontology
+1312|Stars are very far apart.|Galaxies & Cosmology
+1313|Biotite is the dark magnesium mica.|Minerals
+1314|Inflation, nucleosynthesis, recombination, then reionization.|Galaxies & Cosmology
+1315|The cool neutral gas is around 100 kelvin.|Galaxies & Cosmology
+1316|A horn shape is curved, not flat.|Galaxies & Cosmology
+1317|The core ignites helium at the top of the branch.|Stellar Evolution
+1318|Motion of atoms and collisions both widen lines.|Stellar Evolution
+1319|Dimethyl sulfide turns into particles that seed clouds.|Cloud Formation & Precipitation; Carbon Cycle
+1320|Horned dinosaurs have this beak bone.|Fossils & Paleontology
+1321|Friction between rings moves angular momentum outward.|Stellar Evolution
+1322|The extra bounce makes the second bow.|Cloud Formation & Precipitation
+1323|Double degenerate means two white dwarfs.|Stellar Evolution
+1324|Heavy water drops out first, especially when it is cold.|Climate Change Evidence
+1325|Antarctica is too cold for them.|Weather Systems
+1326|They build skeletons of calcium carbonate.|Carbon Cycle; Ocean Circulation
+1327|The ozone layer sits there.|Atmosphere Layers; Ozone Layer
+1328|The Mariana Trench is in the Pacific.|Plate Tectonics
+1329|Laurasia was north and Gondwana south.|Plate Tectonics
+1330|Methane can be locked in ice like crystals.|Carbon Cycle
+1331|A tsunami is a series of waves, not one.|Ocean Waves & Tsunamis
+1332|Mass extinctions mark the breaks.|Geologic Time Scale
+1333|Its basin covers about 40 percent.|River Systems & Hydrology
+1334|It has many freeze and thaw cycles.|Weathering & Erosion
+1335|Long cracks pour out sheets of lava.|Volcanoes
+1336|Part of the Snake runs north.|River Systems & Hydrology
+1337|They set a minimum in sound speed.|Ocean Circulation
+1338|Heat, silica and gas amount matter more.|Volcanoes
+1339|Arches and troughs come in pairs.|Plate Tectonics
+1340|Gypsum is left when water dries.|Minerals
+1341|It is about 4.2 light years away.|Galaxies & Cosmology
+1342|Erosion stripped off the cover.|Rock Cycle; Weathering & Erosion
+1343|Plates move a few centimeters a year.|Plate Tectonics
+1344|This is dunite.|Rock Cycle; Minerals
+1345|Ice carries every size together.|Glaciers & Ice Ages
+1346|Offset ridge pieces are joined by transform faults.|Seafloor Spreading; Plate Tectonics
+1347|The Moon is on the Sun's side of Earth.|Moon Phases
+1348|The Appalachian region gets tornadoes.|Weather Systems
+1349|Early Paleozoic fossils are sea animals without backbones.|Fossils & Paleontology
+1350|It uses a lens.|Remote Sensing & GPS
+1351|Layered microbe mounds are stromatolites.|Fossils & Paleontology
+1352|A river valley was drowned by rising sea.|River Systems & Hydrology
+1353|Magnetite and related iron oxides are magnetic.|Minerals; Earth's Magnetic Field
+1354|720 minutes is 12 hours.|Solar System
+1355|It is based on the fault, not the damage.|Earthquakes & Seismic Waves
+1356|Kaolinite does not swell much.|Soil Formation & Types; Minerals
+1357|It carried a humidity sensor, not a psychrometer.|Remote Sensing & GPS
+1358|The magnetic field funnels particles to the poles.|Earth's Magnetic Field
+1359|Carbonate shells dissolve below that depth.|Carbon Cycle; Ocean Circulation
+1360|It flows south along the western side.|Ocean Circulation
+1361|Its very runny lava lake drained fast.|Volcanoes
+1362|Hydrogen fuses into helium.|Stellar Evolution
+1363|Lava cools fast, giving fine grains.|Rock Cycle; Volcanoes
+1364|This was the end of the Permian.|Geologic Time Scale
+1365|Redshift means they are moving away.|Galaxies & Cosmology
+1366|Dark matter outweighs ordinary matter.|Galaxies & Cosmology
+1367|It is a pair of neutron stars.|Stellar Evolution
+1368|Cooler upper gas absorbs light from below.|Solar System; Stellar Evolution
+1369|Crossing the equator, the wind turns the other way.|Coriolis Effect; Hadley Cells & Atmospheric Circulation
+1370|The solar wind moves at hundreds of km per second.|Solar System
+1371|Shale can metamorphose all the way to gneiss.|Rock Cycle
+1372|Edge on orbits give the largest line shifts.|Stellar Evolution
+1373|Giant ellipticals host the biggest ones.|Galaxies & Cosmology
+1374|Wadsleyite contains magnesium.|Minerals
+1375|Acid water breaks down feldspar into clay.|Weathering & Erosion
+1376|Mid-ocean ridges are much hotter near the surface than old continents.|Earth's Interior
+1377|Glaucophane is a blue amphibole.|Minerals; Rock Cycle
+1378|Stishovite needs shock pressures.|Rock Cycle; Minerals
+1379|Halite is 2.5, calcite 3 and quartz 7.|Minerals
+1380|Earth moves fastest near perihelion.|Solar System
+1381|Squeezing at subduction zones lines up minerals.|Rock Cycle; Plate Tectonics
+1382|Two continents collided there.|Plate Tectonics
+1383|Burial lines up flat clay grains.|Rock Cycle
+1384|Explosive eruptions throw ash far.|Volcanoes
+1385|It is called dark energy.|Galaxies & Cosmology
+1386|They lead the Local Group.|Galaxies & Cosmology
+1387|The Moon is older than that bombardment.|Solar System; Geologic Time Scale
+1388|Magnetic field lines snap and rejoin.|Stellar Evolution
+1389|This is a hot Jupiter.|Galaxies & Cosmology
+1390|It is very quiet for its size.|Galaxies & Cosmology
+1391|The Wallowas were carried in and added on.|Plate Tectonics
+1392|The hot spot track is the Snake River Plain.|Volcanoes; Plate Tectonics
+1393|Newberry has about 400 cones.|Volcanoes
+1394|This is hydrostatic equilibrium.|Stellar Evolution
+1395|Hot fluids add silica to make skarn.|Rock Cycle
+1396|Garnet grows in metamorphosed shale.|Minerals; Rock Cycle
+1397|Rock is crushed by grinding along faults.|Rock Cycle
+1398|Only the cap of sky within 45 degrees of the pole never sets.|Solar System
+1399|Large crystals swallow small grains as they grow.|Rock Cycle
+1400|Clay is what stays after the carbonate dissolves.|Rock Cycle; Weathering & Erosion
+1401|Old sea floor is recycled by subduction.|Plate Tectonics; Carbon Cycle
+1402|Gas outside its Roche lobe flows to the companion.|Stellar Evolution
+1403|The depth differs from place to place.|Ocean Circulation; Carbon Cycle
+1404|Io's volcanoes feed it.|Solar System
+1405|Twice the mirror halves the angle and gives four times the light.|Remote Sensing & GPS
+1406|Orthochemical rock crystallizes in place.|Rock Cycle
+1407|25 magnitudes is 10 to the 10th.|Stellar Evolution
+1408|1216 x (1 + 6).|Galaxies & Cosmology
+1409|Dolomite has two carbonate ions and calcite one.|Minerals; Rock Cycle
+1410|Heat near an intrusion bakes rock into hornfels.|Rock Cycle
+1411|Matching magnetic stripes sit on both sides.|Seafloor Spreading; Earth's Magnetic Field
+1412|The iron rusts to a brown color.|Weathering & Erosion
+1413|Mats trap layer upon layer.|Rock Cycle; Fossils & Paleontology
+1414|150 / 70 is about 2.|Galaxies & Cosmology
+1415|Swelling clays can about double in thickness.|Soil Formation & Types
+1416|Newberry is broad and gently sloped.|Volcanoes
+1417|Death Valley is a dropped block of crust.|Plate Tectonics; Biomes & Climate Zones
+1418|The steady state model could not explain the glow.|Galaxies & Cosmology
+1419|Droplets need particles to form on.|Cloud Formation & Precipitation
+1420|Pressure halves at about that height.|Atmosphere Layers
+1421|Crystals with good faces are idioblastic.|Rock Cycle; Minerals
+1422|Clays form when water alters rock.|Solar System; Rock Cycle
+1423|Young rivers cut down into a V.|River Systems & Hydrology
+1424|Komatiite needs heat that today's mantle lacks.|Volcanoes
+1425|L dwarfs are the warmest.|Stellar Evolution
+1426|Vermiculite holds many ions.|Soil Formation & Types
+1427|The ice giants have the most methane.|Solar System
+1428|Distance to the center cannot be measured.|Galaxies & Cosmology
+1429|The top level is 1,000 cubic km or more.|Volcanoes
+1430|This is basin and range.|Plate Tectonics
+1431|What we see depends on the viewing angle.|Galaxies & Cosmology
+1432|Dust dims distant stars.|Galaxies & Cosmology
+1433|Micrite is mostly fine mud with few grains.|Rock Cycle
+1434|This is the epicenter.|Earthquakes & Seismic Waves
+1435|Going west you subtract an hour per zone.|Solar System
+1436|This is a supernova.|Stellar Evolution
+1437|Water vapor is the most plentiful.|Climate Change Evidence; Atmosphere Layers
+1438|Gravity pulls the cloud together.|Nebular Hypothesis; Stellar Evolution
+1439|It is not native and causes harm.|Biomes & Climate Zones
+1440|Alto marks middle clouds.|Cloud Formation & Precipitation
+1441|Galaxies are these systems.|Galaxies & Cosmology
+1442|Weather happens far below them.|Atmosphere Layers
+1443|Cirro clouds are high.|Cloud Formation & Precipitation
+1444|Ages rise away from the hot spot.|Volcanoes; Plate Tectonics
+1445|Fast charges spiraling in the field give off light.|Stellar Evolution
+1446|Waves bend as they slow.|Ocean Waves & Tsunamis
+1447|It is the North American Plate.|Plate Tectonics
+1448|Ice breaking off makes icebergs.|Glaciers & Ice Ages
+1449|Erosion removes layers of the record.|Geologic Time Scale; Weathering & Erosion
+1450|The trade winds weaken.|El Niño & La Niña
+1451|Fog from moving warm air is advection fog.|Cloud Formation & Precipitation
+1452|Africa is splitting there.|Volcanoes; Plate Tectonics
+1453|Acid dissolves carbonate.|Carbon Cycle; Acid Rain & Air Pollution
+1454|The fizz is carbon dioxide.|Minerals
+1455|They expand at tens of km per second.|Stellar Evolution
+1456|Two highs and two lows.|Tides
+1457|Hydrogen fuses into helium.|Stellar Evolution
+1458|Water dissolves limestone.|Groundwater; Weathering & Erosion
+1459|The air holds about a week or so of rain.|Water Cycle
+1460|More tilt gives stronger seasons.|Milankovitch Cycles
+1461|This is the microwave background.|Galaxies & Cosmology
+1462|Magma that cuts into rock is younger than it.|Geologic Time Scale; Volcanoes
+1463|Freed chlorine destroys ozone.|Ozone Layer
+1464|67 m/s is about 150 mph.|Weather Systems
+1465|Exploding stars make heavy elements.|Stellar Evolution
+1466|Rising air cools toward saturation.|Cloud Formation & Precipitation
+1467|The ground heats and cools fastest.|Weather Systems
+1468|135 degrees is southeast.|Weather Systems
+1469|The rating comes from damage.|Weather Systems
+1470|Pressure rises after a cold front.|Weather Systems
+1471|This is a fumarole.|Volcanoes
+1472|Hurricanes have warm centers.|Weather Systems
+1473|The Moon must be between Earth and Sun.|Moon Phases
+1474|This is the lapse rate.|Atmosphere Layers
+1475|New England gets fronts from the northeast.|Weather Systems
+1476|Sinking air warms and dries.|Weather Systems
+1477|Mars is farther out and has thin air.|Solar System
+1478|This symbol marks a dry line.|Weather Systems
+1479|Tall stacks spread pollution higher.|Acid Rain & Air Pollution
+1480|Red half circles mark a warm front.|Weather Systems
+1481|Water chills lava into pillows.|Volcanoes
+1482|High clouds form much lower near the poles.|Cloud Formation & Precipitation
+1483|This is radiocarbon dating.|Geologic Time Scale
+1484|The Sun is only overhead in the tropics.|Solar System
+1485|Old packed snow is firn.|Glaciers & Ice Ages
+1486|10 x 1.8.|Heat Transfer
+1487|Uranus is a gas and ice world.|Solar System
+1488|Resources cannot support the extra numbers for long.|Biomes & Climate Zones
+1489|These are ephemeral streams.|River Systems & Hydrology
+1490|A roche moutonnee is carved by ice.|Weathering & Erosion
+1491|Heavy elements came from earlier stars.|Nebular Hypothesis; Solar System
+1492|Warm air rises and lowers pressure.|Hadley Cells & Atmospheric Circulation
+1493|Cinnabar is mercury sulfide.|Minerals
+1494|They travel about as fast as a jet.|Ocean Waves & Tsunamis
+1495|Alternating symbols mark a stationary front.|Weather Systems
+1496|Seawater is slightly basic.|Ocean Circulation; Carbon Cycle
+1497|Unstable air makes convection.|Heat Transfer; Weather Systems
+1498|Isobars join equal pressure.|Weather Systems
+1499|Little evaporation means humid air.|Weather Systems
+1500|Nimbo means rain bearing.|Cloud Formation & Precipitation
+1501|Warm and cold air differ more then.|Weather Systems
+1502|This is albedo.|Climate Change Evidence
+1503|Shelves sit on continental crust.|Plate Tectonics
+1504|Guth proposed inflation.|Galaxies & Cosmology
+1505|Spin flattens the cloud into a disk.|Nebular Hypothesis
+1506|These are pyroclastic flows.|Volcanoes
+1507|This is the O horizon.|Soil Formation & Types
+1508|Hotter gas loses more electrons.|Solar System
+1509|Neutrons resist being squeezed.|Stellar Evolution
+1510|Cepheid pulses reveal distance.|Galaxies & Cosmology; Stellar Evolution
+1511|Vapor needs something to condense on.|Cloud Formation & Precipitation
+1512|Lenses split colors.|Remote Sensing & GPS
+1513|The area's caves are lava tubes.|Volcanoes; Rock Cycle
+1514|This is a planetary nebula.|Stellar Evolution
+1515|Young stars stay close to the disk.|Galaxies & Cosmology
+1516|The axis slowly wobbles.|Milankovitch Cycles
+1517|Strong storms often grow a new outer eyewall that takes over.|Weather Systems
+1518|The heliopause is where the solar wind ends.|Solar System
+1519|Patchy broken arms are flocculent.|Galaxies & Cosmology
+1520|Brighter ones fade more slowly.|Stellar Evolution
+1521|Ice crystals grow at the expense of water droplets.|Cloud Formation & Precipitation
+1522|Alpha Centauri has three stars.|Galaxies & Cosmology
+1523|The hot spot now under Yellowstone fed them.|Volcanoes; Plate Tectonics
+1524|Fast water cuts the outer bank.|River Systems & Hydrology
+1525|It is about 4 million Suns.|Galaxies & Cosmology
+1526|Each step removes the same fraction.|Stellar Evolution
+1527|This is the subgiant branch.|Stellar Evolution
+1528|Olivine forms first as magma cools.|Rock Cycle; Minerals
+1529|Mountains block their rain.|Biomes & Climate Zones
+1530|Galena is lead sulfide.|Minerals
+1531|The Moon must be between Earth and Sun.|Moon Phases
+1532|Mira's changes were noted long ago.|Stellar Evolution
+1533|Storm helicity has these units.|Weather Systems
+1534|Beyond the frost line ices can form.|Nebular Hypothesis
+1535|Only planets inside Earth's orbit show every phase.|Solar System
+1536|Light cannot pass through at all.|Solar System
+1537|The 1964 Alaska quake was the largest.|Earthquakes & Seismic Waves
+1538|Grand design galaxies are spirals.|Galaxies & Cosmology
+1539|There is no catastrophic type.|Rock Cycle
+1540|One silicon and four oxygens carry 4 minus.|Minerals
+1541|Mars air is mostly carbon dioxide.|Solar System
+1542|This was the Younger Dryas.|Glaciers & Ice Ages; Climate Change Evidence
+1543|Paricutin grew from a farm field.|Volcanoes
+1544|Cygnus X-1 was the first accepted.|Stellar Evolution
+1545|3 km at about 9.8 degrees each.|Weather Systems
+1546|Most of the air is near the ground.|Atmosphere Layers
+1547|S-waves cannot pass through fluids.|Earthquakes & Seismic Waves
+1548|The tropopause acts as a lid.|Atmosphere Layers
+1549|Stars and the gas between them are mostly plasma.|Stellar Evolution
+1550|The Jurassic is Mesozoic.|Geologic Time Scale
+1551|90 - 51.25 - 23.5.|Solar System
+1552|Fracking frees gas from shale.|Rock Cycle
+1553|All silicates have both.|Minerals
+1554|Heavy rain strips other elements and leaves aluminum.|Weathering & Erosion; Minerals
+1555|1.2 km a minute is 72 km per hour.|Mass Wasting
+1556|This is permafrost.|Glaciers & Ice Ages; Biomes & Climate Zones
+1557|The Proterozoic ran nearly 2 billion years.|Geologic Time Scale
+1558|All three put water at risk.|River Systems & Hydrology; Groundwater
+1559|13.8 billion against about 4.6 billion years.|Galaxies & Cosmology; Solar System
+1560|The wind is from the west, so you face east.|Weather Systems; Coriolis Effect
+1561|The Virgo Cluster is closest.|Galaxies & Cosmology
+1562|Subduction builds a volcanic arc.|Plate Tectonics; Volcanoes
+1563|This is storm surge.|Weather Systems
+1564|Silicon is bound up with oxygen.|Minerals
+1565|All four giant planets have rings.|Solar System
+1566|Fluorite 4, apatite 5, quartz 7, corundum 9.|Minerals
+1567|Keeling measured on Mauna Loa.|Carbon Cycle; Climate Change Evidence
+1568|Expanding space carries them apart.|Galaxies & Cosmology
+1569|This is occlusion.|Weather Systems
+1570|The Southern Cross never rises there.|Solar System
+1571|Plates slide past at transforms.|Plate Tectonics
+1572|Groundwater feeds it from a higher water table.|Groundwater; River Systems & Hydrology
+1573|Most fresh water is frozen.|Water Cycle; Glaciers & Ice Ages
+1574|Two are hot spots and Etna is at a plate collision.|Volcanoes
+1575|The Moon pulls on Earth's bulge.|Milankovitch Cycles
+1576|All three have reefs.|Ocean Circulation
+1577|Thunderstorm clouds are cumulonimbus.|Cloud Formation & Precipitation
+1578|The first Deep Field was in Ursa Major.|Galaxies & Cosmology
+1579|These are sunspots.|Solar System
+1580|The Nazca Plate subducts along that coast.|Plate Tectonics
+1581|The lightest gas moves fastest.|Atmosphere Layers; Solar System
+1582|The Cenozoic followed.|Geologic Time Scale
+1583|Heat and pressure drive metamorphism.|Rock Cycle
+1584|About 1,000 a year.|Weather Systems
+1585|Bent rock snaps back.|Earthquakes & Seismic Waves
+1586|Climate models do not predict daily local weather.|Climate Change Evidence
+1587|Quartz is silicon dioxide.|Minerals
+1588|Red, yellow, white, then blue.|Stellar Evolution
+1589|Mica splits into sheets.|Minerals
+1590|Contrails form in cold stable air.|Cloud Formation & Precipitation
+1591|Wind blown silt is loess.|Soil Formation & Types; Weathering & Erosion
+1592|5 x 10 x 5.|River Systems & Hydrology
+1593|China is the largest emitter.|Carbon Cycle
+1594|Western boundary currents are fast.|Ocean Circulation
+1595|This is Hubble's law.|Galaxies & Cosmology
+1596|S-waves usually have the larger swings.|Earthquakes & Seismic Waves
+1597|Such bodies are centaurs.|Solar System
+1598|10 times the distance adds 5 magnitudes.|Stellar Evolution
+1599|About 29.5 days against 27.3.|Moon Phases
+1600|Type Ia spectra show no hydrogen.|Stellar Evolution
+1601|Both fronts lift warm air.|Weather Systems
+1602|Each half life takes the same share.|Geologic Time Scale
+1603|It is best just after dusk or before dawn.|Solar System
+1604|Brazil lost the most.|Carbon Cycle; Biomes & Climate Zones
+1605|The Venus gap, then the belt, then the huge Oort cloud.|Solar System
+1606|A wave has not yet become a depression.|Weather Systems
+1607|1,600 cubed over 4 solar masses, then square root.|Stellar Evolution
+1608|A shell is part of the body, not a trace.|Fossils & Paleontology
+1609|Earth is farthest from the Sun then.|Solar System
+1610|Fluorite is calcium fluoride.|Minerals
+1611|This is the Ogallala.|Groundwater
+1612|Diorite is andesite cooled underground.|Rock Cycle
+1613|All of them can have disks.|Stellar Evolution
+1614|Weak buildings made the damage severe.|Earthquakes & Seismic Waves
+1615|Sinking particles carry it down, while the others add it.|Carbon Cycle; Ocean Circulation
+1616|These are jet streams.|Hadley Cells & Atmospheric Circulation
+1617|Red dwarfs are the smallest.|Stellar Evolution
+1618|Maria cover only about 17 percent.|Moon Phases; Solar System
+1619|Cyanobacteria, then ferns, then C4 plants.|Geologic Time Scale; Fossils & Paleontology
+1620|Anthracite comes from coal.|Rock Cycle
+1621|Antarctica holds most of it, about 70 meters in all.|Glaciers & Ice Ages; Climate Change Evidence
+1622|Svalbard has midnight Sun then.|Solar System
+1623|1.22 x wavelength / 0.56 m is about 0.25 arc seconds.|Remote Sensing & GPS
+1624|Shale is made of broken mineral grains.|Rock Cycle
+1625|Basalt calderas usually form by quiet collapse.|Volcanoes
+1626|This is the Hayashi track.|Stellar Evolution
+1627|Fizzing, double images and rhombs point to calcite.|Minerals
+1628|8 degrees falls between the moist and dry rates.|Weather Systems
+1629|Saturn, Jupiter, Mars, then Mercury.|Solar System
+1630|SBa arms are wound tightest.|Galaxies & Cosmology
+1631|Basalt minerals break down fastest.|Weathering & Erosion
+1632|Kaolinite is china clay.|Minerals; Weathering & Erosion
+1633|It is at 6 hours in June.|Solar System
+1634|Water vapor ranges from almost none to a few percent.|Atmosphere Layers; Water Cycle
+1635|25 / 1,000 of a year.|Water Cycle
+1636|Glaciers carve all three.|Glaciers & Ice Ages
+1637|There is none at an equator and fast spin raises it.|Coriolis Effect
+1638|Pollen in old lake beds records plant changes.|Climate Change Evidence
+1639|Gravity is a quarter, so 9.8 / 4.|Weather Systems
+1640|Reverse osmosis pushes water through membranes.|River Systems & Hydrology
+1641|Gyre centers are clear blue, not green.|Ocean Circulation; Remote Sensing & GPS
+1642|These loops are prominences.|Solar System
+1643|Blueschist forms under higher pressure and lower temperature.|Rock Cycle
+1644|Pulsars are sorted by their power source.|Stellar Evolution
+1645|An ancient impact crater lies under the bay.|Solar System
+1646|All three are iron minerals from oxidation.|Weathering & Erosion; Minerals
+1647|The air can hold very little water.|Water Cycle; Climate Change Evidence
+1648|These are Pleistocene glaciations.|Geologic Time Scale; Glaciers & Ice Ages
+1649|Balmer lines peak near 10,000 kelvin.|Stellar Evolution
+1650|About sixth magnitude.|Stellar Evolution
+1651|This is a bergschrund.|Glaciers & Ice Ages
+1652|This is karst.|Groundwater; Weathering & Erosion
+1653|Calcium rich plagioclase forms at the highest temperature.|Rock Cycle; Minerals
+1654|Mercury turns 3 times for every 2 orbits.|Solar System
+1655|Carbon dioxide has risen, while rainforest and groundwater have shrunk.|River Systems & Hydrology
+1656|Wind shapes all three.|Weathering & Erosion
+1657|Neutrinos split off earlier and stars came later.|Galaxies & Cosmology
+1658|Graphite sheets slide past each other.|Minerals
+1659|It lies far outside the dusty ring.|Galaxies & Cosmology
+1660|This is chromatic aberration.|Remote Sensing & GPS
+1661|Fresh angular feldspar means short travel.|Rock Cycle
+1662|Shield volcanoes erupt runny basalt.|Volcanoes
+1663|This is a caldera.|Volcanoes
+1664|Freezing water lifts the soil.|Mass Wasting
+1665|The Sun is a G star.|Stellar Evolution
+1666|A buried ice block melted to leave it.|Glaciers & Ice Ages
+1667|Phanerozoic means visible life.|Geologic Time Scale
+1668|This is desert pavement.|Weathering & Erosion
+1669|It is made of glacial debris.|Glaciers & Ice Ages
+1670|Rayleigh waves roll the ground.|Earthquakes & Seismic Waves
+1671|Galena is lead sulfide.|Minerals
+1672|Colliding ice particles swap charge.|Cloud Formation & Precipitation
+1673|The Pacific Plate sinks there.|Plate Tectonics
+1674|Hail needs strong updrafts.|Cloud Formation & Precipitation
+1675|A piece inside a rock is older than the rock.|Geologic Time Scale
+1676|Melting permafrost shifts the ground.|Mass Wasting; Glaciers & Ice Ages
+1677|This is a transcurrent fault.|Earthquakes & Seismic Waves
+1678|It moved mostly sideways on the San Andreas system.|Earthquakes & Seismic Waves
+1679|Slate comes from shale.|Rock Cycle
+1680|Limestone dissolves into caves.|Groundwater
+1681|One step is about 32 times the energy.|Earthquakes & Seismic Waves
+1682|Stable islands mark an anastomosing river.|River Systems & Hydrology
+1683|Fayalite is the iron end.|Minerals
+1684|This is interferometry.|Remote Sensing & GPS
+1685|Its fossils are in both South America and Africa.|Plate Tectonics; Fossils & Paleontology
+1686|This is a pyroclastic flow.|Volcanoes
+1687|North America's ice sheet is gone, apart from Greenland.|Glaciers & Ice Ages
+1688|They date back about 40,000 years.|Fossils & Paleontology
+1689|S-waves are slower than P-waves.|Earthquakes & Seismic Waves
+1690|Argon does not trap heat.|Climate Change Evidence; Atmosphere Layers
+1691|Declination is measured north or south of the celestial equator.|Solar System
+1692|Lined up pulls make spring tides.|Tides
+1693|Both are basalt textures.|Volcanoes
+1694|Bacteria came first.|Geologic Time Scale; Fossils & Paleontology
+1695|Bauxite is the main ore.|Minerals
+1696|It built a cinder cone.|Volcanoes
+1697|The Moon spins once per orbit.|Moon Phases; Tides
+1698|Charged layers bounce radio waves.|Atmosphere Layers
+1699|Canopus comes after Sirius.|Stellar Evolution
+1700|Its collapse made Crater Lake.|Volcanoes
+1701|This is regolith.|Soil Formation & Types; Weathering & Erosion
+1702|Star dunes form from shifting winds.|Weathering & Erosion
+1703|This is the Cambrian explosion.|Geologic Time Scale; Fossils & Paleontology
+1704|This is permafrost.|Glaciers & Ice Ages; Soil Formation & Types
+1705|Chlorite, muscovite, garnet, then staurolite.|Rock Cycle; Minerals
+1706|The half life sets the useful time range.|Geologic Time Scale
+1707|Massive core collapse stars can.|Stellar Evolution
+1708|This is the Roche limit.|Solar System; Tides
+1709|This is orographic lifting.|Cloud Formation & Precipitation
+1710|The slight rocking is libration.|Moon Phases
+1711|The pointer stars lead to Polaris.|Galaxies & Cosmology
+1712|A sand bar ties an island to shore.|Weathering & Erosion; Ocean Waves & Tsunamis
+1713|Shelves are less than a tenth of the ocean.|Ocean Circulation
+1714|These are eddies.|Ocean Circulation
+1715|The Crab is in Taurus.|Galaxies & Cosmology
+1716|This is an occluded front.|Weather Systems
+1717|Old hard rock sits at the center of the dome.|Rock Cycle
+1718|Two steps of about 32 times each.|Earthquakes & Seismic Waves
+1719|Three for position and one for time.|Remote Sensing & GPS
+1720|Equal areas in equal times.|Solar System
+1721|This is vacuum energy.|Galaxies & Cosmology
+1722|This is a black hole.|Stellar Evolution
+1723|Cold gas moves slowly and stays.|Solar System
+1724|Sulfur droplets reflect sunlight.|Volcanoes; Climate Change Evidence
+1725|It is a cool, very bright supergiant.|Stellar Evolution
+1726|Their oxides make nitric and sulfuric acid.|Acid Rain & Air Pollution
+1727|It is the radio telescope here.|Remote Sensing & GPS
+1728|Radio waves pass through the air.|Remote Sensing & GPS; Atmosphere Layers
+1729|Pressure keeps rising with depth.|Ocean Circulation
+1730|They orbit twice for every three of Neptune.|Solar System
+1731|Space itself is stretching.|Galaxies & Cosmology
+1732|Energy of empty space would act this way.|Galaxies & Cosmology
+1733|The Straight Wall is a fault.|Moon Phases; Solar System
+1734|Zooxanthellae are their food making algae.|Ocean Circulation; Climate Change Evidence
+1735|Its clear blue water has few nutrients.|Ocean Circulation
+1736|Betelgeuse, Arcturus, then the Sun.|Stellar Evolution
+1737|Ice holds about 2 percent of Earth's water.|Water Cycle; Glaciers & Ice Ages
+1738|About 20 of the 248 years.|Solar System
+1739|This is orogeny.|Plate Tectonics
+1740|The O horizon is organic matter.|Soil Formation & Types
+1741|Bomb tests made tritium, which decays fairly quickly.|Ocean Circulation; Water Cycle
+1742|Yearly snow layers make primary stratification.|Glaciers & Ice Ages
+1743|Period squared goes with axis cubed.|Solar System
+1744|All three form cubic crystals.|Minerals
+1745|Mica has one perfect cleavage.|Minerals
+1746|This is liquefaction.|Earthquakes & Seismic Waves
+1747|The siemens measures conductance, not salinity.|Ocean Circulation
+1748|Shepherd moons keep ring edges and gaps clear.|Solar System
+1749|Its thick air is mostly carbon dioxide.|Solar System
+1750|5 magnitudes is 100 times.|Stellar Evolution
+1751|3 to the fourth power.|Stellar Evolution
+1752|This is the critical density.|Galaxies & Cosmology
+1753|Mercury has almost no air and Venus spins backward.|Solar System
+1754|Ekman transport piles water in the middle and it sinks.|Ocean Circulation; Coriolis Effect
+1755|Andesite sits between basalt and dacite.|Rock Cycle; Volcanoes
+1756|The deep North Pacific is the end of the line.|Ocean Circulation
+1757|The rings are mostly water ice.|Solar System
+1758|A spinning cloud flattens as it shrinks.|Nebular Hypothesis
+1759|These are spicules.|Solar System
+1760|1 over the age is about the Hubble constant.|Galaxies & Cosmology
+1761|Three helium nuclei make carbon.|Stellar Evolution
+1762|This is the Roche limit.|Tides; Solar System
+1763|This is the photic zone.|Ocean Circulation
+1764|These pouches are mammatus.|Cloud Formation & Precipitation
+1765|An open orbit leaving for good is hyperbolic.|Solar System
+1766|Neutral hydrogen gives off 21 cm waves.|Galaxies & Cosmology
+1767|Neutrinos escape the Sun almost untouched.|Solar System; Stellar Evolution
+1768|Silicon burning lasts about a day.|Stellar Evolution
+1769|The signal was a pulsar.|Stellar Evolution
+1770|Malachite is a green copper carbonate.|Minerals
+1771|Lenses split colors apart.|Remote Sensing & GPS
+1772|Iron is scarce in parts of the ocean.|Carbon Cycle
+1773|This is a waterspout.|Weather Systems
+1774|North America split from northwest Africa.|Plate Tectonics; Seafloor Spreading
+1775|Tilt cycles every 41,000 years.|Milankovitch Cycles
+1776|Both describe spiral arms.|Galaxies & Cosmology
+1777|Limestone becomes marble.|Rock Cycle
+1778|Cold salty water sinks near Greenland.|Ocean Circulation
+1779|Triton orbits Neptune.|Solar System
+1780|Twice as hot gives 2 to the fourth power.|Stellar Evolution
+1781|Muscovite belongs in felsic rocks.|Minerals; Rock Cycle
+1782|All three come from dissolving rock.|Groundwater; Weathering & Erosion
+1783|Dinosaurs lived in the Mesozoic.|Geologic Time Scale
+1784|Olivine has the highest crystallizing temperature.|Rock Cycle; Minerals
+1785|Shield volcanoes are broad and gentle.|Volcanoes
+1786|Strato is low, alto middle and cirro high.|Cloud Formation & Precipitation
+1787|Both are periods of sunspot activity.|Solar System
+1788|This is a globular cluster.|Galaxies & Cosmology
+1789|This is creep.|Mass Wasting
+1790|The trade winds meet at the ITCZ.|Hadley Cells & Atmospheric Circulation
+1791|The Sun and the four giant planets.|Solar System
+1792|All can streak through the sky.|Solar System
+1793|A melting point is not part of the definition.|Minerals
+1794|Seattle sits on the North American Plate.|Plate Tectonics
+1795|These are neap tides.|Tides; Moon Phases
+1796|Mass = 4 pi squared x a cubed / G x period squared.|Solar System
+1797|The mantle is about two thirds of the mass.|Earth's Interior
+1798|Pangaea was whole then.|Plate Tectonics; Geologic Time Scale
+1799|This line comes from hydrogen.|Galaxies & Cosmology
+1800|Jupiter's pull clears the gaps.|Solar System
+1801|These are abyssal plains.|Seafloor Spreading
+1802|The minerals present show the conditions.|Rock Cycle; Minerals
+1803|Each step is 10 times the shaking.|Earthquakes & Seismic Waves
+1804|Only pyroxene has two.|Minerals
+1805|Spots last days to a couple of months.|Solar System
+1806|It is about 1 percent as strong.|Solar System; Earth's Magnetic Field
+1807|Methane absorbs red light.|Solar System
+1808|Photosphere, chromosphere, then corona.|Solar System
+1809|Lightning turns nitrogen gas into usable compounds.|Carbon Cycle
+1810|This is El Nino.|El Niño & La Niña
+1811|Earth is the densest planet.|Solar System
+1812|An iron core above this limit collapses.|Stellar Evolution
+1813|About 15 million against 5,800 kelvin.|Solar System
+1814|All three are thought to have one.|Galaxies & Cosmology
+1815|This is bed load.|River Systems & Hydrology
+1816|Waves speed up as rock gets more mafic.|Earthquakes & Seismic Waves; Earth's Interior
+1817|Red stars are about 3,000 kelvin.|Stellar Evolution
+1818|Annular eclipses are solar ones at new moon.|Moon Phases
+1819|The fourth root of 4 is the square root of 2.|Stellar Evolution
+1820|The planet shows its lit side and blocks nothing.|Stellar Evolution
+1821|Topaz is hardness 8.|Minerals
+1822|Kimberlite brings diamonds up.|Minerals; Volcanoes
+1823|This is a tropical storm.|Weather Systems
+1824|250 million cm over 28 million years.|Plate Tectonics; Volcanoes
+1825|They mostly form over warm ocean to the east.|Weather Systems
+1826|The field went a long time without reversing.|Earth's Magnetic Field
+1827|Sunspots are not an orbit cycle.|Milankovitch Cycles
+1828|Watching orbits, or combining eclipses with Doppler shifts, gives the sizes.|Stellar Evolution
+1829|This is the Sargasso Sea.|Ocean Circulation
+1830|A form that barely changes cannot mark a time.|Fossils & Paleontology
+1831|E0 is round.|Galaxies & Cosmology
+1832|Neptune is much closer in than predicted.|Solar System
+1833|Tritium decays to helium-3.|Atmosphere Layers
+1834|Galena is cubic.|Minerals
+1835|Mercury's core is huge for its size.|Solar System
+1836|This is a brown dwarf.|Stellar Evolution
+1837|Rime is ice from freezing fog.|Cloud Formation & Precipitation
+1838|Manitoba has old sea floor rocks.|Fossils & Paleontology
+1839|The south pole lies in Octans.|Solar System
+1840|Mars, then Earth, then Jupiter.|Solar System; Earth's Magnetic Field
+1841|Plates move a few cm a year.|Plate Tectonics
+1842|The sea surface bulges over tall features.|Remote Sensing & GPS
+1843|Burying carbon leaves oxygen behind.|Carbon Cycle
+1844|Glaciers leave hanging valleys.|Glaciers & Ice Ages; River Systems & Hydrology
+1845|This is migmatite.|Rock Cycle
+1846|Magnetite also has 2 plus iron.|Minerals
+1847|A first quarter moon sets about midnight.|Moon Phases
+1848|Each inner moon takes half as long.|Tides; Solar System
+1849|Redshift works for very distant galaxies.|Galaxies & Cosmology
+1850|All five circle the star along with the planet.|Solar System
+1851|The instability strip crosses the diagram above the main sequence.|Stellar Evolution
+1852|All three are true of neutron stars.|Stellar Evolution
+1853|The Pacific and Antarctic plates mostly spread apart.|Plate Tectonics; Seafloor Spreading
+1854|Faunal succession came later, from William Smith.|Geologic Time Scale
+1855|Plagioclase changes smoothly from calcium to sodium rich.|Rock Cycle; Minerals
+1856|Rising equator air sinks near 30 degrees, not 5.|Hadley Cells & Atmospheric Circulation
+1857|The umbra is the full shadow.|Moon Phases
+1858|The solar wind stripped much of it away.|Solar System
+1859|The core is very dense iron and nickel.|Earth's Interior
+1860|Sillimanite forms at very high temperature.|Rock Cycle; Minerals
+1861|This is the terminal moraine.|Glaciers & Ice Ages
+1862|All three are in the Phanerozoic.|Geologic Time Scale
+1863|The dark stripes are belts.|Solar System
+1864|The gas is mostly neutral molecules, not ions.|Stellar Evolution
+1865|Coarse rock with these minerals is gabbro.|Rock Cycle
+1866|The oldest rock is at the center of an anticline.|Geologic Time Scale
+1867|The four giant planets.|Solar System
+1868|The area ratio is one tenth squared.|Solar System
+1869|Merging black holes with gas can power a quasar.|Galaxies & Cosmology
+1870|Io, Europa, then Ganymede.|Solar System
+1871|This is desert pavement.|Weathering & Erosion
+1872|P-waves do pass through liquid, but they bend.|Earthquakes & Seismic Waves; Earth's Interior
+1873|Slowly cooled iron meteorites show these patterns.|Solar System
+1874|Mercury shrank as it cooled.|Solar System
+1875|Tephra is volcanic ash.|Volcanoes; Geologic Time Scale
+1876|Gas forms deeper than oil, where it is hotter.|Rock Cycle; Carbon Cycle
+1877|These are chondrites.|Solar System; Nebular Hypothesis
+1878|It spins 3 times every 2 orbits.|Solar System; Tides
+1879|Diorite is coarse grained.|Rock Cycle
+1880|Sand settles first, then mud, then limestone farther out.|Rock Cycle
+1881|The Brazil Current carries warm water toward the pole.|Ocean Circulation
+1882|This began forming Pangaea.|Plate Tectonics; Geologic Time Scale
+1883|Streams follow joints at right angles.|River Systems & Hydrology
+1884|Trade winds blow between 30 north and 30 south.|Hadley Cells & Atmospheric Circulation
+1885|The leached layer is E.|Soil Formation & Types
+1886|The tide wave rotates around this point.|Tides
+1887|A stars show the strongest hydrogen lines.|Stellar Evolution
+1888|2.2 times a time dilation factor of 10.|Solar System
+1889|Diamond has a brilliant adamantine shine.|Minerals
+1890|Oxygen built up about 2.4 billion years ago.|Geologic Time Scale
+1891|Orbits are ellipses.|Solar System
+1892|This is the Newtonian design.|Remote Sensing & GPS
+1893|Ice carries all sizes and drops them together.|Glaciers & Ice Ages
+1894|Reverse faults come from squeezing, with the hanging wall moving up.|Earthquakes & Seismic Waves; Plate Tectonics
+1895|M, F, then A.|Stellar Evolution
+1896|The Pacific Plate is largest.|Plate Tectonics
+1897|This is lateral continuity.|Geologic Time Scale
+1898|A typhoon is a tropical cyclone.|Weather Systems
+1899|Mountains force air upward.|Cloud Formation & Precipitation
+1900|All three describe hot spots.|Volcanoes
+1901|These are circumpolar.|Solar System
+1902|The maria are basalt.|Rock Cycle; Solar System
+1903|Slopes slide in while the river carries debris away.|River Systems & Hydrology; Mass Wasting
+1904|Air holds least, then lakes, then groundwater.|Water Cycle; Groundwater
+1905|This is Valles Marineris.|Solar System
+1906|Temperature decreases to the right.|Stellar Evolution
+1907|The ocean holds far more than the others.|Carbon Cycle
+1908|Shale becomes slate, then phyllite.|Rock Cycle
+1909|It shrinks from full toward third quarter.|Moon Phases
+1910|Light gathering goes with diameter squared.|Remote Sensing & GPS
+1911|This is El Nino.|El Niño & La Niña
+1912|8 cm x 500 years.|Plate Tectonics
+1913|This is the event horizon.|Galaxies & Cosmology
+1914|These are the Kirkwood gaps.|Solar System
+1915|Ceres is a bit over 1 percent.|Solar System
+1916|A regular small dip points to a passing planet.|Stellar Evolution
+1917|Each line marks crust of one age.|Seafloor Spreading; Earth's Magnetic Field
+1918|Changes in P-wave travel times show it.|Earth's Interior; Earthquakes & Seismic Waves
+1919|Small stars use fuel slowly.|Stellar Evolution
+1920|Sodium makes the D lines.|Solar System
+1921|Dolomite contains magnesium.|Minerals
+1922|Ice carried it there.|Glaciers & Ice Ages
+1923|These are Trojans.|Solar System
+1924|Sunspots move across the face.|Solar System
+1925|Heavy rain freshens the equator.|Ocean Circulation
+1926|Shallow coastal water gets light and oxygen.|Ocean Circulation
+1927|It is temperature change with height.|Atmosphere Layers
+1928|A lahar is a mixed mudflow.|Mass Wasting
+1929|Mercury is most eccentric, then Mars.|Solar System
+1930|4 x 0.8 because of length contraction.|Galaxies & Cosmology
+1931|The other three have negative magnitudes.|Stellar Evolution
+1932|Dating assumes no starting argon.|Geologic Time Scale
+1933|Sediment flows carve them.|Ocean Waves & Tsunamis; Weathering & Erosion
+1934|Eccentricity varies every 100,000 years.|Milankovitch Cycles
+1935|Jupiter's tides heat Io.|Volcanoes; Tides
+1936|Shift grows with wavelength, and these lines are shorter.|Galaxies & Cosmology
+1937|These are pyroclasts.|Volcanoes
+1938|All three describe regular moons.|Solar System
+1939|Stretching makes normal faults.|Plate Tectonics
+1940|The liquid outer core makes the field.|Earth's Interior; Earth's Magnetic Field
+1941|Creep, slump, then rock fall.|Mass Wasting
+1942|The rings are mostly ice.|Solar System
+1943|90 / one third.|Remote Sensing & GPS
+1944|Periods are split into epochs.|Geologic Time Scale
+1945|A large crystal grown during metamorphism.|Rock Cycle; Minerals
+1946|This is the cosmological constant.|Galaxies & Cosmology
+1947|Square root of 2.5 cubed.|Solar System
+1948|This is carbonic acid.|Carbon Cycle
+1949|The horse latitudes have high pressure.|Hadley Cells & Atmospheric Circulation
+1950|Andromeda is about 2.5 million light years away.|Galaxies & Cosmology
+1951|These are sunspots.|Climate Change Evidence; Solar System
+1952|The solid inner core is only a few percent.|Earth's Interior
+1953|Joining glaciers merge their side moraines.|Glaciers & Ice Ages
+1954|Chandra sees X-rays.|Remote Sensing & GPS
+1955|Deimos, Phobos, then the Moon.|Solar System
+1956|About 280 parts per million.|Carbon Cycle; Climate Change Evidence
+1957|Early crystals change the makeup of the remaining melt.|Rock Cycle
+1958|Tidal heat can keep an ocean liquid.|Tides; Solar System
+1959|The Sun slowly brightens.|Stellar Evolution
+1960|Hot ash fuses together.|Volcanoes; Rock Cycle
+1961|Arms hold the gas that makes stars.|Galaxies & Cosmology
+1962|The Sun is type G.|Stellar Evolution
+1963|Only Rayleigh is a surface wave here.|Earthquakes & Seismic Waves
+1964|They are cool and faint.|Stellar Evolution
+1965|The equinox sits on the celestial equator.|Solar System
+1966|Viscosity is in pascal seconds.|Volcanoes
+1967|Phyllite and schist have layered minerals.|Rock Cycle
+1968|They orbit twice for every three of Neptune.|Solar System
+1969|About 10, 11 and 17 hours.|Solar System
+1970|It runs south along northwest Africa.|Ocean Circulation
+1971|Nitric and sulfuric acid are the main ones.|Acid Rain & Air Pollution
+1972|This is dip.|Rock Cycle; Plate Tectonics
+1973|Juan de Fuca, African, then Eurasian.|Plate Tectonics
+1974|Hot stars make its gas glow.|Stellar Evolution; Galaxies & Cosmology
+1975|Without fuel falling in the center goes quiet.|Galaxies & Cosmology
+1976|It is a massive star heading for core collapse.|Stellar Evolution
+1977|Tails point away from the Sun and the comet is heading outward.|Solar System
+1978|Two distance circles cross at two points.|Earthquakes & Seismic Waves
+1979|Ridges spread and are offset by transforms.|Seafloor Spreading; Plate Tectonics
+1980|Arkose is rich in feldspar.|Rock Cycle
+1981|There are only five.|Solar System
+1982|The surface is about 5,800 kelvin.|Solar System
+1983|They only line up by chance.|Stellar Evolution
+1984|Competence is the biggest grain it can move.|River Systems & Hydrology
+1985|Water flashes to steam.|Volcanoes
+1986|This is the Zeeman effect.|Stellar Evolution
+1987|Higher boundaries have less pressure.|Atmosphere Layers
+1988|Nitrogen was the main gas.|Atmosphere Layers; Geologic Time Scale
+1989|Rising seas move the shoreline inland.|Rock Cycle
+1990|This is a brown dwarf.|Stellar Evolution
+1991|64 squared, then the cube root.|Solar System
+1992|Streams follow the joints.|River Systems & Hydrology
+1993|Histosols are organic soils.|Soil Formation & Types
+1994|Only very hot O stars ionize helium strongly.|Stellar Evolution
+1995|The cycle turns hydrogen into helium.|Stellar Evolution
+1996|It is very large compared with Earth.|Solar System; Moon Phases
+1997|This is a bajada.|Weathering & Erosion
+1998|Chert is silica.|Rock Cycle; Minerals
+1999|Repeated layers come from thrust faults.|Plate Tectonics
+2000|This is Hubble's law.|Galaxies & Cosmology
+2001|Red supergiants are cool and bright.|Stellar Evolution
+2002|Cold dry air picks up moisture from warmer water.|Weather Systems
+2003|Strike and dip are at right angles.|Rock Cycle
+2004|Not even light can escape.|Galaxies & Cosmology
+2005|Sulfur trioxide plus water.|Solar System; Acid Rain & Air Pollution
+2006|Iceland sits on a spreading ridge.|Seafloor Spreading
+2007|Carbon-14 is only good for thousands of years.|Geologic Time Scale
+2008|The corona shows during totality.|Moon Phases; Solar System
+2009|It grows brighter and cooler.|Stellar Evolution
+2010|Only Saturn is less dense than water.|Solar System
+2011|These are chondrules.|Solar System
+2012|These are aerosols.|Atmosphere Layers; Cloud Formation & Precipitation
+2013|A cliff shows as crowded lines, not a loop.|Remote Sensing & GPS
+2014|This is the Large Magellanic Cloud.|Galaxies & Cosmology
+2015|Apparent doubles are not bound.|Stellar Evolution
+2016|Quartz is trigonal.|Minerals
+2017|The Moon's core is small.|Earth's Magnetic Field; Solar System
+2018|This is the terminator.|Moon Phases
+2019|The first gas came from the solar nebula.|Nebular Hypothesis; Atmosphere Layers
+2020|Transform faults break the ridge into pieces.|Seafloor Spreading
+2021|Plants take up more each year than the ocean does.|Carbon Cycle
+2022|A burst of new species is a radiation.|Fossils & Paleontology
+2023|Outer layers peel off as pressure is released.|Weathering & Erosion
+2024|Sunlight pushes the dust.|Solar System
+2025|A nearly circular orbit is planet like.|Solar System
+2026|The heavier star is 2/3 AU from the center.|Stellar Evolution
+2027|Antarctica was part of Gondwana.|Plate Tectonics; Geologic Time Scale
+2028|This is the water table.|Groundwater
+2029|Sidereal time starts at the vernal equinox.|Solar System
+2030|It is about 70.|Galaxies & Cosmology
+2031|Peridotite is rich in olivine.|Rock Cycle
+2032|The Moho is the base of the crust.|Earth's Interior
+2033|This is the coma.|Solar System
+2034|Mercury, Mars, Earth, then Venus.|Solar System
+2035|Contact metamorphism is hot with low pressure.|Rock Cycle
+2036|Basalt usually erupts quietly.|Volcanoes
+2037|The weak force changes protons to neutrons.|Stellar Evolution
+2038|These old stars are common there.|Stellar Evolution; Galaxies & Cosmology
+2039|Methane sits trapped in icy cages.|Carbon Cycle; Climate Change Evidence
+2040|Older crust is colder and denser.|Plate Tectonics
+2041|Eruptions throw them out.|Volcanoes
+2042|Drumlins and cirques show which way ice moved.|Glaciers & Ice Ages
+2043|The Trojans share Jupiter's orbit.|Solar System
+2044|It has the most mass for its radius.|Stellar Evolution
+2045|Speed rises with depth, so paths bend back up.|Earthquakes & Seismic Waves; Earth's Interior
+2046|Gypsum holds water.|Minerals
+2047|This is magnification.|Remote Sensing & GPS
+2048|Energy goes with radius cubed and loss with radius squared.|Solar System
+2049|The bright clouds are methane ice.|Solar System
+2050|Chondrites were never melted into a core.|Solar System; Nebular Hypothesis
+2051|It is in the North Atlantic.|Ocean Circulation
+2052|Only saturated air would keep rising.|Weather Systems
+2053|At 10 parsecs both magnitudes match.|Stellar Evolution
+2054|The corona gets hotter outward.|Solar System
+2055|This is diagenesis.|Rock Cycle
+2056|A mineral can be one element or contain carbon.|Minerals
+2057|Both are broad shields over hot spots.|Volcanoes; Solar System
+2058|Mediterranean is a group C climate.|Biomes & Climate Zones
+2059|These are brown dwarfs.|Stellar Evolution
+2060|Jupiter's pull clears the gaps.|Solar System
+2061|This is the dew point.|Cloud Formation & Precipitation
+2062|The asthenosphere flows slowly instead of breaking.|Earth's Interior
+2063|Above this a white dwarf cannot hold up.|Stellar Evolution
+2064|It is the Virgo Supercluster.|Galaxies & Cosmology
+2065|It climbs fast on the short side with a long tail.|Stellar Evolution
+2066|Rising rock melts as pressure drops.|Seafloor Spreading; Volcanoes
+2067|Magma rises, erupts and then the roof falls.|Volcanoes
+2068|Sunlight breaks up methane.|Solar System
+2069|Most formed in the first few minutes.|Galaxies & Cosmology
+2070|This is the Great Unconformity.|Geologic Time Scale
+2071|Bouncing grains are part of the bed load.|River Systems & Hydrology
+2072|The two sets meet at about 90 degrees.|Minerals
+2073|Earthflow, lahar, then pyroclastic flow.|Mass Wasting; Volcanoes
+2074|Europa's ice is covered in lines.|Solar System
+2075|The distance units cancel.|Galaxies & Cosmology
+2076|This is a rip current.|Ocean Waves & Tsunamis
+2077|All three are true.|Rock Cycle
+2078|Three helium nuclei make carbon.|Stellar Evolution
+2079|Ceres, Pluto, then Eris.|Solar System
+2080|This is the helium flash.|Stellar Evolution
+2081|Stony asteroids reflect fairly well.|Solar System
+2082|Oxygen built up then.|Atmosphere Layers; Geologic Time Scale
+2083|The end Permian was the worst.|Geologic Time Scale; Fossils & Paleontology
+2084|Longer periods mean brighter stars.|Galaxies & Cosmology; Stellar Evolution
+2085|The bright photosphere normally drowns them out.|Solar System
+2086|These describe fracture.|Minerals
+2087|K stands for a leg through the outer core.|Earthquakes & Seismic Waves; Earth's Interior
+2088|The plate carries it away and it cools and sinks.|Volcanoes; Plate Tectonics
+2089|This is a microburst.|Weather Systems
+2090|A white dwarf blows apart.|Stellar Evolution
+2091|Precession moves all three against the stars.|Milankovitch Cycles; Solar System
+2092|These are geostrophic winds.|Coriolis Effect; Weather Systems
+2093|Amphibole is rich in iron and magnesium.|Minerals
+2094|Shock waves from the Caloris impact met there.|Solar System
+2095|Most composite volcanoes come from subduction.|Volcanoes; Solar System
+2096|21 cm is a radio wavelength.|Galaxies & Cosmology
+2097|Saturn has less helium and more methane.|Solar System
+2098|Anthracite is coal changed by heat and pressure.|Rock Cycle
+2099|Silurian, Triassic, then Paleogene.|Geologic Time Scale
+2100|This is the Lorentz force.|Earth's Magnetic Field
+2101|The two stars share one envelope.|Stellar Evolution
+2102|Early crystals take iron and magnesium, leaving silica.|Rock Cycle; Volcanoes
+2103|Scotia, African, then Pacific.|Plate Tectonics
+2104|Shifting lines reveal it.|Stellar Evolution
+2105|Ellipticals have little gas left.|Galaxies & Cosmology
+2106|Light splitting a molecule is photolysis.|Atmosphere Layers
+2107|A sinking slab makes quakes at all depths.|Plate Tectonics; Earthquakes & Seismic Waves
+2108|Removing the load lets slabs peel off.|Weathering & Erosion
+2109|Augite is a pyroxene with two cleavages.|Minerals
+2110|Helium burning builds up carbon.|Stellar Evolution
+2111|X-rays must graze the mirrors to reflect.|Remote Sensing & GPS
+2112|A piece inside a rock is older than the rock.|Geologic Time Scale
+2113|Blown sand stays low and cuts the base.|Weathering & Erosion
+2114|1 / 0.4.|Stellar Evolution
+2115|A proton takes in an electron.|Stellar Evolution; Solar System
+2116|It covers the largest span of radius.|Solar System
+2117|Planets outside Earth's orbit can.|Solar System
+2118|P, then S, then surface waves.|Earthquakes & Seismic Waves
+2119|The eastern tropical Pacific warms instead of cooling.|El Niño & La Niña
+2120|A backward orbit suggests capture.|Solar System
+2121|The Oort cloud is far beyond the others.|Solar System
+2122|Flowing lava carved them.|Volcanoes; Solar System
+2123|A million times the light adds 15 magnitudes.|Remote Sensing & GPS; Stellar Evolution
+2124|The Sun and Moon line up then.|Tides; Moon Phases
+2125|Gabbro, sheeted dikes, then pillows on top.|Seafloor Spreading
+2126|Deeper water rock lies over shallower rock.|Rock Cycle
+2127|It sits near 30 degrees.|Hadley Cells & Atmospheric Circulation
+2128|Lahars are mudflows of water and volcanic debris, not lava.|Volcanoes; Mass Wasting
+2129|About 100,000 years.|Milankovitch Cycles
+2130|Hotter stars give more ionizing light.|Stellar Evolution
+2131|Mergers push gas together.|Galaxies & Cosmology
+2132|Gravity slows its signals and stretches the light.|Galaxies & Cosmology
+2133|The source kept sidereal time.|Galaxies & Cosmology; Remote Sensing & GPS
+2134|It is too light to fuse ordinary hydrogen for long.|Stellar Evolution
+2135|More acidic deep water dissolves the shells.|Ocean Circulation; Carbon Cycle
+2136|Many-celled life and shells appeared much earlier than the first two statements say.|Fossils & Paleontology
+2137|Uneven squeezing lines up the minerals.|Rock Cycle
+2138|Ice sheets lower sea level and expose the coast.|Glaciers & Ice Ages
+2139|This is a tropical depression.|Weather Systems
+2140|This is laminar flow.|River Systems & Hydrology
+2141|It is toward Sagittarius.|Galaxies & Cosmology
+2142|These are pulsars.|Stellar Evolution
+2143|Burial alone supplies the heat and pressure.|Rock Cycle
+2144|This is hydrogen sulfide.|Volcanoes
+2145|The air holds only a tiny share.|Water Cycle
+2146|Mica splits into sheets.|Minerals
+2147|All three differ a lot.|Minerals
+2148|Many of them trap thousands of times more heat than CO2.|Climate Change Evidence
+2149|Methane absorbs red light.|Solar System
+2150|Radio waves reach the ground.|Remote Sensing & GPS
+2151|Mars is at about 1.5 AU.|Solar System
+2152|It goes with temperature to the fourth.|Stellar Evolution
+2153|This is a diurnal tide.|Tides
+2154|Iceland erupts basalt.|Volcanoes
+2155|This is galena.|Minerals
+2156|They grow along fronts.|Weather Systems
+2157|This is a caldera.|Volcanoes
+2158|Temperature rises fastest with depth in the crust.|Earth's Interior
+2159|Water absorbs red first.|Ocean Circulation
+2160|It is not at a plate boundary.|Plate Tectonics
+2161|The solar wind flows from the corona.|Solar System
+2162|It rises about noon and sets about midnight.|Moon Phases
+2163|The geotherm is the path of temperature with depth.|Earth's Interior; Volcanoes
+2164|Sunlight returns and drives the loss.|Ozone Layer
+2165|The Oort cloud is thought to hold a few Earth masses.|Solar System
+2166|Stars rarely hit, but gas clouds do.|Galaxies & Cosmology
+2167|They shine by shrinking.|Stellar Evolution
+2168|The least common multiple of the three periods.|Milankovitch Cycles
+2169|Three helium-4 make carbon-12.|Stellar Evolution
+2170|Half of the Moon is always lit.|Moon Phases
+2171|Water leaks down toward the water table.|Groundwater; River Systems & Hydrology
+2172|Deep quakes need a sinking slab.|Earthquakes & Seismic Waves; Plate Tectonics
+2173|Ptolemy built this model.|Solar System
+2174|The ion tail points away from the Sun.|Solar System
+2175|The coolest layer is just above the surface.|Solar System
+2176|2 to 1, then 3 to 2, then the 21 cm spin flip.|Galaxies & Cosmology
+2177|Winds off the cap carve the troughs.|Glaciers & Ice Ages; Solar System
+2178|Cold wet sediment, stable land, then thick mountain crust.|Earth's Interior
+2179|Potential energy is -2K.|Solar System
+2180|This happens in a white dwarf.|Stellar Evolution
+2181|It is bumpy and wider at the equator.|Remote Sensing & GPS; Isostasy
+2182|Runny basalt makes gentle slopes.|Volcanoes
+2183|This is the Zeeman effect.|Stellar Evolution
+2184|Type Ia blasts make much of the iron group.|Stellar Evolution
+2185|Tiny ripples are capillary waves.|Ocean Waves & Tsunamis
+2186|Core, then the Moon forming hit, then a lasting atmosphere.|Geologic Time Scale; Nebular Hypothesis
+2187|A monocline is a one sided fold.|Plate Tectonics
+2188|Jet airliner speed.|Ocean Waves & Tsunamis
+2189|This is permafrost.|Solar System
+2190|Andromeda lies next to it.|Galaxies & Cosmology
+2191|Evaporative cooling shows humidity.|Weather Systems
+2192|Cooling makes it denser.|Seafloor Spreading
+2193|The Leonids come in November.|Solar System
+2194|T Tauri, red giant, then white dwarf.|Stellar Evolution
+2195|Impacts make tektites.|Solar System; Rock Cycle
+2196|All three can come from living things.|Rock Cycle
+2197|The period tells the true brightness.|Galaxies & Cosmology; Stellar Evolution
+2198|1,000 / 25.|Solar System
+2199|Red dwarfs are by far the most common.|Stellar Evolution; Galaxies & Cosmology
+2200|Hydrogen becomes helium.|Stellar Evolution
+2201|Globular clusters are very old.|Galaxies & Cosmology
+2202|It freezes out into clouds deep down.|Solar System
+2203|Magnesium takes its place.|Rock Cycle; Minerals
+2204|Seafloor is young and is older off the east coast.|Plate Tectonics; Seafloor Spreading

@@ -397,3 +397,1850 @@
 396|Both side chains are oily hydrocarbons, so they bunch together away from water.|Protein Structure
 397|Plants need energy too. Their mitochondria burn some of the glucose right away.|Cellular Respiration; Photosynthesis
 398|In a wind tunnel a bird can fly for hours in one spot, so researchers can test it before and after.|Animal Behavior
+399|Phenotype is what you can see, while genotype is the set of genes behind it.|Mendelian Genetics
+400|Phagocytosis means cell eating.|Cell Membrane
+401|T cells and B cells run the adaptive immune response.|Immune System
+402|Bean plants are dicots, with two seed leaves.|Plant Structure & Reproduction
+403|Geraniums and roses are dicots, while wheat, garlic and bamboo are monocots.|Plant Structure & Reproduction
+404|Extra nitrogen dissolved under pressure forms bubbles if a diver rises too fast.|Respiratory System
+405|Taproots are typical of dicots, which have two seed leaves.|Plant Structure & Reproduction
+406|Sharing a class means sharing every group above it.|Domains & Classification
+407|The best studied bacterium is Escherichia coli.|Domains & Classification
+408|E. coli has no machinery for capturing light.|Domains & Classification
+409|Humans and apes branched from a shared ancestor.|Evolution & Natural Selection
+410|The order from broad to narrow is phylum, class, order, family, genus.|Domains & Classification
+411|Lachrymal glands make tears.|Sensory Systems
+412|Dandelion and milkweed seeds carry fluffy tufts that catch the wind.|Plant Reproduction
+413|The cloaca is the single exit for eggs and waste in birds.|Reproductive Strategies
+414|The zygomatic arch is the cheekbone.|Domains & Classification
+415|Africanized bees attack in far greater numbers and chase farther.|Animal Behavior
+416|Plant cell walls are mostly cellulose and other polysaccharides.|Carbohydrates
+417|The sublingual glands under the tongue make saliva.|Digestive System
+418|The calyx is made of sepals, which are usually green.|Plant Structure & Reproduction
+419|Measles and AIDS are viral, while tuberculosis and leprosy are bacterial.|Viruses
+420|Attenuation weakens a germ so it can train the immune system safely.|Immune System
+421|Passing the virus through many rabbits changed how it behaved, an early step toward weakening it.|Viruses
+422|Methanogens reduce carbon dioxide to methane.|Cellular Respiration
+423|Photo means light and autotroph means self feeder.|Photosynthesis
+424|Toxins build up in animals that eat many contaminated producers.|Ecological Relationships
+425|Meiosis halves chromosomes and alleles and shuffles genes by crossing over.|Meiosis
+426|Collenchyma cells are living, with uneven wall thickening.|Plant Structure & Reproduction
+427|Carbon monoxide takes the place of oxygen on hemoglobin.|Circulatory System
+428|A peptide bond joins an amino group to a carboxyl group.|Protein Structure
+429|Sodium rushes in and potassium flows out during an action potential.|Nervous System
+430|A polypeptide has an N end and a C end.|Protein Structure
+431|DNA polymerase builds new DNA strands.|DNA Structure
+432|Myoglobin stores oxygen in muscle.|Muscle Tissue
+433|Sheets and helices are secondary structure.|Protein Structure
+434|Diatoms are algae with shells of silica.|Protists
+435|Photosynthesis releases oxygen from water.|Photosynthesis
+436|Photosystem II uses light to split water, releasing oxygen.|Photosynthesis
+437|The tapetum acts as a mirror that helps with night vision.|Sensory Systems
+438|Sperm form in the seminiferous tubules.|Reproductive Strategies
+439|T cells mature in the thymus, mostly early in life.|Immune System
+440|A pollen grain is the male gametophyte.|Plant Reproduction
+441|Both carry sugar in phloem.|Plant Structure & Reproduction
+442|Myoglobin is a single chain, so it has no quaternary structure.|Protein Structure
+443|E. coli is a rod shaped, gram negative gut bacterium, and many strains can swim.|Domains & Classification
+444|The sea nettle is a jellyfish.|Domains & Classification
+445|IgE triggers mast cells to release histamine.|Immune System
+446|Complement proteins help tag and destroy microbes.|Immune System
+447|The sperm joins two polar nuclei to make triploid endosperm.|Plant Reproduction
+448|Pyruvate is converted in the mitochondrial matrix.|Cellular Respiration; Mitochondria
+449|The other products become polar bodies.|Meiosis
+450|Humans cannot make vitamin C, but dogs, cats and horses can.|Digestive System
+451|Apical meristems at the tips add height.|Plant Structure & Reproduction
+452|Two guard cells open and close each stoma.|Plant Structure & Reproduction
+453|Crossing over happens in prophase I.|Meiosis
+454|The follicle becomes a corpus luteum and then a scar called the corpus albicans.|Endocrine System
+455|Lampreys have no jaws.|Domains & Classification
+456|Meristems are where plants make new cells.|Plant Structure & Reproduction
+457|The middle lamella glues neighboring cells together.|Cell Organelles
+458|Blepharitis is eyelid inflammation.|Sensory Systems
+459|Sclerenchyma cells have thick secondary walls and die at maturity.|Plant Structure & Reproduction
+460|Ferns and mosses reproduce with spores, not seeds.|Plant Reproduction
+461|Capillary walls keep most proteins in the plasma.|Circulatory System
+462|The liver makes most complement proteins.|Immune System
+463|Hemoglobin is a protein, and proteins are held together by peptide bonds.|Protein Structure
+464|Pepsin is secreted into the stomach through ducts, so it is exocrine.|Digestive System
+465|The DNA backbone alternates phosphates with the sugar deoxyribose.|DNA Structure
+466|Genes close together on a chromosome tend to be inherited together.|Mendelian Genetics
+467|Carrageenan comes from red seaweed.|Carbohydrates
+468|Spindle fibers are microtubules made of tubulin.|Mitosis
+469|Toxoplasmosis is caused by a protist, while the rest are bacterial or viral.|Protists
+470|IgE drives allergic reactions.|Immune System
+471|Mature red blood cells have no mitochondria.|Mitochondria
+472|Trypsin is a protein digesting enzyme.|Digestive System; Enzymes
+473|In rheumatoid arthritis and lupus the immune system attacks the body.|Immune System
+474|Dry ice gives off carbon dioxide, which mosquitoes follow to hosts.|Animal Behavior
+475|IgG is the most abundant antibody in blood.|Immune System
+476|Acetaminophen eases pain and fever but barely reduces inflammation.|Signal Transduction
+477|Penicillin stops bacteria from building their cell walls.|Enzymes
+478|In Batesian mimicry a harmless species copies a harmful one.|Evolution & Natural Selection
+479|Camphor comes from the camphor tree, a member of the laurel family.|Plant Structure & Reproduction
+480|Monocytes leave the blood and become macrophages.|Immune System
+481|Melanocytes make pigment and erythrocytes are red blood cells.|Immune System
+482|Mitchell's chemiosmosis theory says an ion gradient powers ATP production.|ATP & Energy Currency
+483|All three use a proton gradient to make ATP.|ATP & Energy Currency
+484|Coelacanths do not walk on their fins.|Evolution & Natural Selection
+485|Beta-carotene is an orange pigment the body turns into vitamin A.|Photosynthesis
+486|They studied the bread mold Neurospora.|Central Dogma; Fungi
+487|Wheat endosperm is mostly starch.|Carbohydrates
+488|Glycogen branches use alpha 1,6 links, not beta links.|Carbohydrates
+489|Interphase runs G1, then S, then G2.|Cell Cycle & Cancer
+490|Cells usually leave the cycle from G1 into G0.|Cell Cycle & Cancer
+491|Cholesterol is the starting material for steroid hormones.|Lipids
+492|Mitochondrial ribosomes do not have 40S small subunits, which belong to the cytoplasm.|Cell Organelles
+493|Plasma is kept near pH 7.4, and its enzymes work best around there.|Enzymes
+494|RuBisCO grabs oxygen instead, which wastes energy.|Photosynthesis
+495|Albumin is the main protein pulling water into blood vessels.|Circulatory System; Osmosis & Diffusion
+496|Each strand has a 5 prime phosphate and a 3 prime hydroxyl.|DNA Structure
+497|Nitrosomonas gets energy by oxidizing ammonia.|Nitrogen Cycle; Domains & Classification
+498|FAD is made from riboflavin, vitamin B2.|Cellular Respiration
+499|DNA wraps around eight histones to form a nucleosome.|DNA Structure
+500|The nucleus, mitochondria and chloroplasts have double membranes, while lysosomes have one.|Cell Organelles
+501|The repressor is a protein that controls whether the genes are transcribed.|Gene Regulation
+502|Allosteric inhibitors bind elsewhere and change the enzyme's shape.|Enzymes
+503|The space flown bacteria caused disease more effectively.|Domains & Classification
+504|A substitution changes one codon, while insertions and deletions can shift the reading frame.|Central Dogma
+505|Several codons can stand for the same amino acid.|Central Dogma
+506|A layer of weak cells forms at the leaf base and the leaf breaks off there.|Plant Hormones
+507|Removing one base shifts every codon after it.|Central Dogma
+508|Visible light runs from violet near 380 to red near 740 nanometers.|Sensory Systems
+509|Amino acids attach to the 3 prime end of tRNA.|Central Dogma
+510|p53 halts the cell cycle or triggers cell death when DNA is damaged.|Cell Cycle & Cancer; Apoptosis
+511|The electron transport chain pumps protons from the matrix into the space between the membranes.|Mitochondria; Cellular Respiration
+512|Thyroid hormones and epinephrine are made from tyrosine.|Endocrine System
+513|DNA polymerase checks and removes wrongly paired bases as it copies.|DNA Structure
+514|Replication starts from an RNA primer, not a DNA one.|DNA Structure
+515|Isinglass is fish collagen that makes haze particles clump and settle.|Biotechnology Applications
+516|A t-test compares the averages of two groups.|Mendelian Genetics
+517|Blast cells are young cells with big nuclei and little cytoplasm.|Stem Cells
+518|RNA polymerase binds the promoter and transcribes the genes.|Gene Regulation
+519|Cyclic AMP was the first second messenger discovered.|Signal Transduction
+520|Cyclin dependent kinases drive the cell from one phase to the next.|Cell Cycle & Cancer
+521|Melamine forms crystals that damage the kidneys.|Excretory System
+522|Storage organs like corms are mostly parenchyma.|Plant Structure & Reproduction
+523|Sister chromatids separate, so the count doubles from 48 to 96.|Meiosis
+524|DNA absorbs ultraviolet light most strongly at 260 nanometers.|DNA Structure
+525|Plasmodesmata are tiny channels tens of nanometers wide.|Cell Organelles
+526|NADH hands its electrons to complex I.|Cellular Respiration
+527|Vmax stays the same, so only the slope and the horizontal intercept change.|Enzymes
+528|Calmodulin binds calcium and then switches other proteins on.|Signal Transduction
+529|Pair each base and read the other way, using U in place of T.|Central Dogma
+530|Osteoblasts build bone.|Stem Cells
+531|Osteoclasts break bone down.|Homeostasis
+532|Intrinsic factor from the stomach is needed to absorb vitamin B12.|Digestive System
+533|Auxin from the tip keeps side buds from growing.|Plant Hormones
+534|Cyclic AMP switches on kinases that act on many different targets.|Signal Transduction
+535|The spliceosome cuts introns out of pre-mRNA.|Central Dogma
+536|Leptin tells the hypothalamus how much fat is stored.|Endocrine System
+537|Its first double bond is three carbons from the omega end.|Lipids
+538|Babies rely on brown fat to make heat.|Thermoregulation
+539|Burning fuel with oxygen releases the heat.|Thermoregulation; Cellular Respiration
+540|Transposons are stretches of DNA that can move.|DNA Structure
+541|Transposons are found in all kinds of life.|DNA Structure
+542|Retrotransposons copy themselves through an RNA step.|Central Dogma
+543|The gene is transcribed, spliced, translated and then modified.|Central Dogma
+544|Removing a carboxyl group from histidine gives histamine.|Immune System
+545|An axon fires once it reaches about -55 millivolts.|Nervous System
+546|Lenticels are small openings in bark and fruit skin.|Plant Structure & Reproduction
+547|K strategists are large and face density dependent limits.|Reproductive Strategies; Ecological Relationships
+548|Coelacanths were thought extinct until one was caught in 1938.|Evolution & Natural Selection
+549|Rest and digest mode narrows the airways and pupils and makes saliva flow.|Nervous System
+550|A niche is about an organism's role and needs, not its map location.|Ecological Relationships
+551|Sea squirt larvae look like tadpoles but become fixed adults.|Domains & Classification
+552|Unrelated animals evolved the same shape for the same job.|Evolution & Natural Selection
+553|Kangaroo rats get by without drinking, so aquifer water does little for them.|Osmoregulation
+554|The radula is used for scraping food, not reproducing.|Domains & Classification
+555|Prostaglandins act on nearby cells.|Endocrine System
+556|Right whales and bowheads have smooth backs.|Domains & Classification
+557|Without a 3 prime hydroxyl no further nucleotide can be added.|Biotechnology & CRISPR
+558|Rhinos are odd-toed ungulates.|Domains & Classification
+559|White oak leaves alternate, while the others grow in pairs.|Plant Structure & Reproduction
+560|Sharks use these pores to detect weak electric fields.|Sensory Systems
+561|Tapeworms and flukes are flatworms.|Domains & Classification
+562|Photophores are the light producing organs.|Animal Behavior
+563|The tsetse fly, genus Glossina, spreads sleeping sickness.|Protists
+564|It lives at hydrothermal vents on the sea floor.|Domains & Classification
+565|A skunk is a carnivoran, while pikas, bats and guinea pigs fit the other three.|Domains & Classification
+566|Air sacs are mainly part of the breathing system.|Evolution & Natural Selection; Respiratory System
+567|The calcaneus is the heel bone.|Domains & Classification
+568|Muscles short of oxygen turn pyruvate into lactate.|Cellular Respiration
+569|Whales rely on their kidneys to remove salt.|Osmoregulation
+570|Intercalated disks are found only in heart muscle.|Muscle Tissue
+571|Manatees and dugongs eat only plants.|Domains & Classification
+572|The egrets benefit while the buffalo is unaffected.|Ecological Relationships
+573|Gas filled bladders are hard to keep up at great depth.|Domains & Classification
+574|Myoglobin stores oxygen and gives red muscle its color.|Muscle Tissue
+575|Palmitoylation can be added and removed.|Protein Structure; Lipids
+576|Diatoms build glassy shells of silica.|Protists
+577|Air goes from bronchus to bronchiole to alveolar duct to sac.|Respiratory System
+578|Trawls drag across the bottom and tear up habitat.|Ecological Relationships
+579|The bristles help funnel insects toward the mouth.|Animal Behavior
+580|Demersal means living on or near the bottom.|Domains & Classification
+581|Flowers and hummingbirds have shaped each other over time.|Evolution & Natural Selection
+582|Octopuses and squid have large, complex brains.|Nervous System
+583|Much Arctic sea ice lasts year round, while most Antarctic ice melts each summer.|Ecological Relationships
+584|A male with one color blind allele on his X is color blind.|Mendelian Genetics
+585|Radiolarians depend on algae living inside them for photosynthesis.|Protists
+586|No anthers means no pollen from the flower itself.|Plant Reproduction
+587|Plant meiosis makes spores, which grow into gametophytes.|Plant Reproduction
+588|Ectotherms warm up by using outside heat.|Thermoregulation
+589|A eukaryote swallowed a green alga and kept it, adding extra membranes.|Evolution & Natural Selection; Cell Organelles
+590|GC content is usually found from sequence, melting point or density.|DNA Structure
+591|With plenty of food and space, yeast multiply exponentially.|Ecological Relationships
+592|Moving by shifting cytoplasm is how amoebas crawl.|Protists
+593|A heterozygous brown female crossed with a white male gives half brown offspring of each sex.|Mendelian Genetics
+594|Animals that live in packs are found bunched together.|Ecological Relationships
+595|The alula keeps air flowing smoothly over the wing at slow speeds.|Evolution & Natural Selection
+596|At carrying capacity, more crowding means fewer births per bird.|Ecological Relationships
+597|If B spreads downward once A is gone, then A was keeping it out.|Ecological Relationships
+598|Scorpionfish blend into their surroundings.|Animal Behavior
+599|Humpbacks blow rings of bubbles to corral fish.|Animal Behavior
+600|Medicine and sanitation cut deaths well before families start having fewer children.|Ecological Relationships
+601|Helping full siblings survive passes on genes the helper shares with them.|Animal Behavior; Evolution & Natural Selection
+602|The liver turns ammonia into urea, which the kidneys remove.|Excretory System
+603|Longer legs and shorter wing bones suggest a bird that walked more and flew less.|Evolution & Natural Selection
+604|Homoplasies are similar traits that evolved separately.|Evolution & Natural Selection
+605|Carbon monoxide clings to hemoglobin far more tightly than oxygen.|Circulatory System; Respiratory System
+606|Diatoms are diploid with only their gametes haploid, so there is no alternation.|Protists; Plant Reproduction
+607|Thin flippers in cold water lose heat fast, so they need it conserved.|Thermoregulation
+608|The melon is a fatty organ that focuses echolocation clicks.|Sensory Systems
+609|Broca's area controls producing speech.|Nervous System
+610|AST and ALT leak into the blood when liver cells are damaged.|Enzymes
+611|Lactase is made by the small intestine, not the pancreas.|Digestive System
+612|Sponges have no symmetry or true tissues.|Domains & Classification
+613|The corpus allatum makes juvenile hormone.|Endocrine System
+614|The radula is a ribbon of tiny teeth.|Domains & Classification
+615|Alveoli and arteries are lined with flat cells, not cube shaped ones.|Endocrine System; Excretory System
+616|Snakes flick their tongues to carry scents to this organ.|Sensory Systems
+617|Lysine and arginine have basic side chains that stay positive.|Protein Structure; Acids & Bases
+618|Birds and crocodilians both grind food in a gizzard.|Digestive System
+619|DNA ligase joins the ends of DNA strands.|DNA Structure
+620|A salp is a tunicate, which belongs with the chordates.|Domains & Classification
+621|Hematoxylin stains nuclei blue, and eosin stains the rest pink.|Cell Organelles
+622|The rosy boa is native to the American Southwest.|Ecological Relationships
+623|Bigger, denser parts settle first: cell, nucleus, mitochondrion, then ER.|Cell Organelles
+624|Land snails mainly excrete uric acid to save water.|Excretory System
+625|Young flukes develop inside snails.|Ecological Relationships
+626|Mangrove seeds sprout while still attached to the parent tree.|Plant Reproduction
+627|Erythroblasts and normoblasts are stages of red cell development.|Stem Cells; Circulatory System
+628|Monocytes leave the blood and mature in tissues.|Immune System
+629|Beriberi comes from lack of thiamine, vitamin B1.|Digestive System
+630|The top, pigmented half of the embryo forms ectoderm.|Stem Cells
+631|Oxidizing sulfur or ammonia uses oxygen.|Nitrogen Cycle
+632|Parietal cells secrete stomach acid.|Digestive System
+633|Adult males rarely feed long enough to pass on Lyme disease.|Domains & Classification
+634|A change in the genes within one population is microevolution.|Evolution & Natural Selection
+635|Tardigrades have eight clawed legs and live in damp moss.|Domains & Classification
+636|Long loops of Henle let desert animals save water.|Excretory System; Osmoregulation
+637|Genes close together on a chromosome are inherited together.|Mendelian Genetics
+638|Energy from the electrons pumps protons, building a gradient.|Photosynthesis; Cellular Respiration
+639|Pelicans flutter their throat pouch to cool off.|Thermoregulation
+640|Coelenterazine gives off light when oxidized.|Animal Behavior
+641|Saturated fats pack tightly and stay solid at higher temperatures.|Lipids
+642|The nucleolus makes ribosomal RNA.|Cell Organelles
+643|These are all kinds of honey bees.|Animal Behavior; Domains & Classification
+644|At the compensation depth, photosynthesis just covers respiration.|Photosynthesis
+645|The vaquita lives only in the northern Gulf of California.|Domains & Classification
+646|As the island sinks, the reef keeps growing upward and ends as a ring.|Ecological Relationships
+647|Halibut live in cold water, away from the toxic reef algae.|Ecological Relationships
+648|PCBs build up most in the top of the food chain.|Ecological Relationships
+649|The H zone narrows as thin filaments slide inward.|Muscle Tissue
+650|Three genes are heterozygous, giving 2 x 2 x 2 types.|Mendelian Genetics
+651|The brachial and axillary arteries supply the arm, while the others are in the leg and foot.|Circulatory System
+652|Blood worms tolerate the dark, low oxygen bottom water.|Ecological Relationships
+653|The lamina propria is the connective tissue under the epithelium, where the capillaries run.|Digestive System
+654|Telomerase adds DNA to chromosome ends.|Cell Cycle & Cancer; DNA Structure
+655|If the chromosome pair fails to separate in anaphase I, gametes get an extra copy.|Meiosis
+656|These are all parts of a feather.|Domains & Classification
+657|Squalene is lighter than water and helps sharks float.|Lipids
+658|Auxin holds leaves on, while ethylene makes them drop.|Plant Hormones
+659|The numbers list incisors, canines, premolars and molars.|Digestive System
+660|Long necks and small heads mark sauropods.|Fossils & Paleontology
+661|Cyclins rise and fall through the cycle and switch CDKs on.|Cell Cycle & Cancer
+662|The hoopoe is a bird, while the others are mammals.|Domains & Classification
+663|Leucine zippers belong to proteins that bind DNA, not to the chromosome.|Gene Regulation
+664|Zooxanthellae are algae that live inside coral.|Protists; Ecological Relationships
+665|Planktotrophic larvae feed on plankton instead of relying on yolk.|Reproductive Strategies
+666|The pulmonary vein carries freshly oxygenated blood from the lungs.|Circulatory System
+667|Valine replaces glutamate at position 6.|Protein Structure; Central Dogma
+668|A polar body does not develop into a baby.|Meiosis
+669|The rhomboid and trapezius both attach to the shoulder blade.|Muscle Tissue
+670|The nene is the state bird of Hawaii.|Domains & Classification
+671|PEP carboxylase makes the four carbon compound.|Photosynthesis; Enzymes
+672|Mergansers have saw edged bills for gripping fish.|Domains & Classification
+673|The Yangtze river dolphin, or baiji, is considered functionally extinct.|Ecological Relationships
+674|Sclerenchyma cells die and leave thick walls behind for support.|Plant Structure & Reproduction; Apoptosis
+675|Calcium is stored in the ER and released as a signal.|Signal Transduction
+676|The temporal lobe handles face recognition.|Nervous System
+677|The activated receptor is what the G protein couples with first.|Signal Transduction
+678|Brassinosteroids promote elongation and vascular development.|Plant Hormones
+679|Scipionyx was preserved with traces of its organs.|Fossils & Paleontology
+680|Ribosomes stud its surface.|Cell Organelles
+681|The atrioventricular valves close to stop backflow.|Circulatory System
+682|Homologous chromosomes swap pieces only in meiosis.|Meiosis; Mitosis
+683|The duodenum receives pancreatic juice and bile.|Digestive System
+684|The temporal bone is on the side of the skull.|Homeostasis
+685|The knee joins the thigh and lower leg bones.|Muscle Tissue
+686|The central vacuole fills most of a mature plant cell.|Cell Organelles
+687|The Golgi apparatus processes and ships proteins.|Cell Organelles
+688|Homozygous means two identical alleles.|Mendelian Genetics
+689|There are jugular veins but no jugular artery.|Circulatory System
+690|Most animal viruses are around 100 nanometers across.|Viruses
+691|Artery walls contain smooth muscle.|Muscle Tissue; Circulatory System
+692|Bivalves have two shells, while a snail has one.|Domains & Classification
+693|Both come from the same ancestral limb bones.|Evolution & Natural Selection
+694|Sarcomeres are the repeating units of muscle fibers.|Muscle Tissue
+695|The lambdoid suture joins bones at the back of the skull.|Domains & Classification
+696|The esophagus is digestive and the cervix is reproductive.|Respiratory System
+697|He saw little compartments in thin slices of cork.|Cell Organelles
+698|Adult echinoderms, including sea urchins, have radial symmetry.|Domains & Classification
+699|Birds lay eggs through the cloaca.|Reproductive Strategies
+700|Nematodes are roundworms, a phylum of their own.|Domains & Classification
+701|Mosquitoes are true flies, order Diptera.|Domains & Classification
+702|Vitamin C, not vitamin A, helps iron absorption.|Digestive System
+703|The pollen tube delivers sperm to the ovule.|Plant Reproduction
+704|Photosynthesis splits water and releases oxygen.|Photosynthesis
+705|Brucella often spreads through raw milk.|Immune System
+706|Spiracles lead into the insect's air tubes.|Respiratory System
+707|Higher plant cells lack centrioles and flagella, and use vacuoles instead of typical lysosomes.|Cell Organelles
+708|Radiata have just ectoderm and endoderm.|Domains & Classification
+709|Tunicates are chordates and rotifers are their own phylum.|Domains & Classification
+710|The disks are made of tough fibrocartilage.|Homeostasis
+711|Blood and fat are connective tissue, while muscle and nerve are separate types.|Domains & Classification
+712|A typical large amoeba is a few hundred micrometers across.|Protists
+713|Albumin helps control where water goes.|Osmoregulation; Circulatory System
+714|Some RNA molecules, called ribozymes, also act as enzymes.|Enzymes
+715|B cells become plasma cells that release antibodies.|Immune System
+716|Calcium lets myosin grab actin.|Muscle Tissue
+717|Attacking your own cells is autoimmunity.|Immune System
+718|Plaque builds up and hardens artery walls.|Circulatory System
+719|The peduncle is the stalk holding a flower cluster.|Plant Structure & Reproduction
+720|Sodium flows in and potassium flows out.|Nervous System
+721|McClintock studied color patterns in maize.|Mendelian Genetics
+722|This pair is not a recognized process in the way the others are.|Gene Regulation
+723|C. difficile can take over the gut after antibiotics kill other bacteria.|Digestive System; Immune System
+724|The oxygen comes from splitting water.|Photosynthesis
+725|It is written NAD+.|Cellular Respiration
+726|The CDC reported genetic and body system links for chronic fatigue syndrome.|Immune System
+727|Mumps is caused by a virus.|Viruses
+728|In transduction a virus carries bacterial DNA to a new cell.|Viruses; Gene Regulation
+729|Ticks live on the outside of the body, while the others live inside.|Domains & Classification
+730|This claim about dopamine is not supported.|Nervous System
+731|The waxy cuticle slows water loss.|Plant Structure & Reproduction
+732|Corms are swollen stems, not leaves.|Plant Structure & Reproduction
+733|Lignin stiffens woody cell walls.|Plant Structure & Reproduction
+734|Amylase is an enzyme, not a carbohydrate.|Carbohydrates
+735|The hypothalamus sends releasing hormones to the pituitary.|Endocrine System
+736|The biceps femoris attaches below the knee on the outer side.|Muscle Tissue
+737|A niche describes how a species fits its conditions.|Ecological Relationships
+738|A fungus and a photosynthetic partner live together.|Ecological Relationships; Fungi
+739|Many protostomes, such as earthworms, have a true coelom.|Domains & Classification
+740|Raspberries and pineapples form from many ovaries.|Plant Reproduction
+741|The guinea worm is slowly wound out on a stick.|Domains & Classification
+742|Shingles, rubella and yellow fever are viral.|Viruses; Immune System
+743|Hardy-Weinberg assumes a large, randomly mating population with no selection.|Hardy-Weinberg Principle
+744|All three can be broken down into pyruvate or acetyl Co-A.|Cellular Respiration
+745|Clostridium tetani causes tetanus.|Immune System; Nervous System
+746|Vitamin B3 is niacin.|Cellular Respiration
+747|Scorpion pincers are enlarged pedipalps.|Domains & Classification
+748|Squid and nautiluses are cephalopods.|Domains & Classification
+749|Mosses lack true vascular tissue.|Plant Structure & Reproduction
+750|The offspring are 1 RR, 2 Rr and 1 rr.|Mendelian Genetics
+751|Dopamine making neurons die in Parkinson's disease.|Nervous System
+752|Dopamine cannot get from the blood into the brain, so L-dopa is used.|Nervous System
+753|NADPH is made in the stroma using hydrogen ions found there.|Photosynthesis
+754|Pyruvate enters the mitochondrion to be converted.|Cellular Respiration; Mitochondria
+755|Non-nucleated heat lovers are mostly archaea.|Domains & Classification
+756|RuBisCO fixes carbon dioxide in the Calvin cycle.|Photosynthesis
+757|Epithelial tissue covers and lines surfaces.|Homeostasis
+758|A virus is smallest, then a mitochondrion, a red cell and a macrophage.|Cell Organelles
+759|The classic textbook maximum is about 36 to 38 ATP.|Cellular Respiration; ATP & Energy Currency
+760|The electron transport chain uses oxidative phosphorylation instead.|Cellular Respiration
+761|Ascaris eggs spread through contaminated soil.|Digestive System
+762|In shock, blood pressure is too low to supply the organs.|Circulatory System
+763|Breeding is mainly timed to food supply.|Animal Behavior
+764|Populations become new species when they stop interbreeding.|Evolution & Natural Selection
+765|Immunity takes days to weeks to build.|Immune System
+766|ATP is instant, then glucose, glycogen and finally fat.|ATP & Energy Currency
+767|Oxygen takes the electrons and forms water.|Cellular Respiration
+768|Animal membranes have cholesterol, and cellulose is in the wall, not the membrane.|Cell Membrane
+769|AUG codes for methionine and starts translation.|Central Dogma
+770|Proteins contain sulfur and DNA contains phosphorus.|DNA Structure
+771|Viruses can use single or double stranded DNA or RNA.|Viruses
+772|Retroviruses first copy their RNA into DNA.|Viruses
+773|The product turns down the signal that made it.|Endocrine System; Homeostasis
+774|About two thirds of filtered water is taken back in the proximal tubule.|Excretory System
+775|Orchids use trees for support without taking food from them.|Ecological Relationships
+776|Deuterostome means the mouth forms second.|Domains & Classification
+777|These histones form the core that DNA wraps around.|DNA Structure
+778|The corpus luteum makes progesterone to support pregnancy.|Endocrine System
+779|All of these send signals to the hypothalamus.|Homeostasis; Nervous System
+780|Heavy oxygen showed that the released oxygen comes from water.|Photosynthesis
+781|Mitosis makes identical copies, so it adds no new combinations.|Meiosis
+782|Too much zinc blocks copper absorption.|Digestive System
+783|Viruses that infect bacteria injected their DNA.|DNA Structure; Viruses
+784|Basidia make basidiospores.|Fungi
+785|A confocal microscope takes clear optical slices with lasers.|Biotechnology Applications
+786|Citrus greening is spread by the Asian citrus psyllid.|Ecological Relationships
+787|Plasmids are common carriers for new genes.|Biotechnology & CRISPR
+788|Homeobox genes lay out the body plan.|Gene Regulation
+789|Burst red cells release hemoglobin that darkens the urine.|Excretory System; Circulatory System
+790|T cells and plasma cells are all lymphocytes.|Immune System
+791|Heterochromatin is tightly packed and mostly silent.|DNA Structure
+792|Acetyl groups loosen histones' grip on DNA.|Gene Regulation
+793|SDS gives proteins a similar charge per length, so size decides.|Biotechnology Applications
+794|AZT blocks the enzyme that copies viral RNA into DNA.|Viruses
+795|Erythropoietin comes mainly from the kidneys and corticotropin from the pituitary.|Endocrine System; Digestive System
+796|Protons piled up on one side power ATP synthase.|Cellular Respiration; ATP & Energy Currency
+797|The first carbon dioxide leaves when pyruvate becomes acetyl Co-A.|Cellular Respiration
+798|C4 plants evolved from C3 plants.|Photosynthesis; Evolution & Natural Selection
+799|Low iron means fewer, smaller red cells and more transferrin to carry iron.|Circulatory System
+800|Of the 64 codons, 3 are stop signals.|Central Dogma
+801|The anterior pituitary releases corticotropin.|Endocrine System
+802|The classic values are 3 ATP per NADH and 2 per FADH2.|Cellular Respiration; ATP & Energy Currency
+803|Paired homologs swap pieces between non-sister chromatids.|Meiosis
+804|Each cell has one set of chromosomes, each still made of two chromatids.|Meiosis
+805|Chloroplasts divide on their own schedule, somewhat apart from cell division.|Cell Organelles
+806|Meristems are at the growing tips of shoots and roots.|Plant Structure & Reproduction
+807|Without SRY the embryo does not develop testes.|Gene Regulation; Endocrine System
+808|Ribozymes are RNA molecules that can cut RNA.|Enzymes; Central Dogma
+809|Nisin grabs a wall building molecule and punches holes in the membrane.|Cell Membrane
+810|Bases are copied during S phase.|Cell Cycle & Cancer
+811|3/16 show one recessive trait and 3/16 show the other.|Mendelian Genetics
+812|Without enough aldosterone the kidneys lose sodium.|Endocrine System; Excretory System
+813|If the adrenals respond to injected hormone, the problem is in the pituitary.|Endocrine System
+814|Bilharzia is schistosomiasis, caused by blood flukes from water snails.|Immune System; Circulatory System
+815|Losing organelles leaves more room for hemoglobin.|Circulatory System
+816|Allolactose binds the repressor so it lets go of the operator.|Gene Regulation
+817|Plenty of ATP tells the cell to slow glycolysis.|Enzymes; Cellular Respiration
+818|80 milliliters x 60 beats is 4,800 milliliters per minute.|Circulatory System
+819|A tetrad is two homologous chromosomes with two chromatids each.|Meiosis
+820|Fatty acids are chopped into two carbon acetyl CoA units.|Lipids; Cellular Respiration
+821|Many genes adding together give a smooth range of traits.|Mendelian Genetics
+822|Gene pieces are cut and joined in many combinations.|Immune System; Gene Regulation
+823|They separated heavy and light DNA by density.|DNA Structure; Biotechnology Applications
+824|In an oily liquid the water loving heads hide inside.|Lipids; Cell Membrane
+825|Actin filaments drive cell crawling and contacts.|Immune System; Cell Organelles
+826|Micro RNAs do not code for proteins.|Gene Regulation
+827|Birds and bird products spread the virus more than infected people do.|Viruses
+828|Luteinizing hormone tells the testes to make testosterone.|Endocrine System
+829|C4 and CAM plants save water and limit photorespiration.|Photosynthesis
+830|Thick filaments are made of myosin.|Muscle Tissue
+831|Troponin C binds calcium and shifts tropomyosin.|Muscle Tissue
+832|Cyclins and their kinases control the G1 to S step.|Cell Cycle & Cancer
+833|Membrane proteins drift sideways, so the colors mix.|Cell Membrane
+834|Auxin is made mainly in young shoot tips and does much more than elongation.|Plant Hormones
+835|The repressor binds the operator and blocks transcription.|Gene Regulation
+836|Tryptophan switches its repressor on, while allolactose switches the lac repressor off.|Gene Regulation
+837|Lichens can dry out for long periods and recover.|Fungi; Ecological Relationships
+838|2,4-D is a synthetic auxin that makes weeds grow themselves to death.|Plant Hormones
+839|Oxygen competes with carbon dioxide for Rubisco.|Photosynthesis
+840|Agave is a CAM plant and corn is a C4 plant.|Photosynthesis
+841|HIV-1 jumped to people from chimpanzees.|Viruses; Evolution & Natural Selection
+842|FSH and LH drive sperm production.|Endocrine System
+843|Pair each base: A with T, U with A, G with C and C with G.|Central Dogma; Viruses
+844|Hair cells turn vibrations into nerve signals.|Sensory Systems
+845|Chemicals carry the signal across the gap.|Nervous System
+846|The gene pool is all the alleles in a population.|Population Genetics
+847|A white pup means each parent carried a b allele.|Mendelian Genetics
+848|Diffusion moves particles down their gradient for free.|Osmosis & Diffusion
+849|Charged ions need proteins to cross the membrane.|Cell Membrane
+850|The animal acts as the carrier, or vector.|Plant Reproduction
+851|The Calvin cycle turns carbon dioxide into sugar.|Photosynthesis
+852|The crystals work like tiny compass needles.|Domains & Classification
+853|Carrying capacity is what the environment can keep supporting.|Ecological Relationships
+854|Toxins concentrate at each step up, so top consumers are hit hardest.|Ecological Relationships
+855|One passes electrons through a specimen and one scans its surface.|Biotechnology Applications
+856|Both alleles show fully in codominance.|Mendelian Genetics
+857|A chromosome is DNA wound with proteins.|DNA Structure
+858|A gene's address on a chromosome is its locus.|Mendelian Genetics
+859|Hooke named cells in 1665.|Cell Organelles
+860|He looked at thin slices of cork.|Cell Organelles
+861|Behavior you are born knowing is instinct.|Animal Behavior
+862|The waggle dance is read through movement.|Animal Behavior
+863|This fast automatic pull is a reflex.|Nervous System
+864|Interneurons in the spinal cord link sensory and motor neurons.|Nervous System
+865|Energy stored in bonds is chemical energy.|ATP & Energy Currency
+866|Breaking off a phosphate releases energy the cell can use.|ATP & Energy Currency
+867|A gene codes for a product such as a protein.|Central Dogma
+868|Fertilization joins egg and sperm.|Reproductive Strategies
+869|Cones make pollen and hold seeds.|Plant Reproduction
+870|Monocots have one seed leaf and parallel veins.|Plant Structure & Reproduction
+871|Imprinting happens in a short window early in life.|Animal Behavior
+872|The pigeon learns from the reward its own action brings.|Animal Behavior
+873|Birds descend from dinosaurs.|Evolution & Natural Selection
+874|The aorta carries blood from the heart to the body.|Circulatory System
+875|A prion is a misfolded protein that spreads its shape.|Protein Structure; Nervous System
+876|Prions are misshapen forms of a normal protein.|Protein Structure
+877|Meiosis takes place in the ovaries and testes.|Meiosis
+878|Homothallic fungi can mate with themselves.|Fungi
+879|A mosquito must eat other living things.|Ecological Relationships
+880|Sulfur bacteria use hydrogen sulfide.|Photosynthesis
+881|Populations split by geography became separate species.|Evolution & Natural Selection
+882|The law protects species, not these hybrids.|Ecological Relationships; Evolution & Natural Selection
+883|With no forces acting, the frequencies stay the same.|Hardy-Weinberg Principle
+884|Transposons often carry resistance genes.|Gene Regulation
+885|Most food energy is burned or lost as heat before the next level.|Ecological Relationships
+886|Seamount fish grow slowly, so fishing there is hard to sustain.|Ecological Relationships
+887|The bell alone now triggers the response.|Animal Behavior
+888|Habituation is learning to ignore a harmless signal.|Animal Behavior
+889|Insect wings have no bones and evolved separately.|Evolution & Natural Selection
+890|Unrelated animals evolved blood feeding separately.|Evolution & Natural Selection
+891|Pollen sticks to bees while they gather food.|Animal Behavior; Plant Reproduction
+892|Plants that depend on honey bees would lose their pollinator.|Ecological Relationships
+893|Foraging is inborn behavior.|Animal Behavior
+894|Water leaves a cell in a hypertonic solution.|Osmosis & Diffusion
+895|Fertilization combines genes from two gametes.|Reproductive Strategies
+896|Only mutations in gametes or their precursors can be passed on.|Mendelian Genetics
+897|The radial nerve serves the thumb side of the back of the hand.|Nervous System
+898|Calcium binds troponin, not tropomyosin.|Muscle Tissue
+899|Each beak shape suits a different food.|Evolution & Natural Selection
+900|Speciation without geographic separation is sympatric.|Evolution & Natural Selection
+901|Retroviruses copy their RNA into DNA and insert it into the host.|Viruses
+902|Reverse transcriptase does not check its mistakes.|Viruses
+903|Remember the order with PMAT.|Mitosis
+904|36 chromosomes, each with two chromatids, gives 72 DNA molecules.|Meiosis
+905|Ectotherms take on heat from their surroundings.|Thermoregulation
+906|The independent variable is what the experimenter changes.|Biotechnology Applications
+907|Homologous structures share a basic plan from a common ancestor.|Evolution & Natural Selection
+908|Both are leftovers with little of their original use.|Evolution & Natural Selection
+909|The Golgi is a stack of flat sacs that ships proteins.|Cell Organelles
+910|Leucoplasts, such as amyloplasts, store starch.|Cell Organelles; Carbohydrates
+911|Both are vertebrates, which belong to Chordata.|Domains & Classification
+912|A cross within one species is intraspecific.|Mendelian Genetics; Evolution & Natural Selection
+913|All three are proteins dissolved in blood plasma.|Circulatory System
+914|Two is optic, three oculomotor, seven facial and ten vagus.|Nervous System
+915|Traits you can see make up the phenotype.|Mendelian Genetics
+916|A mutation's effect depends on where it is and the environment.|Evolution & Natural Selection
+917|Dinosaurs died out at the end of the Mesozoic.|Fossils & Paleontology
+918|Humans are very recent on the scale of life's history.|Fossils & Paleontology; Evolution & Natural Selection
+919|Sepals, petals, stamens and carpels are modified leaves.|Plant Structure & Reproduction
+920|Long undisturbed ground develops clear soil layers.|Ecological Succession
+921|Osteocytes are the mature cells buried in bone.|Homeostasis
+922|Collecting ducts are mainly known for running through the medulla.|Excretory System
+923|Accutane is a drug given directly, not a toxin building up in the environment.|Ecological Relationships
+924|Too many deer means less food and more deaths.|Ecological Relationships
+925|IgG is absorbed through the newborn gut into the blood, while IgA mostly stays in the gut.|Immune System
+926|Colostrum carries growth factors that help the gut mature.|Digestive System
+927|Different mutations gave the same trait in separate groups.|Evolution & Natural Selection
+928|Related groups becoming different is divergent evolution.|Evolution & Natural Selection
+929|Moving genes between species is genetic engineering.|Biotechnology & CRISPR
+930|Gene mapping finds where a gene sits on a chromosome.|Mendelian Genetics
+931|Dragonfly nymphs keep their gills inside the rear end.|Domains & Classification
+932|Ecdysone triggers molting.|Endocrine System
+933|Rapid signals fuse twitches into one steady contraction.|Muscle Tissue; Nervous System
+934|Filaments build sarcomeres, which build myofibrils, fibers and muscle.|Muscle Tissue
+935|One in four children gets two recessive alleles.|Mendelian Genetics
+936|After meiosis I each cell has 8 chromosomes with two chromatids each.|Meiosis
+937|Inheritance of acquired traits was Lamarck's idea.|Evolution & Natural Selection
+938|Frogs, sharks and humans are deuterostomes.|Domains & Classification
+939|Monoecious plants carry both male and female parts.|Plant Reproduction
+940|In protogyny the female part matures first.|Plant Reproduction
+941|Punctuated equilibrium has long calm periods broken by bursts of change.|Evolution & Natural Selection
+942|Selection favors useful traits and drift changes frequencies by chance.|Evolution & Natural Selection; Population Genetics
+943|T is for thymus.|Immune System
+944|Monocytes mature into macrophages that eat debris and germs.|Immune System
+945|Organisms that reshape their habitat are ecosystem engineers.|Ecological Relationships
+946|Slow breeding turtles cannot replace losses quickly.|Ecological Relationships
+947|Humans have about 20,000 protein coding genes.|Central Dogma
+948|The signal goes SA node, AV node, bundle of His, branches, Purkinje fibers.|Circulatory System
+949|The fungus kills bats, which would not help cave animals increase.|Fungi; Ecological Relationships
+950|Rhizomorphs are root like cords of hyphae.|Fungi
+951|Actin filaments and microtubules are the main parts usually named.|Cell Organelles
+952|Fruit flies have roughly 14,000 protein coding genes.|Central Dogma
+953|T cells belong to adaptive immunity.|Immune System
+954|Antibodies such as IgE belong to adaptive immunity.|Immune System
+955|Thyroid hormone turns tadpoles into frogs.|Endocrine System
+956|It makes 4 ATP but spends 2.|Cellular Respiration; ATP & Energy Currency
+957|Caecilians are legless amphibians.|Domains & Classification
+958|Auxin moves to one side and causes uneven growth.|Plant Hormones
+959|These are the salivary glands.|Digestive System
+960|A lava flow leaves bare rock, which leads to primary succession.|Ecological Succession
+961|Water molds have cellulose walls, unlike true fungi.|Fungi; Protists
+962|Land plants with embryos include mosses, ferns and gymnosperms.|Domains & Classification
+963|More calcium means stronger beats, and digoxin also slows the rate.|Circulatory System
+964|Lateral roots start in the pericycle.|Plant Structure & Reproduction
+965|Insects commonly host bacteria and fungi as symbionts.|Ecological Relationships
+966|Hymenoptera includes bees, wasps and ants.|Domains & Classification
+967|Hemoglobin is made in developing red blood cells.|Digestive System
+968|Bile holds water, cholesterol and bilirubin, but no amylase.|Digestive System
+969|Parenchyma cells lie under the epidermis.|Plant Structure & Reproduction
+970|Metal ions that help enzymes work are cofactors.|Enzymes
+971|An aldose is a sugar with an aldehyde group.|Carbohydrates
+972|Heat makes membranes too fluid and cold makes them stiff.|Cell Membrane
+973|The somatic system controls voluntary muscles.|Nervous System
+974|Leaf shedding is abscission.|Plant Hormones
+975|African elephants kept far more genetic variety than the others.|Population Genetics
+976|MRSA is methicillin resistant Staphylococcus aureus.|Evolution & Natural Selection
+977|The fly homes in on the cricket's song.|Animal Behavior
+978|Abscisic acid makes stomata close.|Plant Hormones
+979|Arthropod means jointed foot.|Domains & Classification
+980|Hog peanut is a twining native bean relative.|Domains & Classification
+981|The epiglottis covers the airway when you swallow.|Digestive System; Respiratory System
+982|Warmth, acid and low oxygen favor unloading, so cold does not.|Circulatory System
+983|The TATA box is used in transcription, not translation.|Central Dogma
+984|Prokaryotes do not splice their RNA this way.|Central Dogma
+985|Kwashiorkor comes from severe lack of protein.|Digestive System
+986|Plasmodium causes malaria, while dengue is viral.|Immune System
+987|Bright warning colors say do not eat me.|Animal Behavior
+988|Myoglobin holds oxygen more tightly than hemoglobin.|Circulatory System; Protein Structure
+989|Otters are mammals, which make their own heat.|Thermoregulation
+990|Nitrosofying bacteria turn ammonia into nitrite, not nitrate.|Nitrogen Cycle
+991|Sealed segments let muscles squeeze each one separately.|Domains & Classification
+992|Fruit flies have 4 pairs.|Mendelian Genetics
+993|Nematocysts are the stinging capsules of cnidarians.|Domains & Classification
+994|Glycosidic bonds join sugars, not protein folds.|Protein Structure
+995|Moths smell pheromones by chemoreception.|Sensory Systems
+996|Filtering waste is done by Malpighian tubules.|Excretory System
+997|Gap junctions let current pass straight between cells.|Nervous System
+998|The neocortex has six layers.|Nervous System
+999|Many spiders breathe with stacked leaf like plates called book lungs.|Respiratory System
+1000|Horseshoe crabs breathe with book gills.|Respiratory System; Evolution & Natural Selection
+1001|Male wasps hatch from unfertilized eggs, so they are haploid.|Reproductive Strategies
+1002|Apterygota are primitively wingless insects, and cockroaches are not among them.|Domains & Classification
+1003|Electrons loop back through Photosystem I, making ATP but no NADPH.|Photosynthesis
+1004|CAP with cyclic AMP boosts transcription when glucose is low.|Gene Regulation
+1005|Their sting hurts but is not usually fatal.|Domains & Classification
+1006|Myelin insulates axons so signals jump along them.|Nervous System
+1007|Female northern elephant seals usually live longer than males.|Domains & Classification
+1008|Narrow filtering sections suit liquid feeders, not solid feeders.|Digestive System
+1009|Bordetella pertussis causes whooping cough.|Immune System
+1010|Regan-Lowe agar is made for growing Bordetella.|Biotechnology Applications
+1011|Golden V kelp was found in the Aleutians.|Protists
+1012|A true coelom is a body cavity fully lined by mesoderm.|Domains & Classification
+1013|Bedbugs are true bugs.|Domains & Classification
+1014|True bugs have piercing and sucking mouthparts.|Domains & Classification
+1015|PCR copies DNA over and over.|Biotechnology & CRISPR
+1016|The Hawaiian monk seal is the endangered one on this list.|Ecological Relationships
+1017|Uric acid can be excreted as a paste, saving water.|Excretory System
+1018|The gray whale is Eschrichtius robustus.|Domains & Classification
+1019|Snowy plovers live in the Americas, not only New Zealand.|Domains & Classification
+1020|Peptide YY rises after a meal and signals fullness.|Digestive System; Endocrine System
+1021|Bioprospecting searches nature for useful things.|Biotechnology Applications
+1022|Anergy means lymphocytes stop responding.|Immune System
+1023|The flatback nests in Australia.|Domains & Classification
+1024|All four can accidentally catch sea turtles.|Ecological Relationships
+1025|White blood cells engulf bacteria.|Immune System
+1026|Both can keep dividing and turn into many cell types.|Stem Cells
+1027|The extra outer membrane blocks many drugs.|Cell Membrane; Immune System
+1028|Plasmodial slime molds belong to Myxomycota.|Protists
+1029|Gastropods twist their bodies during development.|Domains & Classification
+1030|The anus ends up near the head.|Domains & Classification
+1031|Glucagon tells the liver to release fuel, not store it.|Endocrine System
+1032|Bicarbonate neutralizes stomach acid.|Digestive System; Acids & Bases
+1033|Losing water pulls the membrane away from the wall.|Osmosis & Diffusion
+1034|Viviparous animals give birth to live young.|Reproductive Strategies
+1035|Insects deliver oxygen through tracheae, not hemolymph.|Circulatory System; Respiratory System
+1036|Fungal walls are built from chitin and glucans.|Fungi
+1037|Acetylcholine is released where nerves meet muscle.|Nervous System; Muscle Tissue
+1038|Phenophases are visible stages in a plant's yearly cycle.|Plant Reproduction
+1039|Magnesium plays little direct part in membrane voltage.|Cell Membrane
+1040|The body needs tiny amounts of these three, but not lead or titanium.|Enzymes
+1041|Not every comb jelly has tentacles.|Domains & Classification
+1042|Skunks and bears only go partly dormant.|Thermoregulation; Animal Behavior
+1043|Animals with a left and right side tend to develop a head end.|Domains & Classification
+1044|The order S, P, R, Q fits the distances best.|Mendelian Genetics
+1045|Hox genes set out the body from head to tail.|Gene Regulation
+1046|Rest and digest nerves narrow rather than widen the airways.|Nervous System
+1047|A diatom's glass shell is a frustule.|Protists
+1048|Humboldt squid are aggressive, not passive.|Animal Behavior
+1049|These channels let small molecules pass between neighbors.|Signal Transduction; Cell Membrane
+1050|Spiracles open into the tracheae.|Respiratory System
+1051|The scabies mite is Sarcoptes scabiei.|Domains & Classification
+1052|Sensitive parts get more brain space.|Sensory Systems; Nervous System
+1053|Hepatitis A spreads through contaminated food and water.|Viruses
+1054|Dragonflies pull directly on their wing bases.|Domains & Classification
+1055|Rubisco works in the stroma.|Photosynthesis
+1056|From outside in: epidermis, cortex, endodermis, pericycle, phloem.|Plant Structure & Reproduction
+1057|Brood parasites leave others to raise their young.|Animal Behavior
+1058|Alanine and aspartate can be made by the body.|Protein Structure
+1059|Lysosomes help break down the dying cell.|Apoptosis; Cell Organelles
+1060|An unusual looking mole is a dysplastic nevus.|Cell Cycle & Cancer
+1061|IBR is a herpesvirus disease of cattle.|Viruses
+1062|Icterids are birds and polyplacophores are chitons.|Domains & Classification
+1063|Horseshoe crab blood clots when bacterial endotoxin is present.|Immune System
+1064|Biotin is a vitamin, not a neurotransmitter.|Nervous System
+1065|Mast cells release histamine much as basophils do.|Immune System
+1066|A black Lugol's test means starch, a polysaccharide.|Carbohydrates; Enzymes
+1067|Agrobacterium transfers DNA into plants and causes galls.|Biotechnology & CRISPR
+1068|Multiply 1/2 x 1/4 x 1/4 x 1/2.|Mendelian Genetics
+1069|The hormone binds the receptor, not the G protein.|Signal Transduction
+1070|If GTP cannot be split, the G protein stays on.|Signal Transduction
+1071|Cells revert to a less specialized state and regrow parts.|Stem Cells
+1072|Rest comes first, then sodium rushes in, then potassium flows out.|Nervous System
+1073|Big compact bodies keep heat, and long limbs shed it.|Thermoregulation
+1074|Parasitism and herbivory help one side and harm the other.|Ecological Relationships
+1075|Photosynthesis takes carbon dioxide out of the air.|Photosynthesis
+1076|The oxygen gas released comes from water.|Photosynthesis
+1077|Agar comes from red seaweed.|Carbohydrates; Protists
+1078|Pyruvate is a fuel molecule, not an electron carrier.|Cellular Respiration
+1079|Inner hair cells send sound signals to the brain.|Sensory Systems
+1080|Different spots respond to different pitches.|Sensory Systems
+1081|Each piece of DNA is copied just once per cycle.|DNA Structure
+1082|Pili are for attaching and exchanging DNA.|Cell Organelles
+1083|Splicing happens in the nucleus.|Central Dogma
+1084|Paramecia swim with cilia, not flagella.|Protists
+1085|Shared ancestry gives homologous structures.|Evolution & Natural Selection
+1086|A louse lives on the outside of its host.|Ecological Relationships
+1087|A proboscis is mostly a feeding tube.|Digestive System
+1088|Lepidoptera are butterflies and moths.|Domains & Classification
+1089|Lysosomes digest food particles and worn out parts.|Cell Organelles
+1090|Gametes form and join, then cleavage, gastrulation and organ building.|Reproductive Strategies; Stem Cells
+1091|Linked genes on one chromosome tend to travel together.|Mendelian Genetics
+1092|High ATP slows pyruvate kinase.|Enzymes; Cellular Respiration
+1093|A sterile hybrid is a barrier that acts after mating.|Evolution & Natural Selection
+1094|Each has an amino group and a carboxyl group.|Protein Structure
+1095|Oxygen and hydrogen share electrons unequally.|Acids & Bases
+1096|The chain grows during elongation.|Central Dogma
+1097|Fungi have chitin in their cell walls.|Fungi
+1098|A large population limits random drift.|Hardy-Weinberg Principle
+1099|Passive transport only goes downhill.|Cell Membrane
+1100|Symmetry is about how body parts are arranged.|Domains & Classification
+1101|Hardened arteries are arteriosclerosis.|Circulatory System
+1102|Vitamin A is used to make retinal for vision.|Sensory Systems
+1103|Chaparral has hot dry summers and tough shrubs.|Ecological Relationships
+1104|Prolactin drives milk production.|Endocrine System
+1105|The cycle runs in the mitochondrial matrix.|Cellular Respiration; Mitochondria
+1106|Single pore pollen is a monocot feature.|Plant Structure & Reproduction
+1107|Selection pushing size one way is directional.|Evolution & Natural Selection
+1108|The Komodo dragon is a giant island monitor lizard.|Evolution & Natural Selection
+1109|Endocrine glands release hormones.|Endocrine System
+1110|The first settlers of bare ground are the pioneer community.|Ecological Succession
+1111|Lichens pair a fungus with algae or cyanobacteria, not moss.|Fungi; Ecological Relationships
+1112|Plants time flowering by day and night length.|Plant Hormones; Plant Reproduction
+1113|The lone star tick bites many hosts.|Domains & Classification
+1114|Poison sumac grows in swamps and irritates skin.|Domains & Classification
+1115|A long eyeball makes you nearsighted.|Sensory Systems
+1116|Bacteria release and sense signal molecules.|Signal Transduction
+1117|The amygdala processes fear.|Nervous System
+1118|Signals add up at the axon hillock, where firing starts.|Nervous System
+1119|Spiders rely on feeling vibrations.|Sensory Systems
+1120|Channels limit how easily ions cross, like resistors.|Nervous System
+1121|Leopards mostly live alone.|Animal Behavior
+1122|Both are called spiracles.|Respiratory System
+1123|An ecotone is a transition zone.|Ecological Relationships
+1124|Proteins go from rough ER to Golgi to the membrane in vesicles.|Cell Organelles
+1125|A eukaryote took in a photosynthetic bacterium that became the chloroplast.|Evolution & Natural Selection
+1126|An ion just flowing through a channel does no work on another process.|ATP & Energy Currency
+1127|Otters eat urchins that would otherwise destroy the kelp.|Ecological Relationships
+1128|Warning signals are aposematism.|Animal Behavior
+1129|The median nerve serves the thumb side of the palm.|Nervous System
+1130|Iris is a monocot with one seed leaf and parallel veins.|Plant Structure & Reproduction
+1131|The body clock sits in the hypothalamus.|Nervous System; Homeostasis
+1132|Water floods in, so the fish sends out lots of dilute urine.|Osmoregulation
+1133|Aedes mosquitoes spread dengue.|Viruses
+1134|Fungi often carry two kinds of nuclei in one cell.|Fungi
+1135|The TATA box is part of the promoter where transcription starts.|Gene Regulation; Central Dogma
+1136|Fight or flight opens airways, holds urine and releases norepinephrine.|Nervous System
+1137|Telomerase protects and extends chromosome ends.|DNA Structure
+1138|From outside in: epidermis, phloem, cambium, xylem, pith.|Plant Structure & Reproduction
+1139|Pyruvate comes from glycolysis.|Cellular Respiration
+1140|Adaptive immunity uses lymphocytes and antibodies against specific invaders.|Immune System
+1141|Autoinducers tell bacteria how crowded they are.|Signal Transduction
+1142|The rectum is lined with columnar and squamous cells, not cuboidal.|Digestive System
+1143|The first anticodon base can pair loosely.|Central Dogma
+1144|CAU pairs with AUG when lined up in opposite directions.|Central Dogma
+1145|Males that are bigger win more mates.|Evolution & Natural Selection
+1146|Bateman's principle says male success varies more with number of mates.|Evolution & Natural Selection; Reproductive Strategies
+1147|Niacin, vitamin B3, is part of NAD.|Cellular Respiration
+1148|Extra chromosome sets can isolate a new plant species at once.|Evolution & Natural Selection
+1149|Secondary means swallowing a eukaryote that already had a chloroplast.|Evolution & Natural Selection
+1150|The outgroup shows which traits are older.|Domains & Classification
+1151|Pigeons make crop milk.|Reproductive Strategies
+1152|Monotremes lay eggs.|Reproductive Strategies
+1153|Linnaeus set up two part species names.|Domains & Classification
+1154|Cytokinins promote cell division, not seed dormancy.|Plant Hormones
+1155|Most insecticides attack the nervous system.|Nervous System
+1156|They use ATP directly to pump.|Cell Membrane; ATP & Energy Currency
+1157|Microtubules are built from tubulin.|Cell Organelles
+1158|Two cysteines can link through their sulfurs.|Protein Structure
+1159|Mambas are elapids with nerve attacking venom.|Nervous System
+1160|Abscisic acid promotes dormancy.|Plant Hormones
+1161|Elephants are the only living proboscideans.|Domains & Classification
+1162|T cells mature in the thymus.|Immune System
+1163|St. John's wort is a flowering plant.|Plant Reproduction
+1164|The cell holds more dissolved material than pond water, so water moves in.|Osmosis & Diffusion; Osmoregulation
+1165|This is colony collapse disorder.|Ecological Relationships
+1166|Fight or flight slows digestion.|Endocrine System; Homeostasis
+1167|Horseshoe crabs are chelicerates, like spiders.|Evolution & Natural Selection
+1168|Ligase seals the pieces at the end.|Biotechnology & CRISPR
+1169|It attaches the right amino acid to each tRNA.|Central Dogma
+1170|Open, prime, copy and then seal.|DNA Structure
+1171|Peptide bonds are covalent.|Protein Structure
+1172|The chance is 1/64, and 128 / 64 = 2.|Mendelian Genetics
+1173|A node stands for the shared ancestor.|Domains & Classification
+1174|A 9 to 3 to 3 to 1 ratio points to two independent genes.|Mendelian Genetics
+1175|Heart rate is cardiac output divided by stroke volume.|Circulatory System
+1176|Lymphocytes come from lymphoid stem cells.|Stem Cells; Immune System
+1177|Some individuals must already differ for selection to act.|Evolution & Natural Selection
+1178|Myoglobin binds most tightly, then fetal and then adult hemoglobin.|Circulatory System
+1179|Both can donate and accept hydrogen bonds.|Protein Structure
+1180|These words describe antenna shapes.|Sensory Systems
+1181|Metal ions bind without forming covalent modifications.|Protein Structure
+1182|Viroids infect plants, while prions infect animals and fungi.|Viruses
+1183|Cytokinins promote cell division.|Plant Hormones
+1184|Myoglobin has one binding site, so its curve is not S shaped.|Protein Structure
+1185|The nontemplate strand has the same sequence as the mRNA.|Central Dogma
+1186|In Homoptera the beak starts near the back of the head.|Domains & Classification
+1187|Inosine pairs flexibly with U, C or A.|Central Dogma
+1188|A child's mitochondria come from the egg.|Mitochondria; Mendelian Genetics
+1189|Crossing over happens in prophase I.|Meiosis
+1190|Objects like doorknobs that spread germs are fomites.|Immune System
+1191|An extra base shifts the reading frame for everything after it.|Central Dogma
+1192|Short day plants flower when nights are longer than the critical length.|Plant Hormones
+1193|Warm blood going down heats cold blood coming back.|Thermoregulation; Circulatory System
+1194|Fast fibers have few mitochondria.|Muscle Tissue
+1195|Glucose has six carbons.|Carbohydrates
+1196|Both came from bacteria and kept some DNA.|Cell Organelles
+1197|Coelacanths were known only as fossils until 1938.|Evolution & Natural Selection
+1198|Sickle cell trait means one normal and one sickle allele.|Mendelian Genetics
+1199|PCR makes millions of copies from a tiny DNA sample.|Biotechnology & CRISPR
+1200|Taq survives the heating steps that separate DNA strands.|Biotechnology & CRISPR; Enzymes
+1201|Diatoms have chlorophyll a and c, not b.|Protists; Photosynthesis
+1202|Coprolites are fossil droppings.|Fossils & Paleontology
+1203|DNA's phosphates are negative, so it moves to the positive end.|Biotechnology Applications
+1204|Codon and anticodon pair by hydrogen bonds.|Central Dogma
+1205|p53 guards the genome.|Cell Cycle & Cancer
+1206|This link is the peptide bond.|Protein Structure
+1207|Spliceosomes cut out introns.|Central Dogma
+1208|UAA, UAG and UGA mean stop.|Central Dogma
+1209|These receptors cross the membrane seven times.|Signal Transduction
+1210|Many birds in forests fly far above the nets.|Ecological Relationships
+1211|In transduction a phage carries the DNA.|Viruses
+1212|A bacterium can hold many plasmids.|Gene Regulation
+1213|Brine shrimp actively regulate their body fluids instead of matching the water.|Osmoregulation
+1214|The leading strand is built continuously toward the fork.|DNA Structure
+1215|Pre-mRNA is the first full copy of a gene.|Central Dogma
+1216|Halophytes are salt loving plants.|Plant Structure & Reproduction; Osmoregulation
+1217|Carbohydrates are organic, with about two hydrogens and one oxygen per carbon.|Carbohydrates
+1218|Negative chemotaxis is moving away from a chemical.|Animal Behavior; Signal Transduction
+1219|Food is eaten, broken down, absorbed, used and the waste removed.|Digestive System
+1220|Spindle fibers are microtubules, so division stalls.|Mitosis; Cell Organelles
+1221|Gap junctions join animal cells and plasmodesmata join plant cells.|Cell Membrane
+1222|XXY is Klinefelter syndrome.|Meiosis; Mendelian Genetics
+1223|Nepenthes is a pitcher plant.|Plant Structure & Reproduction
+1224|Myxini are the hagfish.|Domains & Classification
+1225|Cutting the RNA differently gives a male or female version.|Gene Regulation; Central Dogma
+1226|Oogenesis makes eggs.|Meiosis; Reproductive Strategies
+1227|Telo means end.|Mitosis
+1228|The Gram stain depends on the cell wall.|Domains & Classification
+1229|Myosin pulls on actin.|Muscle Tissue
+1230|Acid wears the lining quickly, so it renews every few days.|Digestive System
+1231|Heat to separate, cool to bind primers, then extend.|Biotechnology & CRISPR
+1232|Toll-like receptors spot germs.|Immune System
+1233|Detergents dissolve the lipids and free the protein.|Cell Membrane
+1234|Ectoderm forms skin and the nervous system.|Stem Cells; Nervous System
+1235|Copper helps the body use iron to make hemoglobin.|Circulatory System; Enzymes
+1236|Wind carries grass seeds to bare land first.|Ecological Succession
+1237|Steroids have four fused rings.|Lipids
+1238|Big toes do nothing to keep a chick warm.|Thermoregulation
+1239|The cycle starts with RuBP, not G3P.|Photosynthesis
+1240|Membranes keep different reactions apart.|Cell Organelles
+1241|Releasing glucose is a fight or flight response.|Nervous System
+1242|They cut DNA so genes can be pasted into plasmids.|Biotechnology & CRISPR
+1243|The loop of Henle builds the salt gradient.|Excretory System
+1244|Cystic fibrosis is the classic example.|Mendelian Genetics
+1245|Conifers use tracheids instead of vessels.|Plant Structure & Reproduction
+1246|Gene length is counted in base pairs.|DNA Structure
+1247|Mexican jumping beans hold moth caterpillars.|Animal Behavior; Domains & Classification
+1248|McClintock found jumping genes.|Mendelian Genetics; DNA Structure
+1249|Root nodules fix nitrogen into ammonia, not nitrate.|Nitrogen Cycle
+1250|Bacteria sense their numbers by quorum sensing.|Signal Transduction
+1251|Juvenile hormone comes from the corpus allatum.|Endocrine System
+1252|Leatherbacks stay warmer than the water around them.|Thermoregulation
+1253|A large, isolated, unstressed population is closest to equilibrium.|Hardy-Weinberg Principle
+1254|Ciliates are named for their cilia.|Protists; Cell Membrane
+1255|Chicks that can feed themselves and short harsh seasons favor big broods.|Reproductive Strategies
+1256|Nulli means none.|Meiosis
+1257|Copy the gene, cut, join and then transform.|Biotechnology & CRISPR
+1258|A half way amount of spotting suggests incomplete dominance.|Mendelian Genetics
+1259|Single strand binding proteins hold the strands apart.|DNA Structure
+1260|The poly(A) tail helps ribosomes start.|Central Dogma
+1261|Legume root nodules use it to control oxygen.|Nitrogen Cycle
+1262|Related parents are more likely to share a rare recessive allele.|Mendelian Genetics
+1263|Losing medium seeds favors birds with small or large beaks.|Evolution & Natural Selection
+1264|Phages carrying bacterial genes cause transduction.|Viruses
+1265|Bb carries brown and ee makes the coat yellow.|Mendelian Genetics
+1266|These are groups of feathers on a bird.|Domains & Classification
+1267|Copies within one genome are paralogs.|Evolution & Natural Selection
+1268|Marchantia is a liverwort.|Domains & Classification
+1269|Pair each base, using U for A.|Central Dogma
+1270|Rostral means toward the nose.|Domains & Classification
+1271|DNA ligase joins the fragments.|Biotechnology & CRISPR
+1272|Beluga is toothed and the grey whale has baleen.|Domains & Classification
+1273|Jumping genes switch pigment genes off and on.|Mendelian Genetics
+1274|Desmosomes act like rivets for tissues under stress.|Cell Membrane; Muscle Tissue
+1275|Primase makes an RNA primer.|DNA Structure
+1276|ATP synthase does oxidative phosphorylation.|Cellular Respiration
+1277|They block building of the cell wall.|Enzymes
+1278|A western blot detects proteins.|Biotechnology Applications
+1279|It meets two parietals, two temporals, the sphenoid and the atlas.|Domains & Classification
+1280|Catabolism breaks molecules down for energy.|ATP & Energy Currency
+1281|This shape fits into the DNA groove.|Protein Structure; Gene Regulation
+1282|Collagen is a triple helix.|Protein Structure
+1283|Both genes are on the X chromosome.|Mendelian Genetics
+1284|A father passes his X only to daughters.|Mendelian Genetics
+1285|A fifth feature is the endostyle.|Domains & Classification
+1286|Promoters decide where a gene is switched on.|Gene Regulation
+1287|Hemoglobin has four chains.|Protein Structure
+1288|The usual gates are voltage, ligand and mechanical.|Cell Membrane
+1289|Ras is a signaling protein, not a power source.|Cell Membrane; Signal Transduction
+1290|Subunits are added at one end and lost at the other.|Cell Organelles
+1291|Gains and losses balance, so the length holds.|Cell Organelles
+1292|Turner syndrome is a missing X chromosome.|Meiosis
+1293|A capsule is firmly attached and a slime layer is loose.|Cell Organelles
+1294|Photorespiration wastes energy and releases carbon dioxide.|Photosynthesis
+1295|The lytic cycle bursts the host cell.|Viruses
+1296|Brown algae store laminarin.|Protists; Carbohydrates
+1297|Kinases add phosphate, while phosphatases remove it.|Enzymes
+1298|Coelacanths keep eggs inside until they hatch, while skates and ratfish lay eggs.|Reproductive Strategies
+1299|Binding at a regulatory site that changes activity is allosteric control.|Protein Structure; Enzymes
+1300|Small interfering RNA silences a matching gene.|Gene Regulation
+1301|A high Km means weak binding, and a low Vmax means a slow top speed.|Enzymes
+1302|The baby would get A from the human and P from the alien.|Mendelian Genetics
+1303|Methyl groups hide the cutting sites on their own DNA.|Biotechnology & CRISPR
+1304|The splendid toadfish is found only around Cozumel.|Domains & Classification
+1305|From the base: lower umbilicus, calamus, upper umbilicus, rachis.|Domains & Classification
+1306|Sheets and helices are held by hydrogen bonds, which urea breaks.|Protein Structure
+1307|From outside in: periderm, cortex, fibers, phloem, xylem, pith.|Plant Structure & Reproduction
+1308|The sarcoplasmic reticulum releases calcium to start contraction.|Muscle Tissue
+1309|GFP glows, so a fluorescence microscope shows where it is.|Biotechnology Applications
+1310|UV light joins neighboring thymines.|DNA Structure
+1311|A bad prion makes normal proteins misfold too.|Protein Structure
+1312|An inversion flips a whole stretch of chromosome.|DNA Structure
+1313|Cotyledons are the seed leaves.|Plant Reproduction
+1314|Cartilage cells sit in matrix without a basal lamina.|Cell Membrane
+1315|The ganglion holds the cell bodies of sensory neurons.|Nervous System
+1316|B stands for the bursa of Fabricius.|Immune System
+1317|Grunion spawn on beaches after full and new moon high tides.|Animal Behavior
+1318|Proteins that stay in the cytosol are made on free ribosomes.|Cell Organelles
+1319|These drugs stop new flu viruses from breaking free.|Viruses
+1320|Water avoiding parts sit in the membrane and water loving parts stick out.|Cell Membrane; Protein Structure
+1321|Vernation is how leaves are folded in the bud.|Plant Structure & Reproduction
+1322|Peroxisomes use and then break down hydrogen peroxide.|Cell Organelles
+1323|Beetles chew, while the others suck or have reduced mouthparts.|Domains & Classification
+1324|Gharials are crocodilians.|Domains & Classification
+1325|The trochlear and hypoglossal nerves only move muscles.|Nervous System
+1326|Proline's side chain loops back to its nitrogen.|Protein Structure
+1327|Its genome is about the size of an elephant's, several billion pairs.|DNA Structure
+1328|Hox genes pattern the body segments.|Gene Regulation
+1329|Reverse phase uses a water avoiding surface.|Biotechnology Applications
+1330|Caspases carry out programmed cell death.|Apoptosis
+1331|Algal mats and crumbling banks are signs of trouble.|Ecological Relationships
+1332|Lysosomes are acidic inside.|Cell Organelles
+1333|It goes basophilic, polychromatophilic, orthochromatic, then reticulocyte.|Stem Cells
+1334|Ginkgo leaves have forking veins.|Plant Structure & Reproduction
+1335|The old heavy molecule would stay intact beside a new light one.|DNA Structure
+1336|Lichens come in crusty, leafy and shrubby forms.|Fungi; Ecological Relationships
+1337|A molecule wedged between bases can add or drop a base.|DNA Structure
+1338|Cells lock iron away in storage proteins.|Circulatory System
+1339|Protons would stay trapped inside the thylakoids.|Photosynthesis
+1340|Cone snails sting with potent venom.|Domains & Classification
+1341|RNA polymerase II makes messenger RNA.|Central Dogma
+1342|Hyraxes are not even-toed ungulates.|Domains & Classification
+1343|Platypus eggs divide only partly, because of the large yolk.|Reproductive Strategies
+1344|Proteins make up most of an animal's dry mass.|Protein Structure
+1345|Anthers make pollen and the stigma catches it.|Plant Reproduction
+1346|Facilitated diffusion uses proteins but no energy.|Cell Membrane
+1347|Female reindeer grow antlers.|Domains & Classification
+1348|Salt marshes grow a lot with only a few hardy species.|Ecological Relationships
+1349|Their jointed legs evolved separately.|Evolution & Natural Selection
+1350|Guard cells shrink to close the pore.|Plant Structure & Reproduction
+1351|Acid soils supply more ammonium, so nitrate is not needed.|Nitrogen Cycle
+1352|Nerves signal muscles with acetylcholine.|Nervous System; Muscle Tissue
+1353|Each dominant allele has a 1/2 chance.|Mendelian Genetics
+1354|Interbreeding fertile groups belong to one species.|Domains & Classification
+1355|Porcupines chew bark all around trunks.|Ecological Relationships
+1356|The mistletoe gains and the tree loses.|Ecological Relationships
+1357|Thyroid hormone sets metabolic rate.|Endocrine System; Thermoregulation
+1358|Glaucoma raises pressure inside the eye.|Sensory Systems
+1359|The geese imprinted on what they first followed.|Animal Behavior
+1360|High mountains are cold and treeless like tundra.|Ecological Relationships
+1361|Lucy was Australopithecus afarensis.|Fossils & Paleontology
+1362|Acetylcholine acts fast on nicotinic receptors.|Nervous System
+1363|r-selected parents give little care.|Reproductive Strategies
+1364|Monocot bundles are scattered, while eudicot bundles form a ring.|Plant Structure & Reproduction
+1365|Iron is needed to make chlorophyll.|Photosynthesis
+1366|The enzyme cuts between nucleosomes, leaving repeat sized pieces.|DNA Structure
+1367|Chance matters most in small populations.|Population Genetics
+1368|Both contain nitrogen.|Excretory System
+1369|One raises blood calcium and the other lowers it.|Endocrine System; Homeostasis
+1370|Most nutrients are absorbed early in the small intestine.|Digestive System
+1371|Sister chromatids split in anaphase and then count as separate chromosomes.|Mitosis
+1372|Heliotropism is tracking the sun.|Plant Hormones
+1373|Pterophytes include ferns and horsetails.|Plant Structure & Reproduction
+1374|Amphibians send blood to both lungs and skin.|Circulatory System
+1375|Water is split and its oxygen leaves as gas.|Photosynthesis
+1376|Stop codons code for no amino acid.|Central Dogma
+1377|Herbaceous perennials regrow from underground parts.|Plant Structure & Reproduction
+1378|The kidney is not a lymphoid organ.|Immune System
+1379|Auxin makes the shaded side grow longer.|Plant Hormones
+1380|Oxygen competes for the same enzyme.|Photosynthesis
+1381|Fasting releases fatty acids, so their levels rise.|Endocrine System; Homeostasis
+1382|Connective tissue is rich in collagen.|Protein Structure
+1383|Progesterone is made first and the others are built from it.|Endocrine System; Lipids
+1384|Both are channels between neighboring cells.|Cell Membrane
+1385|The mother can give A, and the father A or O.|Mendelian Genetics
+1386|Fish gills run water and blood in opposite directions.|Respiratory System
+1387|Extra carbon dioxide changes how tightly oxygen binds, not how much can be carried.|Respiratory System; Circulatory System
+1388|A change at a splice site can cause trouble that is easy to miss.|Central Dogma
+1389|A lineage splitting after separation is cladogenesis and allopatric.|Evolution & Natural Selection
+1390|An autoclave uses pressurized steam.|Biotechnology Applications
+1391|Two green parents give 1 yellow to 2 green to 1 blue.|Mendelian Genetics
+1392|Together they form the renal corpuscle.|Excretory System
+1393|Keratins are intermediate filament proteins.|Cell Organelles; Protein Structure
+1394|Stress lowers insulin so more sugar stays in the blood.|Endocrine System
+1395|Without stomach acid, meat protein and vitamin B12 are hard to handle.|Digestive System
+1396|A lamprey stuck to its prey moves water in and out of its gill openings.|Respiratory System
+1397|A carrier mother has the same chance of passing it to any child.|Mendelian Genetics
+1398|Cytochrome c holds iron in a heme group.|Cellular Respiration
+1399|Monotremes lay eggs, so they have no placenta.|Reproductive Strategies
+1400|Favoring the middle over both extremes is stabilizing selection.|Evolution & Natural Selection
+1401|Prions cause these brain diseases.|Protein Structure; Nervous System
+1402|Strong competitiveness is a K-selected trait.|Reproductive Strategies; Ecological Relationships
+1403|Hemocyanin uses copper.|Circulatory System; Respiratory System
+1404|Insects get oxygen through air tubes, not their blood.|Circulatory System
+1405|Carbonic anhydrase speeds up this reaction.|Enzymes; Respiratory System
+1406|The corpus callosum links the two halves, while the hippocampus handles memory.|Nervous System
+1407|Nephrons filter blood and make urine.|Excretory System
+1408|X-ray diffraction from crystals reveals atom positions.|Protein Structure; Biotechnology Applications
+1409|Both begin with glycolysis, which makes pyruvate.|Cellular Respiration
+1410|Water feeds its electrons to Photosystem II.|Photosynthesis
+1411|A cotyledon is the seed leaf.|Plant Reproduction
+1412|They regrew a moss.|Plant Reproduction
+1413|Only prokaryotes do chemoautotrophy.|Domains & Classification
+1414|Narrower arterioles raise blood pressure.|Circulatory System
+1415|Humans can break alpha links but not beta links.|Carbohydrates
+1416|The cerebellum coordinates movement.|Nervous System
+1417|Nicotine raises dopamine levels.|Nervous System
+1418|Baroreceptors sense stretch in artery walls.|Circulatory System; Homeostasis
+1419|Lobe finned fish are Sarcopterygii.|Domains & Classification
+1420|Protons flow back into the matrix through ATP synthase.|Mitochondria; Cellular Respiration
+1421|A second fovea helps them keep prey in sharp view.|Sensory Systems
+1422|The hypothalamus belongs to the diencephalon.|Nervous System
+1423|Sea cucumbers use respiratory trees and brittle stars use pouches.|Respiratory System
+1424|Carbon dioxide is not used to make the light.|Enzymes
+1425|Microtubules also move cargo.|Cell Organelles
+1426|Raising the hairs traps more air.|Thermoregulation
+1427|Four people need 28 cervical vertebrae.|Domains & Classification
+1428|Eggs that hatch inside the mother are ovoviviparity.|Reproductive Strategies
+1429|The medulla controls breathing and heartbeat.|Nervous System
+1430|Benedict's solution turns from blue toward red with reducing sugars.|Carbohydrates
+1431|The equation assumes conditions such as temperature stay fixed.|Enzymes
+1432|SDS unfolds and coats proteins.|Biotechnology Applications
+1433|Beriberi is thiamine, vitamin B1, deficiency.|Digestive System
+1434|Night pollinators follow strong scents.|Plant Reproduction; Evolution & Natural Selection
+1435|This molecule boosts glycolysis and blocks gluconeogenesis.|Enzymes; Cellular Respiration
+1436|Sodium channels shut as the voltage starts to fall.|Nervous System
+1437|Prophase I includes pairing and crossing over.|Meiosis
+1438|The electron transport chain uses NADH up.|Cellular Respiration
+1439|Sharks have no swim bladder.|Evolution & Natural Selection
+1440|Ectotherms spend least, and small endotherms spend most.|Thermoregulation
+1441|Acetylcholine can inhibit the heart and GABA is inhibitory.|Nervous System
+1442|Parietal cells make stomach acid.|Digestive System
+1443|Pellagra is niacin deficiency.|Digestive System
+1444|Six turns of 3 ATP make one glucose, so two need 36.|Photosynthesis; ATP & Energy Currency
+1445|Auxins are made in young growing tissues.|Plant Hormones
+1446|The protons add to the gradient that drives ATP synthase.|Photosynthesis
+1447|Clotting signals amplify themselves, which is positive feedback.|Homeostasis
+1448|Cortisol and epinephrine come from the adrenal glands.|Endocrine System
+1449|Vitamins are organic and needed in tiny amounts.|Digestive System
+1450|Cyclic AMP and diacylglycerol relay signals inside cells.|Signal Transduction
+1451|The pineal gland releases melatonin.|Endocrine System
+1452|The rabbit holds its temperature while the snake follows the air.|Thermoregulation
+1453|Egrets gain food and the cattle are unaffected.|Ecological Relationships
+1454|Summer dormancy is estivation.|Animal Behavior; Thermoregulation
+1455|Selection shifted the trait toward thicker fur where it is colder.|Evolution & Natural Selection
+1456|Freshwater fish gain water, so they filter more to remove it.|Osmoregulation
+1457|An electric pulse opens pores in the membrane.|Cell Membrane; Biotechnology Applications
+1458|Brown fat lets protons leak, so the chain makes heat instead of ATP.|Thermoregulation; Cellular Respiration
+1459|The fovea is where vision is sharpest.|Sensory Systems
+1460|Cranial nerve III moves most eye muscles.|Nervous System
+1461|Mesenchyme is embryonic connective tissue.|Stem Cells
+1462|Ethanol ties up the enzyme so less toxin is made.|Enzymes
+1463|Astrocytes help form and maintain the barrier.|Nervous System
+1464|All are made from tyrosine.|Endocrine System; Nervous System
+1465|Biotin is a water soluble B vitamin.|Digestive System
+1466|Carbon dioxide is its substrate, not an inhibitor.|Photosynthesis
+1467|Plants change growth when touched or shaken.|Plant Hormones
+1468|Leaf parenchyma does most photosynthesis.|Plant Structure & Reproduction
+1469|The allantois stores waste, while the yolk sac connects the yolk.|Reproductive Strategies
+1470|Albumin keeps water in the blood.|Circulatory System; Osmosis & Diffusion
+1471|Carotenes include beta-carotene, a vitamin A precursor.|Photosynthesis; Lipids
+1472|Sclerenchyma walls are heavily hardened with lignin.|Plant Structure & Reproduction
+1473|Drugs that hurt fungal cells can hurt ours too.|Fungi
+1474|The anaphase promoting complex stays active in G1.|Cell Cycle & Cancer
+1475|Buccal pumping is the throat breathing of amphibians.|Respiratory System; Evolution & Natural Selection
+1476|This ring muscle closes the eyelids.|Muscle Tissue
+1477|Cerebrospinal fluid cushions the brain.|Nervous System
+1478|Glutamate receptors are not part of a cholinergic synapse.|Nervous System; Enzymes
+1479|Lactate must first be turned into pyruvate.|Cellular Respiration
+1480|PEP carboxykinase bypasses a one way step of glycolysis.|Enzymes; Cellular Respiration
+1481|These two carry nitrogen safely to the liver and kidneys.|Protein Structure
+1482|Only thick filaments are in the H zone.|Muscle Tissue
+1483|Helper T cells direct the immune response.|Immune System
+1484|Phages infect bacteria.|Viruses
+1485|Parsimony picks the simplest tree.|Domains & Classification
+1486|Double stranded RNA silences matching genes.|Gene Regulation
+1487|Motor neurons release acetylcholine.|Nervous System
+1488|Galactose is a single sugar.|Carbohydrates
+1489|IgM is a large group of five units.|Immune System
+1490|PCR copies tiny amounts of DNA.|Biotechnology & CRISPR
+1491|The nuclear lamina supports the nucleus.|Cell Organelles
+1492|Dynein walks on microtubules.|Cell Organelles
+1493|All of these carry signals between nerve cells.|Nervous System
+1494|Meristems hold dividing cells.|Plant Structure & Reproduction
+1495|Mothers place these gene products in the egg.|Gene Regulation
+1496|Rheumatoid arthritis attacks the joints.|Immune System
+1497|A desert bird must keep its temperature and water steady in harsh conditions.|Thermoregulation; Homeostasis
+1498|Only the two kinds of wings evolved separately for the same job.|Evolution & Natural Selection
+1499|The Golgi modifies and sorts proteins.|Cell Organelles
+1500|Programmed cell death is apoptosis.|Apoptosis
+1501|Chromatin is DNA loosely wound with proteins.|DNA Structure
+1502|Morgan studied fruit flies.|Mendelian Genetics
+1503|The algae living in corals do the photosynthesis, not the corals themselves.|Ecological Relationships
+1504|Calcitonin is from the thyroid and LH from the anterior pituitary.|Endocrine System
+1505|The pacemaker sits in the right atrium.|Circulatory System
+1506|Promoters are where transcription factors bind.|Gene Regulation
+1507|Leucine has an oily hydrocarbon side chain.|Protein Structure
+1508|Uric acid is barely soluble and saves water.|Excretory System
+1509|Red cells last about 120 days.|Circulatory System
+1510|Hardy-Weinberg describes a population that is not evolving.|Hardy-Weinberg Principle
+1511|Shingles is caused by the chickenpox virus.|Viruses
+1512|Ethidium bromide glows when bound to DNA.|Biotechnology Applications
+1513|A signal peptide sends a protein into the ER, away from the cytosol.|Cell Organelles; Protein Structure
+1514|The tapetum gives light a second chance to be detected.|Sensory Systems
+1515|Homologs swap pieces in meiosis I.|Meiosis; Mitosis
+1516|Lysosomes have one membrane and ribosomes have none.|Cell Organelles
+1517|Dopamine, norepinephrine and epinephrine are catecholamines.|Endocrine System
+1518|All three need only one parent.|Reproductive Strategies
+1519|Frozen soil water makes a mountain winter act like a drought.|Plant Structure & Reproduction; Ecological Relationships
+1520|Perutz solved hemoglobin with X-ray crystallography.|Protein Structure
+1521|Cyclic AMP carries the signal inside the cell.|Signal Transduction
+1522|Iodine is used in all three.|Endocrine System
+1523|MRSA is Staphylococcus, a round bacterium.|Domains & Classification
+1524|Tight junctions seal cells together.|Cell Membrane
+1525|Animal cells commonly use D sugars and L amino acids.|Carbohydrates
+1526|Mutated proto-oncogenes can cause cancer.|Cell Cycle & Cancer
+1527|Hepatitis C is a flavivirus.|Viruses
+1528|Neural crest cells travel and form many structures.|Stem Cells
+1529|An electric pulse opens pores so DNA can enter.|Biotechnology & CRISPR
+1530|Lichens with cyanobacteria fix nitrogen.|Fungi; Nitrogen Cycle
+1531|The checkpoints are in G1, G2 and M.|Cell Cycle & Cancer
+1532|Chelicerates have no antennae.|Domains & Classification
+1533|Deuterostomes have radial cleavage.|Domains & Classification
+1534|Reverse transcriptase copies mRNA into DNA.|Biotechnology & CRISPR
+1535|Polio spreads easily, so the second statement is wrong.|Viruses; Immune System
+1536|Octopuses, clams and oysters are all mollusks.|Domains & Classification
+1537|Thin flat cells let substances pass easily.|Respiratory System; Circulatory System
+1538|Hox genes pattern limbs, so changes can add digits.|Gene Regulation
+1539|IgM is made first and clumps targets well.|Immune System
+1540|Creatine phosphate quickly recharges ATP in muscle.|ATP & Energy Currency; Muscle Tissue
+1541|Fixed action patterns are inborn and run to the end once triggered.|Animal Behavior
+1542|Diatoms have two part silica shells.|Protists
+1543|Pyridoxine is vitamin B6, which dissolves in water.|Digestive System
+1544|Malate carries the carbon into bundle sheath cells.|Photosynthesis
+1545|Chordates are bilaterally symmetrical.|Domains & Classification
+1546|Restriction enzymes cut foreign DNA.|Biotechnology & CRISPR
+1547|Bringing in a foreign species can harm native ones.|Ecological Relationships
+1548|Paramecium uses contractile vacuoles to pump out water.|Protists; Osmoregulation
+1549|The last three carbon piece needs a B12 enzyme.|Lipids
+1550|Mitochondria make some of their own proteins.|Evolution & Natural Selection; Cell Organelles
+1551|Mushrooms carry the basidia where nuclei fuse.|Fungi
+1552|The vagus nerve slows the heart.|Nervous System; Circulatory System
+1553|The Calvin-Benson cycle builds sugar.|Photosynthesis
+1554|Without enough TSH the thyroid is not stimulated.|Endocrine System
+1555|SDS-PAGE sorts proteins by size.|Biotechnology Applications
+1556|Medusae swim and polyps stay put.|Domains & Classification
+1557|Leydig cells make testosterone.|Endocrine System
+1558|Both use essentially the same genetic code.|Central Dogma
+1559|BLAST searches for similar sequences.|Biotechnology Applications
+1560|A confocal microscope blocks out of focus light.|Biotechnology Applications
+1561|He studied tobacco mosaic virus.|Viruses
+1562|Vagus means wandering.|Nervous System
+1563|They catch extra colors and pass the energy on.|Photosynthesis
+1564|Fats store more energy per gram than carbohydrates or proteins.|Lipids
+1565|Land plants have both haploid and diploid many celled stages.|Plant Reproduction
+1566|Coomassie Blue stains proteins.|Biotechnology Applications
+1567|Yellowing from lack of chlorophyll is chlorosis.|Photosynthesis
+1568|Deadly nightshade is a source of atropine.|Nervous System
+1569|Aloe is a CAM plant.|Photosynthesis
+1570|Fibroblasts make collagen and matrix.|Cell Organelles
+1571|These act after fertilization.|Evolution & Natural Selection
+1572|The spindle is made of microtubules.|Mitosis
+1573|A thermocycler changes temperature in cycles.|Biotechnology & CRISPR
+1574|Cobalamin is vitamin B12.|Digestive System; Circulatory System
+1575|Hymenoptera includes ants, bees and wasps.|Domains & Classification
+1576|Bacterium, yeast, fly and then human.|DNA Structure
+1577|Jellyfish sting with nematocysts.|Domains & Classification
+1578|The forebrain splits into telencephalon and diencephalon.|Nervous System
+1579|Kinases move phosphate groups.|Enzymes
+1580|Cancer cells can grow without being attached.|Cell Cycle & Cancer
+1581|Parasympathetic neurons release acetylcholine.|Nervous System
+1582|All three are proteobacteria.|Domains & Classification
+1583|Microtubules switch between growing and shrinking.|Cell Organelles
+1584|More filling stretches the heart, which then pumps harder.|Circulatory System; Muscle Tissue
+1585|Glycolysis starts from glucose.|Cellular Respiration
+1586|Bicarbonate is added mainly by bile duct cells.|Digestive System
+1587|Ethylene ripens fruit.|Plant Hormones
+1588|The synaptonemal complex zips homologs together.|Meiosis
+1589|Miller and Urey made amino acids from simple gases.|Evolution & Natural Selection
+1590|Exoskeletons protect well but limit growth.|Domains & Classification
+1591|Ghrelin increases hunger.|Endocrine System; Digestive System
+1592|The fungus spreads outward, fruiting at the edge.|Fungi
+1593|Cells between the fingers die on schedule.|Apoptosis
+1594|Pp x pp gives half purple.|Mendelian Genetics
+1595|Myoglobin holds oxygen in muscle.|Muscle Tissue; Circulatory System
+1596|Their wings evolved separately, so they are analogous.|Evolution & Natural Selection
+1597|Selection pushed fur in one direction.|Evolution & Natural Selection
+1598|The frustule is made of silica.|Protists
+1599|The cambiums are lateral meristems, not products of apical meristems alone.|Plant Structure & Reproduction
+1600|The sugar draws water out of microbes.|Osmosis & Diffusion
+1601|Gap junctions let ions flow straight between heart cells.|Circulatory System; Cell Membrane
+1602|One makes antibodies and the other kills infected cells.|Immune System
+1603|Both are C6H12O6 with atoms joined differently.|Carbohydrates
+1604|The small intestine absorbs most nutrients, including fats.|Digestive System; Lipids
+1605|A complete flower also has male stamens and female carpels.|Plant Reproduction
+1606|The inner ear senses head movement and balance.|Sensory Systems
+1607|Wood is secondary xylem.|Plant Structure & Reproduction
+1608|Fungal walls are made of chitin.|Fungi
+1609|An apple is a pome with a core, not a single pit.|Plant Reproduction
+1610|Immune cells grab the antibody tail with Fc receptors.|Immune System
+1611|Dynorphin is a peptide.|Nervous System
+1612|Spring sap rises through the xylem.|Plant Structure & Reproduction
+1613|Guard cells surround each pore.|Plant Structure & Reproduction
+1614|Only certain microbes make B12.|Digestive System
+1615|A spare copy can change without harming the original job.|Evolution & Natural Selection
+1616|Symport moves both in the same direction.|Cell Membrane
+1617|Both are caused by Mycobacterium species.|Immune System
+1618|Binary fission just copies the cell.|Gene Regulation; Evolution & Natural Selection
+1619|Intrinsic factor lets the gut absorb B12.|Digestive System
+1620|Mitosis keeps the chromosome number.|Mitosis
+1621|The oily tail of SDS disrupts the protein's hydrophobic core.|Protein Structure
+1622|The Casparian strip forces water through cell membranes.|Plant Structure & Reproduction
+1623|Chaparral has mild wet winters and dry summers.|Ecological Relationships
+1624|The inactive X is called a Barr body.|Gene Regulation
+1625|Kidney tubules are lined with cube shaped cells.|Excretory System
+1626|Bone remodels to match the loads on it.|Homeostasis
+1627|This is quorum sensing.|Signal Transduction
+1628|These are monocot traits.|Plant Structure & Reproduction
+1629|Mature red cells have no mitochondria.|Mitochondria; Circulatory System
+1630|Auxin bends shoots toward light.|Plant Hormones
+1631|Bile does not pass along the pancreatic duct.|Digestive System
+1632|These worm genes control cell death.|Apoptosis
+1633|The lacrimal bone is tiny and has no sinus.|Respiratory System
+1634|There is no surface receptor class by that name.|Signal Transduction
+1635|RNA interference cuts matching RNA.|Gene Regulation; Immune System
+1636|Adding hydrogen can create trans double bonds.|Lipids
+1637|Losing an amino group from 5-methylcytosine gives thymine.|DNA Structure
+1638|The F2 ratio is 3 purple to 1 white.|Mendelian Genetics
+1639|Beta-carotene splits into vitamin A.|Lipids
+1640|The SCN is the body's master clock.|Nervous System
+1641|One copy of the allele is enough to cause extra digits.|Mendelian Genetics
+1642|Electrons need a vacuum to travel.|Biotechnology Applications
+1643|Learning from consequences is operant.|Animal Behavior
+1644|Carriers let glucose move down its gradient.|Cell Membrane
+1645|Losing one base shifts the reading frame.|Central Dogma
+1646|Of these sizes, micrometers are closest.|Cell Organelles
+1647|Sigma factor helps bacterial RNA polymerase find promoters.|Central Dogma; Gene Regulation
+1648|Parkinson's destroys these dopamine neurons.|Nervous System
+1649|Chondrocytes live in cartilage.|Homeostasis
+1650|The stomach mainly starts protein digestion.|Digestive System
+1651|Myelin is fatty and looks white.|Nervous System
+1652|Topoisomerases relieve twisting ahead of the fork.|DNA Structure
+1653|Isometric means same length.|Muscle Tissue
+1654|They have exactly the same mass.|Protein Structure
+1655|This change causes sickle shaped red cells.|Mendelian Genetics; Protein Structure
+1656|Secreted IgA is usually a dimer.|Immune System
+1657|A triglyceride is three fatty acids on a glycerol backbone.|Lipids; Digestive System
+1658|Bacteria have no membrane bound organelles.|Cell Organelles
+1659|Vitamin C is needed to stabilize collagen.|Protein Structure; Digestive System
+1660|The pyloric sphincter comes first, then the ileum and then the colon.|Digestive System
+1661|Proline's ring limits how it can bend.|Protein Structure
+1662|p53 guards the cell cycle.|Cell Cycle & Cancer
+1663|Vasopressin, or ADH, saves water.|Endocrine System; Osmoregulation
+1664|Restriction enzymes cut at palindromes.|Biotechnology & CRISPR
+1665|Holding the transition state tightly lowers activation energy.|Enzymes
+1666|Acid turns pepsinogen into pepsin.|Digestive System; Enzymes
+1667|Photosynthesis makes ATP by light driven phosphorylation instead.|Cellular Respiration; ATP & Energy Currency
+1668|Citrate binds away from the active site and signals that there is plenty of fuel.|Enzymes
+1669|HER2/neu is an oncogene.|Cell Cycle & Cancer
+1670|It changes the active site without competing for it.|Enzymes
+1671|Leaves and flowers stop growing at a set size.|Plant Structure & Reproduction
+1672|A chance loss in a small group is drift.|Population Genetics
+1673|It adds a second phosphate.|Enzymes; Cellular Respiration
+1674|Chlorophyll holds magnesium.|Photosynthesis
+1675|With less estrogen feedback, FSH climbs.|Endocrine System
+1676|Methyl salicylate spreads the warning through the plant.|Plant Hormones
+1677|Sporozoites are what the mosquito injects.|Protists
+1678|Plasmodesmata are found only in plants.|Cell Membrane
+1679|E. coli does not form spores.|Domains & Classification
+1680|Both motors walk along microtubules.|Cell Organelles
+1681|Only AUG codes for methionine.|Central Dogma
+1682|Biotin helps add carbon dioxide, which that step does not do.|Enzymes
+1683|Water enters through pores and leaves by the osculum.|Domains & Classification
+1684|Sarcomas arise in connective tissue.|Cell Cycle & Cancer
+1685|A matching chromosome serves as a template for the repair.|Meiosis; DNA Structure
+1686|Microfilaments are actin.|Cell Organelles
+1687|Baboons and others live largely on the ground, while New World monkeys stay in trees.|Domains & Classification
+1688|Yeast is a sac fungus.|Fungi
+1689|Ribosomal RNA is the catalyst.|Central Dogma
+1690|The amino acid attaches at the 3 prime end.|Central Dogma
+1691|The corneum is the outer dead layer.|Homeostasis
+1692|H. pylori causes many ulcers.|Digestive System
+1693|Vitamin K is needed to make clotting factors.|Circulatory System
+1694|Cytochromes carry iron in heme.|Cellular Respiration
+1695|Peptoids lack the backbone hydrogen that holds helices and sheets.|Protein Structure
+1696|G and C pairs hold most tightly.|DNA Structure
+1697|Flagella spin to move the cell.|Cell Organelles
+1698|All three can impair short term memory.|Nervous System
+1699|Its lysosomes lack their enzymes because of a tagging fault.|Cell Organelles
+1700|Guanine is a purine.|DNA Structure
+1701|Eosinophils attack parasites.|Immune System
+1702|Steroids are lipids.|Lipids
+1703|Oxygen accepts the electrons and forms water.|Cellular Respiration; Mitochondria
+1704|Cholesterol keeps membranes from being too stiff or too loose.|Cell Membrane; Lipids
+1705|Their hips, legs and footprints show upright walking.|Fossils & Paleontology
+1706|Vertebrates are chordates.|Domains & Classification
+1707|The trapezius moves the shoulder blade and the head.|Muscle Tissue
+1708|Streptococcus mutans makes acid on teeth.|Digestive System
+1709|Paramecium swims with cilia.|Protists
+1710|DNA stays in the water during this kind of extraction.|DNA Structure
+1711|Beetle larvae use these to pull water back from waste.|Excretory System
+1712|The thyroid swells without iodine.|Endocrine System
+1713|Extra glucose pulls water along, so urine increases.|Endocrine System
+1714|Two leaves per node is opposite.|Plant Structure & Reproduction
+1715|Hemoglobin has four subunits.|Protein Structure
+1716|The fixed end is the origin and the moving end is the insertion.|Muscle Tissue
+1717|Chromosomes condense during mitosis.|Cell Cycle & Cancer; Mitosis
+1718|The hamstrings bend the knee.|Muscle Tissue
+1719|The quadriceps straighten the knee.|Muscle Tissue
+1720|The left ventricle pumps to the whole body.|Circulatory System
+1721|Proteins go from ER to Golgi to membrane.|Cell Organelles
+1722|Grasses are monocots with fibrous roots.|Plant Structure & Reproduction
+1723|Gram negative cells take up the red counterstain.|Domains & Classification
+1724|The sarcomere repeats along muscle fibers.|Muscle Tissue
+1725|Chaperonins help proteins fold.|Protein Structure
+1726|Thin filaments are twisted actin.|Muscle Tissue
+1727|Smooth muscle can still contract when greatly stretched.|Muscle Tissue
+1728|Spring sap moves through the xylem.|Plant Structure & Reproduction
+1729|Myosin pulls actin.|Muscle Tissue
+1730|Auxin from the tip holds back side buds.|Plant Hormones
+1731|Lysosomes have one membrane and ribosomes none.|Cell Organelles
+1732|Calcium shifts tropomyosin off the binding sites.|Muscle Tissue
+1733|Ferredoxin carries electrons on iron and sulfur.|Photosynthesis
+1734|One raises blood sugar and one lowers it.|Endocrine System; Homeostasis
+1735|Parietal cells make hydrochloric acid.|Digestive System
+1736|Plants store energy long term as starch.|Carbohydrates; Photosynthesis
+1737|The diaphragm separates chest from belly.|Respiratory System
+1738|Monocot roots have a central pith.|Plant Structure & Reproduction
+1739|Channels are passive, while the other two use energy.|Cell Membrane
+1740|Motor neurons release acetylcholine.|Nervous System
+1741|The TATA box helps start transcription.|Gene Regulation
+1742|Amylase leaves through ducts, while the others enter the blood or act as signals.|Digestive System; Endocrine System
+1743|Neutrophils have many lobed nuclei.|Immune System
+1744|Natural killer cells punch holes with perforin.|Immune System
+1745|Sutures hold skull bones still.|Homeostasis
+1746|Leprosy is caused by Mycobacterium leprae.|Immune System
+1747|Peroxisomes break down hydrogen peroxide.|Cell Organelles
+1748|Raptors have two foveas for sharp sight.|Sensory Systems
+1749|Flowers and leaves stop at a set size.|Plant Structure & Reproduction
+1750|Eosinophils handle parasites and immune complexes.|Immune System
+1751|Aldosterone makes the kidneys keep sodium.|Endocrine System; Excretory System
+1752|Sponges lack true tissues.|Domains & Classification
+1753|Air sacs are lined with thin flat cells.|Respiratory System
+1754|Zinc fingers grip DNA.|Protein Structure; Gene Regulation
+1755|Spectrin supports the membrane from inside.|Cell Organelles; Cell Membrane
+1756|Glycolysis makes 4 ATP and uses 2.|Cellular Respiration; ATP & Energy Currency
+1757|Procambium becomes the vascular tissue.|Plant Structure & Reproduction
+1758|Without water to hold them apart, the gill filaments stick together.|Respiratory System
+1759|Only amoebas move with false feet.|Protists
+1760|Diatoms are golden algae.|Protists
+1761|The unspliced transcript must be much longer than the coding sequence of about 435.|Central Dogma
+1762|Gram positive walls have a thick peptidoglycan layer.|Cell Membrane; Domains & Classification
+1763|Potassium leaving the cell brings the voltage back down.|Nervous System
+1764|Sensory cell bodies sit in the dorsal root ganglia.|Nervous System
+1765|Fight or flight widens pupils and speeds the heart.|Nervous System
+1766|Enzymes lower activation energy.|Enzymes
+1767|Amoebas flow into false feet.|Protists
+1768|It is the other way around, with one pore in monocots and three in dicots.|Plant Structure & Reproduction
+1769|The integument is part of the parent plant, so it is diploid.|Plant Reproduction
+1770|Epstein-Barr virus causes mono.|Viruses
+1771|Root hairs appear where cells have matured.|Plant Structure & Reproduction
+1772|ADH makes the kidneys take water back.|Endocrine System; Excretory System
+1773|Calcitonin slows the release of calcium from bone.|Endocrine System; Homeostasis
+1774|These nephrons reach deep into the medulla.|Excretory System
+1775|Albumin is smallest and fibrinogen largest.|Circulatory System
+1776|Plant family names end in aceae.|Domains & Classification
+1777|Calcium is stored in the ER, and calmodulin binds calcium.|Signal Transduction
+1778|Arthropods have the most species.|Domains & Classification
+1779|Uracil and thymine are pyrimidines.|DNA Structure
+1780|Leptin signals that you are full.|Endocrine System
+1781|Making new glucose is gluconeogenesis.|Digestive System; Homeostasis
+1782|All three are Gram negative.|Domains & Classification
+1783|Sporophytes are diploid, while spores and gametophytes are haploid.|Plant Reproduction
+1784|Adenylyl cyclase turns ATP into cyclic AMP.|Signal Transduction
+1785|Phosphatases remove phosphate groups.|Enzymes; Signal Transduction
+1786|Phosphofructokinase is the key control point.|Enzymes; Cellular Respiration
+1787|Adding phosphate traps glucose in the cell.|Enzymes; Cellular Respiration
+1788|Osteocytes sit in rings around these canals.|Homeostasis
+1789|Cacti use CAM photosynthesis.|Photosynthesis
+1790|Vibrio cholerae gets its toxin genes from a phage.|Viruses
+1791|The uncut band comes from one chromosome and the cut pieces from the other.|Biotechnology Applications
+1792|The lytic cycle bursts the host cell.|Viruses
+1793|A mature pollen grain has a tube cell and two sperm.|Plant Reproduction
+1794|Agrobacterium carries the Ti plasmid.|Biotechnology & CRISPR
+1795|Sclereids and tracheids work after they die.|Plant Structure & Reproduction
+1796|Cnidocytes are the stinging cells of cnidarians.|Domains & Classification
+1797|Lower pH loosens oxygen, and myoglobin holds it most tightly.|Circulatory System; Protein Structure
+1798|Carcinomas arise from epithelium.|Cell Cycle & Cancer
+1799|Tendrils occur in some monocots too.|Plant Structure & Reproduction
+1800|Bacteria use them to cut viral DNA.|Biotechnology & CRISPR
+1801|Glycogen is the branched animal storage sugar.|Carbohydrates
+1802|PCR copies a chosen region many times.|Biotechnology & CRISPR
+1803|The kinase needs a cyclin partner.|Cell Cycle & Cancer
+1804|Separation stops gene flow, so populations drift apart.|Evolution & Natural Selection
+1805|After one round every DNA molecule is half heavy and half light.|DNA Structure
+1806|Removing its amino group turns it into thymine.|DNA Structure
+1807|Albinism is usually recessive.|Mendelian Genetics
+1808|Added bases can lengthen and ruin a protein.|Central Dogma
+1809|All offspring are heterozygous and show the dominant traits.|Mendelian Genetics
+1810|Transposons are jumping genes.|Mendelian Genetics; DNA Structure
+1811|Cytokinins delay aging of leaves.|Plant Hormones
+1812|Peroxisomes have no DNA.|Cell Organelles
+1813|Lampreys are jawless.|Domains & Classification
+1814|Hemoglobin has two alpha and two beta chains.|Protein Structure
+1815|Pores let through small molecules as well as tagged proteins and RNA.|Cell Organelles
+1816|Bile only emulsifies and insulin is a hormone.|Digestive System; Enzymes
+1817|Jellyfish are not deuterostomes.|Domains & Classification
+1818|Connexons make gap junction channels.|Cell Membrane
+1819|A two trait cross gives 9 of 16 with both dominant traits.|Mendelian Genetics
+1820|They get energy from chemicals and build their own food.|Cellular Respiration; Domains & Classification
+1821|Light flips the shape of retinal.|Sensory Systems
+1822|The operculum is the bony gill cover.|Respiratory System
+1823|Mitochondria are inherited from the mother.|Mitochondria; Mendelian Genetics
+1824|Arthropods have the most named species.|Domains & Classification
+1825|Paedomorphs breed while still looking like larvae.|Reproductive Strategies
+1826|Mast cells release histamine.|Immune System
+1827|A true coelom is lined with mesoderm.|Domains & Classification
+1828|Diseases that jump from animals are zoonoses.|Viruses; Immune System
+1829|Mistletoe taps into its host.|Ecological Relationships
+1830|Telomeres cap chromosome ends.|DNA Structure
+1831|Ligase joins the many Okazaki fragments.|DNA Structure
+1832|Glial cells support neurons.|Nervous System
+1833|Antheridia make sperm.|Plant Reproduction
+1834|Plasmids are small DNA circles.|Biotechnology & CRISPR
+1835|The islets hold the insulin making cells.|Endocrine System
+1836|The Calvin cycle runs in the chloroplast stroma.|Photosynthesis
+1837|The silenced X is a Barr body.|Gene Regulation
+1838|Chlorophyll absorbs blue and red light most.|Photosynthesis
+1839|All are legumes.|Nitrogen Cycle
+1840|Homologs carry the same genes in the same places.|Meiosis
+1841|Alternative splicing gives two proteins from one gene.|Gene Regulation; Central Dogma
+1842|Carriers resist malaria.|Evolution & Natural Selection
+1843|Interneurons connect neurons to each other.|Nervous System
+1844|DNA carried the trait into the living cells.|DNA Structure
+1845|Cones are packed most tightly in the fovea.|Sensory Systems
+1846|The added phosphate traps glucose inside.|Cellular Respiration
+1847|Removing carbon dioxide is decarboxylation.|Cellular Respiration
+1848|Enzymes lower activation energy.|Enzymes
+1849|Glycolysis needs a fresh supply of NAD+.|Cellular Respiration
+1850|Cytokinins travel up from the roots.|Plant Hormones
+1851|A frameshift needs a base added or lost.|Central Dogma
+1852|A cataract is a clouded lens.|Sensory Systems
+1853|Having a single X is the viable monosomy.|Meiosis
+1854|Fungal walls contain chitin.|Fungi
+1855|The rumen is a large fermentation tank.|Digestive System
+1856|The pineal gland makes melatonin.|Endocrine System
+1857|Inbreeding changes genotype mixes but not allele frequencies.|Population Genetics; Hardy-Weinberg Principle
+1858|The dive reflex slows the heart to save oxygen.|Homeostasis; Circulatory System
+1859|Asparagine and glutamine are polar.|Protein Structure
+1860|A fish heart has one atrium and one ventricle.|Circulatory System
+1861|Only mosses live mainly as gametophytes.|Plant Reproduction
+1862|Old inactive wood is heartwood.|Plant Structure & Reproduction
+1863|Oxygen and water vapor pass through stomata too.|Plant Structure & Reproduction; Photosynthesis
+1864|The medulla runs these reflexes.|Nervous System
+1865|Conjugation passes DNA between joined bacteria.|Gene Regulation; Domains & Classification
+1866|Flatworms are Platyhelminthes.|Domains & Classification
+1867|Huntington's disease is dominant.|Mendelian Genetics
+1868|Pyruvate becomes lactate, restoring NAD+.|Cellular Respiration
+1869|Only tiny glycine fits in the crowded center.|Protein Structure
+1870|Myelin wraps the axon.|Nervous System
+1871|IP3 releases stored calcium.|Signal Transduction
+1872|Bees can see ultraviolet light.|Plant Reproduction
+1873|Damaged kidney filters let protein leak.|Excretory System
+1874|Dicot roots have a star of xylem in the middle.|Plant Structure & Reproduction
+1875|The other two phosphates are cut off when a base is added.|DNA Structure
+1876|Folding inward is gastrulation.|Stem Cells
+1877|The hybrids split into half hybrid and half light.|DNA Structure
+1878|A proton gradient drives ATP synthase.|Cellular Respiration; ATP & Energy Currency
+1879|Microglia are the immune cells of the brain.|Nervous System; Immune System
+1880|DNA winds around histones.|DNA Structure
+1881|Touch is processed in the parietal lobe.|Nervous System
+1882|Viruses use all three.|Viruses
+1883|They are three carbon isomers, and only G3P goes on directly.|Cellular Respiration
+1884|Meristem cells stay able to become new tissues.|Stem Cells; Plant Structure & Reproduction
+1885|The capsid has 20 triangular faces.|Viruses
+1886|Octopuses are mollusks.|Domains & Classification
+1887|The second antibody must target rabbit antibodies and glow.|Biotechnology Applications
+1888|One gene with many effects is pleiotropy.|Mendelian Genetics
+1889|Night blooming white tubes suit moths.|Plant Reproduction
+1890|Fruit from a whole flower cluster is a multiple fruit.|Plant Reproduction
+1891|All three are sympathetic responses.|Nervous System
+1892|Egg laying mammals make amniotic eggs too.|Domains & Classification
+1893|No single change to AGG gives a stop codon.|Central Dogma
+1894|CRISPR uses guide RNA to aim Cas.|Biotechnology & CRISPR
+1895|Kidney tubules are lined with cube shaped cells.|Excretory System
+1896|Allolactose switches the operon on.|Gene Regulation
+1897|Potassium channels open fully near the peak of the spike.|Nervous System
+1898|Fusion of nuclei is karyogamy.|Fungi
+1899|Arthropods and chordates show segmentation.|Domains & Classification
+1900|Myoglobin stores oxygen in muscle.|Muscle Tissue; Circulatory System
+1901|This lipid anchor holds a protein at the membrane surface.|Cell Membrane
+1902|The pia mater hugs the brain.|Nervous System
+1903|Pyruvate loses carbon dioxide to become acetaldehyde.|Cellular Respiration
+1904|Eudicots make up most flowering plants.|Plant Structure & Reproduction
+1905|Progesterone keeps the uterine lining.|Endocrine System
+1906|Thick peptidoglycan holds the purple dye.|Domains & Classification
+1907|PTH raises blood calcium.|Endocrine System; Homeostasis
+1908|Graves' disease overstimulates the thyroid.|Endocrine System
+1909|Lancelets show the key chordate features.|Domains & Classification
+1910|Uric acid costs the most ATP but saves the most water.|Excretory System
+1911|Blocking covers empty spots on the membrane.|Biotechnology Applications
+1912|Eosinophils fight worms at body linings.|Immune System
+1913|Larger proteins come out first.|Biotechnology Applications
+1914|Fairy rings are mostly club fungi.|Fungi
+1915|Broca's area produces speech.|Nervous System
+1916|Cnidarians and adult echinoderms are radial.|Domains & Classification
+1917|The suprachiasmatic nucleus is the body clock.|Nervous System
+1918|Calcitonin slows bone breakdown.|Endocrine System
+1919|Uric acid costs more energy than urea, so the second statement is wrong.|Excretory System
+1920|The cap is a methylated guanine.|Central Dogma
+1921|The pump keeps working at rest, while the voltage gated channels are mostly closed.|Nervous System
+1922|Vitreous humor fills most of the eyeball.|Sensory Systems
+1923|All three are water soluble.|Digestive System
+1924|ATP contains adenine.|ATP & Energy Currency
+1925|Guard cells control stomata.|Plant Structure & Reproduction
+1926|Sharks and rays have cartilage skeletons.|Domains & Classification
+1927|Water sticks together and is pulled up the xylem.|Plant Structure & Reproduction
+1928|Two spore types means heterosporous.|Plant Reproduction
+1929|Corals and anemones are polyps only.|Domains & Classification
+1930|A look alike competes for the active site.|Enzymes
+1931|IAA is the main natural auxin.|Plant Hormones
+1932|Phages infect bacteria.|Viruses
+1933|HIV is a retrovirus with single stranded RNA.|Viruses
+1934|Zygote, then embryo, then fetus.|Reproductive Strategies
+1935|They show antigen to helper T cells.|Immune System
+1936|Amylase breaks down starch.|Digestive System; Carbohydrates
+1937|These are parts of kelp, a brown alga.|Protists
+1938|Alanine is an amino acid with no double bonded carbons in its chain.|Protein Structure
+1939|The cycle times when a female can breed.|Reproductive Strategies; Endocrine System
+1940|The Gram stain sorts bacteria by their walls.|Domains & Classification
+1941|Transposons jump around the genome.|DNA Structure
+1942|Ethylene gas ripens fruit.|Plant Hormones
+1943|Healthy kidneys keep protein and cells out of the filtrate.|Excretory System
+1944|Hormones travel in the blood, which is endocrine signaling.|Signal Transduction; Endocrine System
+1945|Equilibrium needs random mating with no selection or gene flow.|Hardy-Weinberg Principle
+1946|The gallbladder stores bile and can form stones.|Digestive System
+1947|Bacteria, Archaea and Eukarya.|Domains & Classification
+1948|Intrinsic factor carries B12 to where it is absorbed.|Digestive System
+1949|T and B cell receptors are built by shuffling genes.|Immune System
+1950|The hollow ball stage is the blastula.|Stem Cells
+1951|Not all chordates grow a backbone.|Domains & Classification
+1952|Plasmodium is an apicomplexan.|Protists
+1953|50 grams per liter over 180 is about 0.28 moles.|Osmosis & Diffusion
+1954|The amniotic egg lets embryos develop on land.|Evolution & Natural Selection; Reproductive Strategies
+1955|Sharks and reptiles have vertebrae, but cephalochordates do not.|Domains & Classification
+1956|The mantle lays down the shell.|Domains & Classification
+1957|Odds of 1 to 1 against odds of 1 to 3.|Population Genetics
+1958|The pituitary releases all three.|Endocrine System
+1959|Reptiles leave out birds, so they are not a complete group.|Domains & Classification; Evolution & Natural Selection
+1960|The archenteron becomes the digestive tract.|Stem Cells; Digestive System
+1961|These drugs keep serotonin in the synapse longer.|Nervous System
+1962|Flippers and bat wings share the same arm bones.|Evolution & Natural Selection
+1963|Sea cucumbers are deuterostomes.|Domains & Classification
+1964|Cytochrome P450 enzymes process drugs.|Enzymes
+1965|Protein kinase A adds phosphate to serine or threonine.|Signal Transduction
+1966|T3 is the active thyroid hormone.|Endocrine System
+1967|Zanamivir blocks a flu virus enzyme.|Viruses
+1968|The integument becomes the seed coat.|Plant Reproduction
+1969|ABO antibodies are mainly IgM.|Immune System
+1970|Viroids are naked RNA loops.|Viruses
+1971|All have seeds without fruit.|Plant Structure & Reproduction
+1972|Tonsils are lymphoid tissue.|Immune System
+1973|Above ground fruiting bodies are mushrooms.|Fungi
+1974|The inner ear handles hearing and balance.|Sensory Systems
+1975|Bicarbonate neutralizes acid.|Digestive System; Acids & Bases
+1976|Only AUG.|Central Dogma
+1977|Both link one thing with another.|Animal Behavior
+1978|AA and aa together make half.|Mendelian Genetics
+1979|All three describe mitosis.|Mitosis
+1980|Each bead is DNA wrapped around histones.|DNA Structure
+1981|Dehydration synthesis removes water.|Protein Structure; Carbohydrates
+1982|Thigmo means touch.|Plant Hormones
+1983|The adrenal cortex also makes steroids.|Endocrine System
+1984|Ethylene is a gas that ripens fruit.|Plant Hormones
+1985|Red cells and platelets are not white cells.|Immune System; Circulatory System
+1986|Male ants come from unfertilized eggs.|Reproductive Strategies
+1987|Chlorophyll holds magnesium in a porphyrin like ring.|Photosynthesis
+1988|Pyruvate becomes acetaldehyde and then ethanol.|Cellular Respiration
+1989|Cis bonds kink the tails and keep membranes fluid.|Lipids; Cell Membrane
+1990|A potato is a tuber at the end of a stolon.|Plant Structure & Reproduction
+1991|Three cone opsins and rhodopsin.|Sensory Systems
+1992|Lateral meristems add girth.|Plant Structure & Reproduction
+1993|E. coli has no G protein coupled receptors.|Signal Transduction
+1994|These receptors cross the membrane seven times.|Signal Transduction
+1995|Liverworts have no vascular tissue.|Plant Structure & Reproduction
+1996|YYrr is 1/4 x 1/4.|Mendelian Genetics
+1997|Hexokinase adds phosphate to glucose.|Enzymes; Cellular Respiration
+1998|Splitting within one area is sympatric.|Evolution & Natural Selection
+1999|The synaptonemal complex zips homologs together.|Meiosis
+2000|Echidnas feed young milk through skin patches, not nipples.|Reproductive Strategies
+2001|Spiracles let air into the tracheae.|Respiratory System
+2002|Doubling DNA means it was copied in S phase.|Cell Cycle & Cancer
+2003|Mostly parental combinations means the genes are linked.|Mendelian Genetics
+2004|Bacterial walls are made of peptidoglycan.|Domains & Classification
+2005|Synthesis starts in the cytoplasm, moves into the rough ER and leaves the cell.|Cell Organelles
+2006|The ACL is in the knee.|Homeostasis
+2007|30 ATP at about 7 kilocalories each is about 210 of 690.|ATP & Energy Currency
+2008|Coelomates have a mesoderm lined cavity.|Domains & Classification
+2009|Ethidium slips between base pairs.|DNA Structure
+2010|Yellow fever virus is a flavivirus.|Viruses
+2011|Lysosomal enzymes work best in acid.|Cell Organelles; Enzymes
+2012|C4 plants limit photorespiration.|Photosynthesis
+2013|Capsule, proximal tubule, loop and then collecting duct.|Excretory System
+2014|The heart relaxes in diastole and contracts in systole.|Circulatory System
+2015|Branches use alpha 1,6 links, and cellulose is unbranched.|Carbohydrates
+2016|Cartilaginous fishes are Chondrichthyes.|Domains & Classification
+2017|The clock runs by itself but can be reset.|Homeostasis; Animal Behavior
+2018|Light bleaches rhodopsin.|Sensory Systems
+2019|C4 photosynthesis evolved many separate times.|Evolution & Natural Selection
+2020|Cyclic AMP binds CAP when glucose is low.|Gene Regulation
+2021|The egg could grow into a tadpole, showing the old nucleus kept all the genes.|Stem Cells; Biotechnology Applications
+2022|Tendons join muscle to bone.|Muscle Tissue
+2023|SDS does the denaturing, so urea is not required.|Biotechnology Applications
+2024|Glomeromycetes form arbuscular mycorrhizae.|Fungi
+2025|Ammonium becomes nitrite and then nitrate.|Nitrogen Cycle
+2026|T2 is a phage of E. coli.|Viruses
+2027|Short tandem repeats vary a lot between people.|Biotechnology Applications
+2028|The AV node is the backup pacemaker.|Circulatory System
+2029|The cap is guanine, and both ends are processed in the nucleus.|Central Dogma
+2030|Death from injury is necrosis.|Apoptosis
+2031|Myco means fungus and rhiza means root.|Fungi; Ecological Relationships
+2032|One ancestor branching into many niches is adaptive radiation.|Evolution & Natural Selection
+2033|The released oxygen comes from water.|Photosynthesis
+2034|Carbonic acid splits into water and carbon dioxide.|Enzymes; Respiratory System
+2035|In each of these at least one partner gains.|Ecological Relationships
+2036|Snails and slugs are gastropods.|Domains & Classification
+2037|The evidence supports all three.|Fossils & Paleontology
+2038|Losing its shape is denaturation.|Protein Structure
+2039|A harmless species copying a dangerous one is Batesian mimicry.|Evolution & Natural Selection
+2040|Fungi are made of threadlike hyphae.|Fungi
+2041|Prostaglandins are made from fatty acids.|Lipids
+2042|Pavlov's dogs learned to link a cue with food.|Animal Behavior
+2043|Golden rice makes beta-carotene, a source of vitamin A.|Biotechnology & CRISPR
+2044|Tsetse flies spread sleeping sickness.|Protists
+2045|Only conjugation needs the cells to touch.|Gene Regulation; Domains & Classification
+2046|Parkinson's involves too little dopamine.|Nervous System
+2047|3/4 yellow x 1/4 wrinkled is 3/16.|Mendelian Genetics
+2048|A disease that stays at a steady level in an area is endemic.|Immune System
+2049|They share a recent ancestor and form one branch.|Domains & Classification; Evolution & Natural Selection
+2050|MRSA resists methicillin and related drugs.|Evolution & Natural Selection
+2051|Only about 1 percent codes for protein.|DNA Structure
+2052|Antibodies are secreted versions of B cell receptors.|Immune System
+2053|A poly-T primer pairs with the poly-A tail.|Biotechnology Applications; Central Dogma
+2054|CAM plants save water by opening stomata at night.|Photosynthesis
+2055|Sodium rushing in depolarizes the neuron.|Nervous System
+2056|Amphibians are not amniotes.|Domains & Classification
+2057|All dissolved particles count.|Osmosis & Diffusion; Circulatory System
+2058|The cerebellum handles balance and coordination.|Nervous System
+2059|Blood is slowest in capillaries and fastest in arteries.|Circulatory System
+2060|Glucagon raises blood sugar.|Endocrine System; Homeostasis
+2061|Phosphofructokinase adds the second phosphate.|Enzymes; Cellular Respiration
+2062|Cnidarians have polyp and medusa forms.|Domains & Classification
+2063|Parasympathetic activity slows the heart.|Nervous System
+2064|Monocytes become macrophages.|Immune System
+2065|A virulent phage only uses the lytic cycle.|Viruses
+2066|These are kinds of movable joints.|Muscle Tissue
+2067|Insects came first, then mammals, then flowering plants.|Fossils & Paleontology
+2068|RNA polymerase starts at the promoter.|Gene Regulation
+2069|Kinases add phosphate groups.|Cell Cycle & Cancer; Enzymes
+2070|These receptors usually act on genes in the nucleus.|Signal Transduction; Endocrine System
+2071|Only gap junctions form channels.|Cell Membrane
+2072|C. elegans is a roundworm.|Domains & Classification
+2073|Glycolysis splits six carbon sugars into three carbon ones.|Cellular Respiration
+2074|K is the carrying capacity.|Ecological Relationships
+2075|Not all chordates develop vertebrae.|Domains & Classification
+2076|UAA is a stop codon.|Central Dogma
+2077|White is 36 percent, so q is the square root of 0.36.|Hardy-Weinberg Principle
+2078|HIV hides in immune cells.|Viruses; Immune System
+2079|Shells are mostly calcium carbonate.|Domains & Classification
+2080|Gastrulation forms the three layers.|Stem Cells
+2081|Both outflow valves open together in systole.|Circulatory System
+2082|This is the amniotic egg.|Reproductive Strategies; Evolution & Natural Selection
+2083|Helper T cells coordinate the response.|Immune System
+2084|The hypothalamus controls the pituitary.|Endocrine System; Nervous System
+2085|Food goes crop, proventriculus and then gizzard.|Digestive System
+2086|Both sit in the plasma membrane.|Signal Transduction; Cell Membrane
+2087|Vascular cambium makes secondary xylem.|Plant Structure & Reproduction
+2088|Memory B cells last for years.|Immune System
+2089|Hummingbirds pollinate these red bracted flowers.|Plant Reproduction
+2090|Lysosomes digest the contents.|Cell Organelles
+2091|Mature red cells and platelets have no nucleus.|Circulatory System; Immune System
+2092|The three layers are the meninges.|Nervous System
+2093|Membrane spanning regions favor water avoiding residues.|Protein Structure; Cell Membrane
+2094|Oxaloacetate joins acetyl-CoA to make citrate.|Cellular Respiration
+2095|Echinoderms are deuterostomes.|Domains & Classification
+2096|Ependymal cells move cerebrospinal fluid.|Nervous System
+2097|Marine fish make little, concentrated urine.|Osmoregulation
+2098|Non dividing cells rest in G0.|Cell Cycle & Cancer
+2099|Chiasmata are the crossover points.|Meiosis
+2100|Fermentation restores NAD+.|Cellular Respiration
+2101|The other two act before fertilization.|Evolution & Natural Selection
+2102|The scutellum is the single cotyledon of grasses.|Plant Reproduction
+2103|Tapeworms are parasites, and ants and aphids help each other.|Ecological Relationships
+2104|Calcium binds troponin.|Muscle Tissue
+2105|Whales are close relatives of hippos.|Evolution & Natural Selection
+2106|The diploid plant makes spores.|Plant Reproduction
+2107|All three are true.|Cell Organelles
+2108|Meristems keep dividing.|Plant Structure & Reproduction
+2109|Insulin rises and glucagon falls after carbohydrates.|Endocrine System; Homeostasis
+2110|Tryptophan is used to make serotonin.|Nervous System; Protein Structure
+2111|In deuterostomes the blastopore becomes the anus and cleavage is radial.|Domains & Classification
+2112|Cytokinins encourage buds.|Plant Hormones
+2113|Biotic potential is the maximum growth rate.|Ecological Relationships
+2114|Thyroid hormone triggers metamorphosis early.|Endocrine System
+2115|Red algae share the same original chloroplast event with plants.|Protists; Evolution & Natural Selection
+2116|The triple response helps a seedling get around an obstacle.|Plant Hormones
+2117|Bats and birds evolved these separately, while the amnion was inherited.|Evolution & Natural Selection
+2118|The TATA box sits about 25 bases upstream.|Gene Regulation
+2119|Aldosterone saves sodium and water while dumping potassium.|Excretory System; Endocrine System
+2120|Tropic hormones act on other glands.|Endocrine System
+2121|Adding a nucleotide releases pyrophosphate.|Biotechnology Applications
+2122|Sarcomas come from connective tissue.|Cell Cycle & Cancer
+2123|A skull attached at the back suits walking on all fours.|Fossils & Paleontology; Evolution & Natural Selection
+2124|Chlorophyll holds magnesium.|Photosynthesis
+2125|T3 and T4 feed back to lower production.|Endocrine System
+2126|Spiracles open into the breathing tubes.|Respiratory System
+2127|p53 stops damaged cells before they copy DNA.|Cell Cycle & Cancer
+2128|Summer dormancy is estivation.|Thermoregulation; Animal Behavior
+2129|Horses evolved mainly in North America.|Fossils & Paleontology
+2130|Diatoms build silica shells.|Protists
+2131|Six part flowers and parallel veins suit monocots.|Plant Structure & Reproduction
+2132|The corpus callosum joins the halves.|Nervous System
+2133|The synaptonemal complex is gone by meiosis II.|Meiosis
+2134|The moving end is the insertion.|Muscle Tissue
+2135|Open ocean is lowest per area and rainforest highest.|Ecological Relationships
+2136|Eusocial groups have queens and workers.|Animal Behavior
+2137|r-selected species have many offspring.|Reproductive Strategies
+2138|Vitamin K is needed for clotting.|Circulatory System
+2139|Positive sense RNA works directly as mRNA.|Viruses
+2140|The chain pumps protons out of the matrix.|Cellular Respiration; Mitochondria
+2141|Both link events together.|Animal Behavior
+2142|Nonsense means an early stop.|Central Dogma
+2143|Carbon dioxide is scarce in air and often limits the rate.|Photosynthesis
+2144|The spindle is made of microtubules.|Mitosis
+2145|Budding is a different kind of asexual reproduction.|Reproductive Strategies
+2146|Plasma cells are mature B cells.|Immune System
+2147|All three are close long term relationships.|Ecological Relationships
+2148|A single nucleotide change is a point mutation.|DNA Structure
+2149|Amino acids can enter the cycle without becoming glucose first.|Cellular Respiration; Excretory System
+2150|The spleen filters old red cells.|Immune System; Circulatory System
+2151|Cortisol diffuses directly and the pump uses ATP.|Cell Membrane
+2152|Rod shaped bacteria are bacilli.|Domains & Classification
+2153|All vascular plants have xylem.|Plant Structure & Reproduction
+2154|Dikaryons are a fungal stage.|Fungi
+2155|HIV copies its RNA with reverse transcriptase instead.|Viruses
+2156|Allolactose removes the repressor.|Gene Regulation
+2157|Ammonia becomes nitrite and then nitrate.|Nitrogen Cycle
+2158|Favoring both extremes can split a population.|Evolution & Natural Selection
+2159|The signal is released, travels down the T tubules and then calcium acts.|Muscle Tissue
+2160|Chylomicrons carry fats.|Lipids; Digestive System
+2161|A competitive inhibitor raises the Michaelis constant.|Enzymes
+2162|A few founders carry only part of the variety.|Population Genetics
+2163|Ethylene shortens and thickens stems, while the other two lengthen them.|Plant Hormones
+2164|H3 is a histone.|Gene Regulation
+2165|Many mollusks, such as slugs and octopuses, lost the shell.|Domains & Classification
+2166|The cornea bends light the most.|Sensory Systems
+2167|C4 and CAM plants use a four carbon stage.|Photosynthesis
+2168|The spliceosome removes introns.|Central Dogma
+2169|An extra copy of a gene can decay into a pseudogene.|Evolution & Natural Selection
+2170|Birds see red well and have a weak sense of smell.|Plant Reproduction
+2171|Sour is sensed by ion channels.|Sensory Systems
+2172|The protons bypass ATP synthase and make heat.|Thermoregulation; Mitochondria
+2173|T cells are screened in the thymus.|Immune System
+2174|Spindle fibers attach at kinetochores.|Mitosis
+2175|Amphibians are tetrapods but not amniotes.|Domains & Classification
+2176|Heme breaks down into bilirubin.|Circulatory System; Digestive System
+2177|Gel filtration separates by size.|Biotechnology Applications
+2178|Three loops sense turning in three directions.|Sensory Systems
+2179|Leaves are packed with RuBisCO.|Photosynthesis
+2180|Orthologs are genes passed down from a shared ancestor to different species.|Evolution & Natural Selection
+2181|An ectotherm speeds up as it warms.|Thermoregulation
+2182|Oysters have two hinged shells.|Domains & Classification
+2183|A pairs with T.|DNA Structure
+2184|Eutrophic means rich in nutrients.|Ecological Relationships
+2185|Glycolysis happens in the cytoplasm.|Cellular Respiration; Mitochondria
+2186|T cells are part of adaptive immunity.|Immune System
+2187|Ginkgo has one species, while flowering plants have hundreds of thousands.|Plant Structure & Reproduction
+2188|Geographic isolation gives allopatric speciation.|Evolution & Natural Selection
+2189|Endospores dry out and go dormant.|Domains & Classification
+2190|Microfilaments are actin.|Cell Organelles
+2191|Both labeled carbons stay in the same molecule.|Cellular Respiration
+2192|This is a population.|Ecological Relationships
+2193|CAU pairs with the AUG start codon.|Central Dogma
+2194|PCR does not cut DNA.|Biotechnology & CRISPR
+2195|Leaking or turbulent flow through a valve makes the sound.|Circulatory System
+2196|Homeotic genes decide what each segment becomes.|Gene Regulation
+2197|Corn is a monocot, while the others are eudicots.|Plant Structure & Reproduction
+2198|Turner syndrome is a single X.|Meiosis
+2199|At equilibrium allele frequencies do not change.|Hardy-Weinberg Principle
+2200|The sagittal plane divides left from right.|Homeostasis
+2201|Heavy algal photosynthesis by day can push oxygen above saturation.|Ecological Relationships; Photosynthesis
+2202|The chorion lies just under the shell.|Reproductive Strategies
+2203|Flesh flies visit dull purple flowers without nectar.|Plant Reproduction
+2204|Lignin is found in plants, not bacteria.|Domains & Classification; Cell Membrane
+2205|Herpesviruses copy their DNA in the nucleus.|Viruses
+2206|Caspases cut proteins.|Apoptosis; Enzymes
+2207|Transpiration, not root pressure, moves most sap.|Plant Structure & Reproduction
+2208|PTH controls blood calcium.|Endocrine System; Homeostasis
+2209|Sulfhydryl groups come from cysteine.|Protein Structure
+2210|Toxin making E. coli is the usual cause.|Digestive System
+2211|A strawberry's flesh is swollen receptacle.|Plant Reproduction
+2212|It follows the stop codon and comes before the tail.|Central Dogma
+2213|The cross walls are septa.|Fungi
+2214|One gene with many effects is pleiotropic.|Mendelian Genetics
+2215|The corpus luteum makes it after ovulation.|Endocrine System
+2216|Genes passing sideways is horizontal transfer.|Gene Regulation; Evolution & Natural Selection
+2217|Signal, T tubules, calcium and then troponin.|Muscle Tissue
+2218|An aggregate fruit comes from many carpels of one flower.|Plant Reproduction
+2219|Ant and bee males are haploid.|Reproductive Strategies
+2220|Antibodies tag bacteria for eating.|Immune System
+2221|Allosteric regulators bind away from the active site and usually not covalently.|Enzymes
+2222|A catalytic RNA is a ribozyme.|Enzymes; Central Dogma
+2223|Ras only attaches to the inner face.|Cell Membrane
+2224|Each new molecule keeps one old strand.|DNA Structure
+2225|They push through the wall but do not break the plasma membrane.|Fungi; Ecological Relationships
+2226|High estradiol triggers the LH surge.|Endocrine System
+2227|The lagging strand is made in pieces that must be joined.|DNA Structure
+2228|Sclerenchyma walls are hardened.|Plant Structure & Reproduction
+2229|They close to stop backflow while the ventricles pump.|Circulatory System
+2230|Growth in response to gravity is gravitropism.|Plant Hormones
+2231|Enterokinase turns trypsinogen into trypsin.|Digestive System; Enzymes
+2232|Brown fat makes heat.|Thermoregulation
+2233|Opsins are used by animals to see light.|Sensory Systems
+2234|Oxytocin drives contractions and milk let down.|Endocrine System
+2235|Water is removed, breaking a carbon to oxygen bond.|Cellular Respiration
+2236|Two peaks mean both extremes do well.|Evolution & Natural Selection
+2237|Male birds have two testes.|Evolution & Natural Selection; Reproductive Strategies
+2238|Myoglobin colors slow fibers red.|Muscle Tissue
+2239|Stomata closure is driven by abscisic acid.|Plant Hormones
+2240|The pineal gland makes melatonin.|Endocrine System
+2241|Methionine's side chain is a poor nucleophile.|Enzymes; Protein Structure
+2242|A silent change is synonymous.|Central Dogma
+2243|Only the malate step makes NADH here.|Cellular Respiration
+2244|Aldosterone is the main mineralocorticoid.|Endocrine System; Excretory System
+2245|The two kinds of flagella evolved separately.|Evolution & Natural Selection
